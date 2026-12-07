@@ -12,6 +12,14 @@ Runs inside the same daily batch as Sports Ball Breakout: 3 videos a day (from D
 - **Never:** politicians or political figures, photos of real people, logos of companies, copyrighted characters.
 - Pick what is relevant right now (news, trends, a release, a big rivalry). Research once per day, in the same research pass as page 1.
 
+## Brand battles (Carter, Dec 7: "crush it")
+- Logos: `library/logos/simple/` (Simple Icons, ~3,470 brands). Any brand name in a config auto-resolves to its logo ball (logo on its brand color); `python3 -c "import sys; sys.path.insert(0,'physics'); import entities as E; print(E.logo_lookup('Toyota'))"` checks one.
+- Categories to rotate through the open slots: fast food, car brands, athletic wear, social media apps, streaming, sports leagues, sodas/drinks, tech, gaming consoles, airlines, plus flags. Pick matchups people actually argue about (Nike vs Adidas, Toyota vs Honda, TikTok vs Instagram).
+- Every ball in a video uses the same kind: all logos, or all name balls. No mixing.
+- Colors must be easy to tell apart: no two balls with near-identical colors (e.g. KFC, Wendy's and Chick-fil-A are all red). Swap a brand or pick a different set.
+- Known gaps in the logo set (ask Carter for PNGs, mention them in the morning message): Walmart, Costco, Kroger, Publix, Aldi, Whole Foods, Trader Joe's, Amazon, CVS, Walgreens, Wendy's, Chick-fil-A, Popeyes, Subway, Domino's, Pizza Hut, Chipotle, Pepsi, NFL, NASCAR, Lululemon, Asics, Converse, Vans, Dodge, Lexus, LinkedIn. Carter's own logos go in `library/logos/custom/<name>.png` and need an `"entities"` entry: `{"kind": "logo_png", ...}` (to be added the first time one arrives).
+- Races need real lead swaps: the renderer only takes seeds where at least 3 balls lead for 3+ seconds and the winner leads under 55% of the race.
+
 ## Daily slots (`python3 physics/league.py plan YYYY-MM-DD` prints the default)
 - Slot 1 (12:00 PM ET): roster league game, 1v1, alternating TURF and SWORD DUEL. Counts in W-L.
 - Slots 2 (3:30 PM ET) and 3 (8:00 PM ET): OPEN slots, never the same subject or format on the same day. The plan suggests a subject (flags, companies, artists, roster) and a format (escape, race, turf). Pick the actual balls.
