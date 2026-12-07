@@ -1,6 +1,18 @@
 {
  "posted": [
   {
+   "date": "2026-12-07",
+   "slot": 1,
+   "format": "turf",
+   "matchup": "Lamb vs JSN (MNF Cowboys @ Seahawks)",
+   "winner": "JSN",
+   "winner_why": "Vegas favorite: Seahawks -6.5",
+   "length_sec": 82,
+   "caption": "Cowboys or Seahawks tonight, who you got? #nfl #cowboys #seahawks",
+   "file": "queue/2026-12-07_slot1_lamb_jsn.mp4",
+   "status": "queued"
+  },
+  {
    "date": "2026-12-06",
    "format": "circle royale (royale60.py)",
    "matchup": "CFP 12-team: who wins the natty",
@@ -64,7 +76,56 @@
    "status": "made"
   }
  ],
- "daily_plans": {},
+ "daily_plans": {
+  "2026-12-07": [
+   {
+    "slot": 1,
+    "matchup": "MNF Cowboys @ Seahawks: CeeDee Lamb vs JSN",
+    "format": "turf",
+    "config": "configs/turf60_lamb_jsn.json",
+    "winner_rule": "Vegas favorite: Seahawks -6.5 (JSN wins)",
+    "winner": "JSN",
+    "song": "jingle_bells",
+    "title": "WHO WINS MNF?",
+    "end_line": "COWBOYS OR SEAHAWKS? COMMENT IT",
+    "caption": "Cowboys or Seahawks tonight, who you got? #nfl #cowboys #seahawks"
+   },
+   {
+    "slot": 2,
+    "matchup": "Pelicans vs Warriors (8:00 ET): Zion vs Curry",
+    "format": "sword duel",
+    "winner_rule": "Vegas favorite: Warriors -3.5 (Curry wins)",
+    "winner": "CURRY",
+    "song": "twinkle",
+    "title": "PELICANS VS WARRIORS | 8:00 ET",
+    "end_line": "ZION OR CURRY? COMMENT IT",
+    "caption": "Pelicans or Warriors tonight, who you got? #nba #pelicans #warriors"
+   },
+   {
+    "slot": 3,
+    "matchup": "CFP first-round favorites sword royale: Tennessee, Texas, Miami, Indiana",
+    "format": "sword royale (logos)",
+    "experiment": "CFP team logos in sword royale instead of players",
+    "winner_rule": "fair run (any)",
+    "winner": "any",
+    "song": "saints",
+    "title": "WHICH CFP FAVORITE SURVIVES?",
+    "end_line": "WHO WINS IT ALL? COMMENT IT",
+    "caption": "Which CFP favorite survives? Who you got? #collegefootball #cfp #collegefootballplayoff"
+   },
+   {
+    "slot": 4,
+    "matchup": "Jahmyr Gibbs vs Bijan Robinson",
+    "format": "turf",
+    "winner_rule": "fair run (any)",
+    "winner": "any",
+    "song": "ode_to_joy",
+    "title": "WHO'S BETTER?",
+    "end_line": "GIBBS OR BIJAN? COMMENT IT",
+    "caption": "Gibbs or Bijan, who you got? #nfl #lions #falcons"
+   }
+  ]
+ },
  "queued_posts": [
   {
    "file": "scheduled/2026-12-14_cfp_tenn_iowa.mp4",
