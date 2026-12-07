@@ -10,7 +10,9 @@
    "length_sec": 82,
    "caption": "Cowboys or Seahawks tonight, who you got? #nfl #cowboys #seahawks",
    "file": "queue/2026-12-07_slot1_lamb_jsn.mp4",
-   "status": "queued"
+   "status": "scheduled",
+   "buffer_post_id": "6b16a92de95fcf9d3dfa0ec4",
+   "post_time": "10:00 AM ET"
   },
   {
    "date": "2026-12-07",
@@ -23,8 +25,10 @@
    "caption": "Pelicans or Warriors tonight, who you got? #nba #pelicans #warriors",
    "file": "queue/2026-12-07_slot2_zion_curry.mp4",
    "config": "configs/w60_zion_curry.json",
-   "status": "queued",
-   "note": "seek 0 never finished in time; used seek 0.005, speed 7.5, -10 per hit (equal for both)"
+   "status": "scheduled",
+   "note": "seek 0 never finished in time; used seek 0.005, speed 7.5, -10 per hit (equal for both)",
+   "buffer_post_id": "6b16a938a6491a520c1b36c7",
+   "post_time": "1:00 PM ET"
   },
   {
    "date": "2026-12-07",
@@ -38,7 +42,9 @@
    "caption": "Which CFP favorite survives? Who you got? #collegefootball #cfp #collegefootballplayoff",
    "file": "queue/2026-12-07_slot3_cfp_favs_royale.mp4",
    "config": "configs/w60_cfp_favs.json",
-   "status": "queued"
+   "status": "scheduled",
+   "buffer_post_id": "6b16a939a6491a520c1b3747",
+   "post_time": "4:00 PM ET"
   },
   {
    "date": "2026-12-07",
@@ -51,7 +57,9 @@
    "caption": "Gibbs or Bijan, who you got? #nfl #lions #falcons",
    "file": "queue/2026-12-07_slot4_gibbs_bijan.mp4",
    "config": "configs/turf60_gibbs_bijan.json",
-   "status": "queued"
+   "status": "scheduled",
+   "buffer_post_id": "6b16a93aa6491a520c1b37cf",
+   "post_time": "7:00 PM ET"
   },
   {
    "date": "2026-12-06",

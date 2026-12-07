@@ -57,21 +57,21 @@ ffmpeg -y -i out/X.mp4 -vf fps=30 -c:v libx265 -preset slow -b:v $VB -x265-param
 ```
 Must be under 3.75MB. Copy the file into the session's starting folder (home directory) before uploading, since the browser upload only accepts files from there.
 
-## 6. Upload
-- Use Claude in Chrome (Carter's signed-in Chrome). If Chrome / the extension is unreachable, leave the encoded file in `queue/`, commit it, and the next run uploads it first.
-- New tab: https://www.tiktok.com/tiktokstudio/upload?lang=en . Confirm the avatar is Sports Ball Breakout.
-- Find the hidden file input, use file_upload. Wait until it shows "Uploaded" and 1080P.
-- Decline popups that change settings (automatic content checks: Cancel). Dismiss tips ("Got it").
-- Description: replace the filename with the planned caption (short question + "who you got" + 3 hashtags: league + both teams). Press Escape after hashtags.
-- Do NOT add any TikTok sound/music (no Sounds button, no royalty-free sounds, no trending audio). The video's own audio only.
-- Upload all 4 videos and click **Save draft** on each first.
-- Then ONE SendUserMessage to Carter listing all 4: slot time, matchup, winner and why, caption. End with "Reply POST to schedule all 4."
-- Only after Carter replies yes in this session: open each draft, set When to post = Schedule with its slot time (10:00 AM, 1:00 PM, 4:00 PM, 7:00 PM Eastern; confirm the picker's timezone) and confirm Schedule. If a slot time has already passed, use the next free hour. Then confirm all 4 show as Scheduled in Posts.
-- If he asks to drop or change one, do that and schedule the rest. No reply = leave them in drafts.
-- Close the tab. Delete the file from `queue/` after it is saved as a draft.
+## 6. Upload and schedule (Buffer, since Dec 7)
+Chrome/TikTok Studio is NOT used. The run is cloud-only and cannot reach Carter's laptop. Buffer posts to TikTok for us.
+- The repo is PUBLIC so Buffer can download videos from raw GitHub links. Never commit secrets.
+- Commit and push each encoded video to `queue/` on main FIRST. Check the link returns 200:
+  `https://raw.githubusercontent.com/creevesklakring-creator/claaudeballbreakout/main/queue/<file>.mp4`
+- Buffer: organization "My organization" (6b16a7860e3ffb97dc6d3969), TikTok channel sportsballbreakout_ (6b16a8145ead0a865d441bfb), timezone America/New_York. Re-check with list_channels if a call fails.
+- For each video: `create_post` with channelId, schedulingType "automatic", mode "customScheduled", dueAt = slot time with the Eastern offset (e.g. 2026-12-07T10:00:00-05:00), text = planned caption, assets = [{video: {url: <raw link>}}]. If a slot time has passed, use the next free hour.
+- Confirm each returns status "scheduled" with no error and the right video duration. Save the Buffer post id in history.json.
+- Do NOT delete a video from `queue/` until its post shows as "sent" in Buffer (list_posts). Each run, delete queue files whose posts are sent.
+- Buffer free plan: max 10 scheduled posts at once, 3 channels.
+- If Buffer rejects a video, send Carter the file with SendUserFile plus its caption and time, and say which one failed.
+- ONE SendUserMessage to Carter listing all 4: time, matchup, winner and why, caption, status in Buffer.
 
-## 6b. Audit what works (evening run, slot 4, once a day)
-- While in TikTok Studio, open Posts (https://www.tiktok.com/tiktokstudio/content) and read views, likes and comments for every post from the last 14 days.
+## 6b. Audit what works (every morning run)
+- Use Buffer list_posts with includeMetrics true (status sent, last 14 days) to read views, likes and comments. TikTok Studio is not reachable.
 - Save them to `state/performance.json` (date posted, caption, format, matchup, views, likes, comments, checked_on). Match posts to history.json entries by caption.
 - Write 2 to 3 lines of takeaways at the top of performance.json under "insights": which formats, sports, matchups and title styles are winning or flopping. Keep it current, replace stale insights.
 - Use the insights when writing the next daily plan: lean into what's winning, cut what keeps flopping.
