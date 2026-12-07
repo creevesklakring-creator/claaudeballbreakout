@@ -102,6 +102,33 @@ def custom_logo(name):
     return pth if os.path.exists(pth) else None
 
 
+VLZ = os.path.join(os.path.dirname(HERE), "library", "logos", "vlz")
+_vlz_index = None
+
+
+def vlz_lookup(name):
+    """VectorLogoZone full-color logos (only brands Simple Icons doesn't have)."""
+    global _vlz_index
+    if _vlz_index is None:
+        import json
+        idx = json.load(open(os.path.join(VLZ, "index.json")))
+        _vlz_index = {}
+        for title, e in idx.items():
+            for k in (title, e["slug"]):
+                _vlz_index.setdefault("".join(ch for ch in k.upper() if ch.isalnum()), e["slug"])
+    k = "".join(ch for ch in name.upper() if ch.isalnum())
+    return _vlz_index.get(k) or _vlz_index.get(k + "COM")
+
+
+def svg_png_path(slug, px=512):
+    """Render a VectorLogoZone SVG to a cached PNG once, then treat it like a custom PNG logo."""
+    out = os.path.join("/tmp", f"vlz_{slug}_{px}.png")
+    if not os.path.exists(out):
+        import cairosvg
+        cairosvg.svg2png(url=os.path.join(VLZ, f"{slug}.svg"), write_to=out, output_width=px, output_height=px)
+    return out
+
+
 def png_rgba(path, px):
     key = ("png", path, px)
     if key not in _flag_cache:
@@ -116,6 +143,8 @@ def resolve(name, spec=None):
     """Return a roster-style entry for a non-roster ball, or None."""
     if spec is None and custom_logo(name):
         spec = {"kind": "logo_png", "path": custom_logo(name)}
+    if spec is None and name not in COUNTRIES and not logo_lookup(name) and vlz_lookup(name):
+        spec = {"kind": "logo_png", "path": svg_png_path(vlz_lookup(name))}
     if spec is not None and spec.get("kind") == "logo_png":
         # full-color logo on a white ball (a colored ball would hide same-colored logos); color = logo's main color for bars/paint
         a = png_rgba(spec["path"], 96)[..., :4].reshape(-1, 4)
