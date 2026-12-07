@@ -1,0 +1,60 @@
+# Sports Ball Breakout: scheduled video runbook
+
+Carter's TikTok: @sportsballbreakout_ (Sports Ball Breakout). Physics-sim sports videos: real players/teams are balls, the result settles a debate.
+Schedule (Eastern): 6:00 AM, 10:00 AM, 4:00 PM, 7:00 PM. One video per run.
+
+## 0. Setup (every run)
+- Clone this repo, `cd` into it. Run everything from the repo root (configs use relative `library/...` paths).
+- `python3 -c "import cairo, numpy, PIL, scipy"`; if anything is missing: `pip install --break-system-packages pycairo numpy pillow scipy`. Need `ffmpeg` with libx264 and libx265.
+- Read `state/history.json`.
+
+## 1. Daily plan (6 AM run only, or any run that finds no plan for today)
+Research ONCE for the whole day, then write the plan into `state/history.json` under `daily_plans["YYYY-MM-DD"]` (4 entries: slot, matchup, format, winner rule, song, title, end_line, caption) and commit it. Later runs reuse it and do no new research.
+- Mix: game picks for today's/tonight's games and player debates people are actually arguing about online right now (statistically close). Look at NFL, NBA, CFB, NHL.
+- GAME WINNERS = the Vegas favorite. Look up the current spread/moneyline. Same winner for every video about that game that week.
+- Player debates: winner is whoever wins the first fair seeded run (`"winner": "any"`), unless Carter has said otherwise. Carter prefers Luka to win his matchups.
+- No repeat matchups within 7 days (check history).
+- Only use players/logos that exist in `library/`. Never invent faces. If the best matchup needs a missing PNG, pick another and note the missing asset in the summary.
+- Titles: plain ("WHO'S BETTER?", "WHO WINS?", "WHICH QB SURVIVES?"). Never "best in the league" unless the obvious best player is actually in it.
+
+## 2. Formats (60fps renderers)
+- `turf60.py config out.mp4`: TERRITORY, the best performer (56K top views). Two balls paint whatever they touch, most turf at 0:00 wins. `bg: "court"` or `"field"`. ~60% of videos.
+- `weapon60.py config out.mp4`: SWORD DUEL (2 players, `grow` set: every hit makes your sword longer) or SWORD ROYALE (4 to 6 players, last one standing). ~40%.
+- `ring60.py`: ring escape, weak performer, rarely.
+- Copy a config in `configs/` as a template. Change the `seed` start so motion differs from past videos. Pick a `song` from `songs.py` (twinkle, ode_to_joy, jingle_bells, saints, mary_lamb, frere_jacques).
+- NFL players: add `logo_bg` (team logo behind face). Colors: team colors, bright enough to read on dark backgrounds, and the two sides clearly different.
+
+## 3. Hard rules (Carter's, non-negotiable)
+- Length 1:10 to 1:30. Under a minute does not get monetized.
+- Every ball moves at the exact same speed always; sword spin equal; equal damage. No hidden boosts, cooldowns, caps. Winner comes from seed choice, never physics rigging.
+- Rule written on screen in one line and applied the same way every time.
+- Everything that touches must DO something. If things cross/touch and nothing happens, it looks broken.
+- Keep it simple: title, faces next to names in the A vs B line, rule, bar/HP, clock, arena.
+- Text centered, faces/logos big, nothing covers the arena. Dark masculine look; background matches the sport.
+- Wall bounces play a song (one note per bounce). Male yell on sword hits.
+- Dropped formats, never use: HP ball duel, grow race, string cut, string circle.
+
+## 4. Self-check (before upload)
+Pull 5 frames (start, 25%, 50%, 75%, end) and look at them. Ask: is the goal obvious in 2 seconds? Text cut off or overlapping? Faces correct and big? Winner banner correct? Length 70 to 90s? Fix and re-render if anything fails.
+
+## 5. Encode for upload (browser upload limit ~3.8MB)
+```
+D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 out/X.mp4)
+VB=$(python3 -c "print(int(3.55e6*8/$D/1000) - 40)")k
+ffmpeg -y -i out/X.mp4 -vf fps=30 -c:v libx265 -preset slow -b:v $VB -x265-params pass=1:log-level=error -an -f mp4 /dev/null
+ffmpeg -y -i out/X.mp4 -vf fps=30 -c:v libx265 -preset slow -b:v $VB -x265-params pass=2:log-level=error -tag:v hvc1 -c:a aac -b:a 40k -movflags +faststart queue/YYYY-MM-DD_slotN_name.mp4
+```
+Must be under 3.75MB. Copy the file into the session's starting folder (home directory) before uploading, since the browser upload only accepts files from there.
+
+## 6. Upload as a DRAFT (never publish)
+- Use Claude in Chrome (Carter's signed-in Chrome). If Chrome / the extension is unreachable, leave the encoded file in `queue/`, commit it, and the next run uploads it first.
+- New tab: https://www.tiktok.com/tiktokstudio/upload?lang=en . Confirm the avatar is Sports Ball Breakout.
+- Find the hidden file input, use file_upload. Wait until it shows "Uploaded" and 1080P.
+- Decline popups that change settings (automatic content checks: Cancel). Dismiss tips ("Got it").
+- Description: replace the filename with the planned caption (short question + "who you got" + 3 hashtags: league + both teams). Press Escape after hashtags.
+- Click **Save draft**. NEVER click Post: Carter posts drafts himself from his phone.
+- Close the tab. Delete the file from `queue/` after it is saved as a draft.
+
+## 7. Wrap up
+- Update `state/history.json` (date, slot, format, matchup, winner, status: drafted | queued), commit and push.
+- Send Carter a short summary: matchup, winner and why (Vegas favorite or fair run), length, status (in drafts, or queued because the laptop was asleep), anything missing (assets).

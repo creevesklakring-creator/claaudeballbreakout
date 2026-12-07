@@ -1,0 +1,5 @@
+{"title": "WHO'S THE BEST WR IN FOOTBALL?", "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "CHASE OR JSN? COMMENT IT", "winner": "any", "bg": "field", "play_sec": 76, "outro_sec": 6, "ball_r": 90, "speed": 9.5,
+ "seed": 1, "tries": 200, "win_share": [0.52, 0.60],
+ "left": {"kind": "player", "name": "CHASE", "img": "library/nfl/players/cin_jamarr-chase.png", "color": "#FB4F14", "logo_bg": "library/nfl/logos/cin.png"},
+ "right": {"kind": "player", "name": "JSN", "img": "library/nfl/players/sea_jaxon-smith-njigba.png", "color": "#69BE28", "logo_bg": "library/nfl/logos/sea.png"}}
