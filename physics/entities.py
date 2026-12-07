@@ -28,6 +28,40 @@ COUNTRIES = {
     "INDONESIA": "id", "MALAYSIA": "my", "SINGAPORE": "sg", "AUSTRALIA": "au", "NEW ZEALAND": "nz",
 }
 
+LOGOS = os.path.join(os.path.dirname(HERE), "library", "logos", "simple")
+_logo_index = None
+
+
+def logo_lookup(name):
+    """Find a Simple Icons entry by brand name (case-insensitive, also matches aliases and slugs)."""
+    global _logo_index
+    if _logo_index is None:
+        import json
+        idx = json.load(open(os.path.join(LOGOS, "index.json")))
+        _logo_index = {}
+        for title, e in idx.items():
+            for k in [title, e["slug"]] + e.get("aka", []):
+                _logo_index.setdefault(k.upper().replace(" ", "").replace("'", "").replace("-", ""), e)
+    return _logo_index.get(name.upper().replace(" ", "").replace("'", "").replace("-", ""))
+
+
+def _lum(h):
+    r, g, b = (int(h[i:i + 2], 16) / 255 for i in (0, 2, 4))
+    return .2126 * r + .7152 * g + .0722 * b
+
+
+def logo_rgba(slug, px, glyph="#FFFFFF"):
+    """Simple Icons glyph recolored, px x px RGBA numpy array."""
+    key = ("logo", slug, px, glyph)
+    if key not in _flag_cache:
+        import cairosvg, io
+        from PIL import Image
+        svg = open(os.path.join(LOGOS, f"{slug}.svg")).read().replace("<svg ", f'<svg fill="{glyph}" ', 1)
+        png = cairosvg.svg2png(bytestring=svg.encode(), output_width=px, output_height=px)
+        _flag_cache[key] = np.array(Image.open(io.BytesIO(png)).convert("RGBA"))
+    return _flag_cache[key]
+
+
 _flag_cache = {}
 
 
@@ -63,7 +97,18 @@ def resolve(name, spec=None):
     if spec is None and name in COUNTRIES:
         spec = {"kind": "flag", "code": COUNTRIES[name]}
     if spec is None:
+        e = logo_lookup(name)
+        if e:
+            spec = {"kind": "logo", "slug": e["slug"]}
+    if spec is None:
         return None
+    if spec["kind"] == "logo":
+        e = logo_lookup(spec["slug"]) or {}
+        hx = spec.get("color", "#" + e.get("hex", "444444")).lstrip("#")
+        ball = hx if 0.1 < _lum(hx) else "2E333B"   # near-black brands (Nike, Adidas) on charcoal
+        glyph = "#141414" if _lum(ball) > .62 else "#FFFFFF"  # dark glyph on light balls (McDonald's yellow)
+        return {"color": "#" + ball, "dark": "#" + ball, "acc": None, "kind": "logo", "slug": spec["slug"],
+                "glyph": glyph, "face": spec.get("face", False)}
     if spec["kind"] == "flag":
         col = spec.get("color") or flag_color(spec["code"])
         return {"color": col, "dark": col, "acc": None, "kind": "flag", "code": spec["code"], "face": spec.get("face", True)}

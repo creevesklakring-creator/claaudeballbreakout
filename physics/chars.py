@@ -179,7 +179,7 @@ def _label_surface(text, r):
 
 def draw_char(cr, name, x, y, r, mood="neutral", look=(0, 0), crown=False):
     c = ROSTER[name]; base = rgb(c["color"]); dark = rgb(c["dark"])
-    if c.get("kind") in ("flag", "label"):
+    if c.get("kind") in ("flag", "label", "logo"):
         cr.save(); cr.arc(x, y, r, 0, 2 * math.pi); cr.clip()
         if c["kind"] == "flag":
             import entities
@@ -193,6 +193,12 @@ def draw_char(cr, name, x, y, r, mood="neutral", look=(0, 0), crown=False):
         g.add_color_stop_rgba(0, 1, 1, 1, .35); g.add_color_stop_rgba(.55, 1, 1, 1, 0); g.add_color_stop_rgba(1, 0, 0, 0, .35)
         cr.arc(x, y, r, 0, 2 * math.pi); cr.set_source(g); cr.fill_preserve()
         cr.set_source_rgb(.05, .05, .08); cr.set_line_width(max(2, r * .07)); cr.stroke()
+        if c["kind"] == "logo":
+            import entities
+            px = max(16, int(r * 1.15)); a = entities.logo_rgba(c["slug"], px, c["glyph"])
+            ls = _np_surface(a); off = (r * .12 if c.get("face") else 0)
+            cr.save(); cr.translate(x - r * .575, y - r * .575 + off); cr.scale(r * 1.15 / px, r * 1.15 / px)
+            cr.set_source_surface(ls, 0, 0); cr.paint(); cr.restore()
         if c["kind"] == "label":
             ls = _label_surface(c["text"], r)
             cr.set_source_surface(ls, x - r, y - r + (r * .22 if c.get("face") else 0)); cr.paint()

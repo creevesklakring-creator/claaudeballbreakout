@@ -132,7 +132,16 @@ def main(cfg, out):
         r = sim(cfg, seed)
         if cfg.get("debug"):
             print(seed, None if r is None else (round(r["end"] / FPS, 1), names[r["win"]], r["changes"]), flush=True)
-        if r and lo * FPS <= r["end"] <= hi * FPS and (want is None or r["win"] == want) and r["changes"] >= cfg.get("min_lead_changes", 4):
+        held_ok = False
+        if r:
+            # real lead swaps: at least 3 balls hold the lead for 3+ s, and the winner leads under 55% of the race
+            held = {}; cur = None; t0 = 3 * FPS
+            for e in [e for e in r["events"] if e[1] == "lead"] + [(r["end"], "lead", None, None)]:
+                if cur is not None:
+                    held[cur] = held.get(cur, 0) + e[0] - t0
+                cur, t0 = e[2], e[0]
+            held_ok = sum(1 for v in held.values() if v >= 3 * FPS) >= 3 and held.get(r["win"], 0) < .55 * r["end"]
+        if r and held_ok and lo * FPS <= r["end"] <= hi * FPS and (want is None or r["win"] == want) and r["changes"] >= cfg.get("min_lead_changes", 4):
             found = seed; break
     if found is None:
         print("found None"); return

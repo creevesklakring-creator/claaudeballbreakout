@@ -1,0 +1,28 @@
+{
+ "title": "FAST FOOD RACE: WHO GETS THE CROWN?",
+ "rules": "SAME SPEED FOR EVERYONE  |  FIRST BALL TO TOUCH THE CROWN WINS",
+ "balls": [
+  "MCDONALD'S",
+  "BURGER KING",
+  "KFC",
+  "TACO BELL",
+  "STARBUCKS"
+ ],
+ "winner": "any",
+ "end_line": "WHO DID YOU PICK? COMMENT IT",
+ "cols": 8,
+ "rows": 10,
+ "braid": 0.05,
+ "ball_r": 38,
+ "speed": 7.0,
+ "max_sec": 110,
+ "finish_sec": [
+  70,
+  83
+ ],
+ "min_lead_changes": 6,
+ "seed": 1301,
+ "tries": 300,
+ "song": "saints",
+ "entities": {}
+}
