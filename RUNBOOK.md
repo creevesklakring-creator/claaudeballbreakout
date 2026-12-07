@@ -92,5 +92,8 @@ Chrome/TikTok Studio is NOT used. The run is cloud-only and cannot reach Carter'
 - On the evening run, add one line to the summary about what the audit found and what the next experiment will be.
 - Send Carter a short summary: matchup, winner and why (Vegas favorite or fair run), length, status (in drafts, or queued because the laptop was asleep), anything missing (assets).
 
+## 7b. Motion check (Carter, Dec 7)
+Balls must bounce all over the arena, never ping-pong on one straight line. Pull 5 frames ~1 s apart mid-video; if the balls keep hitting the same 2 spots, change the seed or fix the physics before it goes out.
+
 ## 8. Keep getting better (Carter, Dec 7)
 Diversify and improve over time on this page too: weekly niche research, experiments from what's working out there, renderer upgrades when you can do better. Full rules in physics/RUNBOOK.md, section "Keep getting better".

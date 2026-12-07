@@ -54,7 +54,11 @@ def sim(cfg, seed, record=False):
                     else:
                         nrm = d / dist
                         if v @ nrm > 0:
-                            v -= 2 * (v @ nrm) * nrm; events.append((f, "wall", k))
+                            v -= 2 * (v @ nrm) * nrm; events.append((f, "wall", k, a))
+                            # the spinning ring drags the ball along with it (same rule every bounce):
+                            # this is what keeps the path from ping-ponging on one straight line
+                            tang = np.array([-nrm[1], nrm[0]])
+                            v += cfg.get("drag", .6) * SPIN * dirs[k] * RS[k] * tang
                         p = np.array([CX, CY]) + nrm * (RS[k] - BR)
             v = v / np.linalg.norm(v) * SP
         if record:
@@ -74,8 +78,16 @@ def main(cfg, out):
         ok_esc = r["escaped"] and lo * FPS <= r["end"] <= hi * FPS
         ok_trap = (not r["escaped"]) and r["left"] == 1
         brk = [e[0] for e in r["events"] if e[1] == "break"]
+        # path variety: in every 10 s window the ball must hit the rings in at least 7 of 24 different directions
+        walls = [(e[0], e[3]) for e in r["events"] if e[1] == "wall"]
+        dull = False
+        for w0 in range(0, max(1, r["end"] - 10 * FPS), 5 * FPS):
+            bins = {int(((a + np.pi) / (2 * np.pi)) * 24) % 24 for fr, a in walls if w0 <= fr < w0 + 10 * FPS}
+            if len(bins) < cfg.get("min_spread", 7):
+                dull = True; break
         quiet = np.diff([0] + brk + [r["end"]]).max() / FPS  # longest stretch with no ring breaking
         ok_esc = ok_esc and quiet <= cfg.get("max_gap", 22); ok_trap = ok_trap and quiet <= cfg.get("max_gap", 22) + 6
+        ok_esc = ok_esc and not dull; ok_trap = ok_trap and not dull
         ok = (want == "escape" and ok_esc) or (want == "trapped" and ok_trap) or (want == "any" and (ok_esc or ok_trap))
         if cfg.get("debug"):
             print(seed, round(r["end"] / FPS, 1), r["escaped"], r["left"], flush=True)

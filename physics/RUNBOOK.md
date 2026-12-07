@@ -34,6 +34,7 @@ Runs inside the same daily batch as Sports Ball Breakout: 2 videos a day, listed
 - One-line rule on screen, applied the same way every time. Everything that touches does something (walls/rings: note + glow; balls: clack + bounce + wince; swords: damage or clash).
 - Wall bounces play the song, one note per bounce. Sword hits play the Roblox "oof" (library/sounds/oof.wav); a ball knocked out plays the Wilhelm scream (library/sounds/wilhelm.wav). Carter, Dec 7.
 - Keep it simple, balls big, text centered, nothing covers the arena.
+- MOTION CHECK (Carter, Dec 7): balls must bounce all over, never ping-pong back and forth on one straight line (the first Brazil escape did that and looked lame). Escape: spinning rings drag the ball on every bounce (`drag` 0.6) and seeds are rejected unless the ball hits the rings from at least 7 of 24 directions in every 10 s window. For any format, pull 5 frames ~1 s apart mid-video: if the ball is in the same 2 spots, re-render with another seed or fix the physics.
 - Self-check: pull 5 frames (start, 25%, 50%, 75%, end). Goal obvious in 2 seconds? Text cut off? Balls readable? Banner right? Length 70 to 90s? Fix and re-render if anything fails.
 
 ## Performance loop: double down or move on (Carter, Dec 7)
