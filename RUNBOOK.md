@@ -55,6 +55,19 @@ Must be under 3.75MB. Copy the file into the session's starting folder (home dir
 - Click **Save draft**. NEVER click Post: Carter posts drafts himself from his phone.
 - Close the tab. Delete the file from `queue/` after it is saved as a draft.
 
+## 6b. Audit what works (evening run, slot 4, once a day)
+- While in TikTok Studio, open Posts (https://www.tiktok.com/tiktokstudio/content) and read views, likes and comments for every post from the last 14 days.
+- Save them to `state/performance.json` (date posted, caption, format, matchup, views, likes, comments, checked_on). Match posts to history.json entries by caption.
+- Write 2 to 3 lines of takeaways at the top of performance.json under "insights": which formats, sports, matchups and title styles are winning or flopping. Keep it current, replace stale insights.
+- Use the insights when writing the next daily plan: lean into what's winning, cut what keeps flopping.
+
+## 6c. Experiment (one slot per day, slot 3)
+- Slot 3 is the experiment slot: either a new format or a real twist on an existing one (new arena, new weapon type, team-vs-team, bracket/series part, different hook or title style).
+- A new format must pass the purpose check BEFORE building: clear goal, a mechanism that drives it, a rule that fits on one line and applies every time, and everything on screen that touches does something. If it fails, don't build it.
+- Build new renderers as new files (`name60.py`) in the same 60fps cairo style. Reuse helpers from turf60.py/weapon60.py. Equal speed, no hidden boosts, songs on bounces, all hard rules apply.
+- Tag the experiment in history.json (`"experiment": "what was tried"`) so the audit can judge it. If an experiment beats the average views, add it to the regular rotation in section 2. If it flops twice, drop it and list it under dropped formats.
+
 ## 7. Wrap up
 - Update `state/history.json` (date, slot, format, matchup, winner, status: drafted | queued), commit and push.
+- On the evening run, add one line to the summary about what the audit found and what the next experiment will be.
 - Send Carter a short summary: matchup, winner and why (Vegas favorite or fair run), length, status (in drafts, or queued because the laptop was asleep), anything missing (assets).
