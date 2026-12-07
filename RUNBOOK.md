@@ -17,11 +17,21 @@ Research ONCE for the whole day, then write the plan into `state/history.json` u
 - Only use players/logos that exist in `library/`. Never invent faces. If the best matchup needs a missing PNG, pick another and note the missing asset in the summary.
 - Titles: plain ("WHO'S BETTER?", "WHO WINS?", "WHICH QB SURVIVES?"). Never "best in the league" unless the obvious best player is actually in it.
 
+## 1b. Content mix (Carter, Dec 6)
+- Start of every day: look for the day's and week's matchups first.
+- College Football Playoff games "should rip": 1 to 2 CFP game videos per day while the playoff is running. NFL and CFB game videos go out during the week leading up to the game.
+- NBA: at most ONE NBA game matchup per day. If the game is a good one, put the tip time and location in the title (e.g. "LAKERS @ KNICKS | 7:30 ET | MSG").
+- Regularly (at least weekly during the playoffs) do a big CIRCLE royale "who survives and wins" (`royale60.py`, see configs/cfp_royale.json): give each team `rank` and `hp` (higher seed = more HP, rule shown on screen) and set `min_rank_corr` (~0.6) so better teams generally last longer. Do NOT pick Georgia to win it all, except maybe once.
+- Before game/debate planning, check `state/history.json` -> `queued_posts`: videos already made for specific dates. Post those on their date instead of making duplicates.
+
 ## 2. Formats (60fps renderers)
 - `turf60.py config out.mp4`: TERRITORY, the best performer (56K top views). Two balls paint whatever they touch, most turf at 0:00 wins. `bg: "court"` or `"field"`. ~60% of videos.
 - `weapon60.py config out.mp4`: SWORD DUEL (2 players, `grow` set: every hit makes your sword longer) or SWORD ROYALE (4 to 6 players, last one standing). ~40%.
+- `royale60.py config out.mp4`: CIRCLE ROYALE, many teams in a big circle, last one standing, seeded HP. Vectorized and fast.
 - `ring60.py`: ring escape, weak performer, rarely.
+- MOVEMENT: keep paths straight. Use `seek` 0 (or at most 0.005); Carter does not want balls curving toward each other.
 - Copy a config in `configs/` as a template. Change the `seed` start so motion differs from past videos. Pick a `song` from `songs.py` (twinkle, ode_to_joy, jingle_bells, saints, mary_lamb, frere_jacques).
+- Winner banner grammar: set `"win_text"` on every player/team spec ("INDIANA WINS!", "PACKERS WIN!"). Logo balls default to "WIN", which is wrong for schools and cities.
 - NFL players: add `logo_bg` (team logo behind face). Colors: team colors, bright enough to read on dark backgrounds, and the two sides clearly different.
 
 ## 3. Hard rules (Carter's, non-negotiable)
@@ -46,14 +56,14 @@ ffmpeg -y -i out/X.mp4 -vf fps=30 -c:v libx265 -preset slow -b:v $VB -x265-param
 ```
 Must be under 3.75MB. Copy the file into the session's starting folder (home directory) before uploading, since the browser upload only accepts files from there.
 
-## 6. Upload as a DRAFT (never publish)
+## 6. Upload
 - Use Claude in Chrome (Carter's signed-in Chrome). If Chrome / the extension is unreachable, leave the encoded file in `queue/`, commit it, and the next run uploads it first.
 - New tab: https://www.tiktok.com/tiktokstudio/upload?lang=en . Confirm the avatar is Sports Ball Breakout.
 - Find the hidden file input, use file_upload. Wait until it shows "Uploaded" and 1080P.
 - Decline popups that change settings (automatic content checks: Cancel). Dismiss tips ("Got it").
 - Description: replace the filename with the planned caption (short question + "who you got" + 3 hashtags: league + both teams). Press Escape after hashtags.
 - Do NOT add any TikTok sound/music (no Sounds button, no royalty-free sounds, no trending audio). The video's own audio only.
-- Click **Save draft**. NEVER click Post: Carter posts drafts himself from his phone.
+- Click **Save draft** first. Then message Carter with SendUserMessage: the matchup, winner, caption, and "Reply POST and I'll publish it." Carter wants Claude to do the posting, but publishing needs his yes in that run's chat. If he replies yes in this session, open Drafts in TikTok Studio, open that draft and click Post. If no reply, leave it in drafts.
 - Close the tab. Delete the file from `queue/` after it is saved as a draft.
 
 ## 6b. Audit what works (evening run, slot 4, once a day)

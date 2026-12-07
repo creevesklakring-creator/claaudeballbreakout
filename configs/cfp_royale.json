@@ -1,0 +1,139 @@
+{
+ "title": "WHO WINS THE NATTY?",
+ "rules": "HIGHER SEED = MORE HP  |  SWORD HIT = -5  |  LAST TEAM STANDING WINS",
+ "end_line": "WHO YOU GOT? COMMENT IT",
+ "players": [
+  {
+   "kind": "logo",
+   "name": "GEORGIA",
+   "img": "library/cfb/logos/uga.png",
+   "color": "#E4002B",
+   "rank": 1,
+   "hp": 155,
+   "win_text": "GEORGIA WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "UTAH",
+   "img": "library/cfb/logos/utah.png",
+   "color": "#CC0000",
+   "rank": 2,
+   "hp": 150,
+   "win_text": "UTAH WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "NOTRE DAME",
+   "img": "library/cfb/logos/nd.png",
+   "color": "#C99700",
+   "rank": 3,
+   "hp": 145,
+   "win_text": "NOTRE DAME WINS!",
+   "winner": true
+  },
+  {
+   "kind": "logo",
+   "name": "WAKE FOREST",
+   "img": "library/cfb/logos/wake.png",
+   "color": "#B69A5B",
+   "rank": 4,
+   "hp": 140,
+   "win_text": "WAKE FOREST WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "TEXAS",
+   "img": "library/cfb/logos/tex.png",
+   "color": "#D6600A",
+   "rank": 5,
+   "hp": 135,
+   "win_text": "TEXAS WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "TENNESSEE",
+   "img": "library/cfb/logos/tenn.png",
+   "color": "#FF8200",
+   "rank": 6,
+   "hp": 130,
+   "win_text": "TENNESSEE WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "MIAMI",
+   "img": "library/cfb/logos/mia.png",
+   "color": "#12A35A",
+   "rank": 7,
+   "hp": 125,
+   "win_text": "MIAMI WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "BYU",
+   "img": "library/cfb/logos/byu.png",
+   "color": "#2F7BFF",
+   "rank": 8,
+   "hp": 120,
+   "win_text": "BYU WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "INDIANA",
+   "img": "library/cfb/logos/iu.png",
+   "color": "#B5121B",
+   "rank": 9,
+   "hp": 115,
+   "win_text": "INDIANA WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "TEXAS TECH",
+   "img": "library/cfb/logos/ttu.png",
+   "color": "#E0182D",
+   "rank": 10,
+   "hp": 110,
+   "win_text": "TEXAS TECH WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "IOWA",
+   "img": "library/cfb/logos/iowa.png",
+   "color": "#FFD200",
+   "rank": 11,
+   "hp": 105,
+   "win_text": "IOWA WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "BOISE ST",
+   "img": "library/cfb/logos/bsu.png",
+   "color": "#3A6BFF",
+   "rank": 12,
+   "hp": 100,
+   "win_text": "BOISE ST WINS!"
+  }
+ ],
+ "arena": [
+  60,
+  640,
+  1020,
+  1720
+ ],
+ "ball_r": 46,
+ "sword": 58,
+ "spin": 0.06,
+ "speed": 6.0,
+ "dmg": 5,
+ "seek": 0.02,
+ "max_sec": 110,
+ "finish_sec": [
+  68,
+  86
+ ],
+ "first_out": 10,
+ "max_gap": 9,
+ "min_rank_corr": 0.6,
+ "song": "jingle_bells",
+ "seed": 48,
+ "tries": 6000
+}

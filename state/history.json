@@ -1,10 +1,94 @@
-{"posted": [
- {"date": "2026-12-06", "format": "turf", "matchup": "Jefferson vs JSN", "winner": "JSN", "status": "posted"},
- {"date": "2026-12-06", "format": "sword duel", "matchup": "Jokic vs Wemby", "winner": "WEMBY", "status": "posted"},
- {"date": "2026-12-05", "format": "sword royale", "matchup": "QBs: Allen, Lamar, Burrow, Hurts, Daniels, Maye", "winner": "DANIELS", "status": "posted"},
- {"date": "2026-12-05", "format": "turf", "matchup": "Toney vs Smith", "winner": "TONEY", "status": "posted"},
- {"date": "2026-12-05", "format": "turf", "matchup": "Chase vs JSN", "winner": "JSN", "status": "made"},
- {"date": "2026-12-05", "format": "turf", "matchup": "Shai vs Wemby", "winner": "SHAI", "status": "made"},
- {"date": "2026-12-05", "format": "turf", "matchup": "Luka vs Wemby", "winner": "LUKA", "status": "made"},
- {"date": "2026-12-05", "format": "sword duel", "matchup": "Luka vs SGA", "winner": "LUKA", "status": "made"}
-], "daily_plans": {}}
+{
+ "posted": [
+  {
+   "date": "2026-12-06",
+   "format": "circle royale (royale60.py)",
+   "matchup": "CFP 12-team: who wins the natty",
+   "winner": "NOTRE DAME",
+   "status": "posted"
+  },
+  {
+   "date": "2026-12-06",
+   "format": "turf",
+   "matchup": "Jefferson vs JSN",
+   "winner": "JSN",
+   "status": "posted"
+  },
+  {
+   "date": "2026-12-06",
+   "format": "sword duel",
+   "matchup": "Jokic vs Wemby",
+   "winner": "WEMBY",
+   "status": "posted"
+  },
+  {
+   "date": "2026-12-05",
+   "format": "sword royale",
+   "matchup": "QBs: Allen, Lamar, Burrow, Hurts, Daniels, Maye",
+   "winner": "DANIELS",
+   "status": "posted"
+  },
+  {
+   "date": "2026-12-05",
+   "format": "turf",
+   "matchup": "Toney vs Smith",
+   "winner": "TONEY",
+   "status": "posted"
+  },
+  {
+   "date": "2026-12-05",
+   "format": "turf",
+   "matchup": "Chase vs JSN",
+   "winner": "JSN",
+   "status": "made"
+  },
+  {
+   "date": "2026-12-05",
+   "format": "turf",
+   "matchup": "Shai vs Wemby",
+   "winner": "SHAI",
+   "status": "made"
+  },
+  {
+   "date": "2026-12-05",
+   "format": "turf",
+   "matchup": "Luka vs Wemby",
+   "winner": "LUKA",
+   "status": "made"
+  },
+  {
+   "date": "2026-12-05",
+   "format": "sword duel",
+   "matchup": "Luka vs SGA",
+   "winner": "LUKA",
+   "status": "made"
+  }
+ ],
+ "daily_plans": {},
+ "queued_posts": [
+  {
+   "file": "queue/2026-12-14_cfp_tenn_iowa.mp4",
+   "post_on": "2026-12-14",
+   "caption": "Tennessee or Iowa, who you got? CFP first round #collegefootball #vols #iowa",
+   "note": "Vegas: Tennessee -6.5"
+  },
+  {
+   "file": "queue/2026-12-15_cfp_tex_bsu.mp4",
+   "post_on": "2026-12-15",
+   "caption": "Texas or Boise State, who you got? CFP first round #collegefootball #texas #boisestate",
+   "note": "Vegas: Texas ~3 TD favorite"
+  },
+  {
+   "file": "queue/2026-12-16_cfp_mia_ttu.mp4",
+   "post_on": "2026-12-16",
+   "caption": "Miami or Texas Tech, who you got? CFP first round #collegefootball #miami #texastech",
+   "note": "Vegas: Miami -6.5"
+  },
+  {
+   "file": "queue/2026-12-17_cfp_iu_byu.mp4",
+   "post_on": "2026-12-17",
+   "caption": "Indiana or BYU, who you got? CFP first round #collegefootball #indiana #byu",
+   "note": "Vegas: Indiana -2.5"
+  }
+ ]
+}
