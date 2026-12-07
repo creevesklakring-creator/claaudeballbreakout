@@ -22,7 +22,7 @@ Research ONCE for the whole day, then write the plan into `state/history.json` u
 - College Football Playoff games "should rip": 1 to 2 CFP game videos per day while the playoff is running. NFL and CFB game videos go out during the week leading up to the game.
 - NBA: at most ONE NBA game matchup per day. If the game is a good one, put the tip time and location in the title (e.g. "LAKERS @ KNICKS | 7:30 ET | MSG").
 - Regularly (at least weekly during the playoffs) do a big CIRCLE royale "who survives and wins" (`royale60.py`, see configs/cfp_royale.json): give each team `rank` and `hp` (higher seed = more HP, rule shown on screen) and set `min_rank_corr` (~0.6) so better teams generally last longer. Do NOT pick Georgia to win it all, except maybe once.
-- Before game/debate planning, check `state/history.json` -> `queued_posts`: videos already made for specific dates. Post those on their date instead of making duplicates.
+- Before game/debate planning, check `state/history.json` -> `queued_posts`: videos already made for specific dates (files in scheduled/). Post those on their date, never earlier instead of making duplicates.
 
 ## 2. Formats (60fps renderers)
 - `turf60.py config out.mp4`: TERRITORY, the best performer (56K top views). Two balls paint whatever they touch, most turf at 0:00 wins. `bg: "court"` or `"field"`. ~60% of videos.
