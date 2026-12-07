@@ -2,6 +2,14 @@
  "daily_followers": {
   "2026-12-05": 6100
  },
- "weeks": {},
+ "weeks": {
+  "2026-12-07": {
+   "views": 135071,
+   "followers_gained": null,
+   "total_followers": null,
+   "source": "sum of Buffer video views for posts sent Dec 4-7; followers not readable from cloud (TikTok Studio unreachable)",
+   "baseline": true
+  }
+ },
  "note": "6,100 followers / 2,411 likes on Dec 5 2026 (Claude's first audit)"
 }
