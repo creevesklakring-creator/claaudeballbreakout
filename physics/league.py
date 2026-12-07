@@ -6,7 +6,7 @@
   python3 physics/league.py table                -> prints standings
 Weekly format (2 videos a day):
   Mon-Sat slot 1: league game, 1v1 (alternate TURF and SWORD DUEL). Counts in W-L.
-  Mon-Sat slot 2: OPEN slot, rotating subject (flags, companies, artists, roster) and format (escape, race, turf).
+  Mon-Sat slot 2 and slot 3: OPEN slots, rotating subject (flags, companies, artists, roster) and format (escape, race, turf).
   Sunday slot 1: CHAMPIONSHIP, sword duel between the top 2 records ("FOR THE CROWN"). Winner wears the crown all next week.
   Sunday slot 2: ROYALE, all 8, last ball standing.
 Matchups: no repeat pairing within the same week; prefer close records; everyone plays about the same number of games.
@@ -60,7 +60,8 @@ def plan(day):
     if wd == 6:
         top = table(lg)[:2]
         return [{"slot": 1, "format": "duel", "balls": top, "title": "CHAMPIONSHIP: FOR THE CROWN", "league": "championship"},
-                {"slot": 2, "format": "royale", "balls": NAMES, "title": "SUNDAY ROYALE: WHO SURVIVES?", "league": "title"}]
+                {"slot": 2, "format": "royale", "balls": NAMES, "title": "SUNDAY ROYALE: WHO SURVIVES?", "league": "title"},
+                {"slot": 3, "format": "escape", "subject": "flags", "balls": None, "league": "open"}]
     first = "turf" if wd % 2 == 0 else "duel"
     p1 = pick_pair(lg, day, rng)
     out = [{"slot": 1, "format": first, "balls": p1, "title": "WHO WINS?", "league": "game"}]
@@ -69,6 +70,10 @@ def plan(day):
     subjects = ["flags", "companies", "flags", "artists", "league", "flags"]
     fmts = ["escape", "race", "turf", "escape", "race", "turf"]
     out.append({"slot": 2, "format": fmts[wd], "subject": subjects[wd], "balls": None, "league": "open"})
+    # slot 3 (Carter, Dec 7: 3 a day from Dec 8): a second open slot, rotated so it never repeats slot 2's subject or format
+    subjects3 = ["companies", "flags", "artists", "flags", "companies", "artists"]
+    fmts3 = ["race", "turf", "escape", "race", "escape", "race"]
+    out.append({"slot": 3, "format": fmts3[wd], "subject": subjects3[wd], "balls": None, "league": "open"})
     return out
 
 

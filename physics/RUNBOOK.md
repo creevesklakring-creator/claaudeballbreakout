@@ -1,7 +1,7 @@
 # The Ball League: second page runbook (pure physics, no sports framing)
 
 Carter's second TikTok page. Handle and Buffer channel live in `physics/page.json`. If `enabled` is false, skip this page entirely.
-Runs inside the same daily batch as Sports Ball Breakout: 2 videos a day, listed in the SAME morning message, scheduled after the SAME single POST reply.
+Runs inside the same daily batch as Sports Ball Breakout: 3 videos a day (from Dec 8; was 2), listed in the SAME morning message, scheduled after the SAME single POST reply.
 
 ## What goes on this page (Carter, Dec 7: "switch it up")
 - **Roster league:** 8 original characters drawn in code (`physics/chars.py`: BLAZE, TIDE, ZAP, MOSS, DUKE, COCO, FROST, PEBBLE). Records, the crown, a Sunday championship. The recurring story.
@@ -14,8 +14,8 @@ Runs inside the same daily batch as Sports Ball Breakout: 2 videos a day, listed
 
 ## Daily slots (`python3 physics/league.py plan YYYY-MM-DD` prints the default)
 - Slot 1 (12:00 PM ET): roster league game, 1v1, alternating TURF and SWORD DUEL. Counts in W-L.
-- Slot 2 (8:00 PM ET): OPEN slot. The plan suggests a subject (flags, companies, artists, roster) and a format (escape, race, turf). Pick the actual balls.
-- Sunday: slot 1 CHAMPIONSHIP sword duel between the top 2 records (winner wears the crown all week), slot 2 all-8 ROYALE.
+- Slots 2 (3:30 PM ET) and 3 (8:00 PM ET): OPEN slots, never the same subject or format on the same day. The plan suggests a subject (flags, companies, artists, roster) and a format (escape, race, turf). Pick the actual balls.
+- Sunday: slot 1 CHAMPIONSHIP sword duel between the top 2 records (winner wears the crown all week), slot 2 all-8 ROYALE, slot 3 open (default flag escape).
 - These are defaults for week 1. After that, the performance loop below decides the mix.
 - Winners are never picked: every video uses `"winner": "any"` / `"result": "any"`; the first fair seed that passes the length and closeness checks decides it.
 
@@ -54,7 +54,7 @@ Before there are 7 days of data, follow the default schedule.
 ## Encode, queue, schedule
 - Encode exactly like RUNBOOK.md section 5, file name `queue/YYYY-MM-DD_league_slotN_name.mp4`, under 3.75MB.
 - Push to queue/ on main, confirm the raw link returns 200, then (after Carter's POST) `create_post` in Buffer with `buffer_channel_id` from page.json, dueAt = slot time with the Eastern offset.
-- Buffer free plan: at most 10 scheduled posts at once across both pages, 3 channels. Both pages schedule 6 a day; if the limit blocks a post, tell Carter.
+- Buffer free plan: at most 10 scheduled posts at once across both pages, 3 channels. Both pages schedule 7 a day; if the limit blocks a post, tell Carter.
 - Log each video in `state/history.json` under `league_posts` (date, slot, format, subject, balls, result, caption, buffer id) and commit `physics/league.json`.
 
 ## Keep getting better (Carter, Dec 7: "diversify and improve as your capabilities improve")
