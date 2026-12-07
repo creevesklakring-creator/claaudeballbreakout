@@ -17,6 +17,7 @@ import songs as SG
 import render_duel as rd
 from render_duel import make_ball, hexc, text, fit_text
 
+SND = __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), 'library', 'sounds')
 W, H, FPS = 1080, 1920, 60
 
 
@@ -160,9 +161,9 @@ def main(cfg, out):
         if e[1] == "wall" and e[0] - lastn >= 5:
             sounds.append((e[0] / 2, SG.note(cfg.get("song", "twinkle"), nk, 1), .45)); nk += 1; lastn = e[0]
         fr = e[0] / 2
-        if e[1] == "hit": sounds += [(fr, "hit", .8), (fr, f"yell:{k % 9},{.8}", .75)]
+        if e[1] == "hit": sounds += [(fr, "hit", .5), (fr, f"file:{SND}/oof.wav", .8)]  # Carter, Dec 7: oof on hits
         if e[1] == "clash": sounds.append((fr, "clack", .6))
-        if e[1] == "out": sounds.append((fr, "boom", .8))
+        if e[1] == "out": sounds += [(fr, "boom", .5), (fr, f"file:{SND}/wilhelm.wav", 1.0)]  # Wilhelm scream on knockouts
     sounds += [(end / 2 + 4, "jingle", .9), (end / 2 + 10, "cheer", .6)]
     wav = out.replace(".mp4", ".wav")
     F.write_audio(wav, [(int(a), b, c) for a, b, c in sounds], dur=TOT / FPS)

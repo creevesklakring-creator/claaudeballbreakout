@@ -42,7 +42,7 @@ Research ONCE for the whole day, then write the plan into `state/history.json` u
 - Everything that touches must DO something. If things cross/touch and nothing happens, it looks broken.
 - Keep it simple: title, faces next to names in the A vs B line, rule, bar/HP, clock, arena.
 - Text centered, faces/logos big, nothing covers the arena. Dark masculine look; background matches the sport.
-- Wall bounces play a song (one note per bounce). Male yell on sword hits.
+- Wall bounces play a song (one note per bounce). Sword hits play the oof (library/sounds/oof.wav); knockouts play the Wilhelm scream (library/sounds/wilhelm.wav). Carter, Dec 7.
 - Dropped formats, never use: HP ball duel, grow race, string cut, string circle.
 
 ## 4. Self-check (before upload)
