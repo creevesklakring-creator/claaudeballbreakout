@@ -287,7 +287,7 @@ def main(cfg, out):
                 if not AL[i]:
                     cr.set_source_rgb(1, .2, .2); cr.set_line_width(7)
                     cr.move_to(cx - 30, 314); cr.line_to(cx + 30, 374); cr.move_to(cx + 30, 314); cr.line_to(cx - 30, 374); cr.stroke()
-            s_ = label(f"PLAYERS LEFT: {int(AL.sum())}", 40, (255, 212, 59, 255), w=600)[0]; cr.set_source_surface(s_, W / 2 - 300, 490); cr.paint()
+            s_ = label(f"{cfg.get('left_label', 'PLAYERS')} LEFT: {int(AL.sum())}", 40, (255, 212, 59, 255), w=600)[0]; cr.set_source_surface(s_, W / 2 - 300, 490); cr.paint()
         keep = []
         for co in callouts:
             co[2] -= 1

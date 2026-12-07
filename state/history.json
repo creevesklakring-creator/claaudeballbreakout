@@ -13,6 +13,47 @@
    "status": "queued"
   },
   {
+   "date": "2026-12-07",
+   "slot": 2,
+   "format": "sword duel",
+   "matchup": "Zion vs Curry (Pelicans @ Warriors 8:00 ET)",
+   "winner": "CURRY",
+   "winner_why": "Vegas favorite: Warriors -3.5",
+   "length_sec": 80.5,
+   "caption": "Pelicans or Warriors tonight, who you got? #nba #pelicans #warriors",
+   "file": "queue/2026-12-07_slot2_zion_curry.mp4",
+   "config": "configs/w60_zion_curry.json",
+   "status": "queued",
+   "note": "seek 0 never finished in time; used seek 0.005, speed 7.5, -10 per hit (equal for both)"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": 3,
+   "format": "sword royale (logos)",
+   "matchup": "CFP favorites: Tennessee, Texas, Miami, Indiana",
+   "winner": "TENNESSEE",
+   "winner_why": "fair run (first seed that met length rules)",
+   "experiment": "CFP team logos in sword royale instead of players",
+   "length_sec": 76.5,
+   "caption": "Which CFP favorite survives? Who you got? #collegefootball #cfp #collegefootballplayoff",
+   "file": "queue/2026-12-07_slot3_cfp_favs_royale.mp4",
+   "config": "configs/w60_cfp_favs.json",
+   "status": "queued"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": 4,
+   "format": "turf",
+   "matchup": "Gibbs vs Bijan",
+   "winner": "BIJAN",
+   "winner_why": "fair run (first seed)",
+   "length_sec": 82,
+   "caption": "Gibbs or Bijan, who you got? #nfl #lions #falcons",
+   "file": "queue/2026-12-07_slot4_gibbs_bijan.mp4",
+   "config": "configs/turf60_gibbs_bijan.json",
+   "status": "queued"
+  },
+  {
    "date": "2026-12-06",
    "format": "circle royale (royale60.py)",
    "matchup": "CFP 12-team: who wins the natty",
@@ -99,7 +140,8 @@
     "song": "twinkle",
     "title": "PELICANS VS WARRIORS | 8:00 ET",
     "end_line": "ZION OR CURRY? COMMENT IT",
-    "caption": "Pelicans or Warriors tonight, who you got? #nba #pelicans #warriors"
+    "caption": "Pelicans or Warriors tonight, who you got? #nba #pelicans #warriors",
+    "config": "configs/w60_zion_curry.json"
    },
    {
     "slot": 3,
@@ -107,22 +149,24 @@
     "format": "sword royale (logos)",
     "experiment": "CFP team logos in sword royale instead of players",
     "winner_rule": "fair run (any)",
-    "winner": "any",
+    "winner": "TENNESSEE",
     "song": "saints",
     "title": "WHICH CFP FAVORITE SURVIVES?",
     "end_line": "WHO WINS IT ALL? COMMENT IT",
-    "caption": "Which CFP favorite survives? Who you got? #collegefootball #cfp #collegefootballplayoff"
+    "caption": "Which CFP favorite survives? Who you got? #collegefootball #cfp #collegefootballplayoff",
+    "config": "configs/w60_cfp_favs.json"
    },
    {
     "slot": 4,
     "matchup": "Jahmyr Gibbs vs Bijan Robinson",
     "format": "turf",
     "winner_rule": "fair run (any)",
-    "winner": "any",
+    "winner": "BIJAN",
     "song": "ode_to_joy",
     "title": "WHO'S BETTER?",
     "end_line": "GIBBS OR BIJAN? COMMENT IT",
-    "caption": "Gibbs or Bijan, who you got? #nfl #lions #falcons"
+    "caption": "Gibbs or Bijan, who you got? #nfl #lions #falcons",
+    "config": "configs/turf60_gibbs_bijan.json"
    }
   ]
  },
