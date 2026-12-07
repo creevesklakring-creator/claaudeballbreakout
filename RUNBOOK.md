@@ -52,6 +52,7 @@ Must be under 3.75MB. Copy the file into the session's starting folder (home dir
 - Find the hidden file input, use file_upload. Wait until it shows "Uploaded" and 1080P.
 - Decline popups that change settings (automatic content checks: Cancel). Dismiss tips ("Got it").
 - Description: replace the filename with the planned caption (short question + "who you got" + 3 hashtags: league + both teams). Press Escape after hashtags.
+- Do NOT add any TikTok sound/music (no Sounds button, no royalty-free sounds, no trending audio). The video's own audio only.
 - Click **Save draft**. NEVER click Post: Carter posts drafts himself from his phone.
 - Close the tab. Delete the file from `queue/` after it is saved as a draft.
 
