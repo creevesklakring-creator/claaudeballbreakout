@@ -92,8 +92,39 @@ def flag_color(code):
     return "#%02X%02X%02X" % (r, g, b)
 
 
+CUSTOM = os.path.join(os.path.dirname(HERE), "library", "logos", "custom")
+
+
+def custom_logo(name):
+    """Carter's own logo PNGs: library/logos/custom/<name>.png (lowercase, letters and digits only, e.g. walmart.png)."""
+    key = "".join(ch for ch in name.lower() if ch.isalnum())
+    pth = os.path.join(CUSTOM, f"{key}.png")
+    return pth if os.path.exists(pth) else None
+
+
+def png_rgba(path, px):
+    key = ("png", path, px)
+    if key not in _flag_cache:
+        from PIL import Image
+        im = Image.open(path).convert("RGBA"); im.thumbnail((px, px), Image.LANCZOS)
+        out = Image.new("RGBA", (px, px), (0, 0, 0, 0)); out.paste(im, ((px - im.width) // 2, (px - im.height) // 2), im)
+        _flag_cache[key] = np.array(out)
+    return _flag_cache[key]
+
+
 def resolve(name, spec=None):
     """Return a roster-style entry for a non-roster ball, or None."""
+    if spec is None and custom_logo(name):
+        spec = {"kind": "logo_png", "path": custom_logo(name)}
+    if spec is not None and spec.get("kind") == "logo_png":
+        # full-color logo on a white ball (a colored ball would hide same-colored logos); color = logo's main color for bars/paint
+        a = png_rgba(spec["path"], 96)[..., :4].reshape(-1, 4)
+        a = a[a[:, 3] > 200][:, :3].astype(int)
+        q = (a // 32) * 32 + 16 if len(a) else np.array([[90, 90, 90]])
+        sat = q.max(1) - q.min(1); q2 = q[sat > 50] if (sat > 50).sum() > 20 else q
+        vals, cnt = np.unique(q2, axis=0, return_counts=True); r, g, b = vals[cnt.argmax()]
+        col = spec.get("color") or "#%02X%02X%02X" % (r, g, b)
+        return {"color": col, "dark": col, "acc": None, "kind": "logo_png", "path": spec["path"], "face": spec.get("face", False)}
     if spec is None and name in COUNTRIES:
         spec = {"kind": "flag", "code": COUNTRIES[name]}
     if spec is None:
