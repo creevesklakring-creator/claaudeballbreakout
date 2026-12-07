@@ -1,7 +1,8 @@
 # Sports Ball Breakout: scheduled video runbook
 
 Carter's TikTok: @sportsballbreakout_ (Sports Ball Breakout). Physics-sim sports videos: real players/teams are balls, the result settles a debate.
-Schedule (Eastern): 6:00 AM, 10:00 AM, 4:00 PM, 7:00 PM. One video per run.
+Schedule: ONE morning run (about 6:40 AM Eastern) makes all 4 of the day's videos and schedules them in TikTok for 10:00 AM, 1:00 PM, 4:00 PM and 7:00 PM Eastern after Carter replies POST once.
+- Slot 1 = 10 AM, slot 2 = 1 PM, slot 3 = 4 PM (experiment slot), slot 4 = 7 PM. The audit (6b) runs every morning on yesterday's posts.
 
 ## 0. Setup (every run)
 - Clone this repo, `cd` into it. Run everything from the repo root (configs use relative `library/...` paths).
@@ -63,7 +64,10 @@ Must be under 3.75MB. Copy the file into the session's starting folder (home dir
 - Decline popups that change settings (automatic content checks: Cancel). Dismiss tips ("Got it").
 - Description: replace the filename with the planned caption (short question + "who you got" + 3 hashtags: league + both teams). Press Escape after hashtags.
 - Do NOT add any TikTok sound/music (no Sounds button, no royalty-free sounds, no trending audio). The video's own audio only.
-- Click **Save draft** first. Then message Carter with SendUserMessage: the matchup, winner, caption, and "Reply POST and I'll publish it." Carter wants Claude to do the posting, but publishing needs his yes in that run's chat. If he replies yes in this session, open Drafts in TikTok Studio, open that draft and click Post. If no reply, leave it in drafts.
+- Upload all 4 videos and click **Save draft** on each first.
+- Then ONE SendUserMessage to Carter listing all 4: slot time, matchup, winner and why, caption. End with "Reply POST to schedule all 4."
+- Only after Carter replies yes in this session: open each draft, set When to post = Schedule with its slot time (10:00 AM, 1:00 PM, 4:00 PM, 7:00 PM Eastern; confirm the picker's timezone) and confirm Schedule. If a slot time has already passed, use the next free hour. Then confirm all 4 show as Scheduled in Posts.
+- If he asks to drop or change one, do that and schedule the rest. No reply = leave them in drafts.
 - Close the tab. Delete the file from `queue/` after it is saved as a draft.
 
 ## 6b. Audit what works (evening run, slot 4, once a day)
