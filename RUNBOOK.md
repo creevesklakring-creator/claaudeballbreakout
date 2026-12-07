@@ -76,6 +76,11 @@ Must be under 3.75MB. Copy the file into the session's starting folder (home dir
 - Write 2 to 3 lines of takeaways at the top of performance.json under "insights": which formats, sports, matchups and title styles are winning or flopping. Keep it current, replace stale insights.
 - Use the insights when writing the next daily plan: lean into what's winning, cut what keeps flopping.
 
+## 6b2. Monday follower report (every Monday, in the one message to Carter)
+- Every run: record today's follower count (TikTok Studio Analytics or the profile) in `state/weekly.json` under `daily_followers` {date: count}.
+- On Mondays: open TikTok Studio, Analytics, Overview, range Last 7 days. Read video views, net followers and total followers. Save them in `state/weekly.json` under `weeks` {week_ending: {views, followers_gained, total_followers}}.
+- At the top of the Monday message, compare with the previous week, plainly, e.g.: "This week you gained 150 followers and got 100,000 views. Last week you gained 100 followers and got 30,000 views, so this week was better." If there is no previous week saved yet, give this week's numbers and say it's the baseline.
+
 ## 6c. Experiment (one slot per day, slot 3)
 - Slot 3 is the experiment slot: either a new format or a real twist on an existing one (new arena, new weapon type, team-vs-team, bracket/series part, different hook or title style).
 - A new format must pass the purpose check BEFORE building: clear goal, a mechanism that drives it, a rule that fits on one line and applies every time, and everything on screen that touches does something. If it fails, don't build it.
