@@ -91,3 +91,6 @@ Chrome/TikTok Studio is NOT used. The run is cloud-only and cannot reach Carter'
 - Update `state/history.json` (date, slot, format, matchup, winner, status: drafted | queued), commit and push.
 - On the evening run, add one line to the summary about what the audit found and what the next experiment will be.
 - Send Carter a short summary: matchup, winner and why (Vegas favorite or fair run), length, status (in drafts, or queued because the laptop was asleep), anything missing (assets).
+
+## 8. Keep getting better (Carter, Dec 7)
+Diversify and improve over time on this page too: weekly niche research, experiments from what's working out there, renderer upgrades when you can do better. Full rules in physics/RUNBOOK.md, section "Keep getting better".

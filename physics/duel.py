@@ -12,7 +12,9 @@ from common import C, W, FPS  # noqa: E402
 import songs as SG   # noqa: E402
 import weapon60      # noqa: E402
 
-YELL = True  # male yell on hits, same as the sports page
+# Carter, Dec 7: "oof" on every hit, Wilhelm scream when a ball bursts / is knocked out
+OOF = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "library", "sounds", "oof.wav")
+SCREAM = OOF.replace("oof.wav", "wilhelm.wav")
 
 
 def main(cfg, out):
@@ -50,9 +52,9 @@ def main(cfg, out):
             sounds.append((fr, SG.note(cfg.get("song", "twinkle"), nk, 1), .45)); nk += 1; lastn = e[0]
         if e[1] == "hit":
             sounds.append((fr, "hit", .8))
-            if YELL: sounds.append((fr, f"yell:{k % 9},.8", .7))
+            sounds.append((fr, f"file:{OOF}", .8))
         if e[1] == "clash": sounds.append((fr, "clack", .6))
-        if e[1] == "out": sounds.append((fr, "boom", .8))
+        if e[1] == "out": sounds += [(fr, "boom", .5), (fr, f"file:{SCREAM}", 1.0)]
     sounds += [(end / 2 + 4, "jingle", .9), (end / 2 + 10, "cheer", .6)]
     # ---------- static
     if N == 2:

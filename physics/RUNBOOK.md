@@ -32,7 +32,7 @@ Runs inside the same daily batch as Sports Ball Breakout: 2 videos a day, listed
 ## Hard rules (same as Sports Ball Breakout)
 - Length 1:10 to 1:30. Every ball the exact same speed always; equal sword spin and damage; rings all spin at the same speed. No hidden boosts, cooldowns, caps, steering.
 - One-line rule on screen, applied the same way every time. Everything that touches does something (walls/rings: note + glow; balls: clack + bounce + wince; swords: damage or clash).
-- Wall bounces play the song, one note per bounce. Male yell on sword hits.
+- Wall bounces play the song, one note per bounce. Sword hits play the Roblox "oof" (library/sounds/oof.wav); a ball knocked out plays the Wilhelm scream (library/sounds/wilhelm.wav). Carter, Dec 7.
 - Keep it simple, balls big, text centered, nothing covers the arena.
 - Self-check: pull 5 frames (start, 25%, 50%, 75%, end). Goal obvious in 2 seconds? Text cut off? Balls readable? Banner right? Length 70 to 90s? Fix and re-render if anything fails.
 
@@ -55,3 +55,11 @@ Before there are 7 days of data, follow the default schedule.
 - Push to queue/ on main, confirm the raw link returns 200, then (after Carter's POST) `create_post` in Buffer with `buffer_channel_id` from page.json, dueAt = slot time with the Eastern offset.
 - Buffer free plan: at most 10 scheduled posts at once across both pages, 3 channels. Both pages schedule 6 a day; if the limit blocks a post, tell Carter.
 - Log each video in `state/history.json` under `league_posts` (date, slot, format, subject, balls, result, caption, buffer id) and commit `physics/league.json`.
+
+## Keep getting better (Carter, Dec 7: "diversify and improve as your capabilities improve")
+Applies to BOTH pages.
+- Every Monday run: spend part of the research pass on the niche itself, not just matchups. Look at what is blowing up in physics-sim / ball-battle TikTok this week (new formats, hooks, title styles, sounds, lengths, what top pages like Earclacks and Chef Bounce are posting). Write 3 to 5 lines in `state/performance.json` under `"niche_notes"` with the date.
+- Turn the best finding into the week's experiments (the open slot here, slot 3 on Sports Ball Breakout). Same purpose check and hard rules as any new format.
+- Upgrade the renderers when you can do better: smoother physics, better collisions, nicer effects, sharper faces, new arenas. Build upgrades as new files or behind a config flag, render a test, self-check, then switch over. Never ship an upgrade that breaks equal speed, the one-line rule, or "everything that touches does something".
+- Don't let the page go stale: no format more than about half of a week's videos unless the numbers say it's carrying the page.
+- Mention any upgrade or new format in one line of the morning message so Carter knows what changed.
