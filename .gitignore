@@ -1,3 +1,5 @@
 out/
 *.wav
 __pycache__/
+x265_2pass.log*
+ffmpeg2pass*
