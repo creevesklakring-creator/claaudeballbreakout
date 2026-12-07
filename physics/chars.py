@@ -127,8 +127,82 @@ def _accessory(cr, kind, x, y, r, base, dark):
         cr.restore()
 
 
+def register(name, spec=None):
+    """Add a flag or name ball (see entities.py). Roster characters need no registration."""
+    if name in ROSTER:
+        return True
+    import entities
+    e = entities.resolve(name, spec)
+    if e is None:
+        raise SystemExit(f"Unknown ball {name!r}: add it under \"entities\" in the config")
+    ROSTER[name] = e
+    return True
+
+
+_bufs = []  # numpy buffers behind cairo surfaces must stay alive
+
+
+def _np_surface(a):
+    """RGBA uint8 numpy array -> premultiplied cairo surface (keeps the buffer alive on the surface object)."""
+    import numpy as np
+    a = a.astype(np.float32); a[..., :3] *= a[..., 3:4] / 255
+    bgra = a[..., [2, 1, 0, 3]].astype(np.uint8).copy()
+    s = cairo.ImageSurface.create_for_data(memoryview(bgra), cairo.FORMAT_ARGB32, bgra.shape[1], bgra.shape[0], bgra.shape[1] * 4)
+    _bufs.append(bgra)
+    return s
+
+
+_text_cache = {}
+
+
+def _label_surface(text, r):
+    key = (text, int(r))
+    if key not in _text_cache:
+        import numpy as np, os
+        from PIL import Image, ImageDraw, ImageFont
+        fp = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "fonts", "LilitaOne.ttf")
+        S = int(r * 2); words = text.split()
+        lines = [text] if len(words) == 1 or len(text) <= 8 else [" ".join(words[:len(words) // 2]), " ".join(words[len(words) // 2:])]
+        sz = int(r * .9)
+        while sz > 8:
+            f = ImageFont.truetype(fp, sz)
+            if max(f.getlength(t) for t in lines) <= S * .8 and sz * len(lines) * 1.05 <= S * .7:
+                break
+            sz -= 1
+        im = Image.new("RGBA", (S, S), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        for k, t in enumerate(lines):
+            d.text((S / 2, S / 2 + (k - (len(lines) - 1) / 2) * sz * 1.02), t, font=f, fill=(255, 255, 255, 255), anchor="mm",
+                   stroke_width=max(2, sz // 9), stroke_fill=(0, 0, 0, 255))
+        _text_cache[key] = _np_surface(np.array(im))
+    return _text_cache[key]
+
+
 def draw_char(cr, name, x, y, r, mood="neutral", look=(0, 0), crown=False):
     c = ROSTER[name]; base = rgb(c["color"]); dark = rgb(c["dark"])
+    if c.get("kind") in ("flag", "label"):
+        cr.save(); cr.arc(x, y, r, 0, 2 * math.pi); cr.clip()
+        if c["kind"] == "flag":
+            import entities
+            px = max(16, int(r * 2 * 1.5))
+            fs = _np_surface(entities.flag_rgba(c["code"], px))
+            cr.translate(x - r, y - r); cr.scale(2 * r / px, 2 * r / px); cr.set_source_surface(fs, 0, 0); cr.paint()
+        else:
+            cr.set_source_rgb(*base); cr.paint()
+        cr.restore()
+        g = cairo.RadialGradient(x - r * .35, y - r * .4, r * .05, x, y, r * 1.05)
+        g.add_color_stop_rgba(0, 1, 1, 1, .35); g.add_color_stop_rgba(.55, 1, 1, 1, 0); g.add_color_stop_rgba(1, 0, 0, 0, .35)
+        cr.arc(x, y, r, 0, 2 * math.pi); cr.set_source(g); cr.fill_preserve()
+        cr.set_source_rgb(.05, .05, .08); cr.set_line_width(max(2, r * .07)); cr.stroke()
+        if c["kind"] == "label":
+            ls = _label_surface(c["text"], r)
+            cr.set_source_surface(ls, x - r, y - r + (r * .22 if c.get("face") else 0)); cr.paint()
+        if c.get("face"):
+            er = r * .2
+            for sgn in (-1, 1):
+                _eye(cr, x + sgn * r * .3, y - r * .18, er, look, mood, brow=sgn)
+        if crown:
+            draw_crown(cr, x, y - r * 1.12, r * .55)
+        return
     # body with soft shading
     g = cairo.RadialGradient(x - r * .35, y - r * .4, r * .1, x, y, r)
     g.add_color_stop_rgb(0, min(1, base[0] * 1.25 + .1), min(1, base[1] * 1.25 + .1), min(1, base[2] * 1.25 + .1))

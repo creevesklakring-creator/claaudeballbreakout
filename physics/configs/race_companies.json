@@ -1,0 +1,57 @@
+{
+ "title": "FAST FOOD RACE: WHO GETS THE CROWN?",
+ "rules": "SAME SPEED FOR EVERYONE  |  FIRST BALL TO TOUCH THE CROWN WINS",
+ "balls": [
+  "MCDONALD'S",
+  "BURGER KING",
+  "WENDY'S",
+  "TACO BELL",
+  "CHICK-FIL-A",
+  "KFC"
+ ],
+ "winner": "any",
+ "end_line": "WHO DID YOU PICK? COMMENT IT",
+ "cols": 8,
+ "rows": 10,
+ "braid": 0.05,
+ "ball_r": 34,
+ "speed": 7.0,
+ "max_sec": 110,
+ "finish_sec": [
+  70,
+  83
+ ],
+ "min_lead_changes": 6,
+ "seed": 40,
+ "tries": 200,
+ "song": "frere_jacques",
+ "entities": {
+  "MCDONALD'S": {
+   "kind": "label",
+   "color": "#DA291C",
+   "text": "McD"
+  },
+  "BURGER KING": {
+   "kind": "label",
+   "color": "#F5821F",
+   "text": "BK"
+  },
+  "WENDY'S": {
+   "kind": "label",
+   "color": "#2E86DE"
+  },
+  "TACO BELL": {
+   "kind": "label",
+   "color": "#7B3FB5"
+  },
+  "CHICK-FIL-A": {
+   "kind": "label",
+   "color": "#C8102E",
+   "text": "CFA"
+  },
+  "KFC": {
+   "kind": "label",
+   "color": "#A3080C"
+  }
+ }
+}

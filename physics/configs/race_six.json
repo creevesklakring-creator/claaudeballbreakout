@@ -19,7 +19,7 @@
  "max_sec": 110,
  "finish_sec": [
   70,
-  85
+  83
  ],
  "min_lead_changes": 6,
  "seed": 1,

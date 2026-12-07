@@ -58,7 +58,9 @@ def background(arena, title, rules, names=None, show_records=True, shape="rect",
     # glow around arena
     glow = Image.new("RGBA", (W, H), (0, 0, 0, 0)); gd = ImageDraw.Draw(glow)
     x0, y0, x1, y1 = arena
-    if shape == "circle":
+    if shape == "open":
+        pass
+    elif shape == "circle":
         cx, cy, rr = (x0 + x1) / 2, (y0 + y1) / 2, min(x1 - x0, y1 - y0) / 2
         gd.ellipse((cx - rr - 6, cy - rr - 6, cx + rr + 6, cy + rr + 6), outline=(90, 140, 255, 255), width=18)
     else:
@@ -66,7 +68,9 @@ def background(arena, title, rules, names=None, show_records=True, shape="rect",
     glow = glow.filter(ImageFilter.GaussianBlur(14))
     bg.alpha_composite(glow)
     d = ImageDraw.Draw(bg)
-    if shape == "circle":
+    if shape == "open":
+        pass
+    elif shape == "circle":
         d.ellipse((cx - rr, cy - rr, cx + rr, cy + rr), fill=(13, 16, 28, 255))
         d.ellipse((cx - rr - 4, cy - rr - 4, cx + rr + 4, cy + rr + 4), outline=(225, 232, 255, 255), width=6)
     else:
@@ -183,3 +187,13 @@ def end_line(cfg, winner, loser=None):
         r = league().get("records", {}).get(winner, {"w": 0, "l": 0})
         return f"{winner} MOVES TO {r.get('w', 0) + 1}-{r.get('l', 0)}  |  WHO'S NEXT?"
     return "WHO DID YOU PICK? COMMENT IT"
+
+
+def setup(cfg, names):
+    """Register flag / name balls from the config so every renderer can draw them like roster characters.
+    Real-person name balls (kind label with "person": true) are refused in sword formats."""
+    ents = cfg.get("entities", {})
+    for n in names:
+        C.register(n, ents.get(n))
+        if ents.get(n, {}).get("person") and cfg.get("sword"):
+            raise SystemExit(f"{n} is a real person: use turf, race or escape, never swords")

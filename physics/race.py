@@ -124,6 +124,7 @@ def sim(cfg, seed, record=False):
 
 def main(cfg, out):
     names = cfg["balls"]; N = len(names)
+    K.setup(cfg, names)
     want = None if cfg.get("winner", "any") == "any" else names.index(cfg["winner"])
     lo, hi = cfg["finish_sec"]
     found = None
@@ -208,7 +209,7 @@ def main(cfg, out):
         for i in (range(N) if f < end else ()):
             cx = 50 + gap * i + gap / 2
             C.paint(cr, names[i], cx, 350, rr, "happy" if ranks[i] == 0 else "neutral", crown=(names[i] == champ))
-            L.put(cr, names[i], int(min(26, gap * .2)), cx, 412, tuple(int(c * 255) for c in cols[i]) + (255,), w=200)
+            L.put(cr, names[i], K.rd.fit_text(names[i], gap - 14, int(min(26, gap * .2))), cx, 412, tuple(int(c * 255) for c in cols[i]) + (255,), w=200)
             pl = ["1ST", "2ND", "3RD"][ranks[i]] if ranks[i] < 3 else f"{ranks[i] + 1}TH"
             L.put(cr, pl, 34, cx, 458, K.YELLOW if ranks[i] == 0 else (230, 235, 245, 255), w=160)
         if f < end:

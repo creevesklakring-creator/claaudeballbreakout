@@ -1,47 +1,57 @@
-# The Ball League: second page runbook (pure physics, no sports)
+# The Ball League: second page runbook (pure physics, no sports framing)
 
 Carter's second TikTok page. Handle and Buffer channel live in `physics/page.json`. If `enabled` is false, skip this page entirely.
 Runs inside the same daily batch as Sports Ball Breakout: 2 videos a day, listed in the SAME morning message, scheduled after the SAME single POST reply.
 
-## The lane
-8 original ball characters (drawn in code, `physics/chars.py`: BLAZE, TIDE, ZAP, MOSS, DUKE, COCO, FROST, PEBBLE). No real people, no logos, no copyrighted characters, ever.
-Every ball has identical physics. Characters differ only in look and name; the story comes from the standings (records, streaks, underdogs, the crown).
-Faces react live: eyes follow movement, wince when hit or bumped, grin when leading, X eyes when knocked out. The reigning champion wears a crown in every video.
+## What goes on this page (Carter, Dec 7: "switch it up")
+- **Roster league:** 8 original characters drawn in code (`physics/chars.py`: BLAZE, TIDE, ZAP, MOSS, DUKE, COCO, FROST, PEBBLE). Records, the crown, a Sunday championship. The recurring story.
+- **Flags:** countryball style, the flag on the ball with eyes. Use rivalries and countries in the news. 70+ countries by name in `physics/entities.py` (COUNTRIES), any other by ISO code via "entities".
+- **Companies:** the company NAME on a ball in its brand color. Never a logo. (Nike vs Adidas, Coke vs Pepsi, McDonald's vs Burger King, Apple vs Samsung...)
+- **Music artists:** NAME balls only, never photos, and only in turf, race or escape (no swords on real people). Mark them `"person": true` in entities; the renderer refuses swords for them.
+- **Sports teams:** once in a while, from the existing library logos. Rare, since Sports Ball Breakout covers sports.
+- **Never:** politicians or political figures, photos of real people, logos of companies, copyrighted characters.
+- Pick what is relevant right now (news, trends, a release, a big rivalry). Research once per day, in the same research pass as page 1.
 
-## Weekly schedule (`python3 physics/league.py plan YYYY-MM-DD` prints today's 2 videos)
-- Mon to Sat, slot 1 (12:00 PM ET): league game, 1v1, alternating TURF and SWORD DUEL. Counts in W-L.
-- Mon/Wed/Fri slot 2 (8:00 PM ET): MAZE RACE, 6 balls. Tue/Thu/Sat slot 2: another 1v1 league game in the other format.
-- Sunday slot 1: CHAMPIONSHIP sword duel between the top 2 records ("CHAMPIONSHIP: FOR THE CROWN"). Winner becomes champion.
-- Sunday slot 2: ROYALE, all 8, last ball standing.
-- Winners are never picked. Every video uses `"winner": "any"`: the first fair seed that meets the length/closeness checks decides it.
+## Daily slots (`python3 physics/league.py plan YYYY-MM-DD` prints the default)
+- Slot 1 (12:00 PM ET): roster league game, 1v1, alternating TURF and SWORD DUEL. Counts in W-L.
+- Slot 2 (8:00 PM ET): OPEN slot. The plan suggests a subject (flags, companies, artists, roster) and a format (escape, race, turf). Pick the actual balls.
+- Sunday: slot 1 CHAMPIONSHIP sword duel between the top 2 records (winner wears the crown all week), slot 2 all-8 ROYALE.
+- These are defaults for week 1. After that, the performance loop below decides the mix.
+- Winners are never picked: every video uses `"winner": "any"` / `"result": "any"`; the first fair seed that passes the length and closeness checks decides it.
 
-## Formats (all 1080x1920, 60fps, run from the repo root)
-- `python3 physics/turf.py cfg out.mp4`: TURF WAR. Rule: "WHATEVER YOU TOUCH TURNS YOUR COLOR | MOST AT 0:00 WINS". Template `physics/configs/turf_blaze_tide.json`.
-- `python3 physics/duel.py cfg out.mp4`: SWORD DUEL (2 balls, `grow` 7: "EVERY HIT MAKES YOUR SWORD LONGER") or ROYALE (3 to 8 balls, no grow). Templates `duel_zap_moss.json`, `royale_all8.json`.
-- `python3 physics/race.py cfg out.mp4`: MAZE RACE. Rule: "SAME SPEED FOR EVERYONE | FIRST BALL TO TOUCH THE CROWN WINS". Walls light up in the color of the ball that hits them. Template `race_six.json` (8x10 maze, ball_r 34, speed 7). The maze is generated from the seed, so every race has a new maze.
-- Copy a template, set the balls, the title, `"league": true` for W-L games, a new `seed` start (so motion differs from past videos), and a `song` from songs.py.
-- Each renderer prints JSON with the winner (and loser). Record it right after rendering:
-  - 1v1 league game: `python3 physics/league.py result WINNER LOSER`
-  - race or royale: `python3 physics/league.py title WINNER race|royale`
-  - Sunday championship: `python3 physics/league.py crown WINNER`
-  Render in schedule order and record each result BEFORE rendering the next video, because headers show current records and the crown.
+## Formats (1080x1920, 60fps, run from the repo root)
+- `physics/turf.py`: TURF WAR, 2 balls. "WHATEVER YOU TOUCH TURNS YOUR COLOR | MOST AT 0:00 WINS". Template `configs/turf_blaze_tide.json`.
+- `physics/duel.py`: SWORD DUEL (2 balls, `grow` 7) or ROYALE (3 to 8). Templates `duel_zap_moss.json`, `royale_all8.json`. No real people.
+- `physics/race.py`: MAZE RACE, 4 to 8 balls. "SAME SPEED FOR EVERYONE | FIRST BALL TO TOUCH THE CROWN WINS". Template `race_six.json`.
+- `physics/escape.py`: RING ESCAPE, 1 ball, 8 spinning rings, 1:20 clock. "SLIP THROUGH A GAP = RING BREAKS | BREAK ALL 8 BEFORE 0:00". Template `escape_flag.json`. Result escape or trapped, from the seed (escapes land in the last 14 seconds; traps happen with 1 ring left; no dead stretch over ~22s). Title "CAN ___ ESCAPE IN TIME?".
+- Flag / name balls: add `"entities"` to any config, e.g. `{"NIKE": {"kind": "label", "color": "#F05A28"}}`, `{"DRAKE": {"kind": "label", "color": "#C9A227", "person": true}}`, `{"PORTUGAL": {"kind": "flag", "code": "pt"}}`. Countries in COUNTRIES need no entry. Names longer than ~8 letters need a short `"text"` for the ball ("McD", "BK", "CFA"); the header still shows the full name.
+- Copy a template, set balls/title, a new `seed` start (so motion differs from past videos), and a `song` from songs.py.
+- Record results right after each render (headers show current records and the crown):
+  - roster 1v1: `python3 physics/league.py result WINNER LOSER`; roster race/royale win: `python3 physics/league.py title WINNER race|royale`; Sunday championship: `python3 physics/league.py crown WINNER`. Non-roster videos are not recorded in the league.
 
 ## Hard rules (same as Sports Ball Breakout)
-- Length 1:10 to 1:30. Every ball the exact same speed always; equal sword spin and damage. No hidden boosts, cooldowns, caps, steering.
-- One-line rule on screen, applied the same way every time. Everything that touches does something (walls: note + glow/spark; balls: clack + bounce + wince; swords: damage or clash).
+- Length 1:10 to 1:30. Every ball the exact same speed always; equal sword spin and damage; rings all spin at the same speed. No hidden boosts, cooldowns, caps, steering.
+- One-line rule on screen, applied the same way every time. Everything that touches does something (walls/rings: note + glow; balls: clack + bounce + wince; swords: damage or clash).
 - Wall bounces play the song, one note per bounce. Male yell on sword hits.
-- Keep it simple, text centered, nothing covers the arena.
-- Self-check: pull 5 frames (start, 25%, 50%, 75%, end). Is the goal obvious in 2 seconds? Text cut off? Faces readable? Winner banner and record right? Length 70 to 90s? Fix and re-render if anything fails.
+- Keep it simple, balls big, text centered, nothing covers the arena.
+- Self-check: pull 5 frames (start, 25%, 50%, 75%, end). Goal obvious in 2 seconds? Text cut off? Balls readable? Banner right? Length 70 to 90s? Fix and re-render if anything fails.
+
+## Performance loop: double down or move on (Carter, Dec 7)
+Every morning run, before planning:
+1. Pull this page's sent posts from Buffer (list_posts with includeMetrics, this channel, last 14 days). Save each to `state/performance.json` under `"league"` with: date, format, subject (roster / flags / companies / artists / teams), balls, title, views, likes, comments.
+2. Compare each format and each subject to the page's median views over the last 14 days.
+3. DOUBLE DOWN: anything at 1.5x the median or better gets more slots the next days (e.g. escape doing well = escape in the open slot most days; a flag rivalry popping = run a follow-up or rematch; a roster character people comment about = put them in more games). If a single video pops (3x median), make a sequel within 2 days.
+4. MOVE ON: a format or subject under 0.5x the median twice in a row is dropped for 2 weeks; write it under `"dropped"` with the date. A roster-league format that flops still keeps the league going in its other format (the standings are the hook).
+5. Keep 1 slot every 2 days as a test of something new or something dropped that is due back, so the page keeps learning.
+6. Write 2 to 3 plain lines at the top of `"league"` -> `"insights"` and put one line about it in the morning message ("Escape is your best format this week, doing more of it").
+Before there are 7 days of data, follow the default schedule.
 
 ## Titles and captions
-- Titles: "WHO WINS?", "CHAMPIONSHIP: FOR THE CROWN", "MAZE RACE: WHO GETS THE CROWN?", "SUNDAY ROYALE: WHO SURVIVES?".
-- Caption: short question + "who you got" + 3 hashtags, e.g. "BLAZE (4-1) vs TIDE (3-2). who you got? #satisfying #physics #simulation". Never add TikTok sounds.
+- Titles: "WHO WINS?", "CHAMPIONSHIP: FOR THE CROWN", "MAZE RACE: WHO GETS THE CROWN?", "SUNDAY ROYALE: WHO SURVIVES?", "CAN ___ ESCAPE IN TIME?", flag/company/artist: "BRAZIL vs ARGENTINA: WHO WINS?".
+- Caption: short question + "who you got" + 3 hashtags (e.g. #satisfying #physics #simulation, or swap one for the subject: #countryballs #flags). Never add TikTok sounds.
 
 ## Encode, queue, schedule
 - Encode exactly like RUNBOOK.md section 5, file name `queue/YYYY-MM-DD_league_slotN_name.mp4`, under 3.75MB.
 - Push to queue/ on main, confirm the raw link returns 200, then (after Carter's POST) `create_post` in Buffer with `buffer_channel_id` from page.json, dueAt = slot time with the Eastern offset.
-- Buffer free plan: at most 10 scheduled posts at once across both pages, 3 channels. Both pages together schedule 6 a day; if the limit blocks a post, tell Carter.
-- Log each video in `state/history.json` under `league_posts` (date, slot, format, balls, winner, caption, buffer id) and commit `physics/league.json`.
-
-## Audit
-- Same as RUNBOOK 6b, kept separate in `state/performance.json` under `"league"`. Which format, which characters, which title styles win. Characters fans comment about most get more screen time (still never a rigged result).
+- Buffer free plan: at most 10 scheduled posts at once across both pages, 3 channels. Both pages schedule 6 a day; if the limit blocks a post, tell Carter.
+- Log each video in `state/history.json` under `league_posts` (date, slot, format, subject, balls, result, caption, buffer id) and commit `physics/league.json`.

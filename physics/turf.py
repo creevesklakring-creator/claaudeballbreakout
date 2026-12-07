@@ -19,6 +19,7 @@ GW, GH, CELL = turf60.GW, turf60.GH, turf60.CELL
 
 def main(cfg, out):
     names = [cfg["left"], cfg["right"]]
+    K.setup(cfg, names)
     wins = [0, 1] if cfg.get("winner", "any") == "any" else [0 if cfg["winner"] == "left" else 1]
     END = int(cfg["play_sec"] * FPS); TOT = END + int(cfg.get("outro_sec", 6) * FPS)
     lo, hi = cfg.get("win_share", (.52, .60))

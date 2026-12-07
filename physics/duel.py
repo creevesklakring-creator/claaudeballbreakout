@@ -17,6 +17,7 @@ YELL = True  # male yell on hits, same as the sports page
 
 def main(cfg, out):
     names = cfg["balls"]; N = len(names)
+    K.setup(cfg, names)
     cfg = dict(cfg); cfg["players"] = [{"name": n} for n in names]
     want = None if cfg.get("winner", "any") == "any" else names.index(cfg["winner"])
     lo, hi = cfg["finish_sec"]
@@ -140,7 +141,7 @@ def main(cfg, out):
             for i in range(N):
                 cx = 50 + gap * i + gap / 2
                 C.paint(cr, names[i], cx, 350, rr, "neutral" if AL[i] else "ko", crown=(names[i] == champ), alpha=1 if AL[i] else .35)
-                L.put(cr, names[i], int(min(26, gap * .2)), cx, 412, tuple(int(c * 255) for c in cols[i]) + (255,), w=200, alpha=1 if AL[i] else .4)
+                L.put(cr, names[i], K.rd.fit_text(names[i], gap - 14, int(min(26, gap * .2))), cx, 412, tuple(int(c * 255) for c in cols[i]) + (255,), w=200, alpha=1 if AL[i] else .4)
                 bw = gap - 22
                 cr.set_source_rgb(.04, .05, .07); cr.rectangle(cx - bw / 2, 438, bw, 18); cr.fill()
                 cr.set_source_rgb(*cols[i]); cr.rectangle(cx - bw / 2, 438, bw * HP[i] / 100, 18); cr.fill()

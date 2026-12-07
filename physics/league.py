@@ -6,7 +6,7 @@
   python3 physics/league.py table                -> prints standings
 Weekly format (2 videos a day):
   Mon-Sat slot 1: league game, 1v1 (alternate TURF and SWORD DUEL). Counts in W-L.
-  Mon-Sat slot 2: Mon/Wed/Fri MAZE RACE (6 balls), Tue/Thu/Sat league game (the other 1v1 format).
+  Mon-Sat slot 2: OPEN slot, rotating subject (flags, companies, artists, roster) and format (escape, race, turf).
   Sunday slot 1: CHAMPIONSHIP, sword duel between the top 2 records ("FOR THE CROWN"). Winner wears the crown all next week.
   Sunday slot 2: ROYALE, all 8, last ball standing.
 Matchups: no repeat pairing within the same week; prefer close records; everyone plays about the same number of games.
@@ -64,13 +64,11 @@ def plan(day):
     first = "turf" if wd % 2 == 0 else "duel"
     p1 = pick_pair(lg, day, rng)
     out = [{"slot": 1, "format": first, "balls": p1, "title": "WHO WINS?", "league": "game"}]
-    if wd in (0, 2, 4):
-        racers = rng.sample(NAMES, 6)
-        out.append({"slot": 2, "format": "race", "balls": racers, "title": "MAZE RACE: WHO GETS THE CROWN?", "league": "title"})
-    else:
-        lg2 = json.loads(json.dumps(lg)); lg2["games"].append({"pair": p1, "week_start": week_start(day).isoformat()})
-        p2 = pick_pair(lg2, day, rng)  # a second, different pairing for the same day
-        out.append({"slot": 2, "format": "duel" if first == "turf" else "turf", "balls": p2, "title": "WHO WINS?", "league": "game"})
+    # slot 2 is the OPEN slot: a rotating subject and format (see RUNBOOK "Content mix"). The run picks the actual balls
+    # from what's relevant right now and adjusts this rotation using state/performance.json -> league insights.
+    subjects = ["flags", "companies", "flags", "artists", "league", "flags"]
+    fmts = ["escape", "race", "turf", "escape", "race", "turf"]
+    out.append({"slot": 2, "format": fmts[wd], "subject": subjects[wd], "balls": None, "league": "open"})
     return out
 
 
