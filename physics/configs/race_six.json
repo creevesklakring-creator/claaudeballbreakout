@@ -1,0 +1,28 @@
+{
+ "title": "MAZE RACE: WHO GETS THE CROWN?",
+ "rules": "SAME SPEED FOR EVERYONE  |  FIRST BALL TO TOUCH THE CROWN WINS",
+ "balls": [
+  "BLAZE",
+  "TIDE",
+  "ZAP",
+  "MOSS",
+  "DUKE",
+  "PEBBLE"
+ ],
+ "winner": "any",
+ "end_line": "WHO DID YOU PICK? COMMENT IT",
+ "cols": 8,
+ "rows": 10,
+ "braid": 0.05,
+ "ball_r": 34,
+ "speed": 7.0,
+ "max_sec": 110,
+ "finish_sec": [
+  70,
+  85
+ ],
+ "min_lead_changes": 6,
+ "seed": 1,
+ "tries": 200,
+ "song": "frere_jacques"
+}

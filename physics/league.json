@@ -1,0 +1,49 @@
+{
+ "season": 1,
+ "week": 1,
+ "champion": null,
+ "records": {
+  "BLAZE": {
+   "w": 0,
+   "l": 0,
+   "titles": 0
+  },
+  "TIDE": {
+   "w": 0,
+   "l": 0,
+   "titles": 0
+  },
+  "ZAP": {
+   "w": 0,
+   "l": 0,
+   "titles": 0
+  },
+  "MOSS": {
+   "w": 0,
+   "l": 0,
+   "titles": 0
+  },
+  "DUKE": {
+   "w": 0,
+   "l": 0,
+   "titles": 0
+  },
+  "COCO": {
+   "w": 0,
+   "l": 0,
+   "titles": 0
+  },
+  "FROST": {
+   "w": 0,
+   "l": 0,
+   "titles": 0
+  },
+  "PEBBLE": {
+   "w": 0,
+   "l": 0,
+   "titles": 0
+  }
+ },
+ "games": [],
+ "crown_history": []
+}

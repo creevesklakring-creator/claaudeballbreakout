@@ -1,0 +1,5 @@
+{"title": "SUNDAY ROYALE: WHO SURVIVES?", "rules": "SWORD HIT = -10 HP  |  LAST BALL STANDING WINS",
+ "balls": ["BLAZE", "TIDE", "ZAP", "MOSS", "DUKE", "COCO", "FROST", "PEBBLE"], "winner": "any", "league": false,
+ "end_line": "WHO DID YOU PICK? COMMENT IT",
+ "arena": [60, 640, 1020, 1710], "ball_r": 58, "sword": 66, "spin": 0.06, "speed": 6.0, "dmg": 10, "seek": 0.004,
+ "max_sec": 110, "finish_sec": [68, 86], "first_out": 10, "max_gap": 9, "seed": 300, "tries": 600, "song": "jingle_bells"}

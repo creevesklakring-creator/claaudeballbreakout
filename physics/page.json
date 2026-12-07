@@ -1,0 +1,7 @@
+{
+ "enabled": false,
+ "handle": null,
+ "buffer_channel_id": null,
+ "slots_et": ["12:00", "20:00"],
+ "note": "Flip enabled to true and fill handle + buffer_channel_id once the TikTok account is connected to Buffer. Until then the daily run skips this page."
+}
