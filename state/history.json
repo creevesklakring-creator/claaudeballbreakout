@@ -2,17 +2,18 @@
  "posted": [
   {
    "slot": 1,
-   "format": "turf",
-   "matchup": "TNF Vikings @ Patriots (Thu Dec 10): Justin Jefferson vs Drake Maye",
-   "winner": "JEFFERSON",
+   "format": "turf (logos)",
+   "matchup": "TNF Vikings @ Patriots (Thu Dec 10), team logos",
+   "winner": "VIKINGS",
    "caption": "Vikings or Patriots Thursday night, who you got? #nfl #vikings #patriots",
-   "file": "queue/2026-12-08_slot1_jefferson_maye.mp4",
-   "config": "configs/turf60_jefferson_maye.json",
+   "file": "queue/2026-12-08_slot1_vikings_patriots.mp4",
+   "config": "configs/turf60_vikings_patriots.json",
    "post_time": "10:00 AM ET",
    "length_sec": 82,
    "date": "2026-12-08",
    "winner_why": "Vegas favorite: Vikings -5.5 (SI/DraftKings Dec 7), -6.5 (Covers Dec 4)",
-   "status": "made"
+   "status": "made",
+   "note": "Was Jefferson vs Maye; Carter: Maye isn't playing, so swapped to logos"
   },
   {
    "slot": 2,
@@ -238,17 +239,18 @@
    {
     "slot": 1,
     "post_time": "10:00 AM ET",
-    "matchup": "TNF Vikings @ Patriots (Thu Dec 10): Justin Jefferson vs Drake Maye",
-    "format": "turf",
-    "config": "configs/turf60_jefferson_maye.json",
+    "matchup": "TNF Vikings @ Patriots (Thu Dec 10), team logos",
+    "format": "turf (logos)",
+    "config": "configs/turf60_vikings_patriots.json",
     "winner_rule": "Vegas favorite: Vikings -5.5 (SI/DraftKings Dec 7), -6.5 (Covers Dec 4)",
-    "winner": "JEFFERSON",
+    "winner": "VIKINGS",
     "song": "jingle_bells",
     "title": "VIKINGS @ PATRIOTS | TNF",
     "end_line": "VIKINGS OR PATRIOTS? COMMENT IT",
     "caption": "Vikings or Patriots Thursday night, who you got? #nfl #vikings #patriots",
-    "file": "queue/2026-12-08_slot1_jefferson_maye.mp4",
-    "length_sec": 82
+    "file": "queue/2026-12-08_slot1_vikings_patriots.mp4",
+    "length_sec": 82,
+    "note": "Was Jefferson vs Maye; Carter: Maye isn't playing, so swapped to logos"
    },
    {
     "slot": 2,
