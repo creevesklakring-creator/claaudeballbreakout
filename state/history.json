@@ -12,8 +12,9 @@
    "length_sec": 82,
    "date": "2026-12-08",
    "winner_why": "Vegas favorite: Vikings -5.5 (SI/DraftKings Dec 7), -6.5 (Covers Dec 4)",
-   "status": "made",
-   "note": "Was Jefferson vs Maye; Carter: Maye isn't playing, so swapped to logos"
+   "status": "scheduled",
+   "note": "Was Jefferson vs Maye; Carter: Maye isn't playing, so swapped to logos",
+   "buffer_post_id": "6b1808bf2558569ff245856b"
   },
   {
    "slot": 2,
@@ -27,7 +28,8 @@
    "length_sec": 82,
    "date": "2026-12-08",
    "winner_why": "Vegas favorite: Spurs -7.5, ML -300 (FanDuel)",
-   "status": "made"
+   "status": "scheduled",
+   "buffer_post_id": "6b1808c282c10b8bada49867"
   },
   {
    "slot": 3,
@@ -41,8 +43,9 @@
    "length_sec": 76,
    "date": "2026-12-08",
    "winner_why": "fair run (any)",
-   "status": "made",
-   "experiment": "Underdog edition of the CFP logo royale (Dec 7 favorites royale got 4.3K and the best like rate)"
+   "status": "scheduled",
+   "experiment": "Underdog edition of the CFP logo royale (Dec 7 favorites royale got 4.3K and the best like rate)",
+   "buffer_post_id": "6b1808c34a6c874807e82211"
   },
   {
    "slot": 4,
@@ -56,7 +59,8 @@
    "length_sec": 82,
    "date": "2026-12-08",
    "winner_why": "fair run (any)",
-   "status": "made"
+   "status": "scheduled",
+   "buffer_post_id": "6b1808c482c10b8bada499b8"
   },
   {
    "date": "2026-12-07",
@@ -343,7 +347,8 @@
    "config": "physics/configs/duel_duke_tide.json",
    "file": "queue/2026-12-08_league_slot1_duke_tide.mp4",
    "length_sec": 84,
-   "status": "made"
+   "status": "scheduled",
+   "buffer_id": "6b1808c1bc4f14d806632856"
   },
   {
    "date": "2026-12-08",
@@ -365,7 +370,8 @@
    "config": "physics/configs/race_social.json",
    "file": "queue/2026-12-08_league_slot2_social_race.mp4",
    "length_sec": 83,
-   "status": "made"
+   "status": "scheduled",
+   "buffer_id": "6b1808c26c6615a05d79a333"
   },
   {
    "date": "2026-12-08",
@@ -383,7 +389,8 @@
    "config": "physics/configs/turf_bra_arg.json",
    "file": "queue/2026-12-08_league_slot3_brazil_argentina.mp4",
    "length_sec": 82,
-   "status": "made"
+   "status": "scheduled",
+   "buffer_id": "6b1808c50b5bd3b24d6551cb"
   },
   {
    "date": "2026-12-07",

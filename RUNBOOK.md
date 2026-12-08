@@ -12,6 +12,7 @@ Schedule: ONE morning run (about 6:40 AM Eastern) makes all 4 of the day's video
 ## 1. Daily plan (6 AM run only, or any run that finds no plan for today)
 Research ONCE for the whole day, then write the plan into `state/history.json` under `daily_plans["YYYY-MM-DD"]` (4 entries: slot, matchup, format, winner rule, song, title, end_line, caption) and commit it. Later runs reuse it and do no new research.
 - Mix: game picks for today's/tonight's games and player debates people are actually arguing about online right now (statistically close). Look at NFL, NBA, CFB, NHL.
+- INJURY CHECK (Carter, Dec 8): before putting any player in a game video, check the current injury report. If a starter is out or doubtful, don't use him; use another healthy player from that team in library/, or team logo vs team logo.
 - GAME WINNERS = the Vegas favorite. Look up the current spread/moneyline. Same winner for every video about that game that week.
 - Player debates: winner is whoever wins the first fair seeded run (`"winner": "any"`), unless Carter has said otherwise. Carter prefers Luka to win his matchups.
 - No repeat matchups within 7 days (check history).
