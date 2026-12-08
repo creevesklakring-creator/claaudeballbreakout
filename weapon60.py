@@ -147,6 +147,9 @@ def main(cfg, out):
             print(seed, round(end / FPS, 1), w, "gap", round(gaps, 1), "outs", [round(o / FPS) for o in outs], flush=True)
         ok = lo * FPS <= end <= hi * FPS and (want is None or w == want) and gaps <= cfg.get("max_gap", 7)
         if N > 2: ok = ok and outs[0] >= cfg.get("first_out", 12) * FPS
+        # optional "out_first": true on a player = that player must be knocked out first (seed choice only, physics untouched)
+        drop = next((i for i, q in enumerate(pl) if q.get("out_first")), None)
+        if ok and drop is not None: ok = next(e[2] for e in ev if e[1] == "out") == drop
         if ok: found = seed; break
     if found is None or cfg.get("debug"):
         print("found", found); return

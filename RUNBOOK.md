@@ -33,6 +33,8 @@ Research ONCE for the whole day, then write the plan into `state/history.json` u
 - `ring60.py`: ring escape, weak performer, rarely.
 - MOVEMENT: keep paths straight. Use `seek` 0 (or at most 0.005); Carter does not want balls curving toward each other.
 - Copy a config in `configs/` as a template. Change the `seed` start so motion differs from past videos. Pick a `song` from `songs.py` (twinkle, ode_to_joy, jingle_bells, saints, mary_lamb, frere_jacques).
+- weapon60.py: set `"winner": true` on a player to require that winner, and `"out_first": true` to require that player be knocked out first. Both only pick which seed is used; physics is never changed. Conference logos (SEC, Big Ten, Big 12, ACC) are in `library/logos/conf/`.
+- Sounds: `library/sounds/oof.wav` (Roblox oof) and `library/sounds/wilhelm.wav` are Carter's real files, committed Dec 8. Keep them in the repo.
 - Winner banner grammar: set `"win_text"` on every player/team spec ("INDIANA WINS!", "PACKERS WIN!"). Logo balls default to "WIN", which is wrong for schools and cities.
 - NFL players: add `logo_bg` (team logo behind face). Colors: team colors, bright enough to read on dark backgrounds, and the two sides clearly different.
 

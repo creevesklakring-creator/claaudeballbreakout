@@ -45,7 +45,8 @@
    "winner_why": "fair run (any)",
    "status": "scheduled",
    "experiment": "Underdog edition of the CFP logo royale (Dec 7 favorites royale got 4.3K and the best like rate)",
-   "buffer_post_id": "6b1808c34a6c874807e82211"
+   "buffer_post_id": "6b1808c34a6c874807e82211",
+   "sounds": "stand-in synthesized oof/scream (real files added later on Dec 8)"
   },
   {
    "slot": 4,
@@ -306,6 +307,20 @@
  },
  "queued_posts": [
   {
+   "file": "scheduled/2026-12-09_conferences_royale.mp4",
+   "post_on": "2026-12-09",
+   "slot": 3,
+   "post_time": "4:00 PM ET",
+   "matchup": "Conference sword royale: SEC, Big Ten, Big 12, ACC",
+   "format": "sword royale (logos)",
+   "winner": "SEC",
+   "experiment": "Conference logos royale (follow-up to the CFP logo royales)",
+   "caption": "Which conference survives? SEC, Big Ten, Big 12 or ACC, who you got? #collegefootball #sec #cfb",
+   "note": "Carter, Dec 8: ACC goes out first, SEC wins. Done by seed choice only (out_first/winner flags in configs/w60_conferences.json, seed 7645). Real oof/Wilhelm sounds.",
+   "config": "configs/w60_conferences.json",
+   "length_sec": 79.5
+  },
+  {
    "file": "scheduled/2026-12-14_cfp_tenn_iowa.mp4",
    "post_on": "2026-12-14",
    "caption": "Tennessee or Iowa, who you got? CFP first round #collegefootball #vols #iowa",
@@ -348,7 +363,8 @@
    "file": "queue/2026-12-08_league_slot1_duke_tide.mp4",
    "length_sec": 84,
    "status": "scheduled",
-   "buffer_id": "6b1808c1bc4f14d806632856"
+   "buffer_id": "6b1808c1bc4f14d806632856",
+   "sounds": "stand-in synthesized oof/scream (real files added later on Dec 8)"
   },
   {
    "date": "2026-12-08",
