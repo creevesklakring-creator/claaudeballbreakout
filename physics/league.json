@@ -9,7 +9,7 @@
    "titles": 0
   },
   "TIDE": {
-   "w": 0,
+   "w": 1,
    "l": 0,
    "titles": 0
   },
@@ -25,7 +25,7 @@
   },
   "DUKE": {
    "w": 0,
-   "l": 0,
+   "l": 1,
    "titles": 0
   },
   "COCO": {
@@ -44,6 +44,16 @@
    "titles": 0
   }
  },
- "games": [],
+ "games": [
+  {
+   "pair": [
+    "TIDE",
+    "DUKE"
+   ],
+   "winner": "TIDE",
+   "date": "2026-12-08",
+   "week_start": "2026-12-07"
+  }
+ ],
  "crown_history": []
 }

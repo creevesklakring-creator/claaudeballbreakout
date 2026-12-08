@@ -1,0 +1,29 @@
+{
+ "title": "SOCIAL MEDIA RACE: WHO GETS THE CROWN?",
+ "rules": "SAME SPEED FOR EVERYONE  |  FIRST BALL TO TOUCH THE CROWN WINS",
+ "balls": [
+  "INSTAGRAM",
+  "SNAPCHAT",
+  "FACEBOOK",
+  "REDDIT",
+  "WHATSAPP",
+  "TWITCH"
+ ],
+ "winner": "any",
+ "end_line": "WHO DID YOU PICK? COMMENT IT",
+ "cols": 8,
+ "rows": 10,
+ "braid": 0.05,
+ "ball_r": 34,
+ "speed": 7.0,
+ "max_sec": 110,
+ "finish_sec": [
+  70,
+  83
+ ],
+ "min_lead_changes": 6,
+ "seed": 6200,
+ "tries": 200,
+ "song": "ode_to_joy",
+ "entities": {}
+}

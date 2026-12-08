@@ -85,7 +85,7 @@ def background(arena, title, rules, names=None, show_records=True, shape="rect",
         faces = [f.resize((128, 128)) for f in faces]
         lc = rd.lighten(rd.hexc(C.ROSTER[names[0]]["color"]), .15); rc = rd.lighten(rd.hexc(C.ROSTER[names[1]]["color"]), .15)
         rd.versus_line(d, 292, names[0], names[1], lc, rc, maxw=940, faces=faces, canvas=bg)
-        if show_records:
+        if show_records and all(n in lg.get("records", {}) for n in names):  # roster only; flags/brands have no record
             r0, r1 = record_str(names[0], lg), record_str(names[1], lg)
             rd.text(d, (W // 2, 368), f"{r0}   RECORD   {r1}", 40, (200, 210, 235, 255), stroke=5, sfill=(0, 0, 0, 255))
         y_rule = 428

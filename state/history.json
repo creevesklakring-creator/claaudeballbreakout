@@ -1,6 +1,63 @@
 {
  "posted": [
   {
+   "slot": 1,
+   "format": "turf",
+   "matchup": "TNF Vikings @ Patriots (Thu Dec 10): Justin Jefferson vs Drake Maye",
+   "winner": "JEFFERSON",
+   "caption": "Vikings or Patriots Thursday night, who you got? #nfl #vikings #patriots",
+   "file": "queue/2026-12-08_slot1_jefferson_maye.mp4",
+   "config": "configs/turf60_jefferson_maye.json",
+   "post_time": "10:00 AM ET",
+   "length_sec": 82,
+   "date": "2026-12-08",
+   "winner_why": "Vegas favorite: Vikings -5.5 (SI/DraftKings Dec 7), -6.5 (Covers Dec 4)",
+   "status": "made"
+  },
+  {
+   "slot": 2,
+   "format": "turf (logos)",
+   "matchup": "NBA Cup: Spurs vs Grizzlies (9:30 ET tonight), logo vs logo",
+   "winner": "SPURS",
+   "caption": "Spurs or Grizzlies tonight in the NBA Cup, who you got? #nba #spurs #grizzlies",
+   "file": "queue/2026-12-08_slot2_spurs_grizzlies.mp4",
+   "config": "configs/turf60_spurs_grizzlies.json",
+   "post_time": "1:00 PM ET",
+   "length_sec": 82,
+   "date": "2026-12-08",
+   "winner_why": "Vegas favorite: Spurs -7.5, ML -300 (FanDuel)",
+   "status": "made"
+  },
+  {
+   "slot": 3,
+   "format": "sword royale (logos)",
+   "matchup": "CFP first-round underdogs sword royale: Iowa, Boise State, Texas Tech, BYU",
+   "winner": "TEXAS TECH",
+   "caption": "Which CFP underdog survives? Who pulls the upset? #collegefootball #cfp #collegefootballplayoff",
+   "file": "queue/2026-12-08_slot3_cfp_dogs_royale.mp4",
+   "config": "configs/w60_cfp_dogs.json",
+   "post_time": "4:00 PM ET",
+   "length_sec": 76,
+   "date": "2026-12-08",
+   "winner_why": "fair run (any)",
+   "status": "made",
+   "experiment": "Underdog edition of the CFP logo royale (Dec 7 favorites royale got 4.3K and the best like rate)"
+  },
+  {
+   "slot": 4,
+   "format": "turf",
+   "matchup": "Puka Nacua vs Amon-Ra St. Brown",
+   "winner": "PUKA",
+   "caption": "Puka or Amon-Ra, who you got? #nfl #rams #lions",
+   "file": "queue/2026-12-08_slot4_puka_amonra.mp4",
+   "config": "configs/turf60_puka_amonra.json",
+   "post_time": "7:00 PM ET",
+   "length_sec": 82,
+   "date": "2026-12-08",
+   "winner_why": "fair run (any)",
+   "status": "made"
+  },
+  {
    "date": "2026-12-07",
    "slot": 1,
    "format": "turf",
@@ -10,7 +67,7 @@
    "length_sec": 82,
    "caption": "Cowboys or Seahawks tonight, who you got? #nfl #cowboys #seahawks",
    "file": "queue/2026-12-07_slot1_lamb_jsn.mp4",
-   "status": "scheduled",
+   "status": "sent",
    "buffer_post_id": "6b16a92de95fcf9d3dfa0ec4",
    "post_time": "10:00 AM ET"
   },
@@ -25,7 +82,7 @@
    "caption": "Pelicans or Warriors tonight, who you got? #nba #pelicans #warriors",
    "file": "queue/2026-12-07_slot2_zion_curry.mp4",
    "config": "configs/w60_zion_curry.json",
-   "status": "scheduled",
+   "status": "sent",
    "note": "seek 0 never finished in time; used seek 0.005, speed 7.5, -10 per hit (equal for both)",
    "buffer_post_id": "6b16a938a6491a520c1b36c7",
    "post_time": "1:00 PM ET"
@@ -42,7 +99,7 @@
    "caption": "Which CFP favorite survives? Who you got? #collegefootball #cfp #collegefootballplayoff",
    "file": "queue/2026-12-07_slot3_cfp_favs_royale.mp4",
    "config": "configs/w60_cfp_favs.json",
-   "status": "scheduled",
+   "status": "sent",
    "buffer_post_id": "6b16a939a6491a520c1b3747",
    "post_time": "4:00 PM ET"
   },
@@ -57,7 +114,7 @@
    "caption": "Gibbs or Bijan, who you got? #nfl #lions #falcons",
    "file": "queue/2026-12-07_slot4_gibbs_bijan.mp4",
    "config": "configs/turf60_gibbs_bijan.json",
-   "status": "scheduled",
+   "status": "sent",
    "buffer_post_id": "6b16a93aa6491a520c1b37cf",
    "post_time": "7:00 PM ET"
   },
@@ -176,6 +233,69 @@
     "caption": "Gibbs or Bijan, who you got? #nfl #lions #falcons",
     "config": "configs/turf60_gibbs_bijan.json"
    }
+  ],
+  "2026-12-08": [
+   {
+    "slot": 1,
+    "post_time": "10:00 AM ET",
+    "matchup": "TNF Vikings @ Patriots (Thu Dec 10): Justin Jefferson vs Drake Maye",
+    "format": "turf",
+    "config": "configs/turf60_jefferson_maye.json",
+    "winner_rule": "Vegas favorite: Vikings -5.5 (SI/DraftKings Dec 7), -6.5 (Covers Dec 4)",
+    "winner": "JEFFERSON",
+    "song": "jingle_bells",
+    "title": "VIKINGS @ PATRIOTS | TNF",
+    "end_line": "VIKINGS OR PATRIOTS? COMMENT IT",
+    "caption": "Vikings or Patriots Thursday night, who you got? #nfl #vikings #patriots",
+    "file": "queue/2026-12-08_slot1_jefferson_maye.mp4",
+    "length_sec": 82
+   },
+   {
+    "slot": 2,
+    "post_time": "1:00 PM ET",
+    "matchup": "NBA Cup: Spurs vs Grizzlies (9:30 ET tonight), logo vs logo",
+    "format": "turf (logos)",
+    "config": "configs/turf60_spurs_grizzlies.json",
+    "winner_rule": "Vegas favorite: Spurs -7.5, ML -300 (FanDuel)",
+    "winner": "SPURS",
+    "song": "twinkle",
+    "title": "SPURS vs GRIZZLIES | 9:30 ET | NBA CUP",
+    "end_line": "SPURS OR GRIZZLIES? COMMENT IT",
+    "caption": "Spurs or Grizzlies tonight in the NBA Cup, who you got? #nba #spurs #grizzlies",
+    "file": "queue/2026-12-08_slot2_spurs_grizzlies.mp4",
+    "length_sec": 82
+   },
+   {
+    "slot": 3,
+    "post_time": "4:00 PM ET",
+    "matchup": "CFP first-round underdogs sword royale: Iowa, Boise State, Texas Tech, BYU",
+    "format": "sword royale (logos)",
+    "experiment": "Underdog edition of the CFP logo royale (Dec 7 favorites royale got 4.3K and the best like rate)",
+    "config": "configs/w60_cfp_dogs.json",
+    "winner_rule": "fair run (any)",
+    "winner": "TEXAS TECH",
+    "song": "mary_lamb",
+    "title": "WHICH CFP UNDERDOG SURVIVES?",
+    "end_line": "WHO PULLS THE UPSET? COMMENT IT",
+    "caption": "Which CFP underdog survives? Who pulls the upset? #collegefootball #cfp #collegefootballplayoff",
+    "file": "queue/2026-12-08_slot3_cfp_dogs_royale.mp4",
+    "length_sec": 76
+   },
+   {
+    "slot": 4,
+    "post_time": "7:00 PM ET",
+    "matchup": "Puka Nacua vs Amon-Ra St. Brown",
+    "format": "turf",
+    "config": "configs/turf60_puka_amonra.json",
+    "winner_rule": "fair run (any)",
+    "winner": "PUKA",
+    "song": "ode_to_joy",
+    "title": "WHO'S BETTER?",
+    "end_line": "PUKA OR AMON-RA? COMMENT IT",
+    "caption": "Puka or Amon-Ra, who you got? #nfl #rams #lions",
+    "file": "queue/2026-12-08_slot4_puka_amonra.mp4",
+    "length_sec": 82
+   }
   ]
  },
  "queued_posts": [
@@ -206,6 +326,64 @@
  ],
  "league_posts": [
   {
+   "date": "2026-12-08",
+   "slot": 1,
+   "post_time": "12:00 PM ET",
+   "format": "duel",
+   "subject": "roster",
+   "balls": [
+    "DUKE",
+    "TIDE"
+   ],
+   "result": "TIDE",
+   "title": "WHO WINS?",
+   "caption": "Duke vs Tide in The Ball League, who you got? #satisfying #physics #simulation",
+   "config": "physics/configs/duel_duke_tide.json",
+   "file": "queue/2026-12-08_league_slot1_duke_tide.mp4",
+   "length_sec": 84,
+   "status": "made"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": 2,
+   "post_time": "3:30 PM ET",
+   "format": "race",
+   "subject": "companies",
+   "balls": [
+    "INSTAGRAM",
+    "SNAPCHAT",
+    "FACEBOOK",
+    "REDDIT",
+    "WHATSAPP",
+    "TWITCH"
+   ],
+   "result": "INSTAGRAM",
+   "title": "SOCIAL MEDIA RACE: WHO GETS THE CROWN?",
+   "caption": "Social media maze race, first to the crown wins. Who you got? #satisfying #physics #simulation",
+   "config": "physics/configs/race_social.json",
+   "file": "queue/2026-12-08_league_slot2_social_race.mp4",
+   "length_sec": 83,
+   "status": "made"
+  },
+  {
+   "date": "2026-12-08",
+   "slot": 3,
+   "post_time": "8:00 PM ET",
+   "format": "turf",
+   "subject": "flags",
+   "balls": [
+    "BRAZIL",
+    "ARGENTINA"
+   ],
+   "result": "ARGENTINA",
+   "title": "BRAZIL vs ARGENTINA: WHO WINS?",
+   "caption": "Brazil vs Argentina, who you got? #countryballs #satisfying #physics",
+   "config": "physics/configs/turf_bra_arg.json",
+   "file": "queue/2026-12-08_league_slot3_brazil_argentina.mp4",
+   "length_sec": 82,
+   "status": "made"
+  },
+  {
    "date": "2026-12-07",
    "slot": "test",
    "format": "escape",
@@ -218,6 +396,17 @@
    "buffer_id": "6b16b9e58eac4f3b92f1a938",
    "status": "sent",
    "url": "https://tiktok.com/@the.ball.league/video/7716559196807810317"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "extra",
+   "format": "race",
+   "subject": "companies",
+   "balls": "fast food",
+   "result": "unknown",
+   "caption": "fast food maze race: first to the crown wins. who you got? #fastfood #satisfying #physics",
+   "buffer_id": "6b17069ee7d5a4fe707fe523",
+   "status": "sent"
   }
  ]
 }

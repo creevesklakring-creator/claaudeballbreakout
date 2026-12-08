@@ -1,0 +1,1 @@
+{"title": "WHO WINS?", "rules": "SWORD HIT = -5 HP  |  EVERY HIT MAKES YOUR SWORD LONGER", "balls": ["DUKE", "TIDE"], "winner": "any", "league": true, "arena": [60, 640, 1020, 1710], "ball_r": 85, "sword": 55, "grow": 7, "spin": 0.055, "speed": 6.0, "dmg": 5, "seek": 0.005, "max_sec": 120, "finish_sec": [68, 84], "max_gap": 9, "seed": 6100, "tries": 400, "song": "jingle_bells"}
