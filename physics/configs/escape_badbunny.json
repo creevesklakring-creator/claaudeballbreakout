@@ -7,7 +7,7 @@
  "gap_px": 230,
  "spin": 0.02,
  "speed": 8,
- "ball_r": 40,
+ "ball_r": 50,
  "clock_sec": 80,
  "result": "any",
  "escape_window": [
@@ -22,10 +22,10 @@
  "min_spread": 7,
  "entities": {
   "BAD BUNNY": {
-   "kind": "label",
+   "kind": "photo",
+   "path": "library/people/badbunny.png",
    "color": "#E8C547",
-   "person": true,
-   "text": "BUNNY"
+   "person": true
   }
  }
 }

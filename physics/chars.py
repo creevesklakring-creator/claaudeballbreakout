@@ -179,7 +179,7 @@ def _label_surface(text, r):
 
 def draw_char(cr, name, x, y, r, mood="neutral", look=(0, 0), crown=False):
     c = ROSTER[name]; base = rgb(c["color"]); dark = rgb(c["dark"])
-    if c.get("kind") in ("flag", "label", "logo", "logo_png"):
+    if c.get("kind") in ("flag", "label", "logo", "logo_png", "photo"):
         cr.save(); cr.arc(x, y, r, 0, 2 * math.pi); cr.clip()
         if c["kind"] == "flag":
             import entities
@@ -188,6 +188,16 @@ def draw_char(cr, name, x, y, r, mood="neutral", look=(0, 0), crown=False):
             cr.translate(x - r, y - r); cr.scale(2 * r / px, 2 * r / px); cr.set_source_surface(fs, 0, 0); cr.paint()
         elif c["kind"] == "logo_png":
             cr.set_source_rgb(.96, .96, .97); cr.paint()
+        elif c["kind"] == "photo":  # real person: Carter's PNG, head crop filling the ball (Dec 9)
+            cr.set_source_rgb(*base); cr.paint()
+            px = max(16, int(r * 2 * 1.5))
+            key = ("photo", c["path"], px)
+            if key not in _text_cache:
+                import render_duel as _rd
+                from PIL import Image as _I
+                hd = _rd.head_crop(c["path"]).resize((px, px), _I.LANCZOS)
+                import numpy as _np; _text_cache[key] = _np_surface(_np.array(hd))
+            cr.translate(x - r, y - r); cr.scale(2 * r / px, 2 * r / px); cr.set_source_surface(_text_cache[key], 0, 0); cr.paint()
         else:
             cr.set_source_rgb(*base); cr.paint()
         cr.restore()

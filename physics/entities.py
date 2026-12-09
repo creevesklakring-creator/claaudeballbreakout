@@ -145,6 +145,9 @@ def resolve(name, spec=None):
         spec = {"kind": "logo_png", "path": custom_logo(name)}
     if spec is None and name not in COUNTRIES and not logo_lookup(name) and vlz_lookup(name):
         spec = {"kind": "logo_png", "path": svg_png_path(vlz_lookup(name))}
+    if spec is not None and spec.get("kind") == "photo":
+        return {"color": spec.get("color", "#2A2F3A"), "dark": spec.get("color", "#2A2F3A"), "acc": None, "kind": "photo",
+                "path": spec["path"], "face": False, "person": spec.get("person", True)}
     if spec is not None and spec.get("kind") == "logo_png":
         # full-color logo on a white ball (a colored ball would hide same-colored logos); color = logo's main color for bars/paint
         a = png_rgba(spec["path"], 96)[..., :4].reshape(-1, 4)
