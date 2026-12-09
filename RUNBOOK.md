@@ -46,7 +46,7 @@ Research ONCE for the whole day, then write the plan into `state/history.json` u
 - Everything that touches must DO something. If things cross/touch and nothing happens, it looks broken.
 - Keep it simple: title, faces next to names in the A vs B line, rule, bar/HP, clock, arena.
 - Text centered, faces/logos big, nothing covers the arena. Dark masculine look; background matches the sport.
-- Wall bounces play a song (one note per bounce). Sword hits play the oof (library/sounds/oof.wav); knockouts play the Wilhelm scream (library/sounds/wilhelm.wav). Carter, Dec 7.
+- Wall bounces play a song (one note per bounce). MIX IT UP (Carter, Dec 9): not every video is a song. About half the videos each day use a satisfying bounce sound instead: set "song" to one of sfx_marble, sfx_pop, sfx_drop, sfx_chime, sfx_kalimba, sfx_wood, sfx_tap (songs.py SFX; pitch walks a pentatonic scale so it never sounds flat). Vary which ones, log the sound in history.json, and let the audit say which sounds do best. Sword hits play the oof (library/sounds/oof.wav); knockouts play the Wilhelm scream (library/sounds/wilhelm.wav). Carter, Dec 7.
 - Dropped formats, never use: HP ball duel, grow race, string cut, string circle.
 
 ## 3b. Text size and TikTok UI (Carter, Dec 9)

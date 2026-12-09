@@ -11,6 +11,21 @@ SONGS = {
 }
 
 
+# Satisfying bounce sounds (Carter, Dec 9: "not all of these need to be songs, mix it up").
+# Use one of these names as "song" in any config; each bounce gets a varied hit (pitch walks a pentatonic scale).
+SFX = {
+    "sfx_marble": "glassy marble clack",
+    "sfx_pop": "bubble pop",
+    "sfx_drop": "water drop plip",
+    "sfx_chime": "soft glass chime",
+    "sfx_kalimba": "kalimba pluck",
+    "sfx_wood": "wood block knock",
+    "sfx_tap": "soft ASMR tap",
+}
+
+
 def note(song, k, octave=0):
+    if song in SFX:
+        return f"sfx:{song}:{k}"
     m = SONGS[song][k % len(SONGS[song])] + 12 * octave
     return f"note:{440 * 2 ** ((m - 69) / 12):.2f}"

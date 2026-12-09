@@ -66,6 +66,52 @@ def step_particles(d, parts):
     return [p for p in parts if p[4] > 0]
 
 
+_PENTA = [0, 2, 4, 7, 9, 12, 14, 16, 19, 21, 24]
+_sfx_cache = {}
+
+
+def sfx_sound(name, k, sr=44100):
+    """Satisfying bounce sounds, varied per bounce k (pitch walks a pentatonic scale up and down)."""
+    walk = _PENTA + _PENTA[-2:0:-1]
+    semi = walk[k % len(walk)]
+    key = (name, semi)
+    if key in _sfx_cache:
+        return _sfx_cache[key]
+    rg = np.random.default_rng(1000 + semi)
+    r = 2 ** (semi / 12)
+    def tt(sec):
+        return np.arange(int(sr * sec)) / sr
+    if name == "sfx_marble":
+        t = tt(.18); f0 = 2400 * r ** .5
+        s = (np.sin(2 * np.pi * f0 * t) + .6 * np.sin(2 * np.pi * f0 * 1.51 * t) + .3 * np.sin(2 * np.pi * f0 * 2.37 * t)) * np.exp(-t * 38)
+        s[:int(sr * .002)] += rg.standard_normal(int(sr * .002)) * .8
+    elif name == "sfx_pop":
+        t = tt(.09); f = (380 * r) * (1 + 2.2 * t / .09)
+        s = np.sin(2 * np.pi * np.cumsum(f) / sr) * np.exp(-t * 45) * np.minimum(1, t * 3000)
+    elif name == "sfx_drop":
+        t = tt(.22); f = (900 * r) * np.exp(-t * 9) + 500 * r
+        s = np.sin(2 * np.pi * np.cumsum(f) / sr) * np.exp(-t * 20) * np.minimum(1, t * 2000)
+    elif name == "sfx_chime":
+        t = tt(1.1); f0 = 880 * r
+        s = sum(a * np.sin(2 * np.pi * f0 * m * t) * np.exp(-t * d) for m, a, d in ((1, 1, 4), (2.76, .45, 7), (5.4, .2, 11), (8.93, .08, 16)))
+        s *= np.minimum(1, t * 800)
+    elif name == "sfx_kalimba":
+        t = tt(.7); f0 = 523 * r
+        s = (np.sin(2 * np.pi * f0 * t) * np.exp(-t * 6) + .35 * np.sin(2 * np.pi * f0 * 3.9 * t) * np.exp(-t * 22)
+             + .15 * np.sin(2 * np.pi * f0 * 6.2 * t) * np.exp(-t * 40)) * np.minimum(1, t * 1500)
+    elif name == "sfx_wood":
+        t = tt(.12); f0 = 760 * r ** .6
+        s = (np.sin(2 * np.pi * f0 * t) + .4 * np.sin(2 * np.pi * f0 * 2.6 * t)) * np.exp(-t * 55)
+        s[:int(sr * .003)] += rg.standard_normal(int(sr * .003)) * .6
+    else:  # sfx_tap
+        from scipy.signal import butter, lfilter as _lf2
+        t = tt(.08); bb, aa = butter(2, [min(.95, 1800 * r / (sr / 2)), min(.99, 5200 * r / (sr / 2))], btype="band")
+        s = _lf2(bb, aa, rg.standard_normal(len(t))) * np.exp(-t * 70)
+    s = s / (np.abs(s).max() + 1e-9)
+    _sfx_cache[key] = s.astype(np.float32)
+    return _sfx_cache[key]
+
+
 def write_audio(path, sounds, dur=None):
     dur = dur or DUR
     """sounds: list of (frame, kind, gain)"""
@@ -167,6 +213,13 @@ def write_audio(path, sounds, dur=None):
         if kind.startswith("yell:"):
             sd, pw = kind[5:].split(",")
             snd = yell(int(sd), float(pw))
+            i = int(f / FPS * sr); n = min(len(snd), len(out) - i)
+            if n > 0:
+                out[i:i + n] += snd[:n] * g
+            continue
+        if kind.startswith("sfx:"):
+            _, nm, kk = kind.split(":")
+            snd = sfx_sound(nm, int(kk), sr)
             i = int(f / FPS * sr); n = min(len(snd), len(out) - i)
             if n > 0:
                 out[i:i + n] += snd[:n] * g
