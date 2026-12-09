@@ -7,9 +7,9 @@ Runs inside the same daily batch as Sports Ball Breakout: 3 videos a day (from D
 - **Roster league:** 8 original characters drawn in code (`physics/chars.py`: BLAZE, TIDE, ZAP, MOSS, DUKE, COCO, FROST, PEBBLE). Records, the crown, a Sunday championship. The recurring story.
 - **Flags:** countryball style, the flag on the ball with eyes. Use rivalries and countries in the news. 70+ countries by name in `physics/entities.py` (COUNTRIES), any other by ISO code via "entities".
 - **Companies:** the company NAME on a ball in its brand color. Never a logo. (Nike vs Adidas, Coke vs Pepsi, McDonald's vs Burger King, Apple vs Samsung...)
-- **Music artists:** NAME balls only, never photos, and only in turf, race or escape (no swords on real people). Mark them `"person": true` in entities; the renderer refuses swords for them.
+- **Music artists / real people (Carter, Dec 9):** FACE balls only, never a name ball ("that doesn't even mean anything"). Before using a person, ask Carter for their PNG in the morning message and use it once he sends it (save to `library/people/<name>.png`). No PNG = don't use that person that day. Only in turf, race or escape (no swords on real people). Mark them `"person": true` in entities; the renderer refuses swords for them.
 - **Sports teams:** once in a while, from the existing library logos. Rare, since Sports Ball Breakout covers sports.
-- **Never:** politicians or political figures, photos of real people, logos of companies, copyrighted characters.
+- **Never:** politicians or political figures, photos of real people Carter didn't send, logos of companies, copyrighted characters.
 - Pick what is relevant right now (news, trends, a release, a big rivalry). Research once per day, in the same research pass as page 1.
 
 ## Brand battles (Carter, Dec 7: "crush it")

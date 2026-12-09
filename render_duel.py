@@ -42,7 +42,7 @@ def fit_text(s, maxw, start):
 
 def versus_line(d, y, ln, rn, lc, rc, maxw=800, faces=None, canvas=None):
     """Draw 'LEFT vs RIGHT' as one group centered on the screen, optional face balls beside the names."""
-    sz = 86
+    sz = 70  # Dec 9: smaller header text (Carter)
     while True:
         wl, wv, wr = font(sz).getlength(ln), font(int(sz * .62)).getlength("vs"), font(sz).getlength(rn)
         gap = sz * .28

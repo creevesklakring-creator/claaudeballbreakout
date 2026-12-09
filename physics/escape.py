@@ -162,9 +162,9 @@ def main(cfg, out):
         if f < end or not escaped:
             secs = max(0, math.ceil((cfg["clock_sec"] * FPS - fs) / FPS)) if f < end else 0
             urgent = secs <= 10
-            L.put(cr, f"{secs // 60}:{secs % 60:02d}", 96, W / 2, 400, (255, 80, 70, 255) if urgent else K.YELLOW, w=500)
+            L.put(cr, f"{secs // 60}:{secs % 60:02d}", 78, W / 2, 400, (255, 80, 70, 255) if urgent else K.YELLOW, w=500)
         if f < end:
-            L.put(cr, f"RINGS LEFT: {n - k}", 46, W / 2, 520, w=600)
+            L.put(cr, f"RINGS LEFT: {n - k}", 38, W / 2, 510, w=600)
         if f >= end:
             kk = f - end
             if kk == 0 and escaped:

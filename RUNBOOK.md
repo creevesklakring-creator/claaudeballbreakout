@@ -48,6 +48,9 @@ Research ONCE for the whole day, then write the plan into `state/history.json` u
 - Wall bounces play a song (one note per bounce). Sword hits play the oof (library/sounds/oof.wav); knockouts play the Wilhelm scream (library/sounds/wilhelm.wav). Carter, Dec 7.
 - Dropped formats, never use: HP ball duel, grow race, string cut, string circle.
 
+## 3b. Text size and TikTok UI (Carter, Dec 9)
+- Dec 9 the header text was shrunk across all renderers (title ~60, rules ~34, names ~70 max, win banner 58/34) and kept inside x 120 to 960 and below y 190, so it sits clear of TikTok's top tabs and right-side buttons. Don't make text bigger again unless Carter asks.
+
 ## 4. Self-check (before upload)
 Pull 5 frames (start, 25%, 50%, 75%, end) and look at them. Ask: is the goal obvious in 2 seconds? Text cut off or overlapping? Faces correct and big? Winner banner correct? Length 70 to 90s? Fix and re-render if anything fails.
 

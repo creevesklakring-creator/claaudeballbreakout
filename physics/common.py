@@ -76,7 +76,8 @@ def background(arena, title, rules, names=None, show_records=True, shape="rect",
     else:
         d.rectangle(arena, fill=(13, 16, 28, 255))
         d.rectangle((x0 - 6, y0 - 6, x1 + 6, y1 + 6), outline=(225, 232, 255, 255), width=6)
-    rd.text(d, (W // 2, 190), title, rd.fit_text(title, 960, 78), YELLOW, stroke=8, sfill=(0, 0, 0, 255))
+    rd.text(d, (W // 2, 225), title, rd.fit_text(title, 840, 62), YELLOW, stroke=8, sfill=(0, 0, 0, 255))
+    rule_y = max(rule_y, 290)
     y_rule = rule_y
     if names and len(names) == 2:
         faces = [C.pil_face(n, 60, crown=(n == champ)) for n in names]
@@ -84,12 +85,12 @@ def background(arena, title, rules, names=None, show_records=True, shape="rect",
         faces = [f.crop((f.width // 2 - 64, f.height // 2 - 64 - (34 if n == champ else 0), f.width // 2 + 64, f.height // 2 + 64)) for f, n in zip(faces, names)]
         faces = [f.resize((128, 128)) for f in faces]
         lc = rd.lighten(rd.hexc(C.ROSTER[names[0]]["color"]), .15); rc = rd.lighten(rd.hexc(C.ROSTER[names[1]]["color"]), .15)
-        rd.versus_line(d, 292, names[0], names[1], lc, rc, maxw=940, faces=faces, canvas=bg)
+        rd.versus_line(d, 308, names[0], names[1], lc, rc, maxw=840, faces=faces, canvas=bg)
         if show_records and all(n in lg.get("records", {}) for n in names):  # roster only; flags/brands have no record
             r0, r1 = record_str(names[0], lg), record_str(names[1], lg)
-            rd.text(d, (W // 2, 368), f"{r0}   RECORD   {r1}", 40, (200, 210, 235, 255), stroke=5, sfill=(0, 0, 0, 255))
+            rd.text(d, (W // 2, 368), f"{r0}   RECORD   {r1}", 32, (200, 210, 235, 255), stroke=5, sfill=(0, 0, 0, 255))
         y_rule = 428
-    rd.text(d, (W // 2, y_rule), rules, rd.fit_text(rules, 960, 44), (255, 255, 255, 255), stroke=6, sfill=(0, 0, 0, 255))
+    rd.text(d, (W // 2, y_rule), rules, rd.fit_text(rules, 840, 34), (255, 255, 255, 255), stroke=6, sfill=(0, 0, 0, 255))
     return bg
 
 

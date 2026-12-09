@@ -103,11 +103,11 @@ def main(cfg, out):
         cr.set_source_rgb(*pc[0]); cr.rectangle(bx0, by, (bx1 - bx0) * s0, bh); cr.fill()
         cr.set_source_rgb(*pc[1]); cr.rectangle(bx1 - (bx1 - bx0) * s1, by, (bx1 - bx0) * s1, bh); cr.fill()
         cr.set_source_rgb(1, 1, 1); cr.set_line_width(3); cr.rectangle(bx0, by, bx1 - bx0, bh); cr.stroke()
-        cr.set_source_surface(L(f"{s0 * 100:.1f}%", 44, anchor="lm"), bx0 + 6, by + bh / 2 - 40); cr.paint()
-        cr.set_source_surface(L(f"{s1 * 100:.1f}%", 44, anchor="rm"), bx1 - 406, by + bh / 2 - 40); cr.paint()
+        cr.set_source_surface(L(f"{s0 * 100:.1f}%", 38, anchor="lm"), bx0 + 6, by + bh / 2 - 34); cr.paint()
+        cr.set_source_surface(L(f"{s1 * 100:.1f}%", 38, anchor="rm"), bx1 - 406, by + bh / 2 - 34); cr.paint()
         if f < END:
             secs = math.ceil((END - f) / FPS)
-            L.put(cr, f"{secs // 60}:{secs % 60:02d}", 62, W / 2, 582, K.YELLOW)
+            L.put(cr, f"{secs // 60}:{secs % 60:02d}", 52, W / 2, 582, K.YELLOW)
         # balls with live faces
         for i in range(2):
             if f >= END and ((i != win and f - END > 20) or (i == win and f - END > 16)):

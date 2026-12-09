@@ -325,7 +325,8 @@
     "length_sec": 82,
     "seed": 6100,
     "injury_check": "Allen and Love not on the injury report (TeamRankings, DK Network Dec 8)",
-    "status": "made"
+    "status": "made",
+    "text_v2": "Dec 9 re-render with smaller header text"
    },
    {
     "slot": 2,
@@ -342,7 +343,8 @@
     "file": "queue/2026-12-09_slot2_wemby_tatum.mp4",
     "length_sec": 82,
     "seed": 6302,
-    "status": "made"
+    "status": "made",
+    "text_v2": "Dec 9 re-render with smaller header text"
    },
    {
     "file": "queue/2026-12-09_slot3_conferences_royale.mp4",
@@ -358,7 +360,8 @@
     "config": "configs/w60_conferences.json",
     "length_sec": 79.5,
     "winner_rule": "Carter's call Dec 8 (ACC out first, SEC wins), by seed choice",
-    "status": "made"
+    "status": "made",
+    "text_v2": "Dec 9 re-render with smaller header text"
    },
    {
     "slot": 4,
@@ -376,7 +379,8 @@
     "length_sec": 82,
     "seed": 6500,
     "injury_check": "Chase and Jefferson not on the Week 14 injury reports",
-    "status": "made"
+    "status": "made",
+    "text_v2": "Dec 9 re-render with smaller header text"
    }
   ]
  },
@@ -423,8 +427,9 @@
    "config": "physics/configs/turf_pebble_zap.json",
    "file": "queue/2026-12-09_league_slot1_pebble_zap.mp4",
    "length_sec": 82,
-   "seed": 7100,
-   "status": "made"
+   "seed": 7104,
+   "status": "made",
+   "text_v2": "Dec 9 re-render with smaller header text (Carter: text too big, keep clear of TikTok UI)"
   },
   {
    "date": "2026-12-09",
@@ -444,7 +449,8 @@
    "length_sec": 82,
    "seed": 7304,
    "note": "first render (seed 7300) ping-ponged on horizontal lines; added start-angle motion check to physics/turf.py",
-   "status": "made"
+   "status": "made",
+   "text_v2": "Dec 9 re-render with smaller header text (Carter: text too big, keep clear of TikTok UI)"
   },
   {
    "date": "2026-12-09",
@@ -459,11 +465,13 @@
    "title": "CAN BAD BUNNY ESCAPE IN TIME?",
    "caption": "Can Bad Bunny escape before 0:00? Who you got? #badbunny #satisfying #physics",
    "config": "physics/configs/escape_badbunny.json",
-   "file": "queue/2026-12-09_league_slot3_badbunny_escape.mp4",
+   "file": null,
    "length_sec": 86,
    "seed": 7508,
    "why": "Bad Bunny named Spotify Wrapped 2026 global top artist (Dec 2)",
-   "status": "made"
+   "status": "on hold",
+   "note": "Carter, Dec 9: people get FACE balls only, never name balls. Waiting for his Bad Bunny PNG; re-render with the face when it arrives.",
+   "text_v2": "Dec 9 re-render with smaller header text (Carter: text too big, keep clear of TikTok UI)"
   },
   {
    "date": "2026-12-08",

@@ -178,13 +178,13 @@ def main(cfg, out):
         bg = ImageEnhance.Brightness(bg.convert("RGB")).enhance(.45).convert("RGBA"); d = ImageDraw.Draw(bg)
         d.rectangle((0, 0, W, 600), fill=(8, 10, 12, 255)); d.rectangle((0, 592, W, 600), fill=(200, 24, 36, 255))
     d.rectangle(AR, fill=(14, 16, 22, 235)); d.rectangle((AR[0] - 6, AR[1] - 6, AR[2] + 6, AR[3] + 6), outline=(235, 235, 240, 255), width=6)
-    text(d, (W // 2, 175), cfg["title"], fit_text(cfg["title"], 960, 72), hexc("#FFD43B"), stroke=8, sfill=(0, 0, 0, 255))
+    text(d, (W // 2, 222 if N == 2 else 212), cfg["title"], fit_text(cfg["title"], 840, 60 if N == 2 else 56), hexc("#FFD43B"), stroke=8, sfill=(0, 0, 0, 255))
     if N == 2:
         faces = [make_ball(q, 58) for q in pl]
-        rd.versus_line(d, 272, pl[0]["name"], pl[1]["name"], rd.lighten(hexc(pl[0]["color"]), .2), rd.lighten(hexc(pl[1]["color"]), .2), maxw=940, faces=faces, canvas=bg)
-        text(d, (W // 2, 352), cfg["rules"], fit_text(cfg["rules"], 960, 40), (255, 255, 255, 255), stroke=6, sfill=(0, 0, 0, 255))
+        rd.versus_line(d, 300, pl[0]["name"], pl[1]["name"], rd.lighten(hexc(pl[0]["color"]), .2), rd.lighten(hexc(pl[1]["color"]), .2), maxw=840, faces=faces, canvas=bg)
+        text(d, (W // 2, 370), cfg["rules"], fit_text(cfg["rules"], 840, 34), (255, 255, 255, 255), stroke=6, sfill=(0, 0, 0, 255))
     else:
-        text(d, (W // 2, 250), cfg["rules"], fit_text(cfg["rules"], 960, 38), (255, 255, 255, 255), stroke=6, sfill=(0, 0, 0, 255))
+        text(d, (W // 2, 266), cfg["rules"], fit_text(cfg["rules"], 840, 32), (255, 255, 255, 255), stroke=6, sfill=(0, 0, 0, 255))
     bg_s = to_surface(bg)
     balls = [to_surface(make_ball(q, BR)) for q in pl]
     minis = [to_surface(make_ball(q, 44)) for q in pl]
@@ -291,12 +291,12 @@ def main(cfg, out):
                 if not AL[i]:
                     cr.set_source_rgb(1, .2, .2); cr.set_line_width(7)
                     cr.move_to(cx - 30, 314); cr.line_to(cx + 30, 374); cr.move_to(cx + 30, 314); cr.line_to(cx - 30, 374); cr.stroke()
-            s_ = label(f"{cfg.get('left_label', 'PLAYERS')} LEFT: {int(AL.sum())}", 40, (255, 212, 59, 255), w=600)[0]; cr.set_source_surface(s_, W / 2 - 300, 490); cr.paint()
+            s_ = label(f"{cfg.get('left_label', 'PLAYERS')} LEFT: {int(AL.sum())}", 34, (255, 212, 59, 255), w=600)[0]; cr.set_source_surface(s_, W / 2 - 300, 496); cr.paint()
         keep = []
         for co in callouts:
             co[2] -= 1
             if co[2] > 0 and f < end:
-                s_ = label(co[0], 64, tuple(int(c * 255) for c in rd.lighten(hexc(pl[co[1]]["color"]), .3)[:3]) + (255,), w=1000)[0]
+                s_ = label(co[0], 54, tuple(int(c * 255) for c in rd.lighten(hexc(pl[co[1]]["color"]), .3)[:3]) + (255,), w=1000)[0]
                 cr.set_source_surface(s_, W / 2 - 500, AR[1] + 30); cr.paint_with_alpha(min(1, co[2] / 15)); keep.append(co)
         callouts = keep
         if f >= end:

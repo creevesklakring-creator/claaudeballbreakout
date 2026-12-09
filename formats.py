@@ -42,12 +42,12 @@ def versus_header(d, cfg, y_names=345):
 def win_banner(d, f, f_win, spec, end_line, y=568):
     k = min(1, (f - f_win) / 8)
     wc = hexc(spec["color"])
-    bw, bh = int(800 * (.85 + .15 * k)), int(150 * (.85 + .15 * k))
+    bw, bh = int(720 * (.85 + .15 * k)), int(132 * (.85 + .15 * k))
     d.rounded_rectangle((W // 2 - bw // 2, y - bh // 2, W // 2 + bw // 2, y + bh // 2), 26, fill=wc,
                         outline=(10, 14, 20, 255), width=8)
     t1 = spec.get("win_text") or spec["name"] + (" WIN!" if spec["kind"] == "logo" else " WINS!")
-    text(d, (W // 2, y - 26), t1, fit_text(t1, bw - 60, 70), WHITE, stroke=7)
-    text(d, (W // 2, y + 38), end_line, fit_text(end_line, bw - 60, 42), (255, 230, 120, 255), stroke=5)
+    text(d, (W // 2, y - 22), t1, fit_text(t1, bw - 60, 58), WHITE, stroke=7)
+    text(d, (W // 2, y + 33), end_line, fit_text(end_line, bw - 60, 34), (255, 230, 120, 255), stroke=5)
 
 
 def confetti(rng, x, y, cols, n=80):

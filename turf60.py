@@ -119,11 +119,11 @@ def main(cfg, out):
         d.rectangle((0, 0, W, 600), fill=(8, 10, 12, 255)); d.rectangle((0, 592, W, 600), fill=(200, 24, 36, 255))
     else:
         bg, d = F.court_bg(header_h=600)
-    text(d, (W // 2, 190), cfg["title"], fit_text(cfg["title"], 940, 76), hexc("#FFD43B"), stroke=8, sfill=(0, 0, 0, 255))
+    text(d, (W // 2, 228), cfg["title"], fit_text(cfg["title"], 840, 60), hexc("#FFD43B"), stroke=8, sfill=(0, 0, 0, 255))
     faces = [make_ball(s, 60) for s in sides]
-    rd.versus_line(d, 292, sides[0]["name"], sides[1]["name"], rd.lighten(hexc(sides[0]["color"]), .2), rd.lighten(hexc(sides[1]["color"]), .2),
-                   maxw=940, faces=faces, canvas=bg)
-    text(d, (W // 2, 378), cfg["rules"], fit_text(cfg["rules"], 940, 42), (255, 255, 255, 255), stroke=6, sfill=(0, 0, 0, 255))
+    rd.versus_line(d, 308, sides[0]["name"], sides[1]["name"], rd.lighten(hexc(sides[0]["color"]), .2), rd.lighten(hexc(sides[1]["color"]), .2),
+                   maxw=840, faces=faces, canvas=bg)
+    text(d, (W // 2, 382), cfg["rules"], fit_text(cfg["rules"], 840, 34), (255, 255, 255, 255), stroke=6, sfill=(0, 0, 0, 255))
     floor = bg.crop(AR).copy()
     from PIL import ImageEnhance
     floor = ImageEnhance.Brightness(floor.convert("RGB")).enhance(.42).convert("RGBA")
@@ -193,12 +193,12 @@ def main(cfg, out):
         cr.set_source_rgb(*pc[0]); cr.rectangle(bx0, by, (bx1 - bx0) * s0, bh); cr.fill()
         cr.set_source_rgb(*pc[1]); cr.rectangle(bx1 - (bx1 - bx0) * s1, by, (bx1 - bx0) * s1, bh); cr.fill()
         cr.set_source_rgb(1, 1, 1); cr.set_line_width(3); cr.rectangle(bx0, by, bx1 - bx0, bh); cr.stroke()
-        l0 = label(f"{s0 * 100:.1f}%", 48, anchor="lm")[0]; cr.set_source_surface(l0, bx0 + 10, by + bh / 2 - 43); cr.paint()
-        l1 = label(f"{s1 * 100:.1f}%", 48, anchor="rm")[0]; cr.set_source_surface(l1, bx1 - 410, by + bh / 2 - 43); cr.paint()
+        l0 = label(f"{s0 * 100:.1f}%", 40, anchor="lm")[0]; cr.set_source_surface(l0, bx0 + 10, by + bh / 2 - 36); cr.paint()
+        l1 = label(f"{s1 * 100:.1f}%", 40, anchor="rm")[0]; cr.set_source_surface(l1, bx1 - 410, by + bh / 2 - 36); cr.paint()
         if f < END:
             secs = math.ceil((END - f) / FPS)
-            cl = label(f"{secs // 60}:{secs % 60:02d}", 78, (255, 212, 59, 255))[0]
-            cr.set_source_surface(cl, W / 2 - 200, 560 - 70); cr.paint()
+            cl = label(f"{secs // 60}:{secs % 60:02d}", 64, (255, 212, 59, 255))[0]
+            cr.set_source_surface(cl, W / 2 - 200, 560 - 58); cr.paint()
         # balls
         for i in range(2):
             if f >= END and i != win and f - END > 20:
