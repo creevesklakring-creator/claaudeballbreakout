@@ -27,8 +27,15 @@ Research ONCE for the whole day, then write the plan into `state/history.json` u
 - Before game/debate planning, check `state/history.json` -> `queued_posts`: videos already made for specific dates (files in scheduled/). Post those on their date, never earlier instead of making duplicates.
 
 ## 2. Formats (60fps renderers)
-- `turf60.py config out.mp4`: TERRITORY, the best performer (56K top views). Two balls paint whatever they touch, most turf at 0:00 wins. `bg: "court"` or `"field"`. ~60% of videos.
-- `weapon60.py config out.mp4`: SWORD DUEL (2 players, `grow` set: every hit makes your sword longer) or SWORD ROYALE (4 to 6 players, last one standing). ~40%.
+VARIETY RULE (Carter, Dec 9, he was frustrated: "all I've seen is 2 different formats"):
+- Every day's 5 videos must use at least 4 DIFFERENT formats. No format more than twice a day, and never the same format in back-to-back slots.
+- PLINKO RACE (`formats.py` plinko) goes in at least once a day for now. Upgrade it to the 60fps style if it looks worse than turf/weapon.
+- Rotate through everything: turf, sword duel, sword royale, circle royale, plinko race, paint war, ring escape, ring break (formats.py), plus new formats from the experiment slot. Look at what other sports physics/ball-race pages post (search the web) for new format ideas and build them.
+- Judge each format by its own numbers in performance.json, not by a hunch. If a format flops twice in a row, rest it for a week and try something new in its place. If a new one beats the page average, add it to rotation. Write what you tried and why in the morning message so Carter can see the mix.
+- The percentages below are history, not a quota. Variety beats repeating the top format.
+
+- `turf60.py config out.mp4`: TERRITORY, a strong performer (56K top views). Two balls paint whatever they touch, most turf at 0:00 wins. `bg: "court"` or `"field"`. Max 2 a day (variety rule).
+- `weapon60.py config out.mp4`: SWORD DUEL (2 players, `grow` set: every hit makes your sword longer) or SWORD ROYALE (4 to 6 players, last one standing). Max 2 a day combined with duel unless Carter says otherwise.
 - `royale60.py config out.mp4`: CIRCLE ROYALE, many teams in a big circle, last one standing, seeded HP. Vectorized and fast.
 - `ring60.py`: ring escape, weak performer, rarely.
 - MOVEMENT: keep paths straight. Use `seek` 0 (or at most 0.005); Carter does not want balls curving toward each other.
