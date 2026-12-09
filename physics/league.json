@@ -15,7 +15,7 @@
   },
   "ZAP": {
    "w": 0,
-   "l": 0,
+   "l": 1,
    "titles": 0
   },
   "MOSS": {
@@ -39,7 +39,7 @@
    "titles": 0
   },
   "PEBBLE": {
-   "w": 0,
+   "w": 1,
    "l": 0,
    "titles": 0
   }
@@ -52,6 +52,15 @@
    ],
    "winner": "TIDE",
    "date": "2026-12-08",
+   "week_start": "2026-12-07"
+  },
+  {
+   "pair": [
+    "PEBBLE",
+    "ZAP"
+   ],
+   "winner": "PEBBLE",
+   "date": "2026-12-09",
    "week_start": "2026-12-07"
   }
  ],

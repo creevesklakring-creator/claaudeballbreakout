@@ -1,8 +1,8 @@
 {
  "insights": [
-  "Dec 8 audit: Dec 7 Buffer slots all got 2K to 9K. Best was 7 PM Gibbs vs Bijan turf (9.0K), then the CFP logo sword royale experiment (4.3K, 140 likes, best like rate of the day). MNF Lamb/JSN 2.9K, NBA Zion/Curry 2.0K.",
-  "NFL player debates in turf are still the engine (78K, 25.6K, 13K, 10K, 9K). The CFP logo royale experiment beat the NBA and MNF game picks, keep logo royales in the experiment slot. NBA game picks now ~2K, better than old NBA debates but still the weakest; keep to max 1 a day.",
-  "Late-night posts (11 PM+ ET) keep flopping (93 to 451 views); the 10 AM to 7 PM Buffer slots all held 2K+. Keep the 4 daytime slots."
+  "Dec 9 audit: the CFP FAVORITES logo sword royale (Dec 7, 4 PM) blew up: 48.8K views, 2.7K likes, 229 shares, 31s avg watch, best on the page by far. Gibbs vs Bijan turf 29.6K, Lamb vs JSN 15.6K, Puka vs Amon-Ra 10.7K after 10 hours, Zion vs Curry 8.7K.",
+  "Dec 8 morning/afternoon slots are slow so far (Vikings/Patriots logos 392, Spurs/Grizzlies logos 582, CFP underdog royale 364) but they are under 24h old; logo-vs-logo game turf is underperforming player-face turf. Prefer player faces for game picks.",
+  "Keep: NFL player turf in the 7 PM slot, big-name logo royales in the 4 PM experiment slot (favorites/big brands beat underdogs). Late-night posts still flop."
  ],
  "posts": [
   {
@@ -305,43 +305,43 @@
    "date_posted_utc": "2026-12-07T02:06",
    "buffer_id": "6b16a815d54a672841aa5e59",
    "caption": "Who's better, Jefferson or JSN? Comment who you got #nfl #vikings #seahawks",
-   "format": null,
-   "matchup": null,
+   "format": "turf",
+   "matchup": "Jefferson vs JSN",
    "length_sec": 82,
-   "views": 201,
+   "views": 234,
    "likes": 3,
    "comments": 2,
    "shares": 0,
-   "checked_on": "2026-12-08",
-   "avg_watch_sec": 15.62
+   "checked_on": "2026-12-09",
+   "avg_watch_sec": 15.23
   },
   {
    "date_posted_utc": "2026-12-07T02:23",
    "buffer_id": "6b16a815d54a672841aa5e51",
    "caption": "Jokic or Wemby, who you got? #nba #nuggets #spurs",
-   "format": null,
-   "matchup": null,
+   "format": "sword duel",
+   "matchup": "Jokic vs Wemby",
    "length_sec": 74,
-   "views": 326,
-   "likes": 4,
+   "views": 660,
+   "likes": 5,
    "comments": 0,
    "shares": 0,
-   "checked_on": "2026-12-08",
-   "avg_watch_sec": 15.1
+   "checked_on": "2026-12-09",
+   "avg_watch_sec": 17.14
   },
   {
    "date_posted_utc": "2026-12-07T03:49",
    "buffer_id": "6b16a815d54a672841aa5e5d",
    "caption": "Who wins the natty? 12 teams, 1 survives. Who you got? #collegefootball #cfp #notredame",
-   "format": null,
+   "format": "circle royale",
    "matchup": null,
    "length_sec": 83,
-   "views": 148,
-   "likes": 3,
+   "views": 250,
+   "likes": 7,
    "comments": 0,
    "shares": 1,
-   "checked_on": "2026-12-08",
-   "avg_watch_sec": 14.59
+   "checked_on": "2026-12-09",
+   "avg_watch_sec": 18.75
   },
   {
    "format": "turf",
@@ -350,12 +350,12 @@
    "date_posted_utc": "2026-12-07T15:02",
    "buffer_id": "6b16a92de95fcf9d3dfa0ec4",
    "caption": "Cowboys or Seahawks tonight, who you got? #nfl #cowboys #seahawks",
-   "views": 2862,
-   "likes": 14,
-   "comments": 1,
-   "shares": 0,
-   "avg_watch_sec": 20.16,
-   "checked_on": "2026-12-08"
+   "views": 15557,
+   "likes": 71,
+   "comments": 3,
+   "shares": 1,
+   "avg_watch_sec": 22.97,
+   "checked_on": "2026-12-09"
   },
   {
    "format": "sword duel",
@@ -364,12 +364,12 @@
    "date_posted_utc": "2026-12-07T18:03",
    "buffer_id": "6b16a938a6491a520c1b36c7",
    "caption": "Pelicans or Warriors tonight, who you got? #nba #pelicans #warriors",
-   "views": 2007,
-   "likes": 13,
-   "comments": 1,
-   "shares": 2,
-   "avg_watch_sec": 20.49,
-   "checked_on": "2026-12-08"
+   "views": 8711,
+   "likes": 70,
+   "comments": 2,
+   "shares": 5,
+   "avg_watch_sec": 22.55,
+   "checked_on": "2026-12-09"
   },
   {
    "format": "sword royale (logos)",
@@ -378,12 +378,12 @@
    "date_posted_utc": "2026-12-07T21:03",
    "buffer_id": "6b16a939a6491a520c1b3747",
    "caption": "Which CFP favorite survives? Who you got? #collegefootball #cfp #collegefootballplayoff",
-   "views": 4314,
-   "likes": 140,
-   "comments": 9,
-   "shares": 10,
-   "avg_watch_sec": 28.96,
-   "checked_on": "2026-12-08"
+   "views": 48820,
+   "likes": 2749,
+   "comments": 112,
+   "shares": 229,
+   "avg_watch_sec": 30.99,
+   "checked_on": "2026-12-09"
   },
   {
    "format": "turf",
@@ -392,29 +392,81 @@
    "date_posted_utc": "2026-12-08T00:02",
    "buffer_id": "6b16a93aa6491a520c1b37cf",
    "caption": "Gibbs or Bijan, who you got? #nfl #lions #falcons",
-   "views": 9014,
-   "likes": 22,
-   "comments": 5,
-   "shares": 5,
-   "avg_watch_sec": 17.86,
-   "checked_on": "2026-12-08"
+   "views": 29635,
+   "likes": 117,
+   "comments": 36,
+   "shares": 12,
+   "avg_watch_sec": 20.81,
+   "checked_on": "2026-12-09"
+  },
+  {
+   "buffer_id": "6b1808c482c10b8bada499b8",
+   "date_posted_utc": "2026-12-09T00:03",
+   "caption": "Puka or Amon-Ra, who you got? #nfl #rams #lions",
+   "views": 10718,
+   "likes": 32,
+   "comments": 2,
+   "shares": 2,
+   "avg_watch_sec": 17.47,
+   "checked_on": "2026-12-09",
+   "format": "turf",
+   "matchup": "Puka vs Amon-Ra"
+  },
+  {
+   "buffer_id": "6b1808c34a6c874807e82211",
+   "date_posted_utc": "2026-12-08T21:02",
+   "caption": "Which CFP underdog survives? Who pulls the upset? #collegefootball #cfp #collegefootballplayoff",
+   "views": 364,
+   "likes": 9,
+   "comments": 1,
+   "shares": 0,
+   "avg_watch_sec": 19.64,
+   "checked_on": "2026-12-09",
+   "format": "sword royale (logos)",
+   "matchup": "CFP underdogs royale"
+  },
+  {
+   "buffer_id": "6b1808c282c10b8bada49867",
+   "date_posted_utc": "2026-12-08T18:02",
+   "caption": "Spurs or Grizzlies tonight in the NBA Cup, who you got? #nba #spurs #grizzlies",
+   "views": 582,
+   "likes": 6,
+   "comments": 0,
+   "shares": 0,
+   "avg_watch_sec": 13.86,
+   "checked_on": "2026-12-09",
+   "format": "turf (logos)",
+   "matchup": "Spurs vs Grizzlies"
+  },
+  {
+   "buffer_id": "6b1808bf2558569ff245856b",
+   "date_posted_utc": "2026-12-08T15:01",
+   "caption": "Vikings or Patriots Thursday night, who you got? #nfl #vikings #patriots",
+   "views": 392,
+   "likes": 1,
+   "comments": 1,
+   "shares": 0,
+   "avg_watch_sec": 19.1,
+   "checked_on": "2026-12-09",
+   "format": "turf (logos)",
+   "matchup": "Vikings @ Patriots"
   }
  ],
  "league": {
   "insights": [
-   "Dec 8: only 2 posts so far (Brazil escape test, fast food race), both show 0 views in Buffer; TikTok metrics may lag a day or the new page is still in TikTok review. Not enough data, following the default schedule."
+   "Dec 9: fast food maze race 526 views (11 likes), Brazil escape 196. The three Dec 8 posts show 0 in Buffer because their metrics have not refreshed since posting. Under 7 days of data, so following the default schedule; companies race is ahead of flag escape so far."
   ],
   "posts": [
    {
     "date_posted_utc": "2026-12-07T19:20",
     "buffer_id": "6b17069ee7d5a4fe707fe523",
     "caption": "fast food maze race: first to the crown wins. who you got? #fastfood #satisfying #physics",
-    "views": 0,
-    "likes": 0,
+    "views": 526,
+    "likes": 11,
     "comments": 0,
     "shares": 0,
-    "avg_watch_sec": 0,
-    "checked_on": "2026-12-08",
+    "avg_watch_sec": 14.18,
+    "checked_on": "2026-12-09",
     "format": "race",
     "subject": "companies",
     "balls": "fast food",
@@ -424,18 +476,76 @@
     "date_posted_utc": "2026-12-07T13:52",
     "buffer_id": "6b16b9e58eac4f3b92f1a938",
     "caption": "can brazil escape before the clock hits 0:00? who you got #countryballs #satisfying #physics",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
+    "views": 196,
+    "likes": 5,
+    "comments": 1,
     "shares": 0,
-    "avg_watch_sec": 0,
-    "checked_on": "2026-12-08",
+    "avg_watch_sec": 13.81,
+    "checked_on": "2026-12-09",
     "format": "escape",
     "subject": "flags",
     "balls": [
      "BRAZIL"
     ],
     "title": "CAN BRAZIL ESCAPE IN TIME?"
+   },
+   {
+    "buffer_id": "6b1808c50b5bd3b24d6551cb",
+    "date_posted_utc": "2026-12-09T01:03",
+    "caption": "Brazil vs Argentina, who you got? #countryballs #satisfying #physics",
+    "format": "turf",
+    "subject": "flags",
+    "balls": [
+     "BRAZIL",
+     "ARGENTINA"
+    ],
+    "title": "BRAZIL vs ARGENTINA: WHO WINS?",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "checked_on": "2026-12-09",
+    "note": "Buffer metrics not refreshed yet (last update Dec 8)"
+   },
+   {
+    "buffer_id": "6b1808c26c6615a05d79a333",
+    "date_posted_utc": "2026-12-08T20:31",
+    "caption": "Social media maze race, first to the crown wins. Who you got? #satisfying #physics #simulation",
+    "format": "race",
+    "subject": "companies",
+    "balls": [
+     "INSTAGRAM",
+     "SNAPCHAT",
+     "FACEBOOK",
+     "REDDIT",
+     "WHATSAPP",
+     "TWITCH"
+    ],
+    "title": "SOCIAL MEDIA RACE: WHO GETS THE CROWN?",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "checked_on": "2026-12-09",
+    "note": "Buffer metrics not refreshed yet (last update Dec 8)"
+   },
+   {
+    "buffer_id": "6b1808c1bc4f14d806632856",
+    "date_posted_utc": "2026-12-08T17:03",
+    "caption": "Duke vs Tide in The Ball League, who you got? #satisfying #physics #simulation",
+    "format": "duel",
+    "subject": "roster",
+    "balls": [
+     "DUKE",
+     "TIDE"
+    ],
+    "title": "WHO WINS?",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "checked_on": "2026-12-09",
+    "note": "Buffer metrics not refreshed yet (last update Dec 8)"
    }
   ],
   "dropped": {}

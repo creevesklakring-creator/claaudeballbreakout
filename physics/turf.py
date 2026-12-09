@@ -17,6 +17,15 @@ AR = turf60.AR
 GW, GH, CELL = turf60.GW, turf60.GH, turf60.CELL
 
 
+def angles_ok(seed, min_deg):
+    """Same rng draws as turf60.sim: start angles must be at least min_deg away from both axes."""
+    import numpy as np
+    rng = np.random.default_rng(seed)
+    rng.uniform(-90, 90, (2, 2))
+    th = np.degrees(rng.uniform(0, 2 * np.pi, 2)) % 90
+    return all(min_deg <= a <= 90 - min_deg for a in th)
+
+
 def main(cfg, out):
     names = [cfg["left"], cfg["right"]]
     K.setup(cfg, names)
@@ -25,6 +34,8 @@ def main(cfg, out):
     lo, hi = cfg.get("win_share", (.52, .60))
     found = None
     for seed in range(cfg.get("seed", 1), cfg.get("seed", 1) + cfg.get("tries", 200)):
+        if not angles_ok(seed, cfg.get("min_angle_deg", 25)):
+            continue  # motion check: skip near-horizontal/vertical starts that ping-pong on one line
         hist, _, _ = turf60.sim(cfg, seed)
         win = 0 if hist[-1][0] > hist[-1][1] else 1
         if win not in wins:

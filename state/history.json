@@ -255,7 +255,8 @@
     "caption": "Vikings or Patriots Thursday night, who you got? #nfl #vikings #patriots",
     "file": "queue/2026-12-08_slot1_vikings_patriots.mp4",
     "length_sec": 82,
-    "note": "Was Jefferson vs Maye; Carter: Maye isn't playing, so swapped to logos"
+    "note": "Was Jefferson vs Maye; Carter: Maye isn't playing, so swapped to logos",
+    "status": "sent"
    },
    {
     "slot": 2,
@@ -270,7 +271,8 @@
     "end_line": "SPURS OR GRIZZLIES? COMMENT IT",
     "caption": "Spurs or Grizzlies tonight in the NBA Cup, who you got? #nba #spurs #grizzlies",
     "file": "queue/2026-12-08_slot2_spurs_grizzlies.mp4",
-    "length_sec": 82
+    "length_sec": 82,
+    "status": "sent"
    },
    {
     "slot": 3,
@@ -286,7 +288,8 @@
     "end_line": "WHO PULLS THE UPSET? COMMENT IT",
     "caption": "Which CFP underdog survives? Who pulls the upset? #collegefootball #cfp #collegefootballplayoff",
     "file": "queue/2026-12-08_slot3_cfp_dogs_royale.mp4",
-    "length_sec": 76
+    "length_sec": 76,
+    "status": "sent"
    },
    {
     "slot": 4,
@@ -301,25 +304,83 @@
     "end_line": "PUKA OR AMON-RA? COMMENT IT",
     "caption": "Puka or Amon-Ra, who you got? #nfl #rams #lions",
     "file": "queue/2026-12-08_slot4_puka_amonra.mp4",
-    "length_sec": 82
+    "length_sec": 82,
+    "status": "sent"
+   }
+  ],
+  "2026-12-09": [
+   {
+    "slot": 1,
+    "post_time": "10:00 AM ET",
+    "matchup": "SNF Bills @ Packers (Sun Dec 13, 8:20 ET): Josh Allen vs Jordan Love",
+    "format": "turf",
+    "config": "configs/turf60_allen_love.json",
+    "winner_rule": "Vegas favorite: Bills -2.5 (DraftKings opener via SI, Dec 7; SportsLine Packers +2.5)",
+    "winner": "ALLEN",
+    "song": "saints",
+    "title": "BILLS @ PACKERS | SNF",
+    "end_line": "ALLEN OR LOVE? COMMENT IT",
+    "caption": "Bills or Packers Sunday night, Allen or Love? Who you got? #nfl #bills #packers",
+    "file": "queue/2026-12-09_slot1_allen_love.mp4",
+    "length_sec": 82,
+    "seed": 6100,
+    "injury_check": "Allen and Love not on the injury report (TeamRankings, DK Network Dec 8)",
+    "status": "made"
+   },
+   {
+    "slot": 2,
+    "post_time": "1:00 PM ET",
+    "matchup": "NBA Cup FINAL Spurs vs Celtics (Fri Dec 11, 8 ET, Hinkle Fieldhouse, Indianapolis): Wemby vs Tatum",
+    "format": "turf",
+    "config": "configs/turf60_wemby_tatum.json",
+    "winner_rule": "Market favorite: Spurs (Cup favorite 32 to 34% vs Celtics 15% on Polymarket/Kalshi, 20-5 vs 16-8). No head-to-head line posted yet on Dec 9.",
+    "winner": "WEMBY",
+    "song": "frere_jacques",
+    "title": "SPURS vs CELTICS | NBA CUP FINAL | FRI 8 ET",
+    "end_line": "WEMBY OR TATUM? COMMENT IT",
+    "caption": "Spurs or Celtics in the NBA Cup final Friday, Wemby or Tatum? Who you got? #nba #spurs #celtics",
+    "file": "queue/2026-12-09_slot2_wemby_tatum.mp4",
+    "length_sec": 82,
+    "seed": 6302,
+    "status": "made"
+   },
+   {
+    "file": "queue/2026-12-09_slot3_conferences_royale.mp4",
+    "post_on": "2026-12-09",
+    "slot": 3,
+    "post_time": "4:00 PM ET",
+    "matchup": "Conference sword royale: SEC, Big Ten, Big 12, ACC",
+    "format": "sword royale (logos)",
+    "winner": "SEC",
+    "experiment": "Conference logos royale (follow-up to the CFP logo royales)",
+    "caption": "Which conference survives? SEC, Big Ten, Big 12 or ACC, who you got? #collegefootball #sec #cfb",
+    "note": "Carter, Dec 8: ACC goes out first, SEC wins. Done by seed choice only (out_first/winner flags in configs/w60_conferences.json, seed 7645). Real oof/Wilhelm sounds.",
+    "config": "configs/w60_conferences.json",
+    "length_sec": 79.5,
+    "winner_rule": "Carter's call Dec 8 (ACC out first, SEC wins), by seed choice",
+    "status": "made"
+   },
+   {
+    "slot": 4,
+    "post_time": "7:00 PM ET",
+    "matchup": "Ja'Marr Chase vs Justin Jefferson",
+    "format": "turf",
+    "config": "configs/turf60_chase_jefferson.json",
+    "winner_rule": "fair run (any)",
+    "winner": "JEFFERSON",
+    "song": "ode_to_joy",
+    "title": "WHO'S BETTER?",
+    "end_line": "CHASE OR JEFFERSON? COMMENT IT",
+    "caption": "Chase or Jefferson, who's the better WR? Who you got? #nfl #bengals #vikings",
+    "file": "queue/2026-12-09_slot4_chase_jefferson.mp4",
+    "length_sec": 82,
+    "seed": 6500,
+    "injury_check": "Chase and Jefferson not on the Week 14 injury reports",
+    "status": "made"
    }
   ]
  },
  "queued_posts": [
-  {
-   "file": "scheduled/2026-12-09_conferences_royale.mp4",
-   "post_on": "2026-12-09",
-   "slot": 3,
-   "post_time": "4:00 PM ET",
-   "matchup": "Conference sword royale: SEC, Big Ten, Big 12, ACC",
-   "format": "sword royale (logos)",
-   "winner": "SEC",
-   "experiment": "Conference logos royale (follow-up to the CFP logo royales)",
-   "caption": "Which conference survives? SEC, Big Ten, Big 12 or ACC, who you got? #collegefootball #sec #cfb",
-   "note": "Carter, Dec 8: ACC goes out first, SEC wins. Done by seed choice only (out_first/winner flags in configs/w60_conferences.json, seed 7645). Real oof/Wilhelm sounds.",
-   "config": "configs/w60_conferences.json",
-   "length_sec": 79.5
-  },
   {
    "file": "scheduled/2026-12-14_cfp_tenn_iowa.mp4",
    "post_on": "2026-12-14",
@@ -347,6 +408,64 @@
  ],
  "league_posts": [
   {
+   "date": "2026-12-09",
+   "slot": 1,
+   "post_time": "12:00 PM ET",
+   "format": "turf",
+   "subject": "roster",
+   "balls": [
+    "PEBBLE",
+    "ZAP"
+   ],
+   "result": "PEBBLE",
+   "title": "WHO WINS?",
+   "caption": "Pebble vs Zap in The Ball League, who you got? #satisfying #physics #simulation",
+   "config": "physics/configs/turf_pebble_zap.json",
+   "file": "queue/2026-12-09_league_slot1_pebble_zap.mp4",
+   "length_sec": 82,
+   "seed": 7100,
+   "status": "made"
+  },
+  {
+   "date": "2026-12-09",
+   "slot": 2,
+   "post_time": "3:30 PM ET",
+   "format": "turf",
+   "subject": "flags",
+   "balls": [
+    "ENGLAND",
+    "FRANCE"
+   ],
+   "result": "ENGLAND",
+   "title": "ENGLAND vs FRANCE: WHO WINS?",
+   "caption": "England vs France, who you got? #countryballs #satisfying #physics",
+   "config": "physics/configs/turf_eng_fra.json",
+   "file": "queue/2026-12-09_league_slot2_england_france.mp4",
+   "length_sec": 82,
+   "seed": 7304,
+   "note": "first render (seed 7300) ping-ponged on horizontal lines; added start-angle motion check to physics/turf.py",
+   "status": "made"
+  },
+  {
+   "date": "2026-12-09",
+   "slot": 3,
+   "post_time": "8:00 PM ET",
+   "format": "escape",
+   "subject": "artists",
+   "balls": [
+    "BAD BUNNY"
+   ],
+   "result": "trapped (1 ring left)",
+   "title": "CAN BAD BUNNY ESCAPE IN TIME?",
+   "caption": "Can Bad Bunny escape before 0:00? Who you got? #badbunny #satisfying #physics",
+   "config": "physics/configs/escape_badbunny.json",
+   "file": "queue/2026-12-09_league_slot3_badbunny_escape.mp4",
+   "length_sec": 86,
+   "seed": 7508,
+   "why": "Bad Bunny named Spotify Wrapped 2026 global top artist (Dec 2)",
+   "status": "made"
+  },
+  {
    "date": "2026-12-08",
    "slot": 1,
    "post_time": "12:00 PM ET",
@@ -362,7 +481,7 @@
    "config": "physics/configs/duel_duke_tide.json",
    "file": "queue/2026-12-08_league_slot1_duke_tide.mp4",
    "length_sec": 84,
-   "status": "scheduled",
+   "status": "sent",
    "buffer_id": "6b1808c1bc4f14d806632856",
    "sounds": "stand-in synthesized oof/scream (real files added later on Dec 8)"
   },
@@ -386,7 +505,7 @@
    "config": "physics/configs/race_social.json",
    "file": "queue/2026-12-08_league_slot2_social_race.mp4",
    "length_sec": 83,
-   "status": "scheduled",
+   "status": "sent",
    "buffer_id": "6b1808c26c6615a05d79a333"
   },
   {
@@ -405,7 +524,7 @@
    "config": "physics/configs/turf_bra_arg.json",
    "file": "queue/2026-12-08_league_slot3_brazil_argentina.mp4",
    "length_sec": 82,
-   "status": "scheduled",
+   "status": "sent",
    "buffer_id": "6b1808c50b5bd3b24d6551cb"
   },
   {
