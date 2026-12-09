@@ -11,5 +11,11 @@
    "baseline": true
   }
  },
- "note": "6,100 followers / 2,411 likes on Dec 5 2026 (Claude's first audit)"
+ "note": "6,100 followers / 2,411 likes on Dec 5 2026 (Claude's first audit)",
+ "followers": {
+  "sportsballbreakout_": {
+   "2026-12-05": 6100
+  },
+  "the.ball.league": {}
+ }
 }

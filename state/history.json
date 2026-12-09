@@ -475,9 +475,10 @@
    "length_sec": 86,
    "seed": 7509,
    "why": "Bad Bunny named Spotify Wrapped 2026 global top artist (Dec 2)",
-   "status": "made",
+   "status": "scheduled",
    "note": "Carter sent his PNG (library/people/badbunny.png); face ball via new 'photo' entity kind, ball_r 50",
-   "text_v2": "Dec 9 re-render with smaller header text (Carter: text too big, keep clear of TikTok UI)"
+   "text_v2": "Dec 9 re-render with smaller header text (Carter: text too big, keep clear of TikTok UI)",
+   "buffer_id": "6b1965a080fb2e9b88a5a9af"
   },
   {
    "date": "2026-12-08",
