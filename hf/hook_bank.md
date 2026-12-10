@@ -10,6 +10,7 @@ NFL:
 - What if Darren Waller cut a hole in the back of his pants so during games everybody could see his warm, sweaty cheeks? (Waller: Panthers TE, 2026. RENDER RULE: cartoon, pixelated censor box over the hole, gross-sweaty not sexual.)
 - What if Tez Johnson got addicted to free climbing skyscrapers in his tighty whities? (Verify Tez Johnson's current team, likely Buccaneers. Cartoon tone: Tampa skyline climbs, news helicopters, Baker Mayfield yelling up from the sidewalk, coaches begging him to come down before practice. Keep it goofy, no falls.)
 - What if Bijan Robinson switched sports to Chinese women's ping pong? (Falcons RB; verify team before script. Carter's arc: he sees it on TV, gets addicted, trains obsessively, gets really good, and becomes the twelve-time Chinese women's ping pong champion. Fun beats: paddle like a cookie in his hand, juking around the table like it's a defender, Falcons teammates confused. No gender jokes, no Chinese stereotypes or accents.)
+- What if Ladd McConkey discovered that covering his hands in Justin Herbert's earwax worked better than wearing gloves, and he became the league's top receiver? (Chargers, both faces in library. Gross-body lane: pregame earwax harvesting ritual, sticky one-handed catches, opponents refusing to tackle him.)
 
 NBA:
 - What if Myles Turner had to chew the bunions off of Tyler Herro's feet before every single game? (Carter said pick a popular teammate; Herro is the Bucks' star. Both on MIL per ESPN, Dec 10. Gross pregame-ritual angle.)
