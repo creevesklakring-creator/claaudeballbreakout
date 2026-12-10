@@ -186,6 +186,61 @@
    "matchup": "Luka vs SGA",
    "winner": "LUKA",
    "status": "made"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": 1,
+   "format": "turf",
+   "matchup": "Nuggets @ Warriors (10 ET): Jokic vs Curry",
+   "winner": "JOKIC",
+   "song": "ode_to_joy",
+   "caption": "Nuggets or Warriors tonight, who you got? #nba #nuggets #warriors",
+   "status": "scheduled",
+   "buffer_id": "6b1aae7259c3064330a5c81f"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": 2,
+   "format": "plinko race",
+   "matchup": "TNF Vikings @ Patriots, logos",
+   "winner": "VIKINGS",
+   "song": "sfx_pop",
+   "caption": "Vikings or Patriots tonight, who you got? #nfl #vikings #patriots",
+   "status": "scheduled",
+   "buffer_id": "6b1aaf0159c3064330a5e3e1"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": 3,
+   "format": "brick race",
+   "matchup": "Bijan Robinson vs Jonathan Taylor",
+   "winner": "BIJAN",
+   "song": "sfx_chime",
+   "caption": "Bijan or JT, who's the best RB in football? #nfl #falcons #colts",
+   "status": "scheduled",
+   "buffer_id": "6b1aaf0110743a008f043185"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": 4,
+   "format": "sword duel",
+   "matchup": "Luka vs Anthony Edwards",
+   "winner": "LUKA",
+   "song": "jingle_bells",
+   "caption": "Luka or Ant, who you got? #nba #lakers #timberwolves",
+   "status": "pending",
+   "buffer_id": null
+  },
+  {
+   "date": "2026-12-10",
+   "slot": 5,
+   "format": "turf",
+   "matchup": "Brock Bowers vs Trey McBride (TE1)",
+   "winner": "BOWERS",
+   "song": "sfx_kalimba",
+   "caption": "Bowers or McBride, who's TE1? #nfl #raiders #cardinals",
+   "status": "scheduled",
+   "buffer_id": "6b1aaf01ba910e99380f3983"
   }
  ],
  "daily_plans": {
@@ -385,6 +440,87 @@
     "status": "scheduled",
     "text_v2": "Dec 9 re-render with smaller header text",
     "buffer_id": "6b196310f228eb66dd20e547"
+   }
+  ],
+  "2026-12-10": [
+   {
+    "slot": 1,
+    "post_time": "10:00 AM ET",
+    "format": "turf",
+    "matchup": "Nuggets @ Warriors (10 ET): Jokic vs Curry",
+    "config": "configs/d1210_t1_jokic_curry.json",
+    "winner_rule": "Vegas favorite: Nuggets -1.5 (Dimers)",
+    "winner": "JOKIC",
+    "song": "ode_to_joy",
+    "caption": "Nuggets or Warriors tonight, who you got? #nba #nuggets #warriors",
+    "file": "queue/2026-12-10_slot1_jokic_curry.mp4",
+    "length_sec": 82,
+    "seed": 7100,
+    "status": "scheduled",
+    "buffer_id": "6b1aae7259c3064330a5c81f"
+   },
+   {
+    "slot": 2,
+    "post_time": "1:00 PM ET",
+    "format": "plinko race",
+    "matchup": "TNF Vikings @ Patriots, logos",
+    "config": "configs/d1210_p2_vikings_patriots.json",
+    "winner_rule": "Vegas favorite: Vikings -4.5/-5.5, Maye out",
+    "winner": "VIKINGS",
+    "song": "sfx_pop",
+    "caption": "Vikings or Patriots tonight, who you got? #nfl #vikings #patriots",
+    "file": "queue/2026-12-10_slot2_vikings_patriots_plinko.mp4",
+    "length_sec": 80,
+    "seed": 7200,
+    "status": "scheduled",
+    "buffer_id": "6b1aaf0159c3064330a5e3e1"
+   },
+   {
+    "slot": 3,
+    "post_time": "4:00 PM ET",
+    "format": "brick race",
+    "experiment": "first brick breaker race on SBB: each side breaks its own wall, first to 80 bricks",
+    "matchup": "Bijan Robinson vs Jonathan Taylor",
+    "config": "configs/d1210_b3_bijan_jt.json",
+    "winner_rule": "seeded run (equal speed)",
+    "winner": "BIJAN",
+    "song": "sfx_chime",
+    "caption": "Bijan or JT, who's the best RB in football? #nfl #falcons #colts",
+    "file": "queue/2026-12-10_slot3_bijan_jt_brick.mp4",
+    "length_sec": 72,
+    "seed": 7300,
+    "status": "scheduled",
+    "buffer_id": "6b1aaf0110743a008f043185"
+   },
+   {
+    "slot": 4,
+    "post_time": "7:00 PM ET",
+    "format": "sword duel",
+    "matchup": "Luka vs Anthony Edwards",
+    "config": "configs/d1210_w4_luka_ant.json",
+    "winner_rule": "Carter prefers Luka (seed choice)",
+    "winner": "LUKA",
+    "song": "jingle_bells",
+    "caption": "Luka or Ant, who you got? #nba #lakers #timberwolves",
+    "file": "queue/2026-12-10_slot4_luka_ant.mp4",
+    "seed": 7406,
+    "status": "pending"
+   },
+   {
+    "slot": 5,
+    "post_time": "10:00 PM ET",
+    "format": "turf",
+    "matchup": "Brock Bowers vs Trey McBride (TE1)",
+    "config": "configs/d1210_t5_bowers_mcbride.json",
+    "winner_rule": "first fair seeded run",
+    "winner": "BOWERS",
+    "song": "sfx_kalimba",
+    "caption": "Bowers or McBride, who's TE1? #nfl #raiders #cardinals",
+    "file": "queue/2026-12-10_slot5_bowers_mcbride.mp4",
+    "length_sec": 82,
+    "seed": 7500,
+    "status": "scheduled",
+    "buffer_id": "6b1aaf01ba910e99380f3983"
    }
   ]
  },

@@ -1,8 +1,8 @@
 {
  "insights": [
-  "Dec 9 audit: the CFP FAVORITES logo sword royale (Dec 7, 4 PM) blew up: 48.8K views, 2.7K likes, 229 shares, 31s avg watch, best on the page by far. Gibbs vs Bijan turf 29.6K, Lamb vs JSN 15.6K, Puka vs Amon-Ra 10.7K after 10 hours, Zion vs Curry 8.7K.",
-  "Dec 8 morning/afternoon slots are slow so far (Vikings/Patriots logos 392, Spurs/Grizzlies logos 582, CFP underdog royale 364) but they are under 24h old; logo-vs-logo game turf is underperforming player-face turf. Prefer player faces for game picks.",
-  "Keep: NFL player turf in the 7 PM slot, big-name logo royales in the 4 PM experiment slot (favorites/big brands beat underdogs). Late-night posts still flop."
+  "Dec 10 audit: TURF is still the engine. Dec 9 10 AM Allen vs Love turf 31.9K, 7 PM Chase vs Jefferson turf 14.7K, but the 1 PM Wemby vs Tatum turf only 1.6K. Dec 7 to 9 player turf averages about 20K.",
+  "Logo SWORD ROYALE is sliding hard: 57K (Dec 7 CFP favorites) to 7.4K (Dec 8 CFP underdogs) to 385 (Dec 9 conferences). Rested Dec 10; bring it back only with big brands.",
+  "Dec 10 mix for variety: turf x2, first plinko race, first brick breaker race (experiment), sword duel. Judge plinko and brick race on Dec 11."
  ],
  "posts": [
   {
@@ -12,11 +12,11 @@
    "format": null,
    "matchup": null,
    "length_sec": 85,
-   "views": 25561,
-   "likes": 1178,
-   "comments": 157,
-   "shares": 119,
-   "checked_on": "2026-12-07"
+   "views": 32213,
+   "likes": 1434,
+   "comments": 165,
+   "shares": 139,
+   "checked_on": "2026-12-10"
   },
   {
    "date_posted_utc": "2026-12-04T21:10",
@@ -25,11 +25,11 @@
    "format": null,
    "matchup": null,
    "length_sec": 75,
-   "views": 241,
+   "views": 250,
    "likes": 2,
    "comments": 2,
    "shares": 0,
-   "checked_on": "2026-12-07"
+   "checked_on": "2026-12-10"
   },
   {
    "date_posted_utc": "2026-12-04T21:32",
@@ -38,11 +38,11 @@
    "format": null,
    "matchup": null,
    "length_sec": 80,
-   "views": 876,
+   "views": 1077,
    "likes": 6,
    "comments": 1,
    "shares": 0,
-   "checked_on": "2026-12-07"
+   "checked_on": "2026-12-10"
   },
   {
    "date_posted_utc": "2026-12-04T21:36",
@@ -51,11 +51,11 @@
    "format": null,
    "matchup": null,
    "length_sec": 82,
-   "views": 78134,
-   "likes": 915,
-   "comments": 37,
-   "shares": 91,
-   "checked_on": "2026-12-07"
+   "views": 96801,
+   "likes": 1094,
+   "comments": 41,
+   "shares": 108,
+   "checked_on": "2026-12-10"
   },
   {
    "date_posted_utc": "2026-12-04T21:36",
@@ -64,11 +64,11 @@
    "format": null,
    "matchup": null,
    "length_sec": 71,
-   "views": 10285,
-   "likes": 157,
-   "comments": 33,
+   "views": 11467,
+   "likes": 172,
+   "comments": 34,
    "shares": 21,
-   "checked_on": "2026-12-07"
+   "checked_on": "2026-12-10"
   },
   {
    "date_posted_utc": "2026-12-05T17:50",
@@ -77,11 +77,11 @@
    "format": null,
    "matchup": null,
    "length_sec": 71,
-   "views": 341,
+   "views": 363,
    "likes": 2,
    "comments": 1,
    "shares": 0,
-   "checked_on": "2026-12-07"
+   "checked_on": "2026-12-10"
   },
   {
    "date_posted_utc": "2026-12-05T17:51",
@@ -90,11 +90,11 @@
    "format": null,
    "matchup": null,
    "length_sec": 82,
-   "views": 10062,
-   "likes": 40,
+   "views": 13522,
+   "likes": 54,
    "comments": 2,
-   "shares": 1,
-   "checked_on": "2026-12-07"
+   "shares": 2,
+   "checked_on": "2026-12-10"
   },
   {
    "date_posted_utc": "2026-12-05T17:52",
@@ -103,11 +103,11 @@
    "format": null,
    "matchup": null,
    "length_sec": 80,
-   "views": 1742,
-   "likes": 17,
+   "views": 2391,
+   "likes": 23,
    "comments": 3,
-   "shares": 3,
-   "checked_on": "2026-12-07"
+   "shares": 4,
+   "checked_on": "2026-12-10"
   },
   {
    "date_posted_utc": "2026-12-05T18:23",
@@ -116,11 +116,11 @@
    "format": null,
    "matchup": null,
    "length_sec": 80,
-   "views": 131,
+   "views": 142,
    "likes": 1,
    "comments": 0,
    "shares": 0,
-   "checked_on": "2026-12-07"
+   "checked_on": "2026-12-10"
   },
   {
    "date_posted_utc": "2026-12-05T18:25",
@@ -129,11 +129,11 @@
    "format": null,
    "matchup": null,
    "length_sec": 80,
-   "views": 298,
+   "views": 312,
    "likes": 1,
    "comments": 0,
    "shares": 0,
-   "checked_on": "2026-12-07"
+   "checked_on": "2026-12-10"
   },
   {
    "date_posted_utc": "2026-12-05T18:27",
@@ -142,11 +142,11 @@
    "format": null,
    "matchup": null,
    "length_sec": 80,
-   "views": 334,
+   "views": 365,
    "likes": 1,
    "comments": 2,
    "shares": 0,
-   "checked_on": "2026-12-07"
+   "checked_on": "2026-12-10"
   },
   {
    "date_posted_utc": "2026-12-05T22:03",
@@ -155,11 +155,11 @@
    "format": null,
    "matchup": null,
    "length_sec": 72,
-   "views": 339,
+   "views": 402,
    "likes": 2,
    "comments": 0,
    "shares": 0,
-   "checked_on": "2026-12-07"
+   "checked_on": "2026-12-10"
   },
   {
    "date_posted_utc": "2026-12-06T00:40",
@@ -168,11 +168,11 @@
    "format": null,
    "matchup": null,
    "length_sec": 82,
-   "views": 93,
+   "views": 107,
    "likes": 1,
    "comments": 0,
    "shares": 0,
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-10",
    "avg_watch_sec": 15.81
   },
   {
@@ -182,11 +182,11 @@
    "format": null,
    "matchup": null,
    "length_sec": 71,
-   "views": 182,
+   "views": 197,
    "likes": 1,
    "comments": 0,
    "shares": 0,
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-10",
    "avg_watch_sec": 9.19
   },
   {
@@ -196,11 +196,11 @@
    "format": null,
    "matchup": null,
    "length_sec": 71,
-   "views": 253,
-   "likes": 7,
+   "views": 272,
+   "likes": 8,
    "comments": 0,
    "shares": 0,
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-10",
    "avg_watch_sec": 16.77
   },
   {
@@ -210,11 +210,11 @@
    "format": null,
    "matchup": null,
    "length_sec": 86,
-   "views": 206,
+   "views": 223,
    "likes": 3,
    "comments": 1,
    "shares": 0,
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-10",
    "avg_watch_sec": 11.1
   },
   {
@@ -224,11 +224,11 @@
    "format": null,
    "matchup": null,
    "length_sec": 82,
-   "views": 451,
+   "views": 551,
    "likes": 3,
-   "comments": 3,
+   "comments": 4,
    "shares": 0,
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-10",
    "avg_watch_sec": 15.38
   },
   {
@@ -238,11 +238,11 @@
    "format": null,
    "matchup": null,
    "length_sec": 82,
-   "views": 13254,
-   "likes": 54,
+   "views": 15207,
+   "likes": 67,
    "comments": 2,
-   "shares": 6,
-   "checked_on": "2026-12-08",
+   "shares": 9,
+   "checked_on": "2026-12-10",
    "avg_watch_sec": 19.86
   },
   {
@@ -252,11 +252,11 @@
    "format": null,
    "matchup": null,
    "length_sec": 82,
-   "views": 9740,
-   "likes": 109,
-   "comments": 18,
-   "shares": 9,
-   "checked_on": "2026-12-08",
+   "views": 12798,
+   "likes": 149,
+   "comments": 26,
+   "shares": 10,
+   "checked_on": "2026-12-10",
    "avg_watch_sec": 20.64
   },
   {
@@ -266,11 +266,11 @@
    "format": null,
    "matchup": null,
    "length_sec": 82,
-   "views": 6045,
-   "likes": 15,
-   "comments": 2,
-   "shares": 1,
-   "checked_on": "2026-12-08",
+   "views": 23641,
+   "likes": 107,
+   "comments": 5,
+   "shares": 6,
+   "checked_on": "2026-12-10",
    "avg_watch_sec": 17.4
   },
   {
@@ -280,11 +280,11 @@
    "format": null,
    "matchup": null,
    "length_sec": 77,
-   "views": 1073,
-   "likes": 5,
-   "comments": 2,
-   "shares": 0,
-   "checked_on": "2026-12-08",
+   "views": 2321,
+   "likes": 10,
+   "comments": 7,
+   "shares": 2,
+   "checked_on": "2026-12-10",
    "avg_watch_sec": 21.37
   },
   {
@@ -294,11 +294,11 @@
    "format": null,
    "matchup": null,
    "length_sec": 74,
-   "views": 6288,
-   "likes": 26,
+   "views": 7398,
+   "likes": 32,
    "comments": 11,
    "shares": 1,
-   "checked_on": "2026-12-08",
+   "checked_on": "2026-12-10",
    "avg_watch_sec": 24.93
   },
   {
@@ -308,11 +308,11 @@
    "format": "turf",
    "matchup": "Jefferson vs JSN",
    "length_sec": 82,
-   "views": 234,
+   "views": 250,
    "likes": 3,
    "comments": 2,
    "shares": 0,
-   "checked_on": "2026-12-09",
+   "checked_on": "2026-12-10",
    "avg_watch_sec": 15.23
   },
   {
@@ -322,11 +322,11 @@
    "format": "sword duel",
    "matchup": "Jokic vs Wemby",
    "length_sec": 74,
-   "views": 660,
+   "views": 814,
    "likes": 5,
-   "comments": 0,
+   "comments": 1,
    "shares": 0,
-   "checked_on": "2026-12-09",
+   "checked_on": "2026-12-10",
    "avg_watch_sec": 17.14
   },
   {
@@ -336,11 +336,11 @@
    "format": "circle royale",
    "matchup": null,
    "length_sec": 83,
-   "views": 250,
-   "likes": 7,
+   "views": 283,
+   "likes": 8,
    "comments": 0,
    "shares": 1,
-   "checked_on": "2026-12-09",
+   "checked_on": "2026-12-10",
    "avg_watch_sec": 18.75
   },
   {
@@ -350,12 +350,12 @@
    "date_posted_utc": "2026-12-07T15:02",
    "buffer_id": "6b16a92de95fcf9d3dfa0ec4",
    "caption": "Cowboys or Seahawks tonight, who you got? #nfl #cowboys #seahawks",
-   "views": 15557,
-   "likes": 71,
+   "views": 16583,
+   "likes": 76,
    "comments": 3,
    "shares": 1,
    "avg_watch_sec": 22.97,
-   "checked_on": "2026-12-09"
+   "checked_on": "2026-12-10"
   },
   {
    "format": "sword duel",
@@ -364,12 +364,12 @@
    "date_posted_utc": "2026-12-07T18:03",
    "buffer_id": "6b16a938a6491a520c1b36c7",
    "caption": "Pelicans or Warriors tonight, who you got? #nba #pelicans #warriors",
-   "views": 8711,
-   "likes": 70,
+   "views": 10377,
+   "likes": 91,
    "comments": 2,
-   "shares": 5,
+   "shares": 6,
    "avg_watch_sec": 22.55,
-   "checked_on": "2026-12-09"
+   "checked_on": "2026-12-10"
   },
   {
    "format": "sword royale (logos)",
@@ -378,12 +378,12 @@
    "date_posted_utc": "2026-12-07T21:03",
    "buffer_id": "6b16a939a6491a520c1b3747",
    "caption": "Which CFP favorite survives? Who you got? #collegefootball #cfp #collegefootballplayoff",
-   "views": 48820,
-   "likes": 2749,
-   "comments": 112,
-   "shares": 229,
+   "views": 57198,
+   "likes": 3187,
+   "comments": 121,
+   "shares": 255,
    "avg_watch_sec": 30.99,
-   "checked_on": "2026-12-09"
+   "checked_on": "2026-12-10"
   },
   {
    "format": "turf",
@@ -392,23 +392,23 @@
    "date_posted_utc": "2026-12-08T00:02",
    "buffer_id": "6b16a93aa6491a520c1b37cf",
    "caption": "Gibbs or Bijan, who you got? #nfl #lions #falcons",
-   "views": 29635,
-   "likes": 117,
-   "comments": 36,
-   "shares": 12,
+   "views": 30892,
+   "likes": 123,
+   "comments": 43,
+   "shares": 13,
    "avg_watch_sec": 20.81,
-   "checked_on": "2026-12-09"
+   "checked_on": "2026-12-10"
   },
   {
    "buffer_id": "6b1808c482c10b8bada499b8",
    "date_posted_utc": "2026-12-09T00:03",
    "caption": "Puka or Amon-Ra, who you got? #nfl #rams #lions",
-   "views": 10718,
-   "likes": 32,
-   "comments": 2,
-   "shares": 2,
+   "views": 29102,
+   "likes": 126,
+   "comments": 7,
+   "shares": 4,
    "avg_watch_sec": 17.47,
-   "checked_on": "2026-12-09",
+   "checked_on": "2026-12-10",
    "format": "turf",
    "matchup": "Puka vs Amon-Ra"
   },
@@ -416,12 +416,12 @@
    "buffer_id": "6b1808c34a6c874807e82211",
    "date_posted_utc": "2026-12-08T21:02",
    "caption": "Which CFP underdog survives? Who pulls the upset? #collegefootball #cfp #collegefootballplayoff",
-   "views": 364,
-   "likes": 9,
-   "comments": 1,
-   "shares": 0,
+   "views": 7388,
+   "likes": 246,
+   "comments": 8,
+   "shares": 17,
    "avg_watch_sec": 19.64,
-   "checked_on": "2026-12-09",
+   "checked_on": "2026-12-10",
    "format": "sword royale (logos)",
    "matchup": "CFP underdogs royale"
   },
@@ -429,12 +429,12 @@
    "buffer_id": "6b1808c282c10b8bada49867",
    "date_posted_utc": "2026-12-08T18:02",
    "caption": "Spurs or Grizzlies tonight in the NBA Cup, who you got? #nba #spurs #grizzlies",
-   "views": 582,
-   "likes": 6,
+   "views": 2683,
+   "likes": 16,
    "comments": 0,
    "shares": 0,
    "avg_watch_sec": 13.86,
-   "checked_on": "2026-12-09",
+   "checked_on": "2026-12-10",
    "format": "turf (logos)",
    "matchup": "Spurs vs Grizzlies"
   },
@@ -442,14 +442,79 @@
    "buffer_id": "6b1808bf2558569ff245856b",
    "date_posted_utc": "2026-12-08T15:01",
    "caption": "Vikings or Patriots Thursday night, who you got? #nfl #vikings #patriots",
-   "views": 392,
-   "likes": 1,
+   "views": 6412,
+   "likes": 20,
    "comments": 1,
-   "shares": 0,
+   "shares": 2,
    "avg_watch_sec": 19.1,
-   "checked_on": "2026-12-09",
+   "checked_on": "2026-12-10",
    "format": "turf (logos)",
    "matchup": "Vikings @ Patriots"
+  },
+  {
+   "date_posted_utc": "2026-12-10T00:00",
+   "buffer_id": "6b196310f228eb66dd20e547",
+   "caption": "Chase or Jefferson, who's the better WR? Who you got? #nfl #bengals #vikings",
+   "format": "turf",
+   "matchup": "Ja'Marr Chase vs Justin Jefferson",
+   "length_sec": 82,
+   "views": 14738,
+   "likes": 151,
+   "comments": 7,
+   "shares": 6,
+   "checked_on": "2026-12-10"
+  },
+  {
+   "date_posted_utc": "2026-12-09T21:00",
+   "buffer_id": "6b19630fe73876e5f12bc424",
+   "caption": "Which conference survives? SEC, Big Ten, Big 12 or ACC, who you got? #collegefootball #sec #cfb",
+   "format": "sword royale (logos)",
+   "matchup": "Conference sword royale: SEC, Big Ten, Big 12, ACC",
+   "length_sec": 79.5,
+   "views": 385,
+   "likes": 11,
+   "comments": 0,
+   "shares": 1,
+   "checked_on": "2026-12-10"
+  },
+  {
+   "date_posted_utc": "2026-12-09T18:00",
+   "buffer_id": "6b19630fdbc5704602a06bb5",
+   "caption": "Spurs or Celtics in the NBA Cup final Friday, Wemby or Tatum? Who you got? #nba #spurs #celtics",
+   "format": "turf",
+   "matchup": "NBA Cup FINAL Spurs vs Celtics (Fri Dec 11, 8 ET, Hinkle Fieldhouse, Indianapolis): Wemby vs Tatum",
+   "length_sec": 82,
+   "views": 1593,
+   "likes": 6,
+   "comments": 1,
+   "shares": 1,
+   "checked_on": "2026-12-10"
+  },
+  {
+   "date_posted_utc": "2026-12-09T15:00",
+   "buffer_id": "6b196302f228eb66dd20dded",
+   "caption": "Bills or Packers Sunday night, Allen or Love? Who you got? #nfl #bills #packers",
+   "format": "turf",
+   "matchup": "SNF Bills @ Packers (Sun Dec 13, 8:20 ET): Josh Allen vs Jordan Love",
+   "length_sec": 82,
+   "views": 31939,
+   "likes": 179,
+   "comments": 9,
+   "shares": 9,
+   "checked_on": "2026-12-10"
+  },
+  {
+   "date_posted_utc": "2026-12-03T22:43",
+   "buffer_id": "6b1749f1d99d5d99ea3b3721",
+   "caption": "Who\u2019s your pick in this battle? #nflqb ",
+   "format": null,
+   "matchup": null,
+   "length_sec": null,
+   "views": 8287,
+   "likes": 247,
+   "comments": 38,
+   "shares": 18,
+   "checked_on": "2026-12-10"
   }
  ],
  "league": {
