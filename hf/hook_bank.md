@@ -8,3 +8,4 @@ NFL:
 
 NBA:
 - What if Myles Turner had to chew the bunions off of Tyler Herro's feet before every single game? (Carter said pick a popular teammate; Herro is the Bucks' star. Both on MIL per ESPN, Dec 10. Gross pregame-ritual angle.)
+- What if Ayesha Curry kept taking roles as the love interest in rom-coms, and the jealousy turned Steph Curry into an absolute monster on the court? (Carter's idea, Claude reworded the ending at his request. Keep it lighthearted: Steph channels jealousy into dominance, no marriage drama.)
