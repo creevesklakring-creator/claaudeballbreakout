@@ -1,6 +1,6 @@
 T = lambda i: SENT[i][0]
 VP = (79, 38, 131); VG = (255, 198, 47); BK = (20, 20, 20); HKS = (238, 205, 182); JJS = (120, 80, 56); HON = (235, 165, 30)
-CHARS['tj'] = player('87', HKS, VP, numcol=VG, stroke=WHITE, pants=WHITE, hair=(150, 110, 70), style='short', beard='full', big=True)
+CHARS['tj'] = player('87', HKS, VP, numcol=VG, stroke=WHITE, pants=WHITE, hair=(165, 112, 60), style='swoop', beard='full', big=True)
 CHARS['jj'] = player('18', JJS, VP, numcol=VG, stroke=WHITE, pants=WHITE, hair=(18, 14, 10), style='short', beard='mustache')
 CHARS['jjf'] = player('18', JJS, VP, numcol=VG, stroke=WHITE, pants=WHITE, hair=(18, 14, 10), style='short', beard='mustache', big=True)
 CHARS['ol'] = player('', (90, 60, 42), VP, numcol=VG, stroke=WHITE, pants=WHITE, hair=(18, 14, 10), style='short', beard='full', big=True)
@@ -16,7 +16,13 @@ def KIT():
 KT = KIT()
 BG = {s['k']: (KT if s['k'] == 'cereal' else ST if s['k'] in ('tenders', 'game') else LR) for s in SCENES}
 def TJ(img, x, sc=0.62, fb=None, bare=True, drip=0.0, t=0, bib=False, **kw):
-    fb = FB if fb is None else fb; d = P(img, 'tj', x, sc, fb=fb, **kw); pts = None
+    fb = FB if fb is None else fb
+    d0 = ImageDraw.Draw(img); hx, hy, S = sp(x, fb, sc, 450, 200)
+    for i in range(9):
+        a = -1.1 + i * 0.275; cx = hx + a * 230 * S; bot = hy + (260 + 260 * abs(a)) * S
+        d0.ellipse((cx - 65 * S, hy - 60 * S, cx + 65 * S, bot), fill=(165, 112, 60))
+        for j in range(6): d0.arc((cx - 45 * S, hy + j * 80 * S, cx + 45 * S, hy + 70 * S + j * 80 * S), 200, 340, fill=(130, 85, 45), width=max(2, int(5 * S)))
+    d = P(img, 'tj', x, sc, fb=fb, **kw); pts = None
     if bare:
         pts = chest_skin(d, x, fb, sc, HKS, nips=True)
         for (nx, ny) in pts:
