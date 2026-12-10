@@ -6,3 +6,4 @@ NFL:
 - What if watching Josh Allen play football didn't make me want to dump bleach in my eyeballs? (Carter: a joke one, roast angle)
 
 NBA:
+- What if Myles Turner had to chew the bunions off of Tyler Herro's feet before every single game? (Carter said pick a popular teammate; Herro is the Bucks' star. Both on MIL per ESPN, Dec 10. Gross pregame-ritual angle.)
