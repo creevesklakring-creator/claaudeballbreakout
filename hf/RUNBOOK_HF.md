@@ -22,8 +22,14 @@ ffmpeg must be installed. Video number N = next unused number (check hf/state.js
 - Post like RUNBOOK.md section 6: push MP4 to hf/queue/ on main, confirm the raw.githubusercontent.com link returns 200, then create_post with schedulingType "automatic", mode "customScheduled", dueAt with -05:00, assets=[{video:{url:<raw link>}}]. Confirm status scheduled.
 - Delete hf/queue files whose posts show sent.
 
+## 1b. Hook bank (Carter writes the hooks, Dec 9)
+- Hooks come from hf/hook_bank.md, in order: next 2 unused NFL, next 2 unused NBA. Mark each USED with the date. A hook marked MADE already has a video in hf/queue/: schedule that video, don't remake it.
+- When a sport has 4 or fewer unused hooks left (2 days), ask Carter in the morning message: "I need 6 NBA hooks and 6 NFL hooks." Ask every day until he sends them.
+- When he sends hooks (in this session or any message), add them to hook_bank.md exactly as written (fix obvious name spellings only) and push.
+- If a sport runs out anyway, write that day's hooks yourself in his style (section 3) and flag them as yours.
+
 ## 2. Morning message (the ONLY thing before Carter says POST)
-Send ONE SendUserMessage (also PushNotification): the 4 hooks only, numbered, with sport, slot time and a caption for each. No scripts. End with "Reply POST to make and schedule all 4, or tell me what to change."
+Send ONE SendUserMessage (also PushNotification): today's 4 hooks from the bank (or yours if the bank ran dry), numbered, with sport, slot time and a caption for each. No scripts. End with "Reply POST to make and schedule all 4, or tell me what to change."
 Wait. If he edits a hook, use his version exactly. Only after POST: write, voice, render, schedule.
 
 ## 3. Hooks (what works, from Carter + page stats Dec 9)
@@ -50,7 +56,7 @@ Wait. If he edits a hook, use his version exactly. Only after POST: write, voice
 ## 6. Render (per video, folder /home/claude/hfN)
 - `mkdir hfN; cp hf112/*.ttf hfN/; for f in base4.py fixcaps.py parts.py: sed s/hf112/hfN/ hf112/$f > hfN/$f`
 - vo.mp3 into hfN (trim any title read aloud). Write dur.txt (ffprobe duration), sil.txt (silencedetect noise=-35dB d=0.3, lines "silence_start: x"/"silence_end: x"), vo.raw (16k mono s16le), asr.txt (`python3 ../asr.py vo.raw`).
-- Add the script to batch3/scripts.py as `S[N] = """..."""`. Align: `cd batch3; python3 align.py N > ../hfN/al.txt`. Check al.txt times against asr.txt; hardcode times where it drifts.
+- Add the script to batch3/scripts.py as `S[N] = """..."""`. Align: `cd batch3; python3 align.py N > ../hfN/al.txt`. Check al.txt times against asr.txt word times. The aligner often drifts on long scripts: hardcoded times MUST go in batch3/fix.json as {"N": {"sentence_index": seconds}} because build3.py re-runs align() and ignores edits to al.txt.
 - Write batch3/sN.py (scene file). Copy the pattern of recent ones (s170 to s172 for NBA, s173+ for NFL): T = lambda i: SENT[i][0]; CHARS via player()/coach()/civ(); SCENES list (k, t, title); BG dict; frame(t). Never name a variable `st`. Optional helpers: poo.py, lak.py.
 - Build `cd hfN && python3 ../batch3/build3.py N`, preview `python3 ../prev.py N t1 t2 ...` (tile0.jpg), look at it, fix overlaps, then `bash batch3/rend.sh N Name` (writes Name.mp4 and done.flag).
 - Re-encode for Buffer if over ~50MB.
