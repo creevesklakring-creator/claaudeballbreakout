@@ -4,6 +4,7 @@ NFL:
 - [USED Dec 10: SCHEDULED in Buffer for 12:00 PM Dec 10 on hypothetically.football, post 6b1a8fa4935275a1fa292062. Today's run makes only the 8 PM football video plus the 2 basketball videos.] What if T.J. Hockenson's nipples produced a warm, honey-like substance, much to the delight of Justin Jefferson, who started putting it on his cereal and then on his chicken?
 - What would happen if Jaxson Dart's belly button throbbed and swelled until Cam Skattebo kissed it better?
 - What if watching Josh Allen play football didn't make me want to dump bleach in my eyeballs? (Carter: a joke one, roast angle)
+- What if George Kittle's nipples were so sharp that every time he caught the ball in his chest, it popped? (Kittle: 49ers #85, active 2026)
 
 NBA:
 - What if Myles Turner had to chew the bunions off of Tyler Herro's feet before every single game? (Carter said pick a popular teammate; Herro is the Bucks' star. Both on MIL per ESPN, Dec 10. Gross pregame-ritual angle.)
