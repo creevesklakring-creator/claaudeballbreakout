@@ -70,11 +70,3 @@ Wait. If he edits a hook, use his version exactly. Only after POST: write, voice
 ## 8. Wrap up
 - Send Carter the 4 MP4s (SendUserFile) with times and captions after scheduling, plus any looks you were unsure about.
 - Log each video in hf/idea_log.txt as RENDERED with date; update hf/state.json last_n. Commit and push to main.
-
-## Carter's own finished videos (added Dec 10)
-- Carter may drop finished HF/HB videos in C:\Users\creev\Downloads\HF queue\NFL and ...\HF queue\NBA.
-- Each morning, BEFORE making new HF videos: list those folders, stage any new files, commit them to hf/queue/carter/{nfl,nba}/, and record them in hf/state.json as unused.
-- Fill that day's slots (NFL 12pm and 8pm, NBA 2pm and 6pm) with his videos first, oldest first. Only make new videos from hooks for slots his videos don't cover.
-- Never schedule more than today's posts in Buffer (free plan max 10 scheduled). Mark each one used when scheduled.
-- Caption: use the filename (minus extension) unless Carter gave a caption. Put this day's picks in the morning message so he can see them.
-- When his queue for a sport is down to 2 days, mention it in the morning message.
