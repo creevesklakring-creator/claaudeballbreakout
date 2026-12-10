@@ -2,11 +2,11 @@
 
 NFL:
 - [USED Dec 10: SCHEDULED in Buffer for 12:00 PM Dec 10 on hypothetically.football, post 6b1a8fa4935275a1fa292062. Today's run makes only the 8 PM football video plus the 2 basketball videos.] What if T.J. Hockenson's nipples produced a warm, honey-like substance, much to the delight of Justin Jefferson, who started putting it on his cereal and then on his chicken?
-- What would happen if Jaxson Dart's belly button throbbed and swelled until Cam Skattebo kissed it better?
+- What would happen if Jaxson Dart's belly button throbbed and swelled until Cam Skattebo kissed it better? (FACT NOTE: Dart is out for the regular season after knee surgery in Sept 2026; script can't show him starting now. Frame it as the rehab/sideline or 'before the injury'.)
 - What if watching Josh Allen play football didn't make me want to dump bleach in my eyeballs? (Carter: a joke one, roast angle)
 - What if George Kittle's nipples were so sharp that every time he caught the ball in his chest, it popped? (Kittle: 49ers #85, active 2026)
 - What if Sam Darnold decided to show up to games wearing nothing but his helmet? (Darnold: Seahawks, face in library. SCRIPT/RENDER RULE: silly, not sexual. Pixelated censor box at all times, helmet on, refs and teammates baffled, cold-weather road games. Nothing anatomical.)
-- What if J.J. McCarthy started catching the snap between his butt cheeks? (Verify McCarthy's current team/status before script. Gross-physical lane, pants on, cartoon not crude.)
+- What if J.J. McCarthy started catching the snap between his butt cheeks? (McCarthy: Giants, traded from MIN Sep 28 2026 after Dart's knee injury; coach John Harbaugh. Gross-physical lane, pants on, cartoon not crude.)
 - What if Darren Waller cut a hole in the back of his pants so during games everybody could see his warm, sweaty cheeks? (Waller: Panthers TE, 2026. RENDER RULE: cartoon, pixelated censor box over the hole, gross-sweaty not sexual.)
 
 NBA:
