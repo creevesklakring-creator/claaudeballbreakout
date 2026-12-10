@@ -17,11 +17,20 @@ KT = KIT()
 BG = {s['k']: (KT if s['k'] == 'cereal' else ST if s['k'] in ('tenders', 'game') else LR) for s in SCENES}
 def TJ(img, x, sc=0.62, fb=None, bare=True, drip=0.0, t=0, bib=False, **kw):
     fb = FB if fb is None else fb
-    d0 = ImageDraw.Draw(img); hx, hy, S = sp(x, fb, sc, 450, 200)
-    for i in range(9):
-        a = -1.1 + i * 0.275; cx = hx + a * 230 * S; bot = hy + (260 + 260 * abs(a)) * S
-        d0.ellipse((cx - 65 * S, hy - 60 * S, cx + 65 * S, bot), fill=(165, 112, 60))
-        for j in range(6): d0.arc((cx - 45 * S, hy + j * 80 * S, cx + 45 * S, hy + 70 * S + j * 80 * S), 200, 340, fill=(130, 85, 45), width=max(2, int(5 * S)))
+    d0 = ImageDraw.Draw(img); hx, hy, S = sp(x, fb, sc, 450, 200); HC = (168, 114, 62); HD = (128, 82, 42)
+    top, bot, w = hy - 130 * S, hy + 420 * S, 250 * S
+    d0.ellipse((hx - w, top, hx + w, hy + 260 * S), fill=HC)
+    d0.rectangle((hx - w, hy + 60 * S, hx + w, bot), fill=HC)
+    n = 9
+    for i in range(n):
+        cx = hx - w + 30 * S + i * (2 * w - 60 * S) / (n - 1); r = 42 * S
+        d0.ellipse((cx - r, bot - r, cx + r, bot + r * 0.9), fill=HC)
+        d0.arc((cx - r, bot - r * 0.4, cx + r, bot + r * 0.9), 20, 160, fill=HD, width=max(2, int(4 * S)))
+    for side in (-1, 1):
+        for k in range(3):
+            x0 = hx + side * (w - 35 * S - k * 45 * S)
+            pts = [(x0 + math.sin(q * 6 + k) * 10 * S, hy + 40 * S + q * (bot - hy - 70 * S)) for q in [j / 10 for j in range(11)]]
+            d0.line(pts, fill=HD, width=max(2, int(5 * S)))
     d = P(img, 'tj', x, sc, fb=fb, **kw); pts = None
     if bare:
         pts = chest_skin(d, x, fb, sc, HKS, nips=True)
