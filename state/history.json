@@ -228,8 +228,8 @@
    "winner": "LUKA",
    "song": "jingle_bells",
    "caption": "Luka or Ant, who you got? #nba #lakers #timberwolves",
-   "status": "pending",
-   "buffer_id": null
+   "status": "scheduled",
+   "buffer_id": "6b1ab061c25757311ffdd370"
   },
   {
    "date": "2026-12-10",
@@ -504,7 +504,10 @@
     "caption": "Luka or Ant, who you got? #nba #lakers #timberwolves",
     "file": "queue/2026-12-10_slot4_luka_ant.mp4",
     "seed": 7406,
-    "status": "pending"
+    "status": "scheduled",
+    "buffer_id": "6b1ab061c25757311ffdd370",
+    "length_sec": 81,
+    "dmg": 9
    },
    {
     "slot": 5,
