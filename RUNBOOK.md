@@ -114,3 +114,8 @@ Diversify and improve over time on this page too: weekly niche research, experim
 - Carter's rule: NBA, NFL and college get full coverage. NHL, MLB and soccer: only star players for now; full team sets only when their playoffs come around.
 - If a face or logo is missing and Carter's computer is reachable, grab it from ESPN yourself in Claude in Chrome: open https://a.espncdn.com/i/teamlogos/ncaa/500/333.png, use the ESPN search API (site.web.api.espn.com/apis/search/v2?type=player&query=NAME) for headshot URLs and team (common/v3/sports/{sport}/{league}/athletes/{id}), draw all images onto ONE canvas sheet and download that single file (Chrome is allowed to download multiple files from a.espncdn.com), then stage it from C:\Users\creev\Downloads with the remote-devices tools and split it. Use ESPN's current team for the file prefix.
 - ESPN has no headshots for most soccer players; ask Carter for those.
+
+## MLB / NHL / soccer matchup rule (Carter, Dec 10)
+- OK: playoff games or series, and battles between the very top stars in the league (e.g. Ohtani vs Judge, McDavid vs MacKinnon).
+- NOT OK: a regular-season team matchup filled with role players nobody knows (e.g. "Red Sox vs Yankees" with two random guys). Too niche.
+- If a matchup needs a player face that isn't a household name, pick a different matchup.
