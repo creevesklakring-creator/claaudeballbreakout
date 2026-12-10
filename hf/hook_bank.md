@@ -7,6 +7,7 @@ NFL:
 - What if George Kittle's nipples were so sharp that every time he caught the ball in his chest, it popped? (Kittle: 49ers #85, active 2026)
 - What if Sam Darnold decided to show up to games wearing nothing but his helmet? (Darnold: Seahawks, face in library. SCRIPT/RENDER RULE: silly, not sexual. Pixelated censor box at all times, helmet on, refs and teammates baffled, cold-weather road games. Nothing anatomical.)
 - What if J.J. McCarthy started catching the snap between his butt cheeks? (Verify McCarthy's current team/status before script. Gross-physical lane, pants on, cartoon not crude.)
+- What if Darren Waller cut a hole in the back of his pants so during games everybody could see his warm, sweaty cheeks? (Waller: Panthers TE, 2026. RENDER RULE: cartoon, pixelated censor box over the hole, gross-sweaty not sexual.)
 
 NBA:
 - What if Myles Turner had to chew the bunions off of Tyler Herro's feet before every single game? (Carter said pick a popular teammate; Herro is the Bucks' star. Both on MIL per ESPN, Dec 10. Gross pregame-ritual angle.)
