@@ -109,3 +109,8 @@ Balls must bounce all over the arena, never ping-pong on one straight line. Pull
 
 ## 8. Keep getting better (Carter, Dec 7)
 Diversify and improve over time on this page too: weekly niche research, experiments from what's working out there, renderer upgrades when you can do better. Full rules in physics/RUNBOOK.md, section "Keep getting better".
+
+## Library: getting missing faces and logos (added Dec 10)
+- Carter's rule: NBA, NFL and college get full coverage. NHL, MLB and soccer: only star players for now; full team sets only when their playoffs come around.
+- If a face or logo is missing and Carter's computer is reachable, grab it from ESPN yourself in Claude in Chrome: open https://a.espncdn.com/i/teamlogos/ncaa/500/333.png, use the ESPN search API (site.web.api.espn.com/apis/search/v2?type=player&query=NAME) for headshot URLs and team (common/v3/sports/{sport}/{league}/athletes/{id}), draw all images onto ONE canvas sheet and download that single file (Chrome is allowed to download multiple files from a.espncdn.com), then stage it from C:\Users\creev\Downloads with the remote-devices tools and split it. Use ESPN's current team for the file prefix.
+- ESPN has no headshots for most soccer players; ask Carter for those.
