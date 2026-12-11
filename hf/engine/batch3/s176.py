@@ -1,8 +1,8 @@
 T = lambda i: SENT[i][0]
 GB = (20, 60, 140); GR = (200, 20, 50); BK = (20, 20, 20)
-DS_ = (240, 210, 190); CS_ = (235, 195, 165); CSH = (95, 62, 36)
-CHARS['jd'] = coach(DS_, GB, hair=(115, 80, 50), style='short', pants=(120, 120, 130))
-CHARS['cs'] = player('44', CS_, GB, numcol=WHITE, stroke=GR, pants=(200, 200, 205), hair=CSH, style='short', beard='mustache', big=True)
+DS_ = (240, 210, 190); CS_ = (235, 195, 165); CSH = (62, 40, 24); DH = (176, 128, 70); DHD = (132, 92, 48)
+CHARS['jd'] = coach(DS_, GB, hair=DH, style='none', pants=(120, 120, 130))
+CHARS['cs'] = player('44', CS_, GB, numcol=WHITE, stroke=GR, pants=(200, 200, 205), hair=CSH, style='short', beard='full', big=True)
 CHARS['jh'] = coach((235, 200, 180), GB, hair=(200, 200, 205), style='short', pants=(60, 60, 70))
 CHARS['tr'] = civ((150, 100, 70), hair=(25, 18, 12), style='short', outfit='polo')
 CHARS['tm'] = player('', (110, 72, 50), GB, numcol=WHITE, stroke=GR, pants=(200, 200, 205), hair=(20, 15, 10), style='short', big=True)
@@ -18,17 +18,32 @@ BG = {s['k']: (podium_bg(GB) if s['k'] == 'press' else ST) for s in SCENES}
 def benchy(d): bench(d, 1700)
 def CS(img, x, sc=0.6, fb=None, helmet=False, **kw):
     fb = FB if fb is None else fb; d0 = ImageDraw.Draw(img); hx, hy, S = sp(x, fb, sc, 450, 330)
-    d0.ellipse((hx - 235 * S, hy - 150 * S, hx + 235 * S, hy + 200 * S), fill=CSH); d0.rounded_rectangle((hx - 220 * S, hy, hx + 220 * S, hy + 330 * S), int(80 * S), fill=CSH)
+    if not kw.get('angle'):
+        for i in range(6):
+            cx = hx - 125 * S + i * 50 * S; d0.ellipse((cx - 36 * S, hy - 200 * S, cx + 36 * S, hy - 150 * S), fill=CSH)
     d = P(img, 'cs', x, sc, fb=fb, **kw)
-    for i in range(9):
-        cx = hx - 170 * S + i * 42 * S; d.ellipse((cx - 30 * S, hy - 215 * S, cx + 30 * S, hy - 155 * S), fill=CSH)
     if helmet: helm(d, hx + 260 * S, hy + 300 * S, S * 1.2)
     return d
 def helm(d, x, y, s=1.0):
     d.chord((x - 110 * s, y - 100 * s, x + 110 * s, y + 110 * s), 180, 360, fill=GB, outline=BK, width=4); d.rectangle((x - 110 * s, y, x + 110 * s, y + 40 * s), fill=GB, outline=BK, width=4)
     for i in range(3): d.line((x + 20 * s, y - 10 * s + i * 25 * s, x + 130 * s, y - 10 * s + i * 25 * s), fill=(220, 220, 220), width=max(3, int(8 * s)))
 def JD(img, x, sc=0.6, fb=None, swell=0.0, t=0, brace=True, **kw):
-    fb = FB if fb is None else fb; d = P(img, 'jd', x, sc, fb=fb, **kw)
+    fb = FB if fb is None else fb; d0 = ImageDraw.Draw(img); hx, hy, S0 = sp(x, fb, sc, 450, 200)
+    HL = (214, 168, 104)
+    d0.ellipse((hx - 232 * S0, hy - 245 * S0, hx + 232 * S0, hy + 60 * S0), fill=DH)
+    for sx in (-1, 1):
+        d0.rounded_rectangle((hx + sx * 175 * S0 - 60 * S0, hy - 60 * S0, hx + sx * 175 * S0 + 60 * S0, hy + 105 * S0), int(40 * S0), fill=DH)
+        fx = hx + sx * 240 * S0; fy = hy + 95 * S0
+        d0.ellipse((fx - 48 * S0, fy - 38 * S0, fx + 48 * S0, fy + 38 * S0), fill=DH)
+        d0.arc((fx - 40 * S0, fy - 30 * S0, fx + 40 * S0, fy + 34 * S0), 200 if sx > 0 else -20, 360 if sx > 0 else 160, fill=DHD, width=max(2, int(6 * S0)))
+    d = P(img, 'jd', x, sc, fb=fb, **kw)
+    d.chord((hx - 205 * S0, hy - 228 * S0, hx + 205 * S0, hy + 10 * S0), 180, 360, fill=DH)
+    for i, (ox, oy, w_, h_) in enumerate([(-130, -105, 95, 62), (-40, -120, 110, 66), (60, -112, 105, 64), (150, -95, 80, 58)]):
+        cx = hx + ox * S0; cy = hy + oy * S0
+        d.ellipse((cx - w_ * S0, cy - h_ * S0, cx + w_ * S0, cy + h_ * S0), fill=DH)
+        d.arc((cx - w_ * 0.8 * S0, cy - h_ * 0.6 * S0, cx + w_ * 0.8 * S0, cy + h_ * 0.9 * S0), 15, 165, fill=DHD, width=max(2, int(6 * S0)))
+    for k in range(4):
+        cx = hx - 120 * S0 + k * 80 * S0; d.arc((cx - 55 * S0, hy - 225 * S0, cx + 55 * S0, hy - 130 * S0), 200, 320, fill=HL, width=max(2, int(7 * S0)))
     belly(d, x, fb, sc, DS_, hair_len=0)
     nx, ny, S = navelpt(x, fb, sc)
     if swell > 0:

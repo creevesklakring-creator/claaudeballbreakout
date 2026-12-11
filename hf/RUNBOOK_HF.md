@@ -63,6 +63,7 @@ Wait. If he edits a hook, use his version exactly. Only after POST: write, voice
 
 ## 7. Looks (Carter's hardest rule; redos cost him money)
 - Before drawing anyone, write down race/ethnicity, skin tone, hair (color, style, length), facial hair. Search the web. If search is empty, use what you know (family background: the Porter brothers are mixed, Black father and white mother). Never default to white.
+- BEFORE RENDERING: open each real person's headshot from library/{nfl,nba}/players (grab it from ESPN if missing), then put a preview tile next to it and compare hair color, hair length and shape, and facial hair. Default 'short' hair and invented mustaches are how the Dart/Skattebo video went wrong (Dec 10): Dart has wavy golden-brown medium hair, Skattebo has short dark-brown hair and a full beard.
 - Mixed players get mixed skin tones. Players with dreads get dreads. Basketball players: sleeveless jerseys and shorts, bare arms and legs.
 - No logos anywhere. Team colors and numbers only. Butts get CENSORED bars.
 - Cartoon settings for each scene, not plain backgrounds. Opening scene must look clearly football or basketball.
