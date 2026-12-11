@@ -241,6 +241,61 @@
    "caption": "Bowers or McBride, who's TE1? #nfl #raiders #cardinals",
    "status": "scheduled",
    "buffer_id": "6b1aaf01ba910e99380f3983"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": 1,
+   "format": "turf",
+   "matchup": "Seahawks @ Eagles (Sat 5 PM): JSN vs Saquon",
+   "winner": "JSN",
+   "song": "twinkle",
+   "caption": "Seahawks or Eagles Saturday, who you got? #nfl #seahawks #eagles",
+   "status": "scheduled",
+   "buffer_id": "6b1bfb30bb52d4a6e665bd4c"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": 2,
+   "format": "plinko race",
+   "matchup": "NBA Cup Final Spurs vs Celtics (8 PM, Hinkle), logos",
+   "winner": "SPURS",
+   "song": "sfx_marble",
+   "caption": "Spurs or Celtics in the NBA Cup final, who you got? #nba #spurs #celtics",
+   "status": "scheduled",
+   "buffer_id": "6b1bfb68bb52d4a6e665ca6b"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": 3,
+   "format": "drop race",
+   "matchup": "Bears @ Bills (Sat 8:20 PM): Caleb vs Allen",
+   "winner": "ALLEN",
+   "song": "sfx_drop",
+   "caption": "Bears or Bills Saturday night, who you got? #nfl #bears #bills",
+   "status": "scheduled",
+   "buffer_id": "6b1bfcf8eadb57b0699b458b"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": 4,
+   "format": "sword duel",
+   "matchup": "Jokic vs Shai",
+   "winner": "JOKIC",
+   "song": "saints",
+   "caption": "Jokic or Shai, who's the best player in the world? #nba #nuggets #thunder",
+   "status": "scheduled",
+   "buffer_id": "6b1bfc4fbe08e139d32e4a48"
+  },
+  {
+   "date": "2026-12-11",
+   "slot": 5,
+   "format": "turf",
+   "matchup": "Lions @ Vikings (SNF): Amon-Ra vs Jefferson",
+   "winner": "JEFFERSON",
+   "song": "sfx_kalimba",
+   "caption": "Lions or Vikings Sunday night, who you got? #nfl #lions #vikings",
+   "status": "scheduled",
+   "buffer_id": "6b1bfc5084fb75f5440245e6"
   }
  ],
  "daily_plans": {
@@ -524,6 +579,79 @@
     "seed": 7500,
     "status": "scheduled",
     "buffer_id": "6b1aaf01ba910e99380f3983"
+   }
+  ],
+  "2026-12-11": [
+   {
+    "slot": 1,
+    "post_time": "10:00 AM ET",
+    "format": "turf",
+    "matchup": "Seahawks @ Eagles (Sat 5 PM): JSN vs Saquon",
+    "winner": "JSN",
+    "winner_rule": "Seahawks favored (Kalshi 79%)",
+    "song": "twinkle",
+    "caption": "Seahawks or Eagles Saturday, who you got? #nfl #seahawks #eagles",
+    "file": "queue/2026-12-11_slot1_jsn_saquon.mp4",
+    "buffer_id": "6b1bfb30bb52d4a6e665bd4c",
+    "length_sec": 82,
+    "status": "scheduled"
+   },
+   {
+    "slot": 2,
+    "post_time": "1:00 PM ET",
+    "format": "plinko race",
+    "matchup": "NBA Cup Final Spurs vs Celtics (8 PM, Hinkle), logos",
+    "winner": "SPURS",
+    "winner_rule": "Spurs -2.5 (Dimers)",
+    "song": "sfx_marble",
+    "caption": "Spurs or Celtics in the NBA Cup final, who you got? #nba #spurs #celtics",
+    "file": "queue/2026-12-11_slot2_spurs_celtics_plinko.mp4",
+    "buffer_id": "6b1bfb68bb52d4a6e665ca6b",
+    "length_sec": 80,
+    "status": "scheduled"
+   },
+   {
+    "slot": 3,
+    "post_time": "4:00 PM ET",
+    "format": "drop race",
+    "matchup": "Bears @ Bills (Sat 8:20 PM): Caleb vs Allen",
+    "winner": "ALLEN",
+    "winner_rule": "Bills slight favorite (Kalshi 53%)",
+    "song": "sfx_drop",
+    "caption": "Bears or Bills Saturday night, who you got? #nfl #bears #bills",
+    "file": "queue/2026-12-11_slot3_caleb_allen_drop.mp4",
+    "buffer_id": "6b1bfcf8eadb57b0699b458b",
+    "length_sec": 75,
+    "status": "scheduled",
+    "experiment": "first drop race (lap race through pegs and spinning bars) on SBB"
+   },
+   {
+    "slot": 4,
+    "post_time": "7:00 PM ET",
+    "format": "sword duel",
+    "matchup": "Jokic vs Shai",
+    "winner": "JOKIC",
+    "winner_rule": "first fair seeded run (seed 8420)",
+    "song": "saints",
+    "caption": "Jokic or Shai, who's the best player in the world? #nba #nuggets #thunder",
+    "file": "queue/2026-12-11_slot4_jokic_shai.mp4",
+    "buffer_id": "6b1bfc4fbe08e139d32e4a48",
+    "length_sec": 92,
+    "status": "scheduled"
+   },
+   {
+    "slot": 5,
+    "post_time": "10:00 PM ET",
+    "format": "turf",
+    "matchup": "Lions @ Vikings (SNF): Amon-Ra vs Jefferson",
+    "winner": "JEFFERSON",
+    "winner_rule": "Vikings favored (Kalshi 54%)",
+    "song": "sfx_kalimba",
+    "caption": "Lions or Vikings Sunday night, who you got? #nfl #lions #vikings",
+    "file": "queue/2026-12-11_slot5_amonra_jefferson.mp4",
+    "buffer_id": "6b1bfc5084fb75f5440245e6",
+    "length_sec": 82,
+    "status": "scheduled"
    }
   ]
  },
