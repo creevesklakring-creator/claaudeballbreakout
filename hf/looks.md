@@ -1,0 +1,14 @@
+# Looks sheet (checked against ESPN headshots in library/). Read before drawing anyone. Add every new person here.
+- Jaxson Dart (NYG): white, light skin; wavy golden-brown hair, medium length, flips out at the sides; clean shaven.
+- Cam Skattebo (NYG #44): white; short dark-brown hair with volume on top; FULL thick dark beard (not a mustache alone).
+- Josh Allen (BUF): white; short dark-brown hair swept back; short full dark beard.
+- George Kittle (SF #85): white; LONG strawberry-blond hair past the shoulders; full reddish beard.
+- Evan Mobley (CLE): Black, dark-brown skin; very short dark hair; thin mustache and chin beard.
+- Jalen Brunson (NYK): Black, medium-brown skin; shoulder-length braids/twists; short dark beard.
+- Karl-Anthony Towns (NYK): mixed (Dominican mother, Black father), medium-brown skin; short curly hair; full dark beard.
+- OG Anunoby (NYK): Black, dark skin; short curly hair, clean shaven or light stubble.
+- Mikal Bridges (NYK): Black, medium-brown skin; very short hair; full short beard.
+- Josh Hart (NYK): Black, light-brown skin; short hair, white headband; light beard.
+- Spike Lee: Black, older; glasses, gray goatee, Knicks orange/blue cap and jersey.
+- Tyler Herro (MIL): white; short light-brown hair; light stubble.
+- Myles Turner (MIL): Black, medium-brown skin; short hair; beard.
