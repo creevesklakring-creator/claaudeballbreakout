@@ -653,6 +653,88 @@
     "length_sec": 82,
     "status": "scheduled"
    }
+  ],
+  "2026-12-12": [
+   {
+    "slot": 1,
+    "post_time": "10:00 AM ET",
+    "format": "turf",
+    "matchup": "Rams @ 49ers (Sun Dec 13, 4:25 PM): Stafford vs Purdy",
+    "winner": "PURDY",
+    "winner_rule": "Vegas favorite: SF -5.5 (Fox)",
+    "song": "sfx_tap",
+    "caption": "Rams or 49ers Sunday, who you got? #nfl #49ers #rams",
+    "file": "queue/2026-12-12_slot1_stafford_purdy.mp4",
+    "config": "configs/d1212_t1_stafford_purdy.json",
+    "length_sec": 82,
+    "seed": 9100,
+    "buffer_id": "6b1d4fddf30f22d706cbcf30",
+    "status": "scheduled"
+   },
+   {
+    "slot": 2,
+    "post_time": "1:00 PM ET",
+    "format": "plinko race",
+    "matchup": "Chiefs @ Bengals (Sun Dec 13, 1 PM), logos",
+    "winner": "CHIEFS",
+    "winner_rule": "Vegas favorite: KC -2.5 (Fox)",
+    "song": "mary_lamb",
+    "caption": "Chiefs or Bengals Sunday, who you got? #nfl #chiefs #bengals",
+    "file": "queue/2026-12-12_slot2_chiefs_bengals_plinko.mp4",
+    "config": "configs/d1212_p2_chiefs_bengals.json",
+    "length_sec": 80,
+    "buffer_id": "6b1d514de4127730e164cc26",
+    "status": "scheduled"
+   },
+   {
+    "slot": 3,
+    "post_time": "4:00 PM ET",
+    "format": "exit royale",
+    "experiment": "first exit royale on SBB: 8 NFC top teams in a ring with a spinning exit gap, last one inside wins (made fair Dec 12: no winner immunity, seed chosen)",
+    "matchup": "NFC top 8 by record after Week 13",
+    "winner": "BEARS",
+    "winner_rule": "Carter (Dec 12): in close big fields pick a strong non-favorite to spark comments (49ers are the favorite)",
+    "song": "built-in sfx",
+    "caption": "Only one NFC team survives. Who you got? #nfl #nfc #bears",
+    "file": "queue/2026-12-12_slot3_nfc_exit_royale.mp4",
+    "config": "configs/d1212_x3_nfc_exit.json",
+    "length_sec": 80,
+    "seed": 9354,
+    "buffer_id": "6b1d52a8e4127730e1652009",
+    "status": "scheduled"
+   },
+   {
+    "slot": 4,
+    "post_time": "7:00 PM ET",
+    "format": "sword duel",
+    "matchup": "Knicks @ Heat (Sat Dec 12, 8:30 PM, Kaseya Center): KAT vs Bam",
+    "winner": "BAM",
+    "winner_rule": "Vegas favorite: Heat -2.5 (CraftedNBA)",
+    "song": "frere_jacques",
+    "caption": "Knicks or Heat tonight, who you got? #nba #knicks #heat",
+    "file": "queue/2026-12-12_slot4_kat_bam.mp4",
+    "config": "configs/d1212_w4_kat_bam.json",
+    "length_sec": 81,
+    "seed": 9404,
+    "buffer_id": "6b1d514ebc9ba00e326bfabf",
+    "status": "scheduled"
+   },
+   {
+    "slot": 5,
+    "post_time": "10:00 PM ET",
+    "format": "turf",
+    "matchup": "Bucs @ Ravens (Sun Dec 13, 1 PM): Bucky Irving vs Derrick Henry",
+    "winner": "HENRY",
+    "winner_rule": "Vegas favorite: BAL -2.5 (Fox)",
+    "song": "sfx_chime",
+    "caption": "Bucs or Ravens Sunday, who you got? #nfl #ravens #buccaneers",
+    "file": "queue/2026-12-12_slot5_bucky_henry.mp4",
+    "config": "configs/d1212_t5_bucky_henry.json",
+    "length_sec": 82,
+    "seed": 9640,
+    "buffer_id": "6b1d52a8669944ad5fd8c6ef",
+    "status": "scheduled"
+   }
   ]
  },
  "queued_posts": [

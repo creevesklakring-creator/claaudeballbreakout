@@ -1,8 +1,8 @@
 {
  "insights": [
-  "Dec 11 audit: TURF still carries (Dec 10 Bowers vs McBride 10 PM 4.9K overnight). Sword duel Luka vs Ant 1.3K.",
-  "Dec 10 experiments flopped: brick race 274 views (dropped), plinko 150 (keeps running daily per Carter; needs the 60fps upgrade).",
-  "Dec 11 tries the drop race (lap race) at 4 PM. HF Dec 11 delayed: laptop was closed, the daily run never fired."
+  "Dec 12 audit: TURF keeps carrying (Bowers vs McBride 20.8K, Seahawks/Eagles JSN vs Saquon 7.2K, Lions/Vikings 5.8K). Sword duel is mid (Luka/Ant 3.8K, Jokic/Shai 930).",
+  "Plinko (273, 173), drop race (267) and brick race (287) all flopped; logo-only videos trail face videos. Drop race resting; Dec 12 experiment is the exit royale.",
+  "Process fix Dec 12: Dec 11 posts used next week's games (Week 15) as if this weekend. Always confirm the NFL week and game dates first (RUNBOOK section 1)."
  ],
  "posts": [
   {
@@ -515,6 +515,136 @@
    "comments": 38,
    "shares": 18,
    "checked_on": "2026-12-10"
+  },
+  {
+   "date_posted_utc": "2026-12-11T21:00",
+   "buffer_id": "6b1bfcf8eadb57b0699b458b",
+   "caption": "Bears or Bills Saturday night, who you got? #nfl #bears #bills",
+   "format": "drop race",
+   "matchup": "Caleb vs Allen",
+   "length_sec": 75,
+   "views": 267,
+   "likes": 9,
+   "comments": 0,
+   "shares": 0,
+   "checked_on": "2026-12-12"
+  },
+  {
+   "date_posted_utc": "2026-12-12T03:00",
+   "buffer_id": "6b1bfc5084fb75f5440245e6",
+   "caption": "Lions or Vikings Sunday night, who you got? #nfl #lions #vikings",
+   "format": "turf",
+   "matchup": "Amon-Ra vs Jefferson",
+   "length_sec": 82,
+   "views": 5783,
+   "likes": 40,
+   "comments": 3,
+   "shares": 1,
+   "checked_on": "2026-12-12"
+  },
+  {
+   "date_posted_utc": "2026-12-12T00:00",
+   "buffer_id": "6b1bfc4fbe08e139d32e4a48",
+   "caption": "Jokic or Shai, who's the best player in the world? #nba #nuggets #thunder",
+   "format": "sword duel",
+   "matchup": "Jokic vs Shai",
+   "length_sec": 92,
+   "views": 930,
+   "likes": 11,
+   "comments": 2,
+   "shares": 1,
+   "checked_on": "2026-12-12"
+  },
+  {
+   "date_posted_utc": "2026-12-11T18:00",
+   "buffer_id": "6b1bfb68bb52d4a6e665ca6b",
+   "caption": "Spurs or Celtics in the NBA Cup final, who you got? #nba #spurs #celtics",
+   "format": "plinko race",
+   "matchup": "Spurs vs Celtics logos",
+   "length_sec": 80,
+   "views": 273,
+   "likes": 1,
+   "comments": 1,
+   "shares": 0,
+   "checked_on": "2026-12-12"
+  },
+  {
+   "date_posted_utc": "2026-12-11T15:00",
+   "buffer_id": "6b1bfb30bb52d4a6e665bd4c",
+   "caption": "Seahawks or Eagles Saturday, who you got? #nfl #seahawks #eagles",
+   "format": "turf",
+   "matchup": "JSN vs Saquon",
+   "length_sec": 82,
+   "views": 7206,
+   "likes": 48,
+   "comments": 3,
+   "shares": 0,
+   "checked_on": "2026-12-12"
+  },
+  {
+   "date_posted_utc": "2026-12-11T00:00",
+   "buffer_id": "6b1ab061c25757311ffdd370",
+   "caption": "Luka or Ant, who you got? #nba #lakers #timberwolves",
+   "format": "sword duel",
+   "matchup": "Luka vs Ant",
+   "length_sec": 81,
+   "views": 3772,
+   "likes": 29,
+   "comments": 3,
+   "shares": 2,
+   "checked_on": "2026-12-12"
+  },
+  {
+   "date_posted_utc": "2026-12-11T03:00",
+   "buffer_id": "6b1aaf01ba910e99380f3983",
+   "caption": "Bowers or McBride, who's TE1? #nfl #raiders #cardinals",
+   "format": "turf",
+   "matchup": "Bowers vs McBride",
+   "length_sec": 82,
+   "views": 20809,
+   "likes": 227,
+   "comments": 25,
+   "shares": 6,
+   "checked_on": "2026-12-12"
+  },
+  {
+   "date_posted_utc": "2026-12-10T18:00",
+   "buffer_id": "6b1aaf0159c3064330a5e3e1",
+   "caption": "Vikings or Patriots tonight, who you got? #nfl #vikings #patriots",
+   "format": "plinko race",
+   "matchup": "Vikings vs Patriots logos",
+   "length_sec": 80,
+   "views": 173,
+   "likes": 5,
+   "comments": 0,
+   "shares": 0,
+   "checked_on": "2026-12-12"
+  },
+  {
+   "date_posted_utc": "2026-12-10T21:00",
+   "buffer_id": "6b1aaf0110743a008f043185",
+   "caption": "Bijan or JT, who's the best RB in football? #nfl #falcons #colts",
+   "format": "brick race",
+   "matchup": "Bijan vs JT",
+   "length_sec": 72,
+   "views": 287,
+   "likes": 5,
+   "comments": 2,
+   "shares": 0,
+   "checked_on": "2026-12-12"
+  },
+  {
+   "date_posted_utc": "2026-12-10T15:00",
+   "buffer_id": "6b1aae7259c3064330a5c81f",
+   "caption": "Nuggets or Warriors tonight, who you got? #nba #nuggets #warriors",
+   "format": "turf",
+   "matchup": "Jokic vs Curry",
+   "length_sec": 82,
+   "views": 746,
+   "likes": 7,
+   "comments": 0,
+   "shares": 0,
+   "checked_on": "2026-12-12"
   }
  ],
  "league": {
