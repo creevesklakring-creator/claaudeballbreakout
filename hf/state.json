@@ -1,5 +1,5 @@
 {
- "last_n": 180,
+ "last_n": 184,
  "posts": [
   {
    "n": 173,
@@ -71,6 +71,42 @@
    "file": "hf/queue/GeorgeKittle_SharpNipples.mp4",
    "caption": "Would George Kittle's nipples pop YOUR football? #49ers #georgekittle",
    "buffer_id": "6b1c2a4bb64bd9c0f1d65743"
+  },
+  {
+   "n": 181,
+   "date": "2026-12-12",
+   "page": "football",
+   "slot": "12:00 PM",
+   "file": "hf/queue/SamDarnold_HelmetOnly.mp4",
+   "caption": "Would Sam Darnold really play like THIS? #seahawks #samdarnold",
+   "buffer_id": "6b1d52bfeb81417f3711223e"
+  },
+  {
+   "n": 182,
+   "date": "2026-12-12",
+   "page": "football",
+   "slot": "8:00 PM",
+   "file": "hf/queue/JJMcCarthy_CheekClamp.mp4",
+   "caption": "Is this why J.J. McCarthy can't hold onto the ball? #giants #jjmccarthy",
+   "buffer_id": "6b1d52f66424bceeb21de982"
+  },
+  {
+   "n": 183,
+   "date": "2026-12-12",
+   "page": "basketball",
+   "slot": "2:00 PM",
+   "file": "hf/queue/SGA_BestFriendBibi.mp4",
+   "caption": "Is Bibi the secret to SGA's MVP? #thunder #sga",
+   "buffer_id": "6b1d534ef30f22d706cce040"
+  },
+  {
+   "n": 184,
+   "date": "2026-12-12",
+   "page": "basketball",
+   "slot": "6:00 PM",
+   "file": "hf/queue/AndreDrummond_WNBA.mp4",
+   "caption": "Would Andre Drummond be a FRAUD in the WNBA? #nba #wnba #andredrummond",
+   "buffer_id": "6b1d534f6424bceeb21e05a6"
   }
  ]
 }

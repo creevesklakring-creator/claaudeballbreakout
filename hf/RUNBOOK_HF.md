@@ -24,6 +24,7 @@ ffmpeg must be installed. Video number N = next unused number (check hf/state.js
 
 ## 1b. Hook bank (Carter writes the hooks, Dec 9)
 - Hooks come from hf/hook_bank.md, in order: next 2 unused NFL, next 2 unused NBA. Mark each USED with the date. A hook marked MADE already has a video in hf/queue/: schedule that video, don't remake it.
+- Voice timing (Dec 12): the aligner drifts 1 to 3 s on these scripts. Map each sentence start to ffmpeg silencedetect silence_end times (cross-check with asr.txt words) and write all of them into batch3/fix.json.
 - When a sport has 4 or fewer unused hooks left (2 days), ask Carter in the morning message: "I need 6 NBA hooks and 6 NFL hooks." Ask every day until he sends them.
 - When he sends hooks (in this session or any message), add them to hook_bank.md exactly as written (fix obvious name spellings only) and push.
 - If a sport runs out anyway, write that day's hooks yourself in his style (section 3) and flag them as yours.

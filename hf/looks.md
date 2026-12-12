@@ -12,3 +12,12 @@
 - Spike Lee: Black, older; glasses, gray goatee, Knicks orange/blue cap and jersey.
 - Tyler Herro (MIL): white; short light-brown hair; light stubble.
 - Myles Turner (MIL): Black, medium-brown skin; short hair; beard.
+- Sam Darnold (SEA #14): white; short reddish-brown hair; short full reddish beard (checked vs library headshot Dec 12).
+- Jaxon Smith-Njigba (SEA #11): mixed, light-brown skin; short dark hair; light beard/goatee.
+- Cooper Kupp (SEA #10): white; medium wavy light-brown hair; full light-brown beard.
+- J.J. McCarthy (NYG #18): white; medium wavy brown hair swept back; light stubble (no headshot in library yet).
+- Isaiah Likely (NYG): Black; big curly afro; beard.
+- John Harbaugh (NYG coach): white, older; short gray hair; clean shaven.
+- Shai Gilgeous-Alexander (OKC #2): Black, dark-brown skin; short braids; thin mustache and chin hair.
+- Benjamin Netanyahu: white, older; thick silver-white hair combed back; clean shaven; dark suit.
+- Andre Drummond (NYK #0): Black, dark-brown skin; very short hair; full beard; very big build.
