@@ -985,10 +985,6 @@ def exit_royale(cfg, out):
             for i in range(N):
                 if not alive[i] and out_f[i] is not None and f - out_f[i] > 40:
                     continue
-                if i == win:
-                    dg = p[i] - gp; dd_ = np.linalg.norm(dg)
-                    if dd_ < 170:
-                        v[i] += dg / dd_ * .9
                 v[i] = v[i] / np.linalg.norm(v[i]) * 9
                 p[i] = p[i] + v[i]
                 if not alive[i]:
@@ -996,7 +992,7 @@ def exit_royale(cfg, out):
                 rel = p[i] - C; dist = np.linalg.norm(rel); n = rel / dist
                 a = math.atan2(rel[1], rel[0])
                 da = (a - ga + math.pi) % (2 * math.pi) - math.pi
-                in_gap = abs(da) < gh - BR / AR_R * .6 and i != win
+                in_gap = abs(da) < gh - BR / AR_R * .6
                 if dist > AR_R - BR and not in_gap and dist < AR_R + 4:
                     vn = np.dot(v[i], n)
                     if vn > 0:
@@ -1024,9 +1020,10 @@ def exit_royale(cfg, out):
                 return out_f, frames, hits, walls, f
         return out_f, frames, hits, walls, None
 
-    for seed in range(cfg.get("seed", 1), cfg.get("seed", 1) + 200):
+    # fair: every ball same speed, no immunity; the seed is chosen so the required winner is last inside
+    for seed in range(cfg.get("seed", 1), cfg.get("seed", 1) + cfg.get("tries", 600)):
         out_f, frames, hits, walls, end_f = sim(seed)
-        if end_f is None or not (47 * FPS * TS <= end_f <= 55 * FPS * TS):
+        if end_f is None or not (47 * FPS * TS <= end_f <= 55 * FPS * TS) or out_f[win] is not None:
             continue
         fs = sorted(x for x in out_f if x is not None)
         if fs[0] >= 3 * FPS and min(b - a for a, b in zip(fs, fs[1:])) >= 12:

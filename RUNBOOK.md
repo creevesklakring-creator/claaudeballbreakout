@@ -13,6 +13,10 @@ Schedule: ONE morning run (about 6:40 AM Eastern) makes all 5 of the day's video
 Research ONCE for the whole day, then write the plan into `state/history.json` under `daily_plans["YYYY-MM-DD"]` (4 entries: slot, matchup, format, winner rule, song, title, end_line, caption) and commit it. Later runs reuse it and do no new research.
 - Mix: game picks for today's/tonight's games and player debates people are actually arguing about online right now (statistically close). Look at NFL, NBA, CFB, NHL.
 - INJURY CHECK (Carter, Dec 8): before putting any player in a game video, check the current injury report. If a starter is out or doubtful, don't use him; use another healthy player from that team in library/, or team logo vs team logo.
+- SCHEDULE CHECK (Carter, Dec 12, after a run planned off next week's games): first work out which NFL week is THIS weekend (e.g. Week 14 = Thu Dec 10 to Mon Dec 14) from a schedule page whose game headers show real dates. Every game in the plan must show a date between today and the next Monday. Never use "Week N odds/opening lines" articles or prediction-market lists as the schedule: they often cover the following week. If a game's date isn't on the page, it doesn't go in the plan. Put the date of each game in the morning message.
+- Every player in a game video gets an injury/suspension check for THIS week (team injury report or NFL.com injuries page for that week), not last season's pages.
+- SAME POSITION (Carter, Dec 12): head-to-heads should be QB vs QB, RB vs RB, WR vs WR, TE vs TE, C vs C, etc. whenever a same-position pair exists in library/.
+- BIG FIELDS (Carter, Dec 12): in royales with many teams where it's close, the winner can be a strong non-favorite (e.g. Bears over 49ers in the NFC) to spark comments. Head-to-head games still go to the Vegas favorite.
 - GAME WINNERS = the Vegas favorite. Look up the current spread/moneyline. Same winner for every video about that game that week.
 - Player debates: winner is whoever wins the first fair seeded run (`"winner": "any"`), unless Carter has said otherwise. Carter prefers Luka to win his matchups.
 - No repeat matchups within 7 days (check history).
