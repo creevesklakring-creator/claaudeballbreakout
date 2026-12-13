@@ -21,3 +21,13 @@
 - Shai Gilgeous-Alexander (OKC #2): Black, dark-brown skin; short braids; thin mustache and chin hair.
 - Benjamin Netanyahu: white, older; thick silver-white hair combed back; clean shaven; dark suit.
 - Andre Drummond (NYK #0): Black, dark-brown skin; very short hair; full beard; very big build.
+- Darren Waller (CAR TE): mixed, medium-brown skin; very short buzzed dark hair; light stubble/chin beard; neck tattoos (ESPN headshot, Dec 13, now in library).
+- Tez Johnson (TB WR): Black, medium-dark brown skin; short curly black hair; short beard (ESPN headshot, Dec 13, now in library).
+- Bryce Young (CAR QB): Black, medium-brown skin; short dark hair; light stubble.
+- Dave Canales (CAR coach): light-tan skin; short dark hair; stubble.
+- Baker Mayfield (TB QB): white; short brown hair; full brown beard.
+- Todd Bowles (TB coach): Black, older; short gray hair; gray beard.
+- Yaxel Lendeborg (GSW): light-brown skin; medium curly dark hair; small chin beard.
+- Stephen Curry (GSW #30): light-brown skin; short dark hair; short beard.
+- Rudy Gobert (MIN #27): medium-brown skin; shaved bald head; full dark goatee/beard.
+- Anthony Edwards (MIN #5): Black, dark-brown skin; very short hair; light mustache.

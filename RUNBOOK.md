@@ -42,6 +42,7 @@ VARIETY RULE (Carter, Dec 9, he was frustrated: "all I've seen is 2 different fo
 - `weapon60.py config out.mp4`: SWORD DUEL (2 players, `grow` set: every hit makes your sword longer) or SWORD ROYALE (4 to 6 players, last one standing). Max 2 a day combined with duel unless Carter says otherwise.
 - `royale60.py config out.mp4`: CIRCLE ROYALE, many teams in a big circle, last one standing, seeded HP. Vectorized and fast.
 - `ring60.py`: ring escape, weak performer, rarely.
+- GOAL GAP (`formats.py` puck_goal with `"theme": "football"`, added Dec 13): two logo balls in a round field arena, spinning goalpost gap, each ball through the gap = touchdown (7 pts), 4 quarters. Carter: football games must not look like hockey (no ice, puck, horn). Config: configs/d1213_g3_pit_jax.json. `goals` per quarter picks the seeds; keep total 80 to 88 s (period_sec ~14.5).
 - MOVEMENT: keep paths straight. Use `seek` 0 (or at most 0.005); Carter does not want balls curving toward each other.
 - Copy a config in `configs/` as a template. Change the `seed` start so motion differs from past videos. Pick a `song` from `songs.py` (twinkle, ode_to_joy, jingle_bells, saints, mary_lamb, frere_jacques).
 - weapon60.py: set `"winner": true` on a player to require that winner, and `"out_first": true` to require that player be knocked out first. Both only pick which seed is used; physics is never changed. Conference logos (SEC, Big Ten, Big 12, ACC) are in `library/logos/conf/`.

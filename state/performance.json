@@ -1,8 +1,8 @@
 {
  "insights": [
-  "Dec 12 audit: TURF keeps carrying (Bowers vs McBride 20.8K, Seahawks/Eagles JSN vs Saquon 7.2K, Lions/Vikings 5.8K). Sword duel is mid (Luka/Ant 3.8K, Jokic/Shai 930).",
-  "Plinko (273, 173), drop race (267) and brick race (287) all flopped; logo-only videos trail face videos. Drop race resting; Dec 12 experiment is the exit royale.",
-  "Process fix Dec 12: Dec 11 posts used next week's games (Week 15) as if this weekend. Always confirm the NFL week and game dates first (RUNBOOK section 1)."
+  "Dec 13 audit: EXIT ROYALE is the new top format (NFC top 8, 17.8K views, 575 likes, 33 comments, 28.8s avg watch). TURF stays solid (Stafford/Purdy 9.6K, Bucky/Henry 6.4K, Lions/Vikings 29.1K).",
+  "Flops: plinko (Chiefs/Bengals 187, Spurs/Celtics 331) and sword duel (KAT/Bam 385). Sword duel rested Dec 13; plinko kept only for the daily rule.",
+  "Dec 13 experiment: GOAL GAP (football-themed puck_goal) for MNF Steelers/Jaguars. Judge it on the Dec 14 audit."
  ],
  "posts": [
   {
@@ -645,6 +645,61 @@
    "comments": 0,
    "shares": 0,
    "checked_on": "2026-12-12"
+  },
+  {
+   "date_posted_utc": "2026-12-12T15:00",
+   "buffer_id": "6b1d4fddf30f22d706cbcf30",
+   "caption": "Rams or 49ers Sunday, who you got? #nfl #49ers #rams",
+   "format": "turf",
+   "matchup": "Stafford vs Purdy",
+   "views": 9628,
+   "likes": 66,
+   "comments": 1,
+   "checked_on": "2026-12-13"
+  },
+  {
+   "date_posted_utc": "2026-12-12T18:00",
+   "buffer_id": "6b1d514de4127730e164cc26",
+   "caption": "Chiefs or Bengals Sunday, who you got? #nfl #chiefs #bengals",
+   "format": "plinko race",
+   "matchup": "Chiefs @ Bengals logos",
+   "views": 187,
+   "likes": 1,
+   "comments": 0,
+   "checked_on": "2026-12-13"
+  },
+  {
+   "date_posted_utc": "2026-12-12T21:00",
+   "buffer_id": "6b1d52a8e4127730e1652009",
+   "caption": "Only one NFC team survives. Who you got? #nfl #nfc #bears",
+   "format": "exit royale",
+   "matchup": "NFC top 8",
+   "views": 17824,
+   "likes": 575,
+   "comments": 33,
+   "checked_on": "2026-12-13"
+  },
+  {
+   "date_posted_utc": "2026-12-13T00:00",
+   "buffer_id": "6b1d514ebc9ba00e326bfabf",
+   "caption": "Knicks or Heat tonight, who you got? #nba #knicks #heat",
+   "format": "sword duel",
+   "matchup": "KAT vs Bam",
+   "views": 385,
+   "likes": 7,
+   "comments": 0,
+   "checked_on": "2026-12-13"
+  },
+  {
+   "date_posted_utc": "2026-12-13T03:00",
+   "buffer_id": "6b1d52a8669944ad5fd8c6ef",
+   "caption": "Bucs or Ravens Sunday, who you got? #nfl #ravens #buccaneers",
+   "format": "turf",
+   "matchup": "Bucky Irving vs Henry",
+   "views": 6409,
+   "likes": 31,
+   "comments": 0,
+   "checked_on": "2026-12-13"
   }
  ],
  "league": {

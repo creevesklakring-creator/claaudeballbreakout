@@ -2312,11 +2312,11 @@ def ice_bg(header_h=620):
     return im, d
 
 
-def make_puck(img_path, R):
+def make_puck(img_path, R, leather=False):
     S = 3; D = R * 2 * S
     pk = Image.new("RGBA", (D, D), (0, 0, 0, 0)); d = ImageDraw.Draw(pk)
-    d.ellipse((0, 0, D - 1, D - 1), fill=(14, 14, 16, 255))
-    d.ellipse((S * 3, S * 3, D - 1 - S * 3, D - 1 - S * 3), outline=(70, 70, 76, 255), width=S * 3)
+    d.ellipse((0, 0, D - 1, D - 1), fill=(120, 62, 28, 255) if leather else (14, 14, 16, 255))
+    d.ellipse((S * 3, S * 3, D - 1 - S * 3, D - 1 - S * 3), outline=(250, 250, 250, 255) if leather else (70, 70, 76, 255), width=S * (2 if leather else 3))
     fr = int(R * .87 * S)
     c = D // 2
     d.ellipse((c - fr, c - fr, c + fr, c + fr), fill=(250, 250, 250, 255))
@@ -2334,6 +2334,7 @@ def puck_goal(cfg, out):
     seq = cfg["goals"]                           # list of periods, each a list of team indexes
     PF = int(cfg.get("period_sec", 17) * FPS); CEL = cfg.get("cel_frames", 84); INTRO = 32; ENDC = 45; OUTRO = 5 * FPS
     rng0 = random.Random(cfg.get("seed", 1))
+    FB = cfg.get("theme") == "football"; WS = "hit" if FB else "boards"; HS = "pop" if FB else "clack"
 
     def wrap(a):
         return (a + math.pi) % (2 * math.pi) - math.pi
@@ -2397,9 +2398,9 @@ def puck_goal(cfg, out):
                     T.append(dict(kind="play", per=per, pf=pf + f_, score=list(score), pos=(a_, b_), sc=None))
                 else:
                     T.append(dict(kind="cel", per=per, pf=pf + gl, score=list(score), pos=(a_, b_), sc=who, cf=f_ - gl))
-            sounds += [(g + w, "boards", .3) for w in wl if w < gl] + [(g + h, "clack", .35) for h in ht if h < gl]
+            sounds += [(g + w, WS, .3) for w in wl if w < gl] + [(g + h, HS, .35) for h in ht if h < gl]
             hs = f"file:{cfg['horn_file']}@{cfg.get('horn_sec', 4.2)}" if cfg.get("horn_file") else "horn"
-            sounds += [(g + gl, hs, 1.0), (g + gl + 3, "siren", .22), (g + gl, "cheer", .4)]
+            sounds += ([(g + gl, "boom", .8), (g + gl, "cheer", .6)] if FB else [(g + gl, hs, 1.0), (g + gl + 3, "siren", .22), (g + gl, "cheer", .4)])
             score[who] += 1
             for f_ in range(gl + 1, len(fr)):
                 T[g + f_]["score"] = list(score)
@@ -2412,30 +2413,39 @@ def puck_goal(cfg, out):
                     break
             for f_, (a_, b_, _) in enumerate(fr):
                 T.append(dict(kind="play", per=per, pf=pf + f_, score=list(score), pos=(a_, b_), sc=None))
-            sounds += [(g + w, "boards", .3) for w in wl] + [(g + h, "clack", .35) for h in ht]
+            sounds += [(g + w, WS, .3) for w in wl] + [(g + h, HS, .35) for h in ht]
             g += len(fr)
         last = T[-1]["pos"]
-        sounds.append((g, "horn", .55))
+        sounds.append((g, "boom" if FB else "horn", .55))
         for k in range(ENDC if per < len(seq) - 1 else OUTRO):
             T.append(dict(kind="end" if per < len(seq) - 1 else "final", per=per, pf=PF, score=list(score), pos=last, sc=None, ef=k)); g += 1
     sounds.append((g - OUTRO + 6, "jingle", .8))
     TOT = len(T)
     win = 0 if score[0] > score[1] else 1
-    pucks = [make_puck(t["img"], PR) for t in teams]
-    minis = [make_puck(t["img"], 46) for t in teams]
-    bg, d = ice_bg()
-    # arena ice
-    ar = 2 * (RR + 26)
-    d.ellipse((C[0] - RR, C[1] - RR, C[0] + RR, C[1] + RR), fill=(238, 245, 250, 255))
-    d.ellipse((C[0] - 140, C[1] - 140, C[0] + 140, C[1] + 140), outline=(200, 30, 40, 255), width=6)
-    d.ellipse((C[0] - 12, C[1] - 12, C[0] + 12, C[1] + 12), fill=(200, 30, 40, 255))
-    d.line((C[0] - RR, C[1], C[0] + RR, C[1]), fill=(200, 30, 40, 120), width=4)
+    pucks = [make_puck(t["img"], PR, FB) for t in teams]
+    minis = [make_puck(t["img"], 46, FB) for t in teams]
+    FB = cfg.get("theme") == "football"
+    if FB:
+        bg, d = field_bg(620)
+        d.ellipse((C[0] - RR, C[1] - RR, C[0] + RR, C[1] + RR), fill=(40, 118, 44, 255))
+        for k in range(-3, 4):
+            x_ = C[0] + k * 96; hw = math.sqrt(max(0, RR ** 2 - (k * 96) ** 2))
+            d.line((x_, C[1] - hw, x_, C[1] + hw), fill=(255, 255, 255, 150), width=4)
+        d.ellipse((C[0] - 70, C[1] - 70, C[0] + 70, C[1] + 70), outline=(255, 255, 255, 200), width=5)
+    else:
+        bg, d = ice_bg()
+        d.ellipse((C[0] - RR, C[1] - RR, C[0] + RR, C[1] + RR), fill=(238, 245, 250, 255))
+        d.ellipse((C[0] - 140, C[1] - 140, C[0] + 140, C[1] + 140), outline=(200, 30, 40, 255), width=6)
+        d.ellipse((C[0] - 12, C[1] - 12, C[0] + 12, C[1] + 12), fill=(200, 30, 40, 255))
+        d.line((C[0] - RR, C[1], C[0] + RR, C[1]), fill=(200, 30, 40, 120), width=4)
+    PTS = cfg.get("points", 7 if FB else 1)
+    ACC = (255, 196, 30, 255) if FB else (200, 24, 36, 255)
     tc = [lighten(hexc(t["color"]), .15) for t in teams]
     rd.versus_line(d, 200, teams[0]["name"], teams[1]["name"], tc[0], tc[1], maxw=860)
     text(d, (W // 2, 272), cfg["info"], fit_text(cfg["info"], 860, 32), (200, 205, 215, 255), stroke=4, sfill=(0, 0, 0, 255))
     wr = Writer(out, sounds, dur=TOT / FPS)
     rng = random.Random(5); parts = []
-    pname = ["1ST PERIOD", "2ND PERIOD", "3RD PERIOD"]
+    pname = ["1ST QUARTER", "2ND QUARTER", "3RD QUARTER", "4TH QUARTER"] if FB else ["1ST PERIOD", "2ND PERIOD", "3RD PERIOD"]
     for gi, st in enumerate(T):
         frame = bg.copy(); dd = ImageDraw.Draw(frame)
         ga = (OM * gi) % (2 * math.pi); a0, a1 = math.degrees(ga + GH), math.degrees(ga - GH) + 360
@@ -2449,23 +2459,28 @@ def puck_goal(cfg, out):
             gl_ = Image.new("RGBA", (W, H), (0, 0, 0, 0)); gd = ImageDraw.Draw(gl_)
             q = C + np.array([math.cos(ga), math.sin(ga)]) * (RR + 40)
             for rr_, al_ in ((260, 40), (180, 60), (110, 90)):
-                gd.ellipse((q[0] - rr_, q[1] - rr_, q[0] + rr_, q[1] + rr_), fill=(255, 30, 30, al_ if goal_lit else al_ // 3))
+                gd.ellipse((q[0] - rr_, q[1] - rr_, q[0] + rr_, q[1] + rr_), fill=((255, 200, 40) if FB else (255, 30, 30)) + (al_ if goal_lit else al_ // 3,))
             sa = st["cf"] * .35
             for k_ in range(2):
                 a_ = sa + k_ * math.pi
-                gd.polygon([tuple(q), tuple(q + 420 * np.array([math.cos(a_ - .18), math.sin(a_ - .18)])), tuple(q + 420 * np.array([math.cos(a_ + .18), math.sin(a_ + .18)]))], fill=(255, 40, 40, 70))
+                gd.polygon([tuple(q), tuple(q + 420 * np.array([math.cos(a_ - .18), math.sin(a_ - .18)])), tuple(q + 420 * np.array([math.cos(a_ + .18), math.sin(a_ + .18)]))], fill=((255, 210, 60) if FB else (255, 40, 40)) + (70,))
             frame.alpha_composite(gl_)
-        dd.polygon(net, fill=(255, 120, 110, 255) if goal_lit else (226, 232, 240, 255), outline=(200, 24, 36, 255), width=7)
-        for k in range(1, 6):
+        if FB:
+            for q_ in (p1, p2):
+                dd.line((tuple(q_), tuple(q_ + o * 1.6)), fill=(255, 205, 40, 255), width=12)
+            dd.line((tuple(p1 + o * .5), tuple(p2 + o * .5)), fill=(255, 205, 40, 255), width=12)
+        else:
+          dd.polygon(net, fill=(255, 120, 110, 255) if goal_lit else (226, 232, 240, 255), outline=ACC, width=7)
+        for k in (range(1, 6) if not FB else []):
             q1 = p1 + (p2 - p1) * k / 6; dd.line((tuple(q1), tuple(q1 + o)), fill=(150, 160, 175, 255), width=2)
-        for k in range(1, 3):
+        for k in (range(1, 3) if not FB else []):
             q = p1 + o * k / 3; dd.line((tuple(q), tuple(p2 + o * k / 3)), fill=(150, 160, 175, 255), width=2)
         # boards
         dd.arc((C[0] - RR - 26, C[1] - RR - 26, C[0] + RR + 26, C[1] + RR + 26), a0, a1, fill=(12, 12, 16, 255), width=30)
         dd.arc((C[0] - RR - 22, C[1] - RR - 22, C[0] + RR + 22, C[1] + RR + 22), a0, a1, fill=(250, 250, 252, 255), width=20)
-        dd.arc((C[0] - RR - 8, C[1] - RR - 8, C[0] + RR + 8, C[1] + RR + 8), a0, a1, fill=(200, 24, 36, 255), width=6)
+        dd.arc((C[0] - RR - 8, C[1] - RR - 8, C[0] + RR + 8, C[1] + RR + 8), a0, a1, fill=ACC, width=6)
         for q in (p1, p2):
-            dd.ellipse((q[0] - 13, q[1] - 13, q[0] + 13, q[1] + 13), fill=(200, 24, 36, 255), outline=(10, 10, 12, 255), width=3)
+            dd.ellipse((q[0] - 13, q[1] - 13, q[0] + 13, q[1] + 13), fill=ACC, outline=(10, 10, 12, 255), width=3)
         # pucks
         for i in range(2):
             x, y = st["pos"][i]
@@ -2476,30 +2491,30 @@ def puck_goal(cfg, out):
             frame.alpha_composite(im, (int(x - PR), int(y - PR)))
         # scoreboard
         bx0, bx1, by0, by1 = 100, 980, 318, 486
-        dd.rounded_rectangle((bx0, by0, bx1, by1), 22, fill=(16, 16, 20, 255), outline=(200, 24, 36, 255), width=5)
+        dd.rounded_rectangle((bx0, by0, bx1, by1), 22, fill=(16, 16, 20, 255), outline=ACC, width=5)
         for i, (lx, sx) in enumerate(((180, 330), (900, 750))):
             frame.alpha_composite(minis[i], (lx - 46, (by0 + by1) // 2 - 46))
             pop = st["kind"] == "cel" and st["sc"] == i and st["cf"] < 10
-            text(dd, (sx, (by0 + by1) // 2), str(st["score"][i]), 112 if pop else 96, tc[i] if not pop else GOLD, stroke=7, sfill=(0, 0, 0, 255))
+            text(dd, (sx, (by0 + by1) // 2), str(st["score"][i] * PTS), 112 if pop else 96, tc[i] if not pop else GOLD, stroke=7, sfill=(0, 0, 0, 255))
         if st["kind"] == "final":
             text(dd, (W // 2, 372), "FINAL", 46, (220, 220, 228, 255), stroke=4, sfill=(0, 0, 0, 255))
-            text(dd, (W // 2, 436), f"{st['score'][0]} - {st['score'][1]}", 50, GOLD, stroke=5, sfill=(0, 0, 0, 255))
+            text(dd, (W // 2, 436), f"{st['score'][0] * PTS} - {st['score'][1] * PTS}", 50, GOLD, stroke=5, sfill=(0, 0, 0, 255))
         else:
-            secs = int(round(1200 * (1 - st["pf"] / PF)))
+            secs = int(round((900 if FB else 1200) * (1 - st["pf"] / PF)))
             text(dd, (W // 2, 372), pname[st["per"]], 40, (220, 220, 228, 255), stroke=4, sfill=(0, 0, 0, 255))
             text(dd, (W // 2, 436), f"{secs // 60}:{secs % 60:02d}", 62, GOLD, stroke=6, sfill=(0, 0, 0, 255))
         # callout line
         if st["kind"] == "cel":
-            t1 = f"{teams[st['sc']]['name']} GOAL!"
+            t1 = f"{teams[st['sc']]['name']} {'TOUCHDOWN' if FB else 'GOAL'}!"
             text(dd, (W // 2, 555), t1, int(fit_text(t1, 860, 74) * (1 + max(0, 6 - st["cf"]) * .04)), tc[st["sc"]], stroke=8, sfill=(0, 0, 0, 255))
         elif st["kind"] == "intro":
-            text(dd, (W // 2, 555), pname[st["per"]].replace("PERIOD", "PERIOD: DROP THE PUCK"), 46, WHITE, stroke=6, sfill=(0, 0, 0, 255))
+            text(dd, (W // 2, 555), (pname[st["per"]] + ": KICKOFF") if FB else pname[st["per"]].replace("PERIOD", "PERIOD: DROP THE PUCK"), 46, WHITE, stroke=6, sfill=(0, 0, 0, 255))
         elif st["kind"] == "end":
             text(dd, (W // 2, 555), f"END OF THE {pname[st['per']].split()[0]}", 52, WHITE, stroke=6, sfill=(0, 0, 0, 255))
         elif st["kind"] == "final":
             win_banner(dd, st["ef"], 0, teams[win], cfg["end_line"], y=560)
         else:
-            text(dd, (W // 2, 555), "PUCK IN THE NET = GOAL", 40, (200, 205, 215, 255), stroke=5, sfill=(0, 0, 0, 255))
+            text(dd, (W // 2, 555), cfg.get("rule_line", "PUCK IN THE NET = GOAL"), 40, (200, 205, 215, 255), stroke=5, sfill=(0, 0, 0, 255))
         if st["kind"] == "cel" and st["cf"] == 1:
             q = C + np.array([math.cos(ga), math.sin(ga)]) * (RR + 30)
             parts += confetti(rng, q[0], q[1], [hexc(teams[st["sc"]]["color"]), WHITE, (255, 60, 60, 255)], 50)
