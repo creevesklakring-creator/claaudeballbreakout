@@ -916,5 +916,11 @@
    "buffer_id": "6b17069ee7d5a4fe707fe523",
    "status": "sent"
   }
- ]
+ ],
+ "carter_requests": {
+  "2026-12-13": [
+   "Make an AFC contenders exit royale today (NFC one did really well). Use the fixed exit royale in formats.py.",
+   "Sounds must be consistent: every collision and wall bounce plays a sound (formats.py fixed Dec 13)."
+  ]
+ }
 }

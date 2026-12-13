@@ -58,6 +58,7 @@ VARIETY RULE (Carter, Dec 9, he was frustrated: "all I've seen is 2 different fo
 - Keep it simple: title, faces next to names in the A vs B line, rule, bar/HP, clock, arena.
 - Text centered, faces/logos big, nothing covers the arena. Dark masculine look; background matches the sport.
 - Wall bounces play a song (one note per bounce). MIX IT UP (Carter, Dec 9): not every video is a song. About half the videos each day use a satisfying bounce sound instead: set "song" to one of sfx_marble, sfx_pop, sfx_drop, sfx_chime, sfx_kalimba, sfx_wood, sfx_tap (songs.py SFX; pitch walks a pentatonic scale so it never sounds flat). Vary which ones, log the sound in history.json, and let the audit say which sounds do best. Sword hits play the oof (library/sounds/oof.wav); knockouts play the Wilhelm scream (library/sounds/wilhelm.wav). Carter, Dec 7.
+- SOUND CONSISTENCY (Carter, Dec 13): every ball-ball hit and every wall bounce must make a sound, every time, at the same volume for the same kind of contact. Never thin out sounds (no [::2]/[::3] sampling). Fixed in formats.py Dec 13 (exit royale had skipped every other hit and 3 of 4 wall bounces). When self-checking, listen for silent contacts.
 - Dropped formats, never use: HP ball duel, grow race, string cut, string circle.
 
 ## 3b. Text size and TikTok UI (Carter, Dec 9)
@@ -96,6 +97,9 @@ Chrome/TikTok Studio is NOT used. The run is cloud-only and cannot reach Carter'
 
 ## 6b2. Weekly report
 - Dropped (Carter, Dec 9: forget the follower count). Don't ask him for follower numbers.
+
+## 6c0. Exit royale (Carter, Dec 13)
+- The NFC exit royale (Dec 12, Bears win) did really well. Dec 13: make an AFC contenders exit royale (top 8 AFC teams by current record, verified for THIS season and week). Winner can be a strong non-favorite to spark comments (big-field rule). It's now in regular rotation; it does not count as the day's new experiment.
 
 ## 6c. Experiment (one slot per day, slot 3)
 - Slot 3 is the experiment slot: either a new format or a real twist on an existing one (new arena, new weapon type, team-vs-team, bracket/series part, different hook or title style).

@@ -322,7 +322,7 @@ def paint_war(cfg, out):
     else:
         versus_header(d, cfg)
     d.rectangle((AR[0] - 12, AR[1] - 12, AR[2] + 12, AR[3] + 12), fill=(10, 12, 18, 255))
-    sounds = [(f, "hit", .8) for f, _ in hits if f < END] + [(w, "tick", .1) for w in walls[::3] if w < END]
+    sounds = [(f, "hit", .8) for f, _ in hits if f < END] + [(w, "tick", .1) for w in walls if w < END]
     sounds += [(END, "boom", .7), (END + 10, "jingle", .6)]
     wr = Writer(out, sounds, dur=TOTAL / FPS)
     own = -np.ones((gh, gw), np.int8)
@@ -885,7 +885,7 @@ def ring_break(cfg, out):
         deg = MELODY[j % len(MELODY)]
         fr = 261.63 * 2 ** ((deg + 12 * (k >= N * 2 // 3)) / 12)
         sounds.append((bf, f"note:{fr:.2f}", .55))
-    sounds += [(b, "tick", .06) for b in sorted(set(bounces))[::2] if b < esc_f]
+    sounds += [(b, "tick", .06) for b in sorted(set(bounces)) if b < esc_f]
     sounds += [(esc_f, "boom", .5), (esc_f + 4, "jingle", .8)]
     wr = Writer(out, sounds)
     rng = random.Random(11)
@@ -1047,7 +1047,7 @@ def exit_royale(cfg, out):
     m = Image.new("L", ar.size, 0); ImageDraw.Draw(m).ellipse((0, 0, 2 * AR_R - 1, 2 * AR_R - 1), fill=255)
     arena = Image.new("RGBA", ar.size, (0, 0, 0, 0)); arena.paste(ar, (0, 0), m)
     bg.alpha_composite(arena, (int(C[0] - AR_R), int(C[1] - AR_R)))
-    sounds = [(h, "hit", .25) for h in sorted(set(hits))[::2]] + [(w, "tick", .08) for w in walls[::4]]
+    sounds = [(h, "hit", .35) for h in sorted(set(hits))] + [(w, "tick", .15) for w in sorted(set(walls))]
     for i in order:
         sounds += [(out_f[i], "whoosh", .4), (out_f[i] + 2, "pop", .6)]
     sounds += [(end_f, "boom", .5), (end_f + 5, "jingle", .9)]
@@ -1236,7 +1236,7 @@ def orb_race(cfg, out):
         if owner[k_] >= 0:
             per_f[eat_f[k_]] = per_f.get(eat_f[k_], 0) + 1
     sounds = [(fr, "pop", min(.5, .12 + .05 * n)) for fr, n in per_f.items()]
-    sounds += [(b_, "tick", .05) for b_ in sorted(set(bounces))[::3]]
+    sounds += [(b_, "tick", .05) for b_ in sorted(set(bounces))]
     sounds += [(END, "boom", .4), (END + 4, "jingle", .9)]
     wr = Writer(out, sounds)
     order = np.argsort(eat_f)
@@ -1388,7 +1388,7 @@ def orb_solo(cfg, out):
         for fe in r["eat"][r["eat"] >= 0]:
             per[int(fe)] = per.get(int(fe), 0) + 1
         sounds += [(s0 + fr, "pop", min(.45, .1 + .05 * n)) for fr, n in per.items()]
-        sounds += [(s0 + b_, "tick", .07) for b_ in r["bounces"][::2]]
+        sounds += [(s0 + b_, "tick", .07) for b_ in r["bounces"]]
         sounds.append((s0 + RUN, "coin", .6))
     sounds += [(END + 4, "jingle", .9), (END, "boom", .3)]
     wr = Writer(out, sounds)
@@ -2618,7 +2618,7 @@ def drop_race(cfg, out):
     for x, y in pegs:
         d.ellipse((x - PR, y - PR, x + PR, y + PR), fill=(225, 228, 235, 255), outline=(0, 0, 0, 255), width=3)
     d.rectangle((X0, BOT - 10, X1, BOT), fill=(255, 212, 59, 255))
-    sounds = [(h, "tick", .12) for h in sorted(set(hits))[::2] if h < end] + [(f_, "coin", .7) for f_, _ in lapf if f_ <= end]
+    sounds = [(h, "tick", .12) for h in sorted(set(hits)) if h < end] + [(f_, "coin", .7) for f_, _ in lapf if f_ <= end]
     sounds += [(end, "boom", .6), (end + 4, "jingle", .9)]
     wr = Writer(out, sounds, dur=TOT / FPS)
     rng = random.Random(2); parts = []; pops = []
