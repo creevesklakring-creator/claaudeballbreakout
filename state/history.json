@@ -296,6 +296,46 @@
    "caption": "Lions or Vikings Sunday night, who you got? #nfl #lions #vikings",
    "status": "scheduled",
    "buffer_id": "6b1bfc5084fb75f5440245e6"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": 1,
+   "format": "turf",
+   "matchup": "Colts @ Eagles (Sun Dec 13, 1 PM): Jonathan Taylor vs Saquon Barkley",
+   "buffer_id": "6b1ea1db74fb1334095620e4",
+   "file": "queue/2026-12-13_slot1_jt_saquon.mp4"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": 2,
+   "format": "plinko race",
+   "matchup": "Giants @ Seahawks (Sun Dec 13, 4:25 PM), logos",
+   "buffer_id": "6b1ea7144e5641fbccc88fbf",
+   "file": "queue/2026-12-13_slot2_giants_seahawks_plinko.mp4"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": 3,
+   "format": "goal gap",
+   "matchup": "Steelers @ Jaguars (MNF Mon Dec 14, 8:15 PM), logos",
+   "buffer_id": "6b1ea7504e5641fbccc8a143",
+   "file": "queue/2026-12-13_slot3_pit_jax_goalgap.mp4"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": 4,
+   "format": "exit royale",
+   "matchup": "AFC top 8 (BUF, DEN, KC, JAX, PIT, CIN, NE, CLE)",
+   "buffer_id": "6b1ea36acc218f1d97ab1ee5",
+   "file": "queue/2026-12-13_slot4_afc_exit_royale.mp4"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": 5,
+   "format": "turf",
+   "matchup": "Ja'Marr Chase vs Puka Nacua: WHO'S THE BETTER RECEIVER?",
+   "buffer_id": "6b1ea4a174fb13340956fc5b",
+   "file": "queue/2026-12-13_slot5_chase_puka.mp4"
   }
  ],
  "daily_plans": {
@@ -733,6 +773,84 @@
     "length_sec": 82,
     "seed": 9640,
     "buffer_id": "6b1d52a8669944ad5fd8c6ef",
+    "status": "scheduled"
+   }
+  ],
+  "2026-12-13": [
+   {
+    "slot": 1,
+    "post_time": "10:00 AM ET",
+    "format": "turf",
+    "matchup": "Colts @ Eagles (Sun Dec 13, 1 PM): Jonathan Taylor vs Saquon Barkley",
+    "winner": "SAQUON",
+    "winner_rule": "Vegas favorite: PHI ML -154 (ESPN via 6abc)",
+    "song": "sfx_kalimba",
+    "caption": "Colts or Eagles today, who you got? #nfl #eagles #colts",
+    "file": "queue/2026-12-13_slot1_jt_saquon.mp4",
+    "config": "configs/d1213_t1_jt_saquon.json",
+    "length_sec": 82,
+    "buffer_id": "6b1ea1db74fb1334095620e4",
+    "status": "scheduled"
+   },
+   {
+    "slot": 2,
+    "post_time": "1:00 PM ET",
+    "format": "plinko race",
+    "matchup": "Giants @ Seahawks (Sun Dec 13, 4:25 PM), logos",
+    "winner": "SEAHAWKS",
+    "winner_rule": "Vegas favorite: SEA ML -418",
+    "song": "ode_to_joy",
+    "caption": "Giants or Seahawks today, who you got? #nfl #seahawks #giants",
+    "file": "queue/2026-12-13_slot2_giants_seahawks_plinko.mp4",
+    "config": "configs/d1213_p2_giants_seahawks.json",
+    "length_sec": 80,
+    "buffer_id": "6b1ea7144e5641fbccc88fbf",
+    "status": "scheduled"
+   },
+   {
+    "slot": 3,
+    "post_time": "4:00 PM ET",
+    "format": "goal gap",
+    "matchup": "Steelers @ Jaguars (MNF Mon Dec 14, 8:15 PM), logos",
+    "winner": "JAGUARS",
+    "winner_rule": "Vegas favorite: JAX -6.5 (Covers)",
+    "song": "built-in sfx (thud, cheer)",
+    "caption": "Steelers or Jaguars Monday night, who you got? #nfl #jaguars #steelers",
+    "file": "queue/2026-12-13_slot3_pit_jax_goalgap.mp4",
+    "config": "configs/d1213_g3_pit_jax.json",
+    "length_sec": 85.6,
+    "buffer_id": "6b1ea7504e5641fbccc8a143",
+    "status": "scheduled",
+    "experiment": "first GOAL GAP on SBB: football-themed puck_goal (field arena, goalpost gap, touchdowns, quarters); Carter asked it not look like hockey"
+   },
+   {
+    "slot": 4,
+    "post_time": "7:00 PM ET",
+    "format": "exit royale",
+    "matchup": "AFC top 8 (BUF, DEN, KC, JAX, PIT, CIN, NE, CLE)",
+    "winner": "CHIEFS",
+    "winner_rule": "Carter (Dec 13 reply): Chiefs win, not Broncos",
+    "song": "built-in sfx",
+    "caption": "Only one AFC team survives. Who you got? #nfl #afc #chiefs",
+    "file": "queue/2026-12-13_slot4_afc_exit_royale.mp4",
+    "config": "configs/d1213_x4_afc_exit.json",
+    "length_sec": 80,
+    "buffer_id": "6b1ea36acc218f1d97ab1ee5",
+    "status": "scheduled"
+   },
+   {
+    "slot": 5,
+    "post_time": "10:00 PM ET",
+    "format": "turf",
+    "matchup": "Ja'Marr Chase vs Puka Nacua: WHO'S THE BETTER RECEIVER?",
+    "winner": "CHASE",
+    "winner_rule": "fair seeded run (winner any); title per Carter Dec 13",
+    "song": "saints",
+    "caption": "Chase or Puka, who's the better receiver? #nfl #bengals #rams",
+    "file": "queue/2026-12-13_slot5_chase_puka.mp4",
+    "config": "configs/d1213_t5_chase_puka.json",
+    "length_sec": 82,
+    "buffer_id": "6b1ea4a174fb13340956fc5b",
     "status": "scheduled"
    }
   ]
