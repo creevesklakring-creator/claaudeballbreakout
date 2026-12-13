@@ -1,8 +1,8 @@
 # Sports Ball Breakout: scheduled video runbook
 
 Carter's TikTok: @sportsballbreakout_ (Sports Ball Breakout). Physics-sim sports videos: real players/teams are balls, the result settles a debate.
-Schedule: ONE morning run (about 6:40 AM Eastern) makes all 5 of the day's videos and schedules them for 10:00 AM, 1:00 PM, 4:00 PM, 7:00 PM and 10:00 PM Eastern after Carter replies POST once.
-- Slot 1 = 10 AM, slot 2 = 1 PM, slot 3 = 4 PM (experiment slot), slot 4 = 7 PM, slot 5 = 10 PM (open slot from Dec 10: whatever you think will do best; lean on what the audit says is winning, e.g. NFL player turf or a big logo royale). The audit (6b) runs every morning on yesterday's posts.
+Schedule: ONE morning run (about 8:23 AM Eastern) makes all 6 of the day's videos and schedules them for 10:00 AM, 1:00 PM, 3:00 PM, 4:00 PM, 7:00 PM and 10:00 PM Eastern after Carter replies POST once (or at 9:00 AM with no reply).
+- 6 videos a day from Dec 14 (Carter, Dec 13: "add one more ball bouncing video, 3pm is good"). Slot 1 = 10 AM, slot 2 = 1 PM, slot 2b = 3 PM (regular slot, any proven format), slot 3 = 4 PM (experiment slot), slot 4 = 7 PM, slot 5 = 10 PM (open slot from Dec 10: whatever you think will do best; lean on what the audit says is winning, e.g. NFL player turf or a big logo royale). The audit (6b) runs every morning on yesterday's posts.
 
 ## 0. Setup (every run)
 - Clone this repo, `cd` into it. Run everything from the repo root (configs use relative `library/...` paths).
@@ -32,7 +32,7 @@ Research ONCE for the whole day, then write the plan into `state/history.json` u
 
 ## 2. Formats (60fps renderers)
 VARIETY RULE (Carter, Dec 9, he was frustrated: "all I've seen is 2 different formats"):
-- Every day's 5 videos must use at least 4 DIFFERENT formats. No format more than twice a day, and never the same format in back-to-back slots.
+- Every day's 6 videos must use at least 4 DIFFERENT formats. No format more than twice a day, and never the same format in back-to-back slots.
 - PLINKO RACE (`formats.py` plinko) goes in at least once a day for now. Upgrade it to the 60fps style if it looks worse than turf/weapon.
 - Rotate through everything: turf, sword duel, sword royale, circle royale, plinko race, paint war, ring escape, ring break (formats.py), plus new formats from the experiment slot. Look at what other sports physics/ball-race pages post (search the web) for new format ideas and build them.
 - Judge each format by its own numbers in performance.json, not by a hunch. If a format flops twice in a row, rest it for a week and try something new in its place. If a new one beats the page average, add it to rotation. Write what you tried and why in the morning message so Carter can see the mix.
@@ -86,9 +86,9 @@ Chrome/TikTok Studio is NOT used. The run is cloud-only and cannot reach Carter'
 - For each video: `create_post` with channelId, schedulingType "automatic", mode "customScheduled", dueAt = slot time with the Eastern offset (e.g. 2026-12-07T10:00:00-05:00), text = planned caption, assets = [{video: {url: <raw link>}}]. If a slot time has passed, use the next free hour.
 - Confirm each returns status "scheduled" with no error and the right video duration. Save the Buffer post id in history.json.
 - Do NOT delete a video from `queue/` until its post shows as "sent" in Buffer (list_posts). Each run, delete queue files whose posts are sent.
-- Buffer free plan: max 10 scheduled posts at once, 3 channels.
+- Buffer free plan: max 10 scheduled posts at once, 3 channels. From Dec 14 a full day is exactly 10 (6 SBB + 4 HF): schedule everything in the same morning only after yesterday's posts have all gone out; if Buffer blocks one, tell Carter and send the file with caption and time.
 - If Buffer rejects a video, send Carter the file with SendUserFile plus its caption and time, and say which one failed.
-- ONE SendUserMessage to Carter listing all 5: time, matchup, winner and why, caption, status in Buffer.
+- ONE SendUserMessage to Carter listing all 6: time, matchup, winner and why, caption, status in Buffer.
 
 ## 6b. Audit what works (every morning run)
 - Use Buffer list_posts with includeMetrics true (status sent, last 14 days) to read views, likes and comments. TikTok Studio is not reachable.

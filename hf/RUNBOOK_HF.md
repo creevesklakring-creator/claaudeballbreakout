@@ -18,7 +18,7 @@ ffmpeg must be installed. Video number N = next unused number (check hf/state.js
 - Buffer org "My organization" 6b16a7860e3ffb97dc6d3969, timezone America/New_York.
 - @hypothetically.football channel 6b19b8af5ead0a865d73e4e0: 12:00 PM and 8:00 PM Eastern.
 - @hypotheticallybasketball channel 6b19c3165ead0a865d748e91: 2:00 PM and 6:00 PM Eastern.
-- Re-check ids with list_channels if a call fails. Free plan: max 10 scheduled posts total across all pages (Sports Ball Breakout uses 5).
+- Re-check ids with list_channels if a call fails. Free plan: max 10 scheduled posts total across all pages (Sports Ball Breakout uses 6 from Dec 14, so a full day is exactly 10).
 - Post like RUNBOOK.md section 6: push MP4 to hf/queue/ on main, confirm the raw.githubusercontent.com link returns 200, then create_post with schedulingType "automatic", mode "customScheduled", dueAt with -05:00, assets=[{video:{url:<raw link>}}]. Confirm status scheduled.
 - Delete hf/queue files whose posts show sent.
 
