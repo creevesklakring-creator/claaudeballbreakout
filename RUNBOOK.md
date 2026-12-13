@@ -86,7 +86,7 @@ Chrome/TikTok Studio is NOT used. The run is cloud-only and cannot reach Carter'
 - For each video: `create_post` with channelId, schedulingType "automatic", mode "customScheduled", dueAt = slot time with the Eastern offset (e.g. 2026-12-07T10:00:00-05:00), text = planned caption, assets = [{video: {url: <raw link>}}]. If a slot time has passed, use the next free hour.
 - Confirm each returns status "scheduled" with no error and the right video duration. Save the Buffer post id in history.json.
 - Do NOT delete a video from `queue/` until its post shows as "sent" in Buffer (list_posts). Each run, delete queue files whose posts are sent.
-- Buffer free plan: max 10 scheduled posts at once, 3 channels. From Dec 14 a full day is exactly 10 (6 SBB + 4 HF): schedule everything in the same morning only after yesterday's posts have all gone out; if Buffer blocks one, tell Carter and send the file with caption and time.
+- Buffer free plan (checked Dec 13, support.buffer.com 'How many posts can I schedule in advance'): 10 scheduled posts PER CHANNEL at one time (up to 30 across 3 channels), not per Buffer account. No daily cap from Buffer; TikTok allows 25 posts per 24 hours. So Sports Ball Breakout can hold up to 10 queued posts on its own.
 - If Buffer rejects a video, send Carter the file with SendUserFile plus its caption and time, and say which one failed.
 - ONE SendUserMessage to Carter listing all 6: time, matchup, winner and why, caption, status in Buffer.
 
