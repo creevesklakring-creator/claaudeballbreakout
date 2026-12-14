@@ -336,6 +336,54 @@
    "matchup": "Ja'Marr Chase vs Puka Nacua: WHO'S THE BETTER RECEIVER?",
    "buffer_id": "6b1ea4a174fb13340956fc5b",
    "file": "queue/2026-12-13_slot5_chase_puka.mp4"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": 1,
+   "format": "turf",
+   "matchup": "CFP first round: Tennessee vs Iowa, logos",
+   "buffer_id": "6b1ffa140341c2c04f354747",
+   "file": "queue/2026-12-14_slot1_tenn_iowa_turf.mp4"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": 2,
+   "format": "plinko race",
+   "matchup": "Warriors @ Grizzlies (Mon Dec 14, 8 PM), logos",
+   "buffer_id": "6b1ffbd74cf49780cd109b78",
+   "file": "queue/2026-12-14_slot2_gsw_mem_plinko.mp4"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": 3,
+   "format": "exit royale",
+   "matchup": "NBA contenders 8 (OKC, DEN, SAS, BOS, NYK, CLE, HOU, MIN)",
+   "buffer_id": "6b1ffc8619a737144a63141b",
+   "file": "queue/2026-12-14_slot3_nba_exit_royale.mp4"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": 4,
+   "format": "goal gap",
+   "matchup": "TNF Chargers vs 49ers (Thu Dec 17, 8:15 PM), logos",
+   "buffer_id": "6b1ffd25c5ac52fe57d78ef1",
+   "file": "queue/2026-12-14_slot4_lac_sf_goalgap.mp4"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": 5,
+   "format": "exit royale",
+   "matchup": "CFP first-round 8 (TENN, IOWA, TEX, BSU, MIA, TTU, IU, BYU)",
+   "buffer_id": "6b1ffdbbaccf736f2e61eea0",
+   "file": "queue/2026-12-14_slot5_cfp_exit_royale.mp4"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": 6,
+   "format": "turf",
+   "matchup": "Brock Bowers vs Travis Kelce: WHO'S THE BEST TIGHT END?",
+   "buffer_id": "6b1ffe634cf49780cd119646",
+   "file": "queue/2026-12-14_slot6_bowers_kelce.mp4"
   }
  ],
  "daily_plans": {
@@ -853,15 +901,96 @@
     "buffer_id": "6b1ea4a174fb13340956fc5b",
     "status": "scheduled"
    }
+  ],
+  "2026-12-14": [
+   {
+    "slot": 1,
+    "post_time": "10:00 AM ET",
+    "format": "turf",
+    "matchup": "CFP first round: Tennessee vs Iowa, logos",
+    "winner": "TENNESSEE",
+    "winner_rule": "Carter request + Vegas favorite TENN -6.5",
+    "caption": "Tennessee or Iowa, who you got? CFP first round #collegefootball #vols #iowa",
+    "file": "queue/2026-12-14_slot1_tenn_iowa_turf.mp4",
+    "config": "configs/d1214_t1_tenn_iowa.json",
+    "buffer_id": "6b1ffa140341c2c04f354747",
+    "status": "scheduled",
+    "note": "made in Carter's live session: the 8:23 daily task was paused (laptop offline)"
+   },
+   {
+    "slot": 2,
+    "post_time": "1:00 PM ET",
+    "format": "plinko race",
+    "matchup": "Warriors @ Grizzlies (Mon Dec 14, 8 PM), logos",
+    "winner": "WARRIORS",
+    "winner_rule": "Vegas favorite GS -1.5 (fantasydata)",
+    "caption": "Warriors or Grizzlies tonight, who you got? #nba #warriors #grizzlies",
+    "file": "queue/2026-12-14_slot2_gsw_mem_plinko.mp4",
+    "config": "configs/d1214_p2_gsw_mem.json",
+    "buffer_id": "6b1ffbd74cf49780cd109b78",
+    "status": "scheduled",
+    "note": "made in Carter's live session: the 8:23 daily task was paused (laptop offline)"
+   },
+   {
+    "slot": 3,
+    "post_time": "3:00 PM ET",
+    "format": "exit royale",
+    "matchup": "NBA contenders 8 (OKC, DEN, SAS, BOS, NYK, CLE, HOU, MIN)",
+    "winner": "SPURS",
+    "winner_rule": "big-field rule: strong non-favorite",
+    "caption": "Only one NBA contender survives. Who you got? #nba #spurs #thunder",
+    "file": "queue/2026-12-14_slot3_nba_exit_royale.mp4",
+    "config": "configs/d1214_x3_nba_exit.json",
+    "buffer_id": "6b1ffc8619a737144a63141b",
+    "status": "scheduled",
+    "note": "made in Carter's live session: the 8:23 daily task was paused (laptop offline)"
+   },
+   {
+    "slot": 4,
+    "post_time": "4:00 PM ET",
+    "format": "goal gap",
+    "matchup": "TNF Chargers vs 49ers (Thu Dec 17, 8:15 PM), logos",
+    "winner": "49ERS",
+    "winner_rule": "favorite (Kalshi 89%, Covers; spreads not posted yet)",
+    "caption": "Chargers or 49ers Thursday night, who you got? #nfl #49ers #chargers",
+    "file": "queue/2026-12-14_slot4_lac_sf_goalgap.mp4",
+    "config": "configs/d1214_g4_lac_sf.json",
+    "buffer_id": "6b1ffd25c5ac52fe57d78ef1",
+    "status": "scheduled",
+    "note": "made in Carter's live session: the 8:23 daily task was paused (laptop offline)",
+    "experiment": "Goal Gap retry after Carter's Dec 14 'pre-decided' complaint: invisible wall across the gap removed, posts are the only obstacle. If it still reads rigged, drop the format."
+   },
+   {
+    "slot": 5,
+    "post_time": "7:00 PM ET",
+    "format": "exit royale",
+    "matchup": "CFP first-round 8 (TENN, IOWA, TEX, BSU, MIA, TTU, IU, BYU)",
+    "winner": "MIAMI",
+    "winner_rule": "big-field rule: strong non-favorite",
+    "caption": "Only one CFP team survives. Who you got? #collegefootball #cfp #miami",
+    "file": "queue/2026-12-14_slot5_cfp_exit_royale.mp4",
+    "config": "configs/d1214_x5_cfp_exit.json",
+    "buffer_id": "6b1ffdbbaccf736f2e61eea0",
+    "status": "scheduled",
+    "note": "made in Carter's live session: the 8:23 daily task was paused (laptop offline)"
+   },
+   {
+    "slot": 6,
+    "post_time": "10:00 PM ET",
+    "format": "turf",
+    "matchup": "Brock Bowers vs Travis Kelce: WHO'S THE BEST TIGHT END?",
+    "winner": "KELCE",
+    "winner_rule": "fair seeded run (winner any)",
+    "caption": "Bowers or Kelce, who's the best tight end? #nfl #raiders #chiefs",
+    "file": "queue/2026-12-14_slot6_bowers_kelce.mp4",
+    "config": "configs/d1214_t6_bowers_kelce.json",
+    "buffer_id": "6b1ffe634cf49780cd119646",
+    "status": "scheduled",
+    "note": "made in Carter's live session: the 8:23 daily task was paused (laptop offline)"
+   }
   ]
  },
  "queued_posts": [
-  {
-   "file": "scheduled/2026-12-14_cfp_tenn_iowa.mp4",
-   "post_on": "2026-12-14",
-   "caption": "Tennessee or Iowa, who you got? CFP first round #collegefootball #vols #iowa",
-   "note": "Vegas: Tennessee -6.5; Carter Dec 13: remake as turf on Dec 14, Tennessee wins (see carter_requests)"
-  },
   {
    "file": "scheduled/2026-12-15_cfp_tex_bsu.mp4",
    "post_on": "2026-12-15",
