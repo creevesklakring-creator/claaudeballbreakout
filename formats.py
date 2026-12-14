@@ -2330,6 +2330,7 @@ def make_puck(img_path, R, leather=False):
 def puck_goal(cfg, out):
     C = np.array([540., 1060.]); RR = cfg.get("rink_r", 352); PR = cfg.get("puck_r", 84)
     GH = cfg.get("gap_half", .36); OM = cfg.get("spin", .016); SP = cfg.get("speed", 10.5)
+    POST_R = 13
     teams = cfg["teams"]                         # [away, home]
     seq = cfg["goals"]                           # list of periods, each a list of team indexes
     PF = int(cfg.get("period_sec", 17) * FPS); CEL = cfg.get("cel_frames", 84); INTRO = 32; ENDC = 45; OUTRO = 5 * FPS
@@ -2352,10 +2353,24 @@ def puck_goal(cfg, out):
                     v[i] *= .9; p[i] = p[i] + v[i]; continue
                 p[i] = p[i] + v[i]
                 rel = p[i] - C; dist = np.linalg.norm(rel)
-                if dist > RR - PR:
-                    n = rel / dist; da = wrap(math.atan2(rel[1], rel[0]) - ga)
-                    if goal is None and abs(da) < GH - PR / RR * .95 and np.dot(v[i], n) > 0:
+                da = wrap(math.atan2(rel[1], rel[0]) - ga)
+                if abs(da) < GH:
+                    # inside the opening: the only things to hit are the two posts (drawn as dots at the gap ends).
+                    # Honest geometry (Carter, Dec 14): a ball whose center is in the opening is never stopped by an
+                    # invisible wall; it either clips a post and deflects, or it goes through and scores.
+                    for sgn in (-1, 1):
+                        q = C + RR * np.array([math.cos(ga + sgn * GH), math.sin(ga + sgn * GH)])
+                        dq = p[i] - q; dd = np.linalg.norm(dq)
+                        if dd < PR + POST_R:
+                            nq = dq / dd; vn = np.dot(v[i], nq)
+                            if vn < 0:
+                                v[i] = v[i] - 2 * vn * nq; walls.append(f)
+                            p[i] = q + nq * (PR + POST_R)
+                    rel = p[i] - C; dist = np.linalg.norm(rel)
+                    if goal is None and dist > RR + PR * 0.15:
                         goal, scorer = f, i; continue
+                elif dist > RR - PR:
+                    n = rel / dist
                     vn = np.dot(v[i], n)
                     if vn > 0:
                         v[i] = rd.rotate(v[i] - 2 * vn * n, rng.uniform(-.22, .22)); walls.append(f)
