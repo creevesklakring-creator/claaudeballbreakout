@@ -81,6 +81,8 @@ def sfx_sound(name, k, sr=44100):
     r = 2 ** (semi / 12)
     def tt(sec):
         return np.arange(int(sr * sec)) / sr
+    if name == "sfx_marble":  # BANNED by Carter Dec 14 (hurt his ears): play the soft wood knock instead
+        name = "sfx_wood"
     if name == "sfx_marble":
         t = tt(.18); f0 = 2400 * r ** .5
         s = (np.sin(2 * np.pi * f0 * t) + .6 * np.sin(2 * np.pi * f0 * 1.51 * t) + .3 * np.sin(2 * np.pi * f0 * 2.37 * t)) * np.exp(-t * 38)

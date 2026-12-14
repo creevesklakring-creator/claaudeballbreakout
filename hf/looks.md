@@ -31,3 +31,6 @@
 - Stephen Curry (GSW #30): light-brown skin; short dark hair; short beard.
 - Rudy Gobert (MIN #27): medium-brown skin; shaved bald head; full dark goatee/beard.
 - Anthony Edwards (MIN #5): Black, dark-brown skin; very short hair; light mustache.
+- Charles Bassey (GSW #28): Black, dark-brown skin; dreadlocks pulled back with blond tips; full beard (ESPN headshot checked Dec 14).
+- Bijan Robinson (ATL #7): Black, medium-brown skin; short twists on top; chin beard.
+- Jalen Brunson (NYK #11): shoulder-length braids; short beard. Josh Hart (NYK #3): white headband.

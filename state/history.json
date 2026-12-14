@@ -384,6 +384,13 @@
    "matchup": "Brock Bowers vs Travis Kelce: WHO'S THE BEST TIGHT END?",
    "buffer_id": "6b1ffe634cf49780cd119646",
    "file": "queue/2026-12-14_slot6_bowers_kelce.mp4"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": "1b",
+   "format": "turf",
+   "matchup": "Tennessee vs Iowa v2",
+   "buffer_id": "6b200b007183951da0d6505b"
   }
  ],
  "daily_plans": {
@@ -987,6 +994,20 @@
     "buffer_id": "6b1ffe634cf49780cd119646",
     "status": "scheduled",
     "note": "made in Carter's live session: the 8:23 daily task was paused (laptop offline)"
+   },
+   {
+    "slot": "1b",
+    "post_time": "5:00 PM ET",
+    "format": "turf",
+    "matchup": "Tennessee vs Iowa (re-made)",
+    "winner": "TENNESSEE",
+    "song": "ode_to_joy",
+    "caption": "Vols or Hawkeyes in the CFP, who you got? #collegefootball #tennessee #iowa",
+    "file": "queue/2026-12-14_slot1b_tenn_iowa_turf_v2.mp4",
+    "config": "configs/d1214_t1b_tenn_iowa.json",
+    "buffer_id": "6b200b007183951da0d6505b",
+    "status": "scheduled",
+    "note": "Carter: the 10 AM version's sfx_marble sound hurt his ears; re-made and reposted. sfx_marble banned."
    }
   ]
  },
