@@ -1,0 +1,10 @@
+{
+ "title": "RICHEST PEOPLE",
+ "subtitle": "SINCE 2020",
+ "note": "NET WORTH, FORBES REAL-TIME ESTIMATES",
+ "end_line": "WILL ELON HIT $1 TRILLION?",
+ "prefix": "$",
+ "suffix": "B",
+ "source": "Forbes real-time billionaires via komed3/rtb-api, Jan 2020 to Dec 12 2026; final order checked on forbes.com Dec 15 2026",
+ "csv": "stats/data/richest_people.csv"
+}

@@ -1,0 +1,130 @@
+{
+ "title": "MOST SOLAR POWER",
+ "subtitle": "BY COUNTRY SINCE 2008",
+ "note": "TERAWATT-HOURS MADE PER YEAR",
+ "end_line": "CAN ANYONE CATCH CHINA?",
+ "decimals": 1,
+ "source": "Our World in Data energy dataset (Ember, Energy Institute), 2008 to 2025; 2025 checked against Ember table",
+ "csv": "stats/data/solar_power.csv",
+ "looks": {
+  "Vietnam": [
+   [
+    2008.0,
+    "D01C33",
+    "library/flags_png/vn.png"
+   ]
+  ],
+  "Japan": [
+   [
+    2008.0,
+    "B0203F",
+    "library/flags_png/jp.png"
+   ]
+  ],
+  "China": [
+   [
+    2008.0,
+    "C8102E",
+    "library/flags_png/cn.png"
+   ]
+  ],
+  "Greece": [
+   [
+    2008.0,
+    "7C858C",
+    "library/flags_png/gr.png"
+   ]
+  ],
+  "United Kingdom": [
+   [
+    2008.0,
+    "5F35A0",
+    "library/flags_png/gb.png"
+   ]
+  ],
+  "France": [
+   [
+    2008.0,
+    "2F5FC0",
+    "library/flags_png/fr.png"
+   ]
+  ],
+  "Mexico": [
+   [
+    2008.0,
+    "007C58",
+    "library/flags_png/mx.png"
+   ]
+  ],
+  "Brazil": [
+   [
+    2008.0,
+    "2F8F3A",
+    "library/flags_png/br.png"
+   ]
+  ],
+  "South Korea": [
+   [
+    2008.0,
+    "3F6FC0",
+    "library/flags_png/kr.png"
+   ]
+  ],
+  "United States": [
+   [
+    2008.0,
+    "2648B0",
+    "library/flags_png/us.png"
+   ]
+  ],
+  "Spain": [
+   [
+    2008.0,
+    "C8541A",
+    "library/flags_png/es.png"
+   ]
+  ],
+  "Australia": [
+   [
+    2008.0,
+    "1F3F8F",
+    "library/flags_png/au.png"
+   ]
+  ],
+  "Germany": [
+   [
+    2008.0,
+    "8A6A10",
+    "library/flags_png/de.png"
+   ]
+  ],
+  "Italy": [
+   [
+    2008.0,
+    "2F7050",
+    "library/flags_png/it.png"
+   ]
+  ],
+  "India": [
+   [
+    2008.0,
+    "E0700F",
+    "library/flags_png/in.png"
+   ]
+  ],
+  "Belgium": [
+   [
+    2008.0,
+    "7C858C",
+    "library/flags_png/be.png"
+   ]
+  ],
+  "Czechia": [
+   [
+    2008.0,
+    "7C858C",
+    "library/flags_png/cz.png"
+   ]
+  ]
+ }
+}

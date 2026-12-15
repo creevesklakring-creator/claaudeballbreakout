@@ -9,7 +9,8 @@ Carter, Dec 15: the NFL passing TD video is "actually perfect", and "let's not c
 FROM DEC 16, 2026: 5 VIDEOS A DAY, 7 days a week (Carter, Dec 15), each on BOTH TikTok and Instagram at the same time, all through BUFFER.
 Slots, Eastern: 12:00 PM, 2:00 PM, 5:00 PM, 7:30 PM, 9:45 PM. That is 5 videos and 10 Buffer posts a day. Carter no longer posts weekends by hand.
 - Only post what is verified. If fewer than 5 topics check out, post fewer and tell Carter how many and why. Never pad with weak data.
-- If time is left after the day is scheduled, build the next day's videos and mark them READY in topics.md.
+- BUILD A DAY AHEAD (Carter, Dec 15). Every morning post the 5 marked READY for that day. Then, after all four pages are scheduled, ALWAYS build the next day's 5: data, cross-check, render, look at 5 frames, push to stats/queue/, and mark each "READY for <date>, <time>" in topics.md with its caption. Send Carter the next day's 5 in the wrap up so he can veto one. The morning message only needs to list them.
+- Before posting a READY video, make sure nothing big changed overnight (a record broken, a person on the chart died). If it did, rebuild or swap it.
 1. If topics.md has a READY video, use it. Otherwise take the next topic with data you can verify.
 2. Get the data, write stats/data/NAME.csv and stats/configs/NAME.json, check stills, render, check 5 frames of the finished file.
 3. Put it in stats/queue/, push, confirm the raw.githubusercontent.com link returns 200, schedule in Buffer.
@@ -42,3 +43,4 @@ If Buffer answers "Bad Gateway" or "Service Unavailable", the post may still hav
 Carter sometimes posts his own clips on these two accounts. Never touch them.
 If Buffer fails, send Carter the MP4 and caption with SendUserFile and say why.
 Caption: short question + 3 hashtags.
+Data notes (Dec 15): stats/data/build_2026-12-15.py shows how the first five were built. Country flags as PNG are in library/flags_png (made from library/flags with cairosvg). Leave the unit off the bars if it is long (put it in the note), or the top bar's value runs off the screen. If names swap places too fast to read, start the chart later.

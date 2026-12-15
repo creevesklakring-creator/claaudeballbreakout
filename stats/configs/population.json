@@ -1,0 +1,109 @@
+{
+ "title": "MOST PEOPLE",
+ "subtitle": "BY COUNTRY SINCE 1960",
+ "note": "POPULATION, WORLD BANK DATA",
+ "end_line": "WHO MAKES THE TOP 10 NEXT?",
+ "suffix": "M",
+ "source": "World Bank population via datasets/population, 1960 to 2025",
+ "csv": "stats/data/population.csv",
+ "looks": {
+  "Bangladesh": [
+   [
+    1960.0,
+    "0A6A50",
+    "library/flags_png/bd.png"
+   ]
+  ],
+  "Japan": [
+   [
+    1960.0,
+    "B0203F",
+    "library/flags_png/jp.png"
+   ]
+  ],
+  "China": [
+   [
+    1960.0,
+    "C8102E",
+    "library/flags_png/cn.png"
+   ]
+  ],
+  "United Kingdom": [
+   [
+    1960.0,
+    "5F35A0",
+    "library/flags_png/gb.png"
+   ]
+  ],
+  "Mexico": [
+   [
+    1960.0,
+    "007C58",
+    "library/flags_png/mx.png"
+   ]
+  ],
+  "Brazil": [
+   [
+    1960.0,
+    "2F8F3A",
+    "library/flags_png/br.png"
+   ]
+  ],
+  "Nigeria": [
+   [
+    1960.0,
+    "1E8A52",
+    "library/flags_png/ng.png"
+   ]
+  ],
+  "United States": [
+   [
+    1960.0,
+    "2648B0",
+    "library/flags_png/us.png"
+   ]
+  ],
+  "Germany": [
+   [
+    1960.0,
+    "8A6A10",
+    "library/flags_png/de.png"
+   ]
+  ],
+  "Russia": [
+   [
+    1960.0,
+    "4B62B0",
+    "library/flags_png/ru.png"
+   ]
+  ],
+  "India": [
+   [
+    1960.0,
+    "E0700F",
+    "library/flags_png/in.png"
+   ]
+  ],
+  "Indonesia": [
+   [
+    1960.0,
+    "B01010",
+    "library/flags_png/id.png"
+   ]
+  ],
+  "Pakistan": [
+   [
+    1960.0,
+    "1E6A42",
+    "library/flags_png/pk.png"
+   ]
+  ],
+  "Ethiopia": [
+   [
+    1960.0,
+    "7C858C",
+    "library/flags_png/et.png"
+   ]
+  ]
+ }
+}

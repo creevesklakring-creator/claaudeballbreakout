@@ -1,0 +1,8 @@
+{
+ "title": "TOP BOY NAMES",
+ "subtitle": "SINCE 1950",
+ "note": "U.S. BABIES GIVEN EACH NAME THAT YEAR",
+ "end_line": "IS YOUR NAME ON HERE?",
+ "source": "Social Security Administration national names file (names.zip), births 1950 to 2025",
+ "csv": "stats/data/boy_names.csv"
+}
