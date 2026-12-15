@@ -1,6 +1,6 @@
 # Beastly Stats topics (take from the top, mix sports and non-sports)
 5 a day from Dec 16, 2026. Never two of the same kind in a row. Sources marked OK were reachable from the cloud shell on Dec 15; the rest must be found and verified first. Sites the shell cannot reach (SSA, Wikipedia and so on) can be opened in Claude in Chrome on Carter's computer.
-- USED 2026-12-15: NFL passing TDs since 2000. File stats/queue/nfl_passing_tds.mp4. Caption: Will anyone ever catch Brady? #nfl #tombrady #stats
+- USED 2026-12-15 (Buffer TikTok 6b215d26e20bdfa217bfb768, Instagram 6b215c467c485ae5ee8057e5): NFL passing TDs since 2000. File stats/queue/nfl_passing_tds.mp4. Caption: Will anyone ever catch Brady? #nfl #tombrady #stats
 - Wealthiest people in the world, net worth (Carter asked for this Dec 15). OK: raw.githubusercontent.com/komed3/rtb-api/main/api (Forbes real-time list by day, profile/{URI}/history). Say "FORBES ESTIMATES" in the note.
 - Most popular GIRL names since 1900 (Carter asked Dec 15). Official source: SSA names.zip through Chrome. Backup OK but ends in 2008: hadley/data-baby-names. Never present 2008 data as current.
 - Biggest countries by population since 1960. OK: datasets/population (World Bank)
