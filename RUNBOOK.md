@@ -45,6 +45,7 @@ VARIETY RULE (Carter, Dec 9, he was frustrated: "all I've seen is 2 different fo
 - `ring60.py`: ring escape, weak performer, rarely.
 - GOAL GAP (`formats.py` puck_goal with `"theme": "football"`, added Dec 13): two logo balls in a round field arena, spinning goalpost gap, each ball through the gap = touchdown (7 pts), 4 quarters. Carter: football games must not look like hockey (no ice, puck, horn). Config: configs/d1213_g3_pit_jax.json. `goals` per quarter picks the seeds; keep total 80 to 88 s (period_sec ~14.5).
   - FIXED Dec 14 (Carter: "the Jaguars logo bounces into the yellow thing like 20 times and it doesn't go in... everybody knows it's pre-decided"). Old code had an invisible wall across the open gap unless the ball was dead center. Now the gap is truly open: the only things in it are the two posts (the yellow dots), a ball clips a post and deflects or it goes through and scores. Self-check every Goal Gap video: scrub each moment a ball reaches the gap at full speed; if a ball ever bounces back from empty space, do not post it. If it still reads as rigged to Carter, drop the format.
+- FOOTBALL PUSH (`push60.py config out.mp4`, new Dec 15): a football sits on the 50; every touch moves it 10 yards toward the rival end zone, goal line = touchdown (7), most points at 0:00 wins. Config: configs/d1215_n4_den_lv_push.json. Trial format until the audit judges it.
 - MOVEMENT: keep paths straight. Use `seek` 0 (or at most 0.005); Carter does not want balls curving toward each other.
 - Copy a config in `configs/` as a template. Change the `seed` start so motion differs from past videos. Pick a `song` from `songs.py` (twinkle, ode_to_joy, jingle_bells, saints, mary_lamb, frere_jacques).
 - weapon60.py: set `"winner": true` on a player to require that winner, and `"out_first": true` to require that player be knocked out first. Both only pick which seed is used; physics is never changed. Conference logos (SEC, Big Ten, Big 12, ACC) are in `library/logos/conf/`.
@@ -85,6 +86,8 @@ Chrome/TikTok Studio is NOT used. The run is cloud-only and cannot reach Carter'
 - The repo is PUBLIC so Buffer can download videos from raw GitHub links. Never commit secrets.
 - Commit and push each encoded video to `queue/` on main FIRST. Check the link returns 200:
   `https://raw.githubusercontent.com/creevesklakring-creator/claaudeballbreakout/main/queue/<file>.mp4`
+- Since Dec 15, create_post only takes uploaded assets: call `upload_asset` with the raw link first, then assets=[{video:{id:<asset id>}}].
+- Never push a queue file before its encode has finished (check it decodes with ffmpeg). Raw links cache for minutes, so re-push a fixed file under a new name.
 - Buffer: organization "My organization" (6b16a7860e3ffb97dc6d3969), TikTok channel sportsballbreakout_ (6b16a8145ead0a865d441bfb), timezone America/New_York. Re-check with list_channels if a call fails.
 - For each video: `create_post` with channelId, schedulingType "automatic", mode "customScheduled", dueAt = slot time with the Eastern offset (e.g. 2026-12-07T10:00:00-05:00), text = planned caption, assets = [{video: {url: <raw link>}}]. If a slot time has passed, use the next free hour.
 - Confirm each returns status "scheduled" with no error and the right video duration. Save the Buffer post id in history.json.

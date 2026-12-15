@@ -20,6 +20,7 @@ ffmpeg must be installed. Video number N = next unused number (check hf/state.js
 - @hypotheticallybasketball channel 6b19c3165ead0a865d748e91: 2:00 PM and 6:00 PM Eastern.
 - Re-check ids with list_channels if a call fails. Free plan: max 10 scheduled posts PER CHANNEL at one time (checked Dec 13), so each HF page has its own 10.
 - Post like RUNBOOK.md section 6: push MP4 to hf/queue/ on main, confirm the raw.githubusercontent.com link returns 200, then create_post with schedulingType "automatic", mode "customScheduled", dueAt with -05:00, assets=[{video:{url:<raw link>}}]. Confirm status scheduled.
+- Since Dec 15, call Buffer `upload_asset` with the raw link first and attach assets=[{video:{id:<asset id>}}].
 - Delete hf/queue files whose posts show sent.
 
 ## 1b. Hook bank (Carter writes the hooks, Dec 9)

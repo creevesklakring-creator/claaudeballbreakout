@@ -391,6 +391,54 @@
    "format": "turf",
    "matchup": "Tennessee vs Iowa v2",
    "buffer_id": "6b200b007183951da0d6505b"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": 1,
+   "format": "turf",
+   "matchup": "CFP first round: Texas vs Boise State (Sat Dec 19, 3:30 ET), logos",
+   "buffer_id": "6b2145359367833ada6f194e",
+   "file": "queue/2026-12-15_slot1_tex_bsu_turf_v2.mp4"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": 2,
+   "format": "plinko race",
+   "matchup": "Spurs @ Cavs (Tue Dec 15, 8 ET), logos",
+   "buffer_id": "6b21453518da75b414da0094",
+   "file": "queue/2026-12-15_slot2_sas_cle_plinko.mp4"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": 3,
+   "format": "exit royale",
+   "matchup": "8 QBs (Allen, Burrow, Mahomes, Caleb, Hurts, Love, Purdy, Herbert), faces",
+   "buffer_id": "6b2147ca994ccb788179035a",
+   "file": "queue/2026-12-15_slot3_qb_exit_royale.mp4"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": 4,
+   "format": "football push",
+   "matchup": "Broncos @ Raiders (Sun Dec 20, 4:25 ET), logos",
+   "buffer_id": "6b2147cb18da75b414dab8d6",
+   "file": "queue/2026-12-15_slot4_den_lv_push.mp4"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": 5,
+   "format": "goal gap",
+   "matchup": "Patriots @ Chiefs (MNF Mon Dec 21, 8:15 ET), logos",
+   "buffer_id": "6b2147cc183f2a68c4488d23",
+   "file": "queue/2026-12-15_slot5_ne_kc_goalgap.mp4"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": 6,
+   "format": "turf",
+   "matchup": "Justin Jefferson vs CeeDee Lamb: WHO'S THE BETTER RECEIVER?",
+   "buffer_id": "6b2147d5994ccb78817911a3",
+   "file": "queue/2026-12-15_slot6_jefferson_ceedee.mp4"
   }
  ],
  "daily_plans": {
@@ -1009,15 +1057,107 @@
     "status": "scheduled",
     "note": "Carter: the 10 AM version's sfx_marble sound hurt his ears; re-made and reposted. sfx_marble banned."
    }
+  ],
+  "2026-12-15": [
+   {
+    "slot": 1,
+    "post_time": "10:00 AM ET",
+    "format": "turf",
+    "matchup": "CFP first round: Texas vs Boise State (Sat Dec 19, 3:30 ET), logos",
+    "winner": "TEXAS",
+    "winner_rule": "Vegas favorite (FanDuel opening, -18.5 to -20.5)",
+    "song": "sfx_wood",
+    "caption": "Texas or Boise State, who you got? CFP first round #collegefootball #texas #boisestate",
+    "file": "queue/2026-12-15_slot1_tex_bsu_turf_v2.mp4",
+    "config": "configs/d1215_t1_tex_bsu.json",
+    "length_sec": 82,
+    "buffer_id": "6b2145359367833ada6f194e",
+    "status": "scheduled",
+    "seed": 15110
+   },
+   {
+    "slot": 2,
+    "post_time": "1:00 PM ET",
+    "format": "plinko race",
+    "matchup": "Spurs @ Cavs (Tue Dec 15, 8 ET), logos",
+    "winner": "SPURS",
+    "winner_rule": "Vegas favorite SAS -4.5 (TheRx)",
+    "song": "sfx_drop",
+    "caption": "Spurs or Cavs tonight, who you got? #nba #spurs #cavs",
+    "file": "queue/2026-12-15_slot2_sas_cle_plinko.mp4",
+    "config": "configs/d1215_p2_sas_cle.json",
+    "length_sec": 80,
+    "buffer_id": "6b21453518da75b414da0094",
+    "status": "scheduled"
+   },
+   {
+    "slot": 3,
+    "post_time": "3:00 PM ET",
+    "format": "exit royale",
+    "matchup": "8 QBs (Allen, Burrow, Mahomes, Caleb, Hurts, Love, Purdy, Herbert), faces",
+    "winner": "PURDY",
+    "winner_rule": "Carter Dec 15: Purdy wins",
+    "song": "built-in sfx",
+    "caption": "Only one QB survives. Who you got? #nfl #49ers #brockpurdy",
+    "file": "queue/2026-12-15_slot3_qb_exit_royale.mp4",
+    "config": "configs/d1215_x3_qb_exit.json",
+    "length_sec": 80,
+    "buffer_id": "6b2147ca994ccb788179035a",
+    "status": "scheduled",
+    "seed": 15340
+   },
+   {
+    "slot": 4,
+    "post_time": "4:00 PM ET",
+    "format": "football push",
+    "matchup": "Broncos @ Raiders (Sun Dec 20, 4:25 ET), logos",
+    "winner": "BRONCOS",
+    "winner_rule": "Vegas favorite DEN -5.5 (SI/DraftKings opening)",
+    "song": "sfx_pop",
+    "caption": "Broncos or Raiders Sunday, who you got? #nfl #broncos #raiders",
+    "file": "queue/2026-12-15_slot4_den_lv_push.mp4",
+    "config": "configs/d1215_n4_den_lv_push.json",
+    "length_sec": 76.2,
+    "buffer_id": "6b2147cb18da75b414dab8d6",
+    "status": "scheduled",
+    "seed": 15489,
+    "experiment": "first FOOTBALL PUSH (push60.py, 60fps): every touch moves the football 10 yards toward the rival end zone, end zone = touchdown"
+   },
+   {
+    "slot": 5,
+    "post_time": "7:00 PM ET",
+    "format": "goal gap",
+    "matchup": "Patriots @ Chiefs (MNF Mon Dec 21, 8:15 ET), logos",
+    "winner": "CHIEFS",
+    "winner_rule": "Vegas favorite KC -10.5 (SI, TeamRankings); Maye out",
+    "song": "built-in sfx",
+    "caption": "Patriots or Chiefs Monday night, who you got? #nfl #chiefs #patriots",
+    "file": "queue/2026-12-15_slot5_ne_kc_goalgap.mp4",
+    "config": "configs/d1215_g5_ne_kc.json",
+    "length_sec": 85.6,
+    "buffer_id": "6b2147cc183f2a68c4488d23",
+    "status": "scheduled",
+    "seed": 15700
+   },
+   {
+    "slot": 6,
+    "post_time": "10:00 PM ET",
+    "format": "turf",
+    "matchup": "Justin Jefferson vs CeeDee Lamb: WHO'S THE BETTER RECEIVER?",
+    "winner": "CEEDEE",
+    "winner_rule": "fair seeded run (winner any), player debate per Carter Dec 15",
+    "song": "sfx_kalimba",
+    "caption": "Jefferson or CeeDee, who's the better receiver? #nfl #vikings #cowboys",
+    "file": "queue/2026-12-15_slot6_jefferson_ceedee.mp4",
+    "config": "configs/d1215_t6_jj_ceedee.json",
+    "length_sec": 82,
+    "buffer_id": "6b2147d5994ccb78817911a3",
+    "status": "scheduled",
+    "seed": 15610
+   }
   ]
  },
  "queued_posts": [
-  {
-   "file": "scheduled/2026-12-15_cfp_tex_bsu.mp4",
-   "post_on": "2026-12-15",
-   "caption": "Texas or Boise State, who you got? CFP first round #collegefootball #texas #boisestate",
-   "note": "Vegas: Texas ~3 TD favorite"
-  },
   {
    "file": "scheduled/2026-12-16_cfp_mia_ttu.mp4",
    "post_on": "2026-12-16",
@@ -1194,7 +1334,9 @@
    "Carter (Dec 13): make Tennessee vs Iowa (CFP first round) a video on Dec 14, TENNESSEE WINS (also the Vegas favorite, -6.5). He says it's a really hot matchup. The pre-made scheduled/2026-12-14_cfp_tenn_iowa.mp4 is an old logo SWORD DUEL (format currently flopping): instead remake it fresh in TURF (strong format) with the Tennessee and Iowa logos and logo_bg, title with the game date/time, Tennessee wins, and give it a prime slot (10 AM, 3 PM or 7 PM). Delete the old sword-duel file once the new one is scheduled. Texas vs Boise State stays queued for Dec 15."
   ],
   "2026-12-15": [
-   "Carter (Dec 15): melodies on wall bounces are PAUSED (RUNBOOK section 3). The pre-made CFP videos in scheduled/ (Texas vs Boise St Dec 15, Miami vs Texas Tech Dec 16, Indiana vs BYU Dec 17) are old logo sword duels with melody songs: do NOT post them as-is. Remake each on its day as TURF with a bounce sound (not sfx_marble), favorite wins, like the Tennessee vs Iowa remake on Dec 14, then delete the old file."
+   "Carter (Dec 15): melodies on wall bounces are PAUSED (RUNBOOK section 3). The pre-made CFP videos in scheduled/ (Texas vs Boise St Dec 15, Miami vs Texas Tech Dec 16, Indiana vs BYU Dec 17) are old logo sword duels with melody songs: do NOT post them as-is. Remake each on its day as TURF with a bounce sound (not sfx_marble), favorite wins, like the Tennessee vs Iowa remake on Dec 14, then delete the old file.",
+   "Player vs player \"who is better\" debates with no game attached work really well: do them regularly (RUNBOOK section 1b).",
+   "QB exit royale winner: Purdy."
   ],
   "2026-12-16": [
    "Carter (Dec 15): melodies on wall bounces are PAUSED (RUNBOOK section 3). The pre-made CFP videos in scheduled/ (Texas vs Boise St Dec 15, Miami vs Texas Tech Dec 16, Indiana vs BYU Dec 17) are old logo sword duels with melody songs: do NOT post them as-is. Remake each on its day as TURF with a bounce sound (not sfx_marble), favorite wins, like the Tennessee vs Iowa remake on Dec 14, then delete the old file."

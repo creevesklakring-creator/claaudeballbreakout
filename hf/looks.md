@@ -34,3 +34,11 @@
 - Charles Bassey (GSW #28): Black, dark-brown skin; dreadlocks pulled back with blond tips; full beard (ESPN headshot checked Dec 14).
 - Bijan Robinson (ATL #7): Black, medium-brown skin; short twists on top; chin beard.
 - Jalen Brunson (NYK #11): shoulder-length braids; short beard. Josh Hart (NYK #3): white headband.
+- Shedeur Sanders (CLE #2): Black, medium-brown skin; short curly afro; full black beard (headshot checked Dec 15).
+- Michael Porter Jr. (NOP #5, traded from BKN Dec 10-11 2026): mixed, light-tan skin; short dark faded hair; small dark goatee (headshot checked Dec 15).
+- Jeremiah Fears (NOP #0): light-brown skin; braids pulled back, white headband; clean shaven (headshot checked Dec 15).
+- Zion Williamson (NOP #1): Black, dark-brown skin; very short hair; full beard; big build.
+- Jamahl Mosley (NOP coach): drawn as Black, medium-brown skin, shaved head, light beard. FROM MEMORY, NOT CHECKED against a photo.
+- Draymond Green (GSW #23): Black, dark-brown skin; very short hair; full black beard (headshot checked Dec 15).
+- Tommy Tremble (CAR TE #82): light-brown skin; curly black hair; light beard (headshot checked Dec 15).
+- Bryce Young (CAR #9) update: light-brown skin; curly top with fade; thin mustache and chin beard.
