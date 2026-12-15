@@ -39,7 +39,7 @@ Pick by the daily mix: 2 sports, 1 money, 1 pop culture, 1 world. (OK) = source 
 - Most valuable sports teams (FIND)
 
 ## Pop culture
-- Most subscribed YouTube channels (FIND real yearly counts, EST, Carter likes this one, Dec 15)
+- BUILD FOR THURSDAY DEC 17 (promised to Carter): Most subscribed YouTube channels (FIND real yearly counts, EST, note "SUBSCRIBERS, APPROXIMATE"). If not enough real counts exist, start at a later year; if it still fails, tell him why
 - Top BOY names since 1950. Data and config already made (stats/configs/boy_names.json), just render. Not the same day as girl names
 - Most popular names, boys and girls together (SSA file through Chrome, OK)
 - Highest grossing movies (FIND)
