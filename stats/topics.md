@@ -1,5 +1,5 @@
 # Beastly Stats topics (take from the top, mix sports and non-sports)
-- READY: NFL passing TDs since 2000. File stats/queue/nfl_passing_tds.mp4. Caption: Will anyone ever catch Brady? #nfl #tombrady #stats
+- USED 2026-12-15 (Metricool 469601123): NFL passing TDs since 2000. File stats/queue/nfl_passing_tds.mp4. Caption: Will anyone ever catch Brady? #nfl #tombrady #stats
 - Most popular baby names since 1900 (Social Security Administration; do boys and girls as two videos)
 - NBA all-time points
 - Biggest countries by population since 1950 (UN / World Bank)

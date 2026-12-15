@@ -6,7 +6,10 @@ Carter's bar chart race page (Dec 15 2026). One format, any topic, not only spor
 Carter, Dec 15: the NFL passing TD video is "actually perfect", and "let's not change the format ever". Never change the look, layout, sounds, pacing or length in race60.py. Only the data and the config change. Do not run experiments on this page.
 
 ## Daily
-1 video a day, 5:00 PM Eastern. Posted through METRICOOL, not Buffer.
+1 video a day, 7 days a week, 5:00 PM Eastern. Never through Buffer.
+- MONDAY to FRIDAY: schedule it in METRICOOL.
+- SATURDAY and SUNDAY: do NOT schedule it. Carter posts weekends himself (Dec 15), because Metricool's free plan allows 20 scheduled posts a month. Make the video and send him the MP4 and caption with SendUserFile.
+- MONTHLY CAP: log every Metricool post in stats/metricool_log.md (date, topic, post id). If this calendar month already has 20, or Metricool says the limit is reached, send that day's video to Carter like a weekend one.
 1. If topics.md has a READY video, use it. Otherwise take the next topic with data you can verify.
 2. Get the data, write stats/data/NAME.csv and stats/configs/NAME.json, check stills, render, check 5 frames of the finished file.
 3. Put it in stats/queue/, push, confirm the raw.githubusercontent.com link returns 200, schedule in Metricool.
@@ -31,7 +34,8 @@ Optional: prefix "$", suffix "M", decimals, divide, label_mode "cumulative" (for
 Example: stats/configs/nfl_passing_tds.json.
 
 ## Metricool
-Find the Metricool tools with ToolSearch "metricool". Get the brand list first and use only the brand whose TikTok is Beastly Stats (renamed by Carter from his clipping account; handle not confirmed yet). If no brand clearly matches, do not post: send Carter the file and ask.
-Create the post with autoPublish true, provider tiktok, media = the raw link, 5:00 PM America/New_York, then read it back to confirm. Never touch other posts or brands there.
+Tools: ToolSearch "metricool". Brand (blogId) 8843793, labeled "crkhoops_", timezone America/New_York. Its TikTok is the Beastly Stats account (Metricool may still show its old name, "The Ball League"). The same brand also has Carter's crkhoops_ INSTAGRAM: never post there, provider is tiktok ONLY.
+createScheduledPost, tested Dec 15: date with -05:00 offset, info = {"autoPublish":true,"draft":false,"media":["<raw link>"],"providers":[{"network":"tiktok"}],"publicationDate":{"dateTime":"YYYY-MM-DDT17:00:00","timezone":"America/New_York"},"text":"<caption>","tiktokData":{"title":"<short title, REQUIRED>","privacyOption":"PUBLIC_TO_EVERYONE","autoAddMusic":false}}.
+Check getScheduledPosts first so a day never gets two. Success returns an id and status PENDING. Never touch other posts there.
 If Metricool tools are missing or fail, send Carter the MP4 and caption with SendUserFile and say why. Do not use Buffer for this page.
 Caption: short question + 3 hashtags.
