@@ -1,0 +1,34 @@
+{
+ "title": "WHO'S THE BETTER RECEIVER?",
+ "end_line": "JEFFERSON OR CEEDEE? COMMENT IT",
+ "winner": "any",
+ "seed": 15610,
+ "song": "sfx_kalimba",
+ "left": {
+  "kind": "player",
+  "name": "JEFFERSON",
+  "img": "library/nfl/players/min_justin-jefferson.png",
+  "color": "#8A4FE0",
+  "logo_bg": "library/nfl/logos/min.png",
+  "win_text": "JEFFERSON WINS!"
+ },
+ "right": {
+  "kind": "player",
+  "name": "CEEDEE",
+  "img": "library/nfl/players/dal_ceedee-lamb.png",
+  "color": "#C9D3E0",
+  "logo_bg": "library/nfl/logos/dal.png",
+  "win_text": "CEEDEE WINS!"
+ },
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ]
+}

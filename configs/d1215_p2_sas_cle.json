@@ -1,0 +1,26 @@
+{
+ "format": "plinko",
+ "duration": 80,
+ "title": "SPURS @ CAVS | 8 PM ET",
+ "subline": "EACH DROP SCORES ITS SLOT",
+ "end_line": "SPURS OR CAVS? COMMENT IT",
+ "winner": "left",
+ "bg": "court",
+ "seed": 15200,
+ "song": "sfx_drop",
+ "target": 150,
+ "left": {
+  "kind": "logo",
+  "name": "SPURS",
+  "img": "library/nba/logos/sas.png",
+  "color": "#C4CED4",
+  "win_text": "SPURS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "CAVS",
+  "img": "library/nba/logos/cle.png",
+  "color": "#C0284F",
+  "win_text": "CAVS WIN!"
+ }
+}

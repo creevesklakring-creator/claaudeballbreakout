@@ -1,0 +1,32 @@
+{
+ "title": "CFP SATURDAY 3:30 ET: WHO WINS?",
+ "end_line": "TEXAS OR BOISE STATE? COMMENT IT",
+ "winner": "left",
+ "seed": 15110,
+ "song": "sfx_wood",
+ "left": {
+  "kind": "logo",
+  "name": "TEXAS",
+  "img": "library/cfb/logos/tex.png",
+  "color": "#E8700A",
+  "win_text": "TEXAS WINS!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "BOISE ST",
+  "img": "library/cfb/logos/bsu.png",
+  "color": "#2F6BFF",
+  "win_text": "BOISE ST WINS!"
+ },
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ]
+}

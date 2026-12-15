@@ -1,0 +1,78 @@
+{
+ "format": "exit_royale",
+ "duration": 80,
+ "title": "WHICH QB SURVIVES?",
+ "rules": "GO THROUGH THE EXIT AND YOU'RE OUT | LAST ONE INSIDE WINS",
+ "end_line": "WHO YOU GOT? COMMENT IT",
+ "bg": "field",
+ "seed": 15300,
+ "tries": 800,
+ "ring_color": "#C8102E",
+ "teams": [
+  {
+   "kind": "player",
+   "name": "ALLEN",
+   "img": "library/nfl/players/buf_josh-allen.png",
+   "color": "#3A7BFF",
+   "logo_bg": "library/nfl/logos/buf.png",
+   "win_text": "ALLEN WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "BURROW",
+   "img": "library/nfl/players/cin_joe-burrow.png",
+   "color": "#FB6A1F",
+   "logo_bg": "library/nfl/logos/cin.png",
+   "win_text": "BURROW WINS!",
+   "winner": true
+  },
+  {
+   "kind": "player",
+   "name": "MAHOMES",
+   "img": "library/nfl/players/kc_patrick-mahomes.png",
+   "color": "#E31837",
+   "logo_bg": "library/nfl/logos/kc.png",
+   "win_text": "MAHOMES WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "CALEB",
+   "img": "library/nfl/players/chi_caleb-williams.png",
+   "color": "#E0702A",
+   "logo_bg": "library/nfl/logos/chi.png",
+   "win_text": "CALEB WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "HURTS",
+   "img": "library/nfl/players/phi_jalen-hurts.png",
+   "color": "#1FA08A",
+   "logo_bg": "library/nfl/logos/phi.png",
+   "win_text": "HURTS WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "LOVE",
+   "img": "library/nfl/players/gb_jordan-love.png",
+   "color": "#FFB612",
+   "logo_bg": "library/nfl/logos/gb.png",
+   "win_text": "LOVE WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "PURDY",
+   "img": "library/nfl/players/sf_brock-purdy.png",
+   "color": "#D0B070",
+   "logo_bg": "library/nfl/logos/sf.png",
+   "win_text": "PURDY WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "HERBERT",
+   "img": "library/nfl/players/lac_justin-herbert.png",
+   "color": "#35B5FF",
+   "logo_bg": "library/nfl/logos/lac.png",
+   "win_text": "HERBERT WINS!"
+  }
+ ]
+}
