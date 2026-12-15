@@ -24,7 +24,16 @@ SFX = {
 }
 
 
+# PAUSED (Carter, Dec 15): no melodies on wall bounces. Viewers said it doesn't sound like any song,
+# just random notes. Any melody name in a config is swapped for a bounce sound. sfx_marble is banned (Dec 14).
+SONG_PAUSE = {"twinkle": "sfx_wood", "ode_to_joy": "sfx_tap", "jingle_bells": "sfx_pop", "saints": "sfx_drop",
+              "mary_lamb": "sfx_chime", "frere_jacques": "sfx_kalimba", "sfx_marble": "sfx_wood"}
+
+
 def note(song, k, octave=0):
+    song = SONG_PAUSE.get(song, song)
+    if song not in SFX:
+        song = "sfx_wood"
     if song in SFX:
         return f"sfx:{song}:{k}"
     m = SONGS[song][k % len(SONGS[song])] + 12 * octave
