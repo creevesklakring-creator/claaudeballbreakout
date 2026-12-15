@@ -6,14 +6,14 @@ Carter's bar chart race page (Dec 15 2026). One format, any topic, not only spor
 Carter, Dec 15: the NFL passing TD video is "actually perfect", and "let's not change the format ever". Never change the look, layout, sounds, pacing or length in race60.py. Only the data and the config change. Do not run experiments on this page.
 
 ## Daily
-1 video a day, 7 days a week, 5:00 PM Eastern. Never through Buffer.
-- MONDAY to FRIDAY: schedule it in METRICOOL as ONE post to BOTH TikTok and Instagram (@beastlystats, as a Reel). Carter, Dec 15: "5pm from now on it goes on both".
-- SATURDAY and SUNDAY: do NOT schedule it. Carter posts weekends himself (Dec 15), because Metricool's free plan allows 20 scheduled posts a month. Make the video and send him the MP4 and caption with SendUserFile, and remind him it goes on both TikTok and Instagram.
-- MONTHLY CAP: Metricool counts each network separately (help.metricool.com, checked Dec 15), so a TikTok + Instagram post uses 2 of the 20, about 10 weekdays a month. It resets on the 1st. Log every Metricool post in stats/metricool_log.md (date, topic, post id, how many it used, running total). If this calendar month does not have 2 left, or Metricool says the limit is reached, send that day's video to Carter like a weekend one.
+FROM DEC 16, 2026: 5 VIDEOS A DAY, 7 days a week (Carter, Dec 15), each on BOTH TikTok and Instagram at the same time, all through BUFFER.
+Slots, Eastern: 12:00 PM, 2:00 PM, 5:00 PM, 7:30 PM, 9:45 PM. That is 5 videos and 10 Buffer posts a day. Carter no longer posts weekends by hand.
+- Only post what is verified. If fewer than 5 topics check out, post fewer and tell Carter how many and why. Never pad with weak data.
+- If time is left after the day is scheduled, build the next day's videos and mark them READY in topics.md.
 1. If topics.md has a READY video, use it. Otherwise take the next topic with data you can verify.
 2. Get the data, write stats/data/NAME.csv and stats/configs/NAME.json, check stills, render, check 5 frames of the finished file.
-3. Put it in stats/queue/, push, confirm the raw.githubusercontent.com link returns 200, schedule in Metricool.
-4. Mark the topic USED with the date in topics.md and push. Delete the queue file only after Metricool shows it published.
+3. Put it in stats/queue/, push, confirm the raw.githubusercontent.com link returns 200, schedule in Buffer.
+4. Mark the topic USED with the date in topics.md and push. Delete the queue file only after Buffer shows both posts as sent.
 
 ## Data rules (commenters will catch mistakes)
 - Real numbers only, from an official or well known dataset. Write the source in the config.
@@ -33,9 +33,12 @@ Config keys: title (2 to 3 words is best), subtitle, note (small gray line: what
 Optional: prefix "$", suffix "M", decimals, divide, label_mode "cumulative" (for running totals where a row means END of that period), looks {"Name": [[from_year, "hexcolor", "library/path.png" or null]]} (color and logo can change over time).
 Example: stats/configs/nfl_passing_tds.json.
 
-## Metricool
-Tools: ToolSearch "metricool". Brand (blogId) 8843793, labeled "crkhoops_", timezone America/New_York. Its TikTok is the Beastly Stats account (Metricool may still show its old name, "The Ball League"). Its Instagram is @beastlystats (connected Dec 15, replaced crkhoops_). Before scheduling, call getBrandSettings: if instagramData is not "beastlystats", post to TikTok only and tell Carter. Never post to crkhoops_.
-createScheduledPost, tested Dec 15: date with -05:00 offset, info = {"autoPublish":true,"draft":false,"media":["<raw link>"],"providers":[{"network":"tiktok"},{"network":"instagram"}],"publicationDate":{"dateTime":"YYYY-MM-DDT17:00:00","timezone":"America/New_York"},"text":"<caption>","tiktokData":{"title":"<short title, REQUIRED>","privacyOption":"PUBLIC_TO_EVERYONE","autoAddMusic":false},"instagramData":{"type":"REEL","showReelOnFeed":true}}.
-Check getScheduledPosts first so a day never gets two. Success returns an id and status PENDING. Never touch other posts there.
-If Metricool tools are missing or fail, send Carter the MP4 and caption with SendUserFile and say why. Do not use Buffer for this page.
+## Buffer (since Dec 15, 2026; Metricool is no longer used)
+Organization 6b16a7860e3ffb97dc6d3969, Essentials plan, 5 channels.
+- TikTok: channel 6b2159b6b77058c040d299c7. Its username is thebeastcanclip but the profile name is BeastlyStats with the BS logo. Checked Dec 15: it IS the right account.
+- Instagram: channel 6b215a2eb77058c040d2a17f, beastlystats.
+For each video: call upload_asset once with the raw link, then create_post twice with the same asset id, same dueAt (Eastern offset), same caption, schedulingType automatic, mode customScheduled. The Instagram one also needs metadata {"instagram":{"type":"reel","shouldShareToFeed":true}}. Confirm both show status scheduled.
+If Buffer answers "Bad Gateway" or "Service Unavailable", the post may still have been made: list_posts for that channel first, and only retry if it is not there, so nothing posts twice.
+Carter sometimes posts his own clips on these two accounts. Never touch them.
+If Buffer fails, send Carter the MP4 and caption with SendUserFile and say why.
 Caption: short question + 3 hashtags.

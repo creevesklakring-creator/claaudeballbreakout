@@ -1,8 +1,9 @@
 # Sports Ball Breakout: scheduled video runbook
 
 Carter's TikTok: @sportsballbreakout_ (Sports Ball Breakout). Physics-sim sports videos: real players/teams are balls, the result settles a debate.
-Schedule: ONE morning run (about 8:23 AM Eastern) makes all 6 of the day's videos and schedules them for 10:00 AM, 1:00 PM, 3:00 PM, 4:00 PM, 7:00 PM and 10:00 PM Eastern after Carter replies POST once (or at 9:00 AM with no reply).
-- 6 videos a day from Dec 14 (Carter, Dec 13: "add one more ball bouncing video, 3pm is good"). Slot 1 = 10 AM, slot 2 = 1 PM, slot 2b = 3 PM (regular slot, any proven format), slot 3 = 4 PM (experiment slot), slot 4 = 7 PM, slot 5 = 10 PM (open slot from Dec 10: whatever you think will do best; lean on what the audit says is winning, e.g. NFL player turf or a big logo royale). The audit (6b) runs every morning on yesterday's posts.
+Schedule: ONE morning run (about 8:23 AM Eastern) makes the whole day and schedules it after Carter replies POST once (or at 9:00 AM with no reply).
+- FROM DEC 16, 2026: 10 VIDEOS A DAY (Carter, Dec 15). Slots, Eastern: 10:00 AM, 11:30 AM, 1:00 PM, 2:30 PM, 4:00 PM (experiment), 5:30 PM, 7:00 PM, 8:15 PM, 9:30 PM, 10:45 PM. Render and schedule in slot order so 10:00 AM is never late. Put the strongest formats at 10 AM, 7 PM, 8:15 PM, 9:30 PM and 10:45 PM.
+- Anything below that says 5 or 6 videos or uses the old slot times is out of date. The audit (6b) runs every morning. After two weeks (about Dec 30) compare total daily views at 10 a day with the 4 to 6 a day weeks and tell Carter plainly whether it helped.
 
 ## 0. Setup (every run)
 - Clone this repo, `cd` into it. Run everything from the repo root (configs use relative `library/...` paths).
@@ -33,13 +34,14 @@ Research ONCE for the whole day, then write the plan into `state/history.json` u
 
 ## 2. Formats (60fps renderers)
 VARIETY RULE (Carter, Dec 9, he was frustrated: "all I've seen is 2 different formats"):
-- Every day's 6 videos must use at least 4 DIFFERENT formats. No format more than twice a day, and never the same format in back-to-back slots.
-- PLINKO RACE (`formats.py` plinko) goes in at least once a day for now. Upgrade it to the 60fps style if it looks worse than turf/weapon.
-- Rotate through everything: turf, sword duel, sword royale, circle royale, plinko race, paint war, ring escape, ring break (formats.py), plus new formats from the experiment slot. Look at what other sports physics/ball-race pages post (search the web) for new format ideas and build them.
+- Every day's 10 videos must use at least 5 DIFFERENT formats. No format more than 3 times a day, and never the same format in back-to-back slots.
+- PLINKO IS RETIRED (Carter, Dec 15: "yes, retire Plinko"). 187 to 351 views all five times. Never make it again unless he asks.
+- Use the plinko slot and at least 2 others for player debates (section 1b), same position, no game attached.
+- Rotate through everything: turf, sword duel, sword royale, circle royale, paint war, ring escape, ring break (formats.py), plus new formats from the experiment slot. Look at what other sports physics/ball-race pages post (search the web) for new format ideas and build them.
 - Judge each format by its own numbers in performance.json, not by a hunch. If a format flops twice in a row, rest it for a week and try something new in its place. If a new one beats the page average, add it to rotation. Write what you tried and why in the morning message so Carter can see the mix.
 - The percentages below are history, not a quota. Variety beats repeating the top format.
 
-- `turf60.py config out.mp4`: TERRITORY, a strong performer (56K top views). Two balls paint whatever they touch, most turf at 0:00 wins. `bg: "court"` or `"field"`. Max 2 a day (variety rule).
+- `turf60.py config out.mp4`: TERRITORY, a strong performer (56K top views). Two balls paint whatever they touch, most turf at 0:00 wins. `bg: "court"` or `"field"`. Max 3 a day (variety rule).
 - `weapon60.py config out.mp4`: SWORD DUEL (2 players, `grow` set: every hit makes your sword longer) or SWORD ROYALE (4 to 6 players, last one standing). Max 2 a day combined with duel unless Carter says otherwise.
 - `royale60.py config out.mp4`: CIRCLE ROYALE, many teams in a big circle, last one standing, seeded HP. Vectorized and fast.
 - `ring60.py`: ring escape, weak performer, rarely.
@@ -64,7 +66,7 @@ VARIETY RULE (Carter, Dec 9, he was frustrated: "all I've seen is 2 different fo
 - Text centered, faces/logos big, nothing covers the arena. Dark masculine look; background matches the sport.
 - SONGS PAUSED (Carter, Dec 15: "people don't know what song it is, it just sounds like different notes"): wall bounces never play a melody. Use a bounce sound (sfx_wood, sfx_tap, sfx_pop, sfx_drop, sfx_chime, sfx_kalimba) in "song"; songs.py swaps any melody name for a bounce sound anyway. Old rule, now paused: Wall bounces play a song (one note per bounce). MIX IT UP (Carter, Dec 9): not every video is a song. About half the videos each day use a satisfying bounce sound instead: set "song" to one of sfx_marble, sfx_pop, sfx_drop, sfx_chime, sfx_kalimba, sfx_wood, sfx_tap (songs.py SFX; pitch walks a pentatonic scale so it never sounds flat). Vary which ones, log the sound in history.json, and let the audit say which sounds do best. BANNED (Carter, Dec 14: "absolutely awful, it hurt my ears"): sfx_marble. Never use it again; the Tennessee vs Iowa turf was re-made with ode_to_joy. Sword hits play the oof (library/sounds/oof.wav); knockouts play the Wilhelm scream (library/sounds/wilhelm.wav). Carter, Dec 7.
 - SOUND CONSISTENCY (Carter, Dec 13): every ball-ball hit and every wall bounce must make a sound, every time, at the same volume for the same kind of contact. Never thin out sounds (no [::2]/[::3] sampling). Fixed in formats.py Dec 13 (exit royale had skipped every other hit and 3 of 4 wall bounces). When self-checking, listen for silent contacts.
-- Dropped formats, never use: HP ball duel, grow race, string cut, string circle.
+- Dropped formats, never use: plinko race, HP ball duel, grow race, string cut, string circle.
 
 ## 3b. Text size and TikTok UI (Carter, Dec 9)
 - Header text was shrunk across all renderers on Dec 9 (title ~60, rules ~34, names ~70 max, win banner 58/34) and kept inside x 120 to 960 and below y 190, clear of TikTok's top tabs and right-side buttons. Don't make it bigger again unless Carter asks.
@@ -92,9 +94,10 @@ Chrome/TikTok Studio is NOT used. The run is cloud-only and cannot reach Carter'
 - For each video: `create_post` with channelId, schedulingType "automatic", mode "customScheduled", dueAt = slot time with the Eastern offset (e.g. 2026-12-07T10:00:00-05:00), text = planned caption, assets = [{video: {url: <raw link>}}]. If a slot time has passed, use the next free hour.
 - Confirm each returns status "scheduled" with no error and the right video duration. Save the Buffer post id in history.json.
 - Do NOT delete a video from `queue/` until its post shows as "sent" in Buffer (list_posts). Each run, delete queue files whose posts are sent.
+- NOW ON BUFFER ESSENTIALS (checked Dec 15: 5 channels, 5,000 scheduled posts), so the old free-plan limit below no longer applies.
 - Buffer free plan (checked Dec 13, support.buffer.com 'How many posts can I schedule in advance'): 10 scheduled posts PER CHANNEL at one time (up to 30 across 3 channels), not per Buffer account. No daily cap from Buffer; TikTok allows 25 posts per 24 hours. So Sports Ball Breakout can hold up to 10 queued posts on its own.
 - If Buffer rejects a video, send Carter the file with SendUserFile plus its caption and time, and say which one failed.
-- ONE SendUserMessage to Carter listing all 6: time, matchup, winner and why, caption, status in Buffer.
+- ONE SendUserMessage to Carter listing every video: time, matchup, winner and why, caption, status in Buffer.
 
 ## 6b. Audit what works (every morning run)
 - Use Buffer list_posts with includeMetrics true (status sent, last 14 days) to read views, likes and comments. TikTok Studio is not reachable.

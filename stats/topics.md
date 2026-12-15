@@ -1,8 +1,28 @@
 # Beastly Stats topics (take from the top, mix sports and non-sports)
-- USED 2026-12-15 (Metricool 469613546): NFL passing TDs since 2000. File stats/queue/nfl_passing_tds.mp4. Caption: Will anyone ever catch Brady? #nfl #tombrady #stats
-- Most popular baby names since 1900 (Social Security Administration; do boys and girls as two videos)
+5 a day from Dec 16, 2026. Never two of the same kind in a row. Sources marked OK were reachable from the cloud shell on Dec 15; the rest must be found and verified first. Sites the shell cannot reach (SSA, Wikipedia and so on) can be opened in Claude in Chrome on Carter's computer.
+- USED 2026-12-15: NFL passing TDs since 2000. File stats/queue/nfl_passing_tds.mp4. Caption: Will anyone ever catch Brady? #nfl #tombrady #stats
+- Wealthiest people in the world, net worth (Carter asked for this Dec 15). OK: raw.githubusercontent.com/komed3/rtb-api/main/api (Forbes real-time list by day, profile/{URI}/history). Say "FORBES ESTIMATES" in the note.
+- Most popular GIRL names since 1900 (Carter asked Dec 15). Official source: SSA names.zip through Chrome. Backup OK but ends in 2008: hadley/data-baby-names. Never present 2008 data as current.
+- Biggest countries by population since 1960. OK: datasets/population (World Bank)
+- NFL rushing yards since 2000. nflverse, same source as the passing TD video
+- Biggest economies by GDP since 1960. OK: datasets/gdp (World Bank)
+- Most popular BOY names since 1900. Same SSA source
+- Countries with the most international soccer wins. OK: martj42/international_results
+- Countries that emit the most CO2. OK: owid/co2-data
+- NFL receiving yards since 2000. nflverse
+- Countries that make the most solar power. OK: owid/energy-data
+- NFL receiving TDs since 2000. nflverse
+- Countries with the most international soccer goals. OK: martj42/international_results
+- Countries that use the most oil. OK: owid/energy-data
+- NFL interceptions thrown since 2000. nflverse
+- Richest women in the world. OK: komed3/rtb-api
+- Countries with the most billionaires. OK: komed3/rtb-api (stats/country)
+- NFL passing yards since 2000. nflverse
+- Countries that make the most nuclear power. OK: owid/energy-data
+- NFL sacks since 2000. nflverse
+- Countries that make the most wind power. OK: owid/energy-data
+- NFL field goals made since 2000. nflverse
 - NBA all-time points
-- Biggest countries by population since 1950 (UN / World Bank)
 - Most home runs all time
 - Biggest cities in the world (UN)
 - Most subscribed YouTube channels
@@ -15,5 +35,4 @@
 - Best selling car brands
 - Artists with the most #1 hits
 - Best selling video game consoles
-- NFL rushing yards since 2000
 - Most used social apps
