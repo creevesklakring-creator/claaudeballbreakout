@@ -1,0 +1,19 @@
+# Beastly Stats topics (take from the top, mix sports and non-sports)
+- READY: NFL passing TDs since 2000. File stats/queue/nfl_passing_tds.mp4. Caption: Will anyone ever catch Brady? #nfl #tombrady #stats
+- Most popular baby names since 1900 (Social Security Administration; do boys and girls as two videos)
+- NBA all-time points
+- Biggest countries by population since 1950 (UN / World Bank)
+- Most home runs all time
+- Biggest cities in the world (UN)
+- Most subscribed YouTube channels
+- Fast food chains by US locations
+- Most valuable companies
+- Highest grossing movies
+- Most used web browsers
+- Best selling phone brands
+- Most visited countries
+- Best selling car brands
+- Artists with the most #1 hits
+- Best selling video game consoles
+- NFL rushing yards since 2000
+- Most used social apps
