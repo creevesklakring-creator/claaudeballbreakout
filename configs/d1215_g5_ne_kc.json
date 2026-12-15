@@ -1,0 +1,40 @@
+{
+ "format": "puck_goal",
+ "theme": "football",
+ "info": "PATRIOTS vs CHIEFS | MNF DEC 21 8:15 ET",
+ "rule_line": "THROUGH THE GAP = TOUCHDOWN",
+ "end_line": "PATRIOTS OR CHIEFS? COMMENT IT",
+ "seed": 15700,
+ "period_sec": 14.5,
+ "goals": [
+  [
+   0
+  ],
+  [
+   1
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   1
+  ]
+ ],
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "PATRIOTS",
+   "img": "library/nfl/logos/ne.png",
+   "color": "#3E6FD0",
+   "win_text": "PATRIOTS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "CHIEFS",
+   "img": "library/nfl/logos/kc.png",
+   "color": "#E8283C",
+   "win_text": "CHIEFS WIN!"
+  }
+ ]
+}

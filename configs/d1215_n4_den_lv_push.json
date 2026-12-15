@@ -1,0 +1,28 @@
+{
+ "title": "BRONCOS @ RAIDERS | SUN 4:25 ET",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "BRONCOS OR RAIDERS? COMMENT IT",
+ "winner": "left",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 15400,
+ "tries": 1500,
+ "song": "sfx_pop",
+ "left": {
+  "kind": "logo",
+  "name": "BRONCOS",
+  "img": "library/nfl/logos/den.png",
+  "color": "#FB5A14",
+  "win_text": "BRONCOS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "RAIDERS",
+  "img": "library/nfl/logos/lv.png",
+  "color": "#B9C0C6",
+  "win_text": "RAIDERS WIN!"
+ },
+ "min_td": 3
+}

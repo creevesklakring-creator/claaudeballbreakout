@@ -23,8 +23,7 @@
    "img": "library/nfl/players/cin_joe-burrow.png",
    "color": "#FB6A1F",
    "logo_bg": "library/nfl/logos/cin.png",
-   "win_text": "BURROW WINS!",
-   "winner": true
+   "win_text": "BURROW WINS!"
   },
   {
    "kind": "player",
@@ -62,9 +61,10 @@
    "kind": "player",
    "name": "PURDY",
    "img": "library/nfl/players/sf_brock-purdy.png",
-   "color": "#D0B070",
+   "color": "#E8443A",
    "logo_bg": "library/nfl/logos/sf.png",
-   "win_text": "PURDY WINS!"
+   "win_text": "PURDY WINS!",
+   "winner": true
   },
   {
    "kind": "player",
