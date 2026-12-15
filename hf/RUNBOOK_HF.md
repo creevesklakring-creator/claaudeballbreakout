@@ -23,6 +23,13 @@ ffmpeg must be installed. Video number N = next unused number (check hf/state.js
 - Since Dec 15, call Buffer `upload_asset` with the raw link first and attach assets=[{video:{id:<asset id>}}].
 - Delete hf/queue files whose posts show sent.
 
+## 1a. How many a day (ElevenLabs budget, Carter Dec 15: no overages)
+- The account drops from Pro (600K credits) to Creator (121K credits) on January 1, 2027 and renews on the 1st. A script costs about 1 credit per character, about 1,300 each, so Creator covers about 90 scripts a month with a small cushion for re-takes.
+- Through December 31, 2026: 2 a day on EACH page (4 total). Plenty of Pro credits are left (449,774 on Dec 15), and unused ones expire at the downgrade.
+- From January 2027, every month: days 1 to 14 = 2 a day on EACH page (4 total). Day 15 to the end of the month = 1 a day on EACH page (2 total): football 12:00 PM, basketball 2:00 PM. That is at most 90 scripts, about 117K credits.
+- Keep scripts at 1,300 characters or less. Check the credits left on the ElevenLabs page each run. If what is left will not cover the rest of the month, drop to 1 a day early. Never buy extra credits.
+- A script voiced ahead in December costs nothing from a later month, so it can be used on top of this schedule.
+
 ## 1b. Hook bank (Carter writes the hooks, Dec 9)
 - Hooks come from hf/hook_bank.md, in order: next 2 unused NFL, next 2 unused NBA. Mark each USED with the date. A hook marked MADE already has a video in hf/queue/: schedule that video, don't remake it.
 - Voice timing (Dec 12): the aligner drifts 1 to 3 s on these scripts. Map each sentence start to ffmpeg silencedetect silence_end times (cross-check with asr.txt words) and write all of them into batch3/fix.json.
