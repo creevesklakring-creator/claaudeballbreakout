@@ -20,7 +20,7 @@ Slots, Eastern: 12:00 PM, 2:00 PM, 5:00 PM, 7:30 PM, 9:45 PM. That is 5 videos a
 ## Data rules (commenters will catch mistakes)
 - Real numbers only, from an official or well known dataset. Write the source in the config.
 - Never make up a number or fill one in from memory. Every point in the CSV is a real number from a source. Gaps between two real data points are drawn as a straight line.
-- ESTIMATES (Carter, Dec 15: "feel free to estimate" for YouTube subscribers): allowed for topics marked EST in topics.md, only as the line between real counts. Need a real count for every name at least about once a year and the newest count from this month. The note on screen must say it: "ESTIMATED BETWEEN KNOWN COUNTS". The final top 10 must be real current numbers, never an estimate. If sources disagree badly, skip it.
+- ESTIMATES (Carter, Dec 15: "feel free to estimate" for YouTube subscribers): allowed for topics marked EST in topics.md, only as the line between real counts. Need a real count for every name at least about once a year and the newest count from this month. Carter does not want a long disclaimer (Dec 15), so just put APPROXIMATE in the normal small gray note, for example "SUBSCRIBERS, APPROXIMATE". Numbers are still never invented. The final top 10 must be real current numbers, never an estimate. If sources disagree badly, skip it.
 - Check the final top 10 and at least 3 points along the way against a second source before rendering.
 - Include everyone who was EVER in the top 10 at any point, not only today's top 10 (about 15 to 60 names). Leaving one out makes the ranking wrong.
 - If the count starts at a certain year, say so in the subtitle ("SINCE 2000").
