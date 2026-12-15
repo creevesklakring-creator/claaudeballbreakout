@@ -6,35 +6,64 @@
 - READY for Dec 16, 5:00 PM: top girl names since 1950. File stats/queue/girl_names.mp4. Caption: Did your name ever make the top 10? #babynames #names #stats
 - READY for Dec 16, 7:30 PM: most people by country since 1960. File stats/queue/population.mp4. Caption: Which country makes the top 10 next? #population #geography #stats
 - READY for Dec 16, 9:45 PM: most solar power by country since 2008. File stats/queue/solar_power.mp4. Caption: Can anyone catch China? #solar #china #stats
-- Top BOY names since 1950. Data and config already made (stats/configs/boy_names.json), just render. Save for a different day than the girl names.
-- Biggest economies by GDP since 1960. OK: datasets/gdp (World Bank)
-- Countries that emit the most CO2. OK: owid/co2-data
-- NFL receiving yards since 2000. nflverse
-- NFL receiving TDs since 2000. nflverse
-- Countries that use the most oil. OK: owid/energy-data
-- NFL interceptions thrown since 2000. nflverse
-- Richest women in the world. OK: komed3/rtb-api
-- Countries with the most billionaires. OK: komed3/rtb-api (stats/country)
-- NFL passing yards since 2000. nflverse
-- Countries that make the most nuclear power. OK: owid/energy-data
-- NFL sacks since 2000. nflverse
-- Countries that make the most wind power. OK: owid/energy-data
-- NFL field goals made since 2000. nflverse
-- NBA all-time points
-- Most home runs all time
-- Biggest cities in the world (UN)
-- Most subscribed YouTube channels
-- Fast food chains by US locations
-- Most valuable companies
-- Highest grossing movies
-- Most used web browsers
-- Best selling phone brands
-- Most visited countries
-- Best selling car brands
-- Artists with the most #1 hits
-- Best selling video game consoles
-- Most used social apps
 
+Pick by the daily mix: 2 sports, 1 money, 1 pop culture, 1 world. (OK) = source reached and working Dec 15. (FIND) = a good source still has to be found and checked. EST = estimates between real counts allowed, see the runbook.
+
+## Sports
+- NFL receiving TDs since 2000 (nflverse, OK)
+- NFL interceptions thrown since 2000 (nflverse, OK)
+- NFL rushing TDs by a quarterback since 2000 (nflverse, OK)
+- NFL receptions since 2000 (nflverse, check totals)
+- NFL sacks since 2000 (nflverse, check totals)
+- NFL field goals made since 2000 (nflverse, check totals)
+- NFL passing yards since 2000 (nflverse, check totals)
+- NFL receiving yards since 2000 (nflverse, check totals)
+- Most NFL wins by team since 2000 (FIND)
+- Most Super Bowl wins by team (FIND)
+- NBA all-time points (FIND)
+- NBA career threes (FIND)
+- NBA championships by team (FIND)
+- Most home runs all time (FIND)
+- Most Olympic gold medals by country (FIND)
+- College football national titles (FIND, sources disagree on early years)
+
+## Money and business
+- Richest women in the world (komed3/rtb-api, OK)
+- Countries with the most billionaires (komed3/rtb-api, OK)
+- Richest people in tech (komed3/rtb-api, OK)
+- Richest people under 40 (komed3/rtb-api, check ages)
+- Most valuable companies (FIND)
+- Fast food chains by US locations (FIND, EST)
+- Best selling car brands (FIND)
+- Best selling phone brands (FIND)
+- Most valuable sports teams (FIND)
+
+## Pop culture
+- Most subscribed YouTube channels (FIND real yearly counts, EST, Carter likes this one, Dec 15)
+- Top BOY names since 1950. Data and config already made (stats/configs/boy_names.json), just render. Not the same day as girl names
+- Most popular names, boys and girls together (SSA file through Chrome, OK)
+- Highest grossing movies (FIND)
+- Artists with the most #1 hits (FIND)
+- Best selling video game consoles (FIND)
+- Most followed Instagram accounts (FIND, EST)
+- Most used social apps (FIND, EST)
+- Most used web browsers (FIND)
+- Best selling music artists (FIND, claims vary a lot)
+
+## Countries and world
+- Biggest economies by GDP since 1960 (World Bank, OK, no Soviet Union data, say so)
+- Countries that emit the most CO2 (owid, OK)
+- Countries that use the most oil (owid, OK)
+- Countries that make the most nuclear power (owid, OK)
+- Countries that make the most wind power (owid, OK)
+- Countries that make the most electricity (owid, OK)
+- Countries that burn the most coal (owid, OK)
+- Richest countries per person (World Bank, FIND the file)
+- Longest life expectancy by country (FIND)
+- Biggest militaries by spending (FIND)
+- Most visited countries (FIND)
+- Biggest cities in the world (FIND, UN)
+- Fastest growing countries by people added (World Bank population, OK)
 
 ## Rejected, do not use
 - International soccer wins and goals: sources disagree (England 636 vs 696 wins, Dec 15).

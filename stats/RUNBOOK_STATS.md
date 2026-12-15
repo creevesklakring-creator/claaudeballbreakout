@@ -8,6 +8,7 @@ Carter, Dec 15: the NFL passing TD video is "actually perfect", and "let's not c
 ## Daily
 FROM DEC 16, 2026: 5 VIDEOS A DAY, 7 days a week (Carter, Dec 15), each on BOTH TikTok and Instagram at the same time, all through BUFFER.
 Slots, Eastern: 12:00 PM, 2:00 PM, 5:00 PM, 7:30 PM, 9:45 PM. That is 5 videos and 10 Buffer posts a day. Carter no longer posts weekends by hand.
+- DAILY MIX (Carter said ok, Dec 15): 2 sports, 1 money or business, 1 pop culture (names, movies, music, YouTube, games), 1 countries or world. If a group has nothing verifiable that day, fill from another. After the first week lean toward whatever gets views.
 - Only post what is verified. If fewer than 5 topics check out, post fewer and tell Carter how many and why. Never pad with weak data.
 - BUILD A DAY AHEAD (Carter, Dec 15). Every morning post the 5 marked READY for that day. Then, after all four pages are scheduled, ALWAYS build the next day's 5: data, cross-check, render, look at 5 frames, push to stats/queue/, and mark each "READY for <date>, <time>" in topics.md with its caption. Send Carter the next day's 5 in the wrap up so he can veto one. The morning message only needs to list them.
 - Before posting a READY video, make sure nothing big changed overnight (a record broken, a person on the chart died). If it did, rebuild or swap it.
@@ -18,12 +19,13 @@ Slots, Eastern: 12:00 PM, 2:00 PM, 5:00 PM, 7:30 PM, 9:45 PM. That is 5 videos a
 
 ## Data rules (commenters will catch mistakes)
 - Real numbers only, from an official or well known dataset. Write the source in the config.
-- Never guess, estimate or fill in numbers from memory. Gaps between two real data points are drawn as a straight line. If a topic has big gaps or sources disagree, skip it and take the next one.
+- Never make up a number or fill one in from memory. Every point in the CSV is a real number from a source. Gaps between two real data points are drawn as a straight line.
+- ESTIMATES (Carter, Dec 15: "feel free to estimate" for YouTube subscribers): allowed for topics marked EST in topics.md, only as the line between real counts. Need a real count for every name at least about once a year and the newest count from this month. The note on screen must say it: "ESTIMATED BETWEEN KNOWN COUNTS". The final top 10 must be real current numbers, never an estimate. If sources disagree badly, skip it.
 - Check the final top 10 and at least 3 points along the way against a second source before rendering.
 - Include everyone who was EVER in the top 10 at any point, not only today's top 10 (about 15 to 60 names). Leaving one out makes the ranking wrong.
 - If the count starts at a certain year, say so in the subtitle ("SINCE 2000").
 - Avoid topics with little movement. The still command prints lead changes; a good one has several names moving through the top 10.
-- Logos only from library/. Never put a photo of a person from the web in a video. No icons is fine, the bars use the full width.
+- PICTURES (Carter, Dec 15, wants more of them): company, team and channel logos and flags can come from the internet through Chrome; save them in library/. Photos of real people are not pulled from the web: use a face only if Carter put the picture in library/ or C:\Users\creev\Downloads himself, and ask him for the ones you need by name. All names in one chart get a picture or none do. No pictures is fine, the bars use the full width.
 
 ## Making one
 `python3 stats/race60.py stats/configs/NAME.json still 2 20 40 60 78` writes still.png (look at it, do not commit it).
