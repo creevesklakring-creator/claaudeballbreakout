@@ -6,12 +6,15 @@
 - USED 2026-12-16 (Buffer TikTok 6b2299f4b4ef050d105c31b3, Instagram 6b2299f5f64b2df6771efb1f), 5:00 PM: top girl names since 1950. File stats/queue/girl_names.mp4. Caption: Did your name ever make the top 10? #babynames #names #stats
 - USED 2026-12-16 (Buffer TikTok 6b2299f7f64b2df6771efc74, Instagram 6b2299fb8a97d892a87c620b), 7:30 PM: most people by country since 1960. File stats/queue/population.mp4. Caption: Which country makes the top 10 next? #population #geography #stats
 - USED 2026-12-16 (Buffer TikTok 6b229a018a97d892a87c66fe, Instagram 6b229a04b4ef050d105c3a89), 9:45 PM: most solar power by country since 2008. File stats/queue/solar_power.mp4. Caption: Can anyone catch China? #solar #china #stats
+- READY for Dec 17, 12:00 PM: NFL receiving TDs since 2000. File stats/queue/nfl_receiving_tds.mp4. Caption: Who is the best receiver ever? #nfl #randymoss #stats
+- READY for Dec 17, 2:00 PM: countries with the most billionaires since 2020. File stats/queue/billionaires_country.mp4. Caption: Will India ever catch China? #billionaires #money #stats
+- READY for Dec 17, 5:00 PM: most subscribed YouTube channels since 2015. File stats/queue/youtube_channels.mp4. Caption: Will anyone ever pass MrBeast? #mrbeast #youtube #stats
+- READY for Dec 17, 7:30 PM: NFL interceptions thrown since 2000. File stats/queue/nfl_interceptions.mp4. Caption: Will Stafford end up with the most picks? #nfl #elimanning #stats
+- READY for Dec 17, 9:45 PM: countries that emit the most CO2 since 1960. File stats/queue/co2.mp4. Caption: Who is to blame? #co2 #climate #stats
 
 Pick by the daily mix: 2 sports, 1 money, 1 pop culture, 1 world. (OK) = source reached and working Dec 15. (FIND) = a good source still has to be found and checked. EST = estimates between real counts allowed, see the runbook.
 
 ## Sports
-- NFL receiving TDs since 2000 (nflverse, OK)
-- NFL interceptions thrown since 2000 (nflverse, OK)
 - NFL rushing TDs by a quarterback since 2000 (nflverse, OK)
 - NFL receptions since 2000 (nflverse, check totals)
 - NFL sacks since 2000 (nflverse, check totals)
@@ -29,7 +32,6 @@ Pick by the daily mix: 2 sports, 1 money, 1 pop culture, 1 world. (OK) = source 
 
 ## Money and business
 - Richest women in the world (komed3/rtb-api, OK)
-- Countries with the most billionaires (komed3/rtb-api, OK)
 - Richest people in tech (komed3/rtb-api, OK)
 - Richest people under 40 (komed3/rtb-api, check ages)
 - Most valuable companies (FIND)
@@ -39,7 +41,6 @@ Pick by the daily mix: 2 sports, 1 money, 1 pop culture, 1 world. (OK) = source 
 - Most valuable sports teams (FIND)
 
 ## Pop culture
-- BUILD FOR THURSDAY DEC 17 (promised to Carter): Most subscribed YouTube channels (FIND real yearly counts, EST, note "SUBSCRIBERS, APPROXIMATE"). If not enough real counts exist, start at a later year; if it still fails, tell him why
 - Top BOY names since 1950. Data and config already made (stats/configs/boy_names.json), just render. Not the same day as girl names
 - Most popular names, boys and girls together (SSA file through Chrome, OK)
 - Highest grossing movies (FIND)
@@ -52,7 +53,6 @@ Pick by the daily mix: 2 sports, 1 money, 1 pop culture, 1 world. (OK) = source 
 
 ## Countries and world
 - Biggest economies by GDP since 1960 (World Bank, OK, no Soviet Union data, say so)
-- Countries that emit the most CO2 (owid, OK)
 - Countries that use the most oil (owid, OK)
 - Countries that make the most nuclear power (owid, OK)
 - Countries that make the most wind power (owid, OK)
@@ -68,3 +68,7 @@ Pick by the daily mix: 2 sports, 1 money, 1 pop culture, 1 world. (OK) = source 
 ## Rejected, do not use
 - International soccer wins and goals: sources disagree (England 636 vs 696 wins, Dec 15).
 - NFL rushing yards from nflverse: a few yards off the official career totals for several players. Touchdowns match. Check any other yardage topic against official totals before using it.
+
+## Source notes
+- YouTube channels: every old version of Wikipedia's "List of most-subscribed YouTube channels" is readable through Chrome (api.php, prop=revisions with rvstart, then action=parse with oldid). That gives real counts every quarter. The same trick works for other "list of most" pages (most followed Instagram, TikTok, X accounts). Watch for merged cells (rowspan) when reading the tables.
+- komed3/rtb-api country counts (api/stats/country/xx) stopped on Aug 31 2026. The note on the video says so.
