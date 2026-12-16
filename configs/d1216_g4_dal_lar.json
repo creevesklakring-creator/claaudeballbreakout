@@ -1,0 +1,40 @@
+{
+ "format": "puck_goal",
+ "theme": "football",
+ "info": "COWBOYS @ RAMS | SUN DEC 20 4:25 ET",
+ "rule_line": "THROUGH THE GAP = TOUCHDOWN",
+ "end_line": "COWBOYS OR RAMS? COMMENT IT",
+ "seed": 16400,
+ "period_sec": 14.5,
+ "goals": [
+  [
+   0
+  ],
+  [
+   1
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   1
+  ]
+ ],
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "COWBOYS",
+   "img": "library/nfl/logos/dal.png",
+   "color": "#B9C6D6",
+   "win_text": "COWBOYS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "RAMS",
+   "img": "library/nfl/logos/lar.png",
+   "color": "#FFC21A",
+   "win_text": "RAMS WIN!"
+  }
+ ]
+}

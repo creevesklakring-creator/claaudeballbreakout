@@ -1,0 +1,30 @@
+{
+ "title": "WHO'S THE BETTER RUNNING BACK?",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "HENRY OR SAQUON? COMMENT IT",
+ "winner": "any",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 16500,
+ "tries": 1500,
+ "song": "sfx_drop",
+ "left": {
+  "kind": "player",
+  "name": "HENRY",
+  "img": "library/nfl/players/bal_derrick-henry.png",
+  "color": "#8A5CF0",
+  "logo_bg": "library/nfl/logos/bal.png",
+  "win_text": "HENRY WINS!"
+ },
+ "right": {
+  "kind": "player",
+  "name": "SAQUON",
+  "img": "library/nfl/players/phi_saquon-barkley.png",
+  "color": "#1FB08C",
+  "logo_bg": "library/nfl/logos/phi.png",
+  "win_text": "SAQUON WINS!"
+ },
+ "min_td": 3
+}

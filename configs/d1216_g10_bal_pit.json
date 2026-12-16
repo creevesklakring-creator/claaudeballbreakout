@@ -1,0 +1,40 @@
+{
+ "format": "puck_goal",
+ "theme": "football",
+ "info": "RAVENS @ STEELERS | SUN DEC 20 1:00 ET",
+ "rule_line": "THROUGH THE GAP = TOUCHDOWN",
+ "end_line": "RAVENS OR STEELERS? COMMENT IT",
+ "seed": 17000,
+ "period_sec": 14.5,
+ "goals": [
+  [
+   1
+  ],
+  [
+   0
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1
+  ]
+ ],
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "RAVENS",
+   "img": "library/nfl/logos/bal.png",
+   "color": "#8A5CF0",
+   "win_text": "RAVENS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "STEELERS",
+   "img": "library/nfl/logos/pit.png",
+   "color": "#FFB612",
+   "win_text": "STEELERS WIN!"
+  }
+ ]
+}

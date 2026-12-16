@@ -1,0 +1,32 @@
+{
+ "title": "CFP SATURDAY 7:30 ET: WHO WINS?",
+ "end_line": "MIAMI OR TEXAS TECH? COMMENT IT",
+ "winner": "left",
+ "seed": 16110,
+ "song": "sfx_pop",
+ "left": {
+  "kind": "logo",
+  "name": "MIAMI",
+  "img": "library/cfb/logos/mia.png",
+  "color": "#F47321",
+  "win_text": "MIAMI WINS!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "TEXAS TECH",
+  "img": "library/cfb/logos/ttu.png",
+  "color": "#D8142C",
+  "win_text": "TEXAS TECH WINS!"
+ },
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ]
+}

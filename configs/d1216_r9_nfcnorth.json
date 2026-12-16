@@ -1,0 +1,59 @@
+{
+ "title": "NFC NORTH: WHO SURVIVES?",
+ "rules": "SWORD HITS A BALL = -10 HP | LAST TEAM STANDING WINS",
+ "end_line": "WHO WINS THE NORTH? COMMENT IT",
+ "left_label": "TEAMS",
+ "bg": "field",
+ "players": [
+  {
+   "kind": "logo",
+   "name": "BEARS",
+   "img": "library/nfl/logos/chi.png",
+   "color": "#F0641E",
+   "win_text": "BEARS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "VIKINGS",
+   "img": "library/nfl/logos/min.png",
+   "color": "#8A4FE0",
+   "win_text": "VIKINGS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "LIONS",
+   "img": "library/nfl/logos/det.png",
+   "color": "#2E9BE8",
+   "win_text": "LIONS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "PACKERS",
+   "img": "library/nfl/logos/gb.png",
+   "color": "#FFC21A",
+   "win_text": "PACKERS WIN!"
+  }
+ ],
+ "arena": [
+  60,
+  620,
+  1020,
+  1700
+ ],
+ "ball_r": 80,
+ "sword": 78,
+ "spin": 0.06,
+ "speed": 6.0,
+ "dmg": 10,
+ "max_sec": 110,
+ "finish_sec": [
+  68,
+  84
+ ],
+ "first_out": 10,
+ "max_gap": 9,
+ "seed": 16900,
+ "tries": 3000,
+ "seek": 0,
+ "song": "sfx_wood"
+}

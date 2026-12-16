@@ -1,0 +1,28 @@
+{
+ "title": "BENGALS @ PANTHERS | SUN 1:00 ET",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "BENGALS OR PANTHERS? COMMENT IT",
+ "winner": "left",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 16300,
+ "tries": 1500,
+ "song": "sfx_wood",
+ "left": {
+  "kind": "logo",
+  "name": "BENGALS",
+  "img": "library/nfl/logos/cin.png",
+  "color": "#FB5A14",
+  "win_text": "BENGALS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "PANTHERS",
+  "img": "library/nfl/logos/car.png",
+  "color": "#1FA3E8",
+  "win_text": "PANTHERS WIN!"
+ },
+ "min_td": 3
+}

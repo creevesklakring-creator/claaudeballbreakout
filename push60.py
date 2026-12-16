@@ -86,13 +86,14 @@ def sim(cfg, seed, record=False):
 
 
 def main(cfg, out):
-    S = [cfg["left"], cfg["right"]]; win = 0 if cfg["winner"] == "left" else 1
+    S = [cfg["left"], cfg["right"]]; any_ = cfg["winner"] == "any"; win = 0 if cfg["winner"] == "left" else 1  # "any" = first fair seeded run decides
     END = int(cfg["play_sec"] * FPS); best = None
     for seed in range(cfg["seed"], cfg["seed"] + cfg.get("tries", 400)):
         T, ev, tds, sc = sim(cfg, seed)
         dur = len(T) / FPS + 6
         if cfg.get("debug"):
             print(seed, sc, tds, len([e for e in ev if e[1] == "push"]), round(dur, 1), flush=True)
+        if any_: win = 0 if sc[0] > sc[1] else 1
         if sc[win] - sc[1 - win] != 7 or not cfg.get('min_td', 5) <= len(tds) <= 8 or not 72 <= dur <= 89: continue
         if tds[0][0] > 16 * FPS or tds[-1][0] < END * .7: continue
         s = [0, 0]; trail = False
