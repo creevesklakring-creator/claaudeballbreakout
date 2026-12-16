@@ -1,0 +1,137 @@
+{
+ "title": "MOST CO2",
+ "subtitle": "BY COUNTRY SINCE 1960",
+ "note": "BILLION TONNES A YEAR, FOSSIL FUELS AND CEMENT",
+ "end_line": "WHO IS TO BLAME?",
+ "decimals": 2,
+ "source": "Our World in Data CO2 dataset (Global Carbon Project), 1960 to 2025. Soviet years use the Global Carbon Project split by today's countries",
+ "csv": "stats/data/co2.csv",
+ "looks": {
+  "Japan": [
+   [
+    1960.0,
+    "B0203F",
+    "library/flags_png/jp.png"
+   ]
+  ],
+  "France": [
+   [
+    1960.0,
+    "2F5FC0",
+    "library/flags_png/fr.png"
+   ]
+  ],
+  "Poland": [
+   [
+    1960.0,
+    "7C858C",
+    "library/flags_png/pl.png"
+   ]
+  ],
+  "South Korea": [
+   [
+    1960.0,
+    "3F6FC0",
+    "library/flags_png/kr.png"
+   ]
+  ],
+  "Iran": [
+   [
+    1960.0,
+    "1E8A52",
+    "library/flags_png/ir.png"
+   ]
+  ],
+  "Brazil": [
+   [
+    1960.0,
+    "2F8F3A",
+    "library/flags_png/br.png"
+   ]
+  ],
+  "United Kingdom": [
+   [
+    1960.0,
+    "5F35A0",
+    "library/flags_png/gb.png"
+   ]
+  ],
+  "Canada": [
+   [
+    1960.0,
+    "D01C33",
+    "library/flags_png/ca.png"
+   ]
+  ],
+  "Saudi Arabia": [
+   [
+    1960.0,
+    "1E6A42",
+    "library/flags_png/sa.png"
+   ]
+  ],
+  "Germany": [
+   [
+    1960.0,
+    "8A6A10",
+    "library/flags_png/de.png"
+   ]
+  ],
+  "Ukraine": [
+   [
+    1960.0,
+    "7C858C",
+    "library/flags_png/ua.png"
+   ]
+  ],
+  "United States": [
+   [
+    1960.0,
+    "2648B0",
+    "library/flags_png/us.png"
+   ]
+  ],
+  "China": [
+   [
+    1960.0,
+    "C8102E",
+    "library/flags_png/cn.png"
+   ]
+  ],
+  "Indonesia": [
+   [
+    1960.0,
+    "B01010",
+    "library/flags_png/id.png"
+   ]
+  ],
+  "India": [
+   [
+    1960.0,
+    "E0700F",
+    "library/flags_png/in.png"
+   ]
+  ],
+  "Italy": [
+   [
+    1960.0,
+    "2F7050",
+    "library/flags_png/it.png"
+   ]
+  ],
+  "Kuwait": [
+   [
+    1960.0,
+    "7C858C",
+    "library/flags_png/kw.png"
+   ]
+  ],
+  "Russia": [
+   [
+    1960.0,
+    "4B62B0",
+    "library/flags_png/ru.png"
+   ]
+  ]
+ }
+}

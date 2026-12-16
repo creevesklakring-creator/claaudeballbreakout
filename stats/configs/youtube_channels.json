@@ -1,0 +1,9 @@
+{
+ "title": "MOST SUBSCRIBED",
+ "subtitle": "YOUTUBE CHANNELS SINCE 2015",
+ "note": "MILLIONS OF SUBSCRIBERS, APPROXIMATE",
+ "end_line": "WILL ANYONE EVER PASS MRBEAST?",
+ "suffix": "M",
+ "source": "Wikipedia, List of most-subscribed YouTube channels: the counts in the page as it stood at the end of each quarter, Mar 2015 to Dec 15 2026 (stats/data/youtube_source.txt). Artist channels use the VEVO count until YouTube merged them in 2018",
+ "csv": "stats/data/youtube_channels.csv"
+}

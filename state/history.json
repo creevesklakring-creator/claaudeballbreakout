@@ -578,7 +578,7 @@
     "length_sec": 82,
     "seed": 6100,
     "injury_check": "Allen and Love not on the injury report (TeamRankings, DK Network Dec 8)",
-    "status": "scheduled",
+    "status": "sent",
     "text_v2": "Dec 9 re-render with smaller header text",
     "buffer_id": "6b196302f228eb66dd20dded"
    },
@@ -597,7 +597,7 @@
     "file": "queue/2026-12-09_slot2_wemby_tatum.mp4",
     "length_sec": 82,
     "seed": 6302,
-    "status": "scheduled",
+    "status": "sent",
     "text_v2": "Dec 9 re-render with smaller header text",
     "buffer_id": "6b19630fdbc5704602a06bb5"
    },
@@ -615,7 +615,7 @@
     "config": "configs/w60_conferences.json",
     "length_sec": 79.5,
     "winner_rule": "Carter's call Dec 8 (ACC out first, SEC wins), by seed choice",
-    "status": "scheduled",
+    "status": "sent",
     "text_v2": "Dec 9 re-render with smaller header text",
     "buffer_id": "6b19630fe73876e5f12bc424"
    },
@@ -635,7 +635,7 @@
     "length_sec": 82,
     "seed": 6500,
     "injury_check": "Chase and Jefferson not on the Week 14 injury reports",
-    "status": "scheduled",
+    "status": "sent",
     "text_v2": "Dec 9 re-render with smaller header text",
     "buffer_id": "6b196310f228eb66dd20e547"
    }
@@ -654,7 +654,7 @@
     "file": "queue/2026-12-10_slot1_jokic_curry.mp4",
     "length_sec": 82,
     "seed": 7100,
-    "status": "scheduled",
+    "status": "sent",
     "buffer_id": "6b1aae7259c3064330a5c81f"
    },
    {
@@ -670,7 +670,7 @@
     "file": "queue/2026-12-10_slot2_vikings_patriots_plinko.mp4",
     "length_sec": 80,
     "seed": 7200,
-    "status": "scheduled",
+    "status": "sent",
     "buffer_id": "6b1aaf0159c3064330a5e3e1"
    },
    {
@@ -687,7 +687,7 @@
     "file": "queue/2026-12-10_slot3_bijan_jt_brick.mp4",
     "length_sec": 72,
     "seed": 7300,
-    "status": "scheduled",
+    "status": "sent",
     "buffer_id": "6b1aaf0110743a008f043185"
    },
    {
@@ -702,7 +702,7 @@
     "caption": "Luka or Ant, who you got? #nba #lakers #timberwolves",
     "file": "queue/2026-12-10_slot4_luka_ant.mp4",
     "seed": 7406,
-    "status": "scheduled",
+    "status": "sent",
     "buffer_id": "6b1ab061c25757311ffdd370",
     "length_sec": 81,
     "dmg": 9
@@ -720,7 +720,7 @@
     "file": "queue/2026-12-10_slot5_bowers_mcbride.mp4",
     "length_sec": 82,
     "seed": 7500,
-    "status": "scheduled",
+    "status": "sent",
     "buffer_id": "6b1aaf01ba910e99380f3983"
    }
   ],
@@ -737,7 +737,7 @@
     "file": "queue/2026-12-11_slot1_jsn_saquon.mp4",
     "buffer_id": "6b1bfb30bb52d4a6e665bd4c",
     "length_sec": 82,
-    "status": "scheduled"
+    "status": "sent"
    },
    {
     "slot": 2,
@@ -751,7 +751,7 @@
     "file": "queue/2026-12-11_slot2_spurs_celtics_plinko.mp4",
     "buffer_id": "6b1bfb68bb52d4a6e665ca6b",
     "length_sec": 80,
-    "status": "scheduled"
+    "status": "sent"
    },
    {
     "slot": 3,
@@ -765,7 +765,7 @@
     "file": "queue/2026-12-11_slot3_caleb_allen_drop.mp4",
     "buffer_id": "6b1bfcf8eadb57b0699b458b",
     "length_sec": 75,
-    "status": "scheduled",
+    "status": "sent",
     "experiment": "first drop race (lap race through pegs and spinning bars) on SBB"
    },
    {
@@ -780,7 +780,7 @@
     "file": "queue/2026-12-11_slot4_jokic_shai.mp4",
     "buffer_id": "6b1bfc4fbe08e139d32e4a48",
     "length_sec": 92,
-    "status": "scheduled"
+    "status": "sent"
    },
    {
     "slot": 5,
@@ -794,7 +794,7 @@
     "file": "queue/2026-12-11_slot5_amonra_jefferson.mp4",
     "buffer_id": "6b1bfc5084fb75f5440245e6",
     "length_sec": 82,
-    "status": "scheduled"
+    "status": "sent"
    }
   ],
   "2026-12-12": [
@@ -812,7 +812,7 @@
     "length_sec": 82,
     "seed": 9100,
     "buffer_id": "6b1d4fddf30f22d706cbcf30",
-    "status": "scheduled"
+    "status": "sent"
    },
    {
     "slot": 2,
@@ -827,7 +827,7 @@
     "config": "configs/d1212_p2_chiefs_bengals.json",
     "length_sec": 80,
     "buffer_id": "6b1d514de4127730e164cc26",
-    "status": "scheduled"
+    "status": "sent"
    },
    {
     "slot": 3,
@@ -844,7 +844,7 @@
     "length_sec": 80,
     "seed": 9354,
     "buffer_id": "6b1d52a8e4127730e1652009",
-    "status": "scheduled"
+    "status": "sent"
    },
    {
     "slot": 4,
@@ -860,7 +860,7 @@
     "length_sec": 81,
     "seed": 9404,
     "buffer_id": "6b1d514ebc9ba00e326bfabf",
-    "status": "scheduled"
+    "status": "sent"
    },
    {
     "slot": 5,
@@ -876,7 +876,7 @@
     "length_sec": 82,
     "seed": 9640,
     "buffer_id": "6b1d52a8669944ad5fd8c6ef",
-    "status": "scheduled"
+    "status": "sent"
    }
   ],
   "2026-12-13": [
@@ -893,7 +893,7 @@
     "config": "configs/d1213_t1_jt_saquon.json",
     "length_sec": 82,
     "buffer_id": "6b1ea1db74fb1334095620e4",
-    "status": "scheduled"
+    "status": "sent"
    },
    {
     "slot": 2,
@@ -908,7 +908,7 @@
     "config": "configs/d1213_p2_giants_seahawks.json",
     "length_sec": 80,
     "buffer_id": "6b1ea7144e5641fbccc88fbf",
-    "status": "scheduled"
+    "status": "sent"
    },
    {
     "slot": 3,
@@ -923,7 +923,7 @@
     "config": "configs/d1213_g3_pit_jax.json",
     "length_sec": 85.6,
     "buffer_id": "6b1ea7504e5641fbccc8a143",
-    "status": "scheduled",
+    "status": "sent",
     "experiment": "first GOAL GAP on SBB: football-themed puck_goal (field arena, goalpost gap, touchdowns, quarters); Carter asked it not look like hockey"
    },
    {
@@ -939,7 +939,7 @@
     "config": "configs/d1213_x4_afc_exit.json",
     "length_sec": 80,
     "buffer_id": "6b1ea36acc218f1d97ab1ee5",
-    "status": "scheduled"
+    "status": "sent"
    },
    {
     "slot": 5,
@@ -954,7 +954,7 @@
     "config": "configs/d1213_t5_chase_puka.json",
     "length_sec": 82,
     "buffer_id": "6b1ea4a174fb13340956fc5b",
-    "status": "scheduled"
+    "status": "sent"
    }
   ],
   "2026-12-14": [
@@ -969,7 +969,7 @@
     "file": "queue/2026-12-14_slot1_tenn_iowa_turf.mp4",
     "config": "configs/d1214_t1_tenn_iowa.json",
     "buffer_id": "6b1ffa140341c2c04f354747",
-    "status": "deleted on TikTok by Carter (bad sfx_marble sound); re-posted at 5 PM as slot 1b",
+    "status": "sent",
     "note": "made in Carter's live session: the 8:23 daily task was paused (laptop offline)"
    },
    {
@@ -983,7 +983,7 @@
     "file": "queue/2026-12-14_slot2_gsw_mem_plinko.mp4",
     "config": "configs/d1214_p2_gsw_mem.json",
     "buffer_id": "6b1ffbd74cf49780cd109b78",
-    "status": "scheduled",
+    "status": "sent",
     "note": "made in Carter's live session: the 8:23 daily task was paused (laptop offline)"
    },
    {
@@ -997,7 +997,7 @@
     "file": "queue/2026-12-14_slot3_nba_exit_royale.mp4",
     "config": "configs/d1214_x3_nba_exit.json",
     "buffer_id": "6b1ffc8619a737144a63141b",
-    "status": "scheduled",
+    "status": "sent",
     "note": "made in Carter's live session: the 8:23 daily task was paused (laptop offline)"
    },
    {
@@ -1011,7 +1011,7 @@
     "file": "queue/2026-12-14_slot4_lac_sf_goalgap.mp4",
     "config": "configs/d1214_g4_lac_sf.json",
     "buffer_id": "6b1ffd25c5ac52fe57d78ef1",
-    "status": "scheduled",
+    "status": "sent",
     "note": "made in Carter's live session: the 8:23 daily task was paused (laptop offline)",
     "experiment": "Goal Gap retry after Carter's Dec 14 'pre-decided' complaint: invisible wall across the gap removed, posts are the only obstacle. If it still reads rigged, drop the format."
    },
@@ -1026,7 +1026,7 @@
     "file": "queue/2026-12-14_slot5_cfp_exit_royale.mp4",
     "config": "configs/d1214_x5_cfp_exit.json",
     "buffer_id": "6b1ffdbbaccf736f2e61eea0",
-    "status": "scheduled",
+    "status": "sent",
     "note": "made in Carter's live session: the 8:23 daily task was paused (laptop offline)"
    },
    {
@@ -1040,7 +1040,7 @@
     "file": "queue/2026-12-14_slot6_bowers_kelce.mp4",
     "config": "configs/d1214_t6_bowers_kelce.json",
     "buffer_id": "6b1ffe634cf49780cd119646",
-    "status": "scheduled",
+    "status": "sent",
     "note": "made in Carter's live session: the 8:23 daily task was paused (laptop offline)"
    },
    {
@@ -1054,7 +1054,7 @@
     "file": "queue/2026-12-14_slot1b_tenn_iowa_turf_v2.mp4",
     "config": "configs/d1214_t1b_tenn_iowa.json",
     "buffer_id": "6b200b007183951da0d6505b",
-    "status": "scheduled",
+    "status": "sent",
     "note": "Carter: the 10 AM version's sfx_marble sound hurt his ears; re-made and reposted. sfx_marble banned."
    }
   ],
@@ -1072,7 +1072,7 @@
     "config": "configs/d1215_t1_tex_bsu.json",
     "length_sec": 82,
     "buffer_id": "6b2145359367833ada6f194e",
-    "status": "scheduled",
+    "status": "sent",
     "seed": 15110
    },
    {
@@ -1088,7 +1088,7 @@
     "config": "configs/d1215_p2_sas_cle.json",
     "length_sec": 80,
     "buffer_id": "6b21453518da75b414da0094",
-    "status": "scheduled"
+    "status": "sent"
    },
    {
     "slot": 3,
@@ -1103,7 +1103,7 @@
     "config": "configs/d1215_x3_qb_exit.json",
     "length_sec": 80,
     "buffer_id": "6b2147ca994ccb788179035a",
-    "status": "scheduled",
+    "status": "sent",
     "seed": 15340
    },
    {
@@ -1119,7 +1119,7 @@
     "config": "configs/d1215_n4_den_lv_push.json",
     "length_sec": 76.2,
     "buffer_id": "6b2147cb18da75b414dab8d6",
-    "status": "scheduled",
+    "status": "sent",
     "seed": 15489,
     "experiment": "first FOOTBALL PUSH (push60.py, 60fps): every touch moves the football 10 yards toward the rival end zone, end zone = touchdown"
    },
@@ -1136,7 +1136,7 @@
     "config": "configs/d1215_g5_ne_kc.json",
     "length_sec": 85.6,
     "buffer_id": "6b2147cc183f2a68c4488d23",
-    "status": "scheduled",
+    "status": "sent",
     "seed": 15700
    },
    {
@@ -1152,18 +1152,175 @@
     "config": "configs/d1215_t6_jj_ceedee.json",
     "length_sec": 82,
     "buffer_id": "6b2147d5994ccb78817911a3",
-    "status": "scheduled",
+    "status": "sent",
     "seed": 15610
+   }
+  ],
+  "2026-12-16": [
+   {
+    "slot": 1,
+    "post_time": "10:00 AM ET",
+    "format": "turf",
+    "matchup": "CFP first round: Miami vs Texas Tech (Sat Dec 19, 7:30 ET), logos",
+    "winner": "MIAMI",
+    "winner_rule": "Vegas favorite MIA -7 (ESPN, CLEATZ)",
+    "song": "sfx_pop",
+    "caption": "Miami or Texas Tech, who you got? CFP first round #collegefootball #miami #texastech",
+    "file": "queue/2026-12-16_slot1_mia_ttu_turf.mp4",
+    "config": "configs/d1216_t1_mia_ttu.json",
+    "length_sec": 82,
+    "seed": 16112,
+    "buffer_id": "6b2299ec9696fa7f52bd0c63",
+    "status": "scheduled"
+   },
+   {
+    "slot": 2,
+    "post_time": "11:30 AM ET",
+    "format": "sword duel",
+    "matchup": "Myles Garrett vs Micah Parsons: WHO'S THE BETTER PASS RUSHER?",
+    "winner": "GARRETT",
+    "winner_rule": "fair seeded run, player debate",
+    "song": "sfx_tap",
+    "caption": "Garrett or Parsons, who's the better pass rusher? #nfl #rams #packers",
+    "file": "queue/2026-12-16_slot2_garrett_parsons_duel.mp4",
+    "config": "configs/d1216_w2_garrett_parsons.json",
+    "length_sec": 76.9,
+    "seed": 16462,
+    "buffer_id": "6b229a2ff64b2df6771f186e",
+    "status": "scheduled"
+   },
+   {
+    "slot": 3,
+    "post_time": "1:00 PM ET",
+    "format": "football push",
+    "matchup": "Bengals @ Panthers (Sun Dec 20, 1:00 ET), logos",
+    "winner": "BENGALS",
+    "winner_rule": "Vegas favorite CIN -3.5 (ESPN)",
+    "song": "sfx_wood",
+    "caption": "Bengals or Panthers Sunday, who you got? #nfl #bengals #panthers",
+    "file": "queue/2026-12-16_slot3_cin_car_push.mp4",
+    "config": "configs/d1216_n3_cin_car.json",
+    "length_sec": 76.2,
+    "seed": 16335,
+    "buffer_id": "6b229a30f64b2df6771f1896",
+    "status": "scheduled"
+   },
+   {
+    "slot": 4,
+    "post_time": "2:30 PM ET",
+    "format": "goal gap",
+    "matchup": "Cowboys @ Rams (Sun Dec 20, 4:25 ET), logos",
+    "winner": "RAMS",
+    "winner_rule": "Vegas favorite LAR -3.5 (ESPN)",
+    "song": "built-in sfx",
+    "caption": "Cowboys or Rams Sunday, who you got? #nfl #cowboys #rams",
+    "file": "queue/2026-12-16_slot4_dal_lar_goalgap.mp4",
+    "config": "configs/d1216_g4_dal_lar.json",
+    "length_sec": 85.6,
+    "seed": 16400,
+    "buffer_id": "6b229bac8afa257ee5073e2d",
+    "status": "scheduled"
+   },
+   {
+    "slot": 5,
+    "post_time": "4:00 PM ET",
+    "format": "football push (faces)",
+    "matchup": "Derrick Henry vs Saquon Barkley: WHO'S THE BETTER RUNNING BACK?",
+    "winner": "HENRY",
+    "winner_rule": "fair seeded run, player debate",
+    "song": "sfx_drop",
+    "caption": "Henry or Saquon, who's the better running back? #nfl #ravens #eagles",
+    "file": "queue/2026-12-16_slot5_henry_saquon_push.mp4",
+    "config": "configs/d1216_n5_henry_saquon.json",
+    "length_sec": 76.2,
+    "seed": 16524,
+    "buffer_id": "6b229cda42d849b43ea90d21",
+    "status": "scheduled",
+    "experiment": "FOOTBALL PUSH with player faces instead of logos, player debate with no game attached"
+   },
+   {
+    "slot": 6,
+    "post_time": "5:30 PM ET",
+    "format": "turf",
+    "matchup": "Josh Allen vs Joe Burrow: WHO'S THE BETTER QB?",
+    "winner": "ALLEN",
+    "winner_rule": "fair seeded run, player debate",
+    "song": "sfx_chime",
+    "caption": "Allen or Burrow, who's the better QB? #nfl #bills #bengals",
+    "file": "queue/2026-12-16_slot6_allen_burrow_turf.mp4",
+    "config": "configs/d1216_t6_allen_burrow.json",
+    "length_sec": 82,
+    "seed": 16610,
+    "buffer_id": "6b229d988afa257ee50816a4",
+    "status": "scheduled"
+   },
+   {
+    "slot": 7,
+    "post_time": "7:00 PM ET",
+    "format": "exit royale",
+    "matchup": "CFP top 8 seeds (UGA, UTAH, ND, WAKE, TEX, TENN, MIA, BYU), logos",
+    "winner": "TEXAS",
+    "winner_rule": "big field, strong non-favorite",
+    "song": "built-in sfx",
+    "caption": "Only one team wins it all. Who you got? #collegefootball #cfp #texas",
+    "file": "queue/2026-12-16_slot7_cfp_top8_exit.mp4",
+    "config": "configs/d1216_x7_cfp_top8.json",
+    "length_sec": 80,
+    "seed": 16700,
+    "buffer_id": null,
+    "status": "rendered"
+   },
+   {
+    "slot": 8,
+    "post_time": "8:15 PM ET",
+    "format": "turf",
+    "matchup": "Jahmyr Gibbs vs Christian McCaffrey: WHO'S THE BETTER RUNNING BACK?",
+    "winner": "CMC",
+    "winner_rule": "fair seeded run, player debate",
+    "song": "sfx_kalimba",
+    "caption": "Gibbs or CMC, who's the better running back? #nfl #lions #49ers",
+    "file": "queue/2026-12-16_slot8_gibbs_cmc_turf.mp4",
+    "config": "configs/d1216_t8_gibbs_cmc.json",
+    "length_sec": 82,
+    "seed": 16810,
+    "buffer_id": null,
+    "status": "rendered"
+   },
+   {
+    "slot": 9,
+    "post_time": "9:30 PM ET",
+    "format": "sword royale",
+    "matchup": "NFC North: Bears, Vikings, Lions, Packers, logos",
+    "winner": "LIONS",
+    "winner_rule": "fair seeded run",
+    "song": "sfx_wood",
+    "caption": "Only one NFC North team survives. Who you got? #nfl #bears #vikings",
+    "file": "queue/2026-12-16_slot9_nfcnorth_royale.mp4",
+    "config": "configs/d1216_r9_nfcnorth.json",
+    "length_sec": 83.2,
+    "seed": 16912,
+    "buffer_id": null,
+    "status": "rendered"
+   },
+   {
+    "slot": 10,
+    "post_time": "10:45 PM ET",
+    "format": "goal gap",
+    "matchup": "Ravens @ Steelers (Sun Dec 20, 1:00 ET), logos",
+    "winner": "STEELERS",
+    "winner_rule": "Vegas favorite PIT -2.5 (ESPN)",
+    "song": "built-in sfx",
+    "caption": "Ravens or Steelers Sunday, who you got? #nfl #steelers #ravens",
+    "file": "queue/2026-12-16_slot10_bal_pit_goalgap.mp4",
+    "config": "configs/d1216_g10_bal_pit.json",
+    "length_sec": 85.6,
+    "seed": 17000,
+    "buffer_id": null,
+    "status": "rendered"
    }
   ]
  },
  "queued_posts": [
-  {
-   "file": "scheduled/2026-12-16_cfp_mia_ttu.mp4",
-   "post_on": "2026-12-16",
-   "caption": "Miami or Texas Tech, who you got? CFP first round #collegefootball #miami #texastech",
-   "note": "Vegas: Miami -6.5"
-  },
   {
    "file": "scheduled/2026-12-17_cfp_iu_byu.mp4",
    "post_on": "2026-12-17",

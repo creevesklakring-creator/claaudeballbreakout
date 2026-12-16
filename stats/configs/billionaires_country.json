@@ -1,0 +1,94 @@
+{
+ "title": "MOST BILLIONAIRES",
+ "subtitle": "BY COUNTRY SINCE 2020",
+ "note": "FORBES REAL-TIME LIST, THROUGH AUGUST 2026",
+ "end_line": "WILL INDIA EVER CATCH CHINA?",
+ "source": "Forbes real-time billionaires via komed3/rtb-api daily country counts, Jan 2020 to Aug 31 2026; checked against Forbes March 2026 and July 2026 counts",
+ "csv": "stats/data/billionaires_country.csv",
+ "looks": {
+  "Brazil": [
+   [
+    2020.0,
+    "2F8F3A",
+    "library/flags_png/br.png"
+   ]
+  ],
+  "Canada": [
+   [
+    2020.0,
+    "D01C33",
+    "library/flags_png/ca.png"
+   ]
+  ],
+  "China": [
+   [
+    2020.0,
+    "C8102E",
+    "library/flags_png/cn.png"
+   ]
+  ],
+  "Germany": [
+   [
+    2020.0,
+    "8A6A10",
+    "library/flags_png/de.png"
+   ]
+  ],
+  "France": [
+   [
+    2020.0,
+    "2F5FC0",
+    "library/flags_png/fr.png"
+   ]
+  ],
+  "United Kingdom": [
+   [
+    2020.0,
+    "5F35A0",
+    "library/flags_png/gb.png"
+   ]
+  ],
+  "Hong Kong": [
+   [
+    2020.0,
+    "B0203F",
+    "library/flags_png/hk.png"
+   ]
+  ],
+  "India": [
+   [
+    2020.0,
+    "E0700F",
+    "library/flags_png/in.png"
+   ]
+  ],
+  "Italy": [
+   [
+    2020.0,
+    "2F7050",
+    "library/flags_png/it.png"
+   ]
+  ],
+  "Russia": [
+   [
+    2020.0,
+    "4B62B0",
+    "library/flags_png/ru.png"
+   ]
+  ],
+  "Taiwan": [
+   [
+    2020.0,
+    "1F5CB0",
+    "library/flags_png/tw.png"
+   ]
+  ],
+  "United States": [
+   [
+    2020.0,
+    "2648B0",
+    "library/flags_png/us.png"
+   ]
+  ]
+ }
+}

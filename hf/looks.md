@@ -42,3 +42,13 @@
 - Draymond Green (GSW #23): Black, dark-brown skin; very short hair; full black beard (headshot checked Dec 15).
 - Tommy Tremble (CAR TE #82): light-brown skin; curly black hair; light beard (headshot checked Dec 15).
 - Bryce Young (CAR #9) update: light-brown skin; curly top with fade; thin mustache and chin beard.
+- Bo Nix (DEN #10): white, light skin; short sides, brushed-up spiky light-brown/blond top; clean shaven (headshot checked Dec 16; spikes drawn in s197.py BO()).
+- Sean Payton (DEN coach): white, older; short gray-brown hair; clean shaven. FROM MEMORY, NOT CHECKED against a photo.
+- Caleb Williams (CHI #18): medium-brown skin; big curly black hair; full black beard (headshot checked Dec 16).
+- Rome Odunze (CHI #15): light-brown skin; black braids pulled back; short full beard (headshot checked Dec 16).
+- Ben Johnson (CHI coach): white; short brown hair; stubble. FROM MEMORY, NOT CHECKED against a photo.
+- Victor Wembanyama (SAS #1): medium-brown skin; short black hair; thin mustache and chin beard; very tall (headshot checked Dec 16).
+- Stephon Castle (SAS #5): Black, medium-brown skin; dreadlocks tied up high on top with some hanging at the sides; chin beard (ESPN headshot viewed Dec 16, not in library yet).
+- Tyrese Maxey (PHI #0): Black, medium-dark brown skin; cornrows pulled back with thin braids hanging behind the ears; small chin beard (headshot checked Dec 16).
+- Joel Embiid (PHI #21): Black, dark-brown skin; short twists all over; full beard (headshot checked Dec 16).
+- LeBron James (PHI): medium-brown skin; very short receding hair; full thick beard (headshot checked Dec 16; drawn with no number).

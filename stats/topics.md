@@ -1,11 +1,11 @@
 # Beastly Stats topics (take from the top, mix sports and non-sports)
 5 a day from Dec 16, 2026. Never two of the same kind in a row. Sources marked OK were reachable from the cloud shell on Dec 15; the rest must be found and verified first. Sites the shell cannot reach (SSA, Wikipedia and so on) can be opened in Claude in Chrome on Carter's computer.
 - USED 2026-12-15 (Buffer TikTok 6b215d26e20bdfa217bfb768, Instagram 6b215c467c485ae5ee8057e5): NFL passing TDs since 2000. File stats/queue/nfl_passing_tds.mp4. Caption: Will anyone ever catch Brady? #nfl #tombrady #stats
-- READY for Dec 16, 12:00 PM: richest people since 2020. File stats/queue/richest_people.mp4. Caption: Will Elon be the first trillionaire? #elonmusk #money #stats
-- READY for Dec 16, 2:00 PM: NFL rushing TDs since 2000. File stats/queue/nfl_rushing_tds.mp4. Caption: Will Derrick Henry ever catch LT? #nfl #derrickhenry #stats
-- READY for Dec 16, 5:00 PM: top girl names since 1950. File stats/queue/girl_names.mp4. Caption: Did your name ever make the top 10? #babynames #names #stats
-- READY for Dec 16, 7:30 PM: most people by country since 1960. File stats/queue/population.mp4. Caption: Which country makes the top 10 next? #population #geography #stats
-- READY for Dec 16, 9:45 PM: most solar power by country since 2008. File stats/queue/solar_power.mp4. Caption: Can anyone catch China? #solar #china #stats
+- USED 2026-12-16 (Buffer TikTok 6b2299ecb4ef050d105c2d0a, Instagram 6b2299eff64b2df6771ef522), 12:00 PM: richest people since 2020. File stats/queue/richest_people.mp4. Caption: Will Elon be the first trillionaire? #elonmusk #money #stats
+- USED 2026-12-16 (Buffer TikTok 6b2299f054ddd6d083a0df8a, Instagram 6b2299f2f64b2df6771ef581), 2:00 PM: NFL rushing TDs since 2000. File stats/queue/nfl_rushing_tds.mp4. Caption: Will Derrick Henry ever catch LT? #nfl #derrickhenry #stats
+- USED 2026-12-16 (Buffer TikTok 6b2299f4b4ef050d105c31b3, Instagram 6b2299f5f64b2df6771efb1f), 5:00 PM: top girl names since 1950. File stats/queue/girl_names.mp4. Caption: Did your name ever make the top 10? #babynames #names #stats
+- USED 2026-12-16 (Buffer TikTok 6b2299f7f64b2df6771efc74, Instagram 6b2299fb8a97d892a87c620b), 7:30 PM: most people by country since 1960. File stats/queue/population.mp4. Caption: Which country makes the top 10 next? #population #geography #stats
+- USED 2026-12-16 (Buffer TikTok 6b229a018a97d892a87c66fe, Instagram 6b229a04b4ef050d105c3a89), 9:45 PM: most solar power by country since 2008. File stats/queue/solar_power.mp4. Caption: Can anyone catch China? #solar #china #stats
 
 Pick by the daily mix: 2 sports, 1 money, 1 pop culture, 1 world. (OK) = source reached and working Dec 15. (FIND) = a good source still has to be found and checked. EST = estimates between real counts allowed, see the runbook.
 
