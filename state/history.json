@@ -1267,8 +1267,8 @@
     "config": "configs/d1216_x7_cfp_top8.json",
     "length_sec": 80,
     "seed": 16700,
-    "buffer_id": null,
-    "status": "rendered"
+    "buffer_id": "6b22a024a6454a97727a0ad4",
+    "status": "scheduled"
    },
    {
     "slot": 8,
@@ -1283,8 +1283,8 @@
     "config": "configs/d1216_t8_gibbs_cmc.json",
     "length_sec": 82,
     "seed": 16810,
-    "buffer_id": null,
-    "status": "rendered"
+    "buffer_id": "6b22a1855706401b798c893e",
+    "status": "scheduled"
    },
    {
     "slot": 9,
@@ -1299,8 +1299,8 @@
     "config": "configs/d1216_r9_nfcnorth.json",
     "length_sec": 83.2,
     "seed": 16912,
-    "buffer_id": null,
-    "status": "rendered"
+    "buffer_id": "6b22a474fa20e540a037405b",
+    "status": "scheduled"
    },
    {
     "slot": 10,
@@ -1315,8 +1315,8 @@
     "config": "configs/d1216_g10_bal_pit.json",
     "length_sec": 85.6,
     "seed": 17000,
-    "buffer_id": null,
-    "status": "rendered"
+    "buffer_id": "6b22a474b347765a7fc64ffd",
+    "status": "scheduled"
    }
   ]
  },
@@ -1325,7 +1325,7 @@
    "file": "scheduled/2026-12-17_cfp_iu_byu.mp4",
    "post_on": "2026-12-17",
    "caption": "Indiana or BYU, who you got? CFP first round #collegefootball #indiana #byu",
-   "note": "Vegas: Indiana -2.5"
+   "note": "Line FLIPPED (checked Dec 16): BYU is now a slight favorite, -1.5 (SI Dec 14, CLEATZ Dec 13); ESPN Dec 9 had Indiana -1.5. Game is Fri Dec 18, 8:00 ET in Provo. Re-check the line on Dec 17 before picking the winner, and do not post this old file: remake it as turf."
   }
  ],
  "league_posts": [
