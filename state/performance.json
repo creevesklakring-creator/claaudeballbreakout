@@ -1,9 +1,9 @@
 {
  "insights": [
-  "Dec 16 audit: CFP IS THE HOTTEST THING ON THE PAGE. CFP exit royale 71.9K (72 comments), Texas/Boise St turf 68.0K, Vols/Iowa turf remake 52.2K, CFP favorites sword royale 67.2K. Do at least one CFP turf and one CFP royale every day while the playoff runs.",
-  "TURF stays the most reliable: Allen/Love 42.2K, Chase/Jefferson 46.4K, Gibbs/Bijan 32.2K, Lions/Vikings 31.3K, Bucky/Henry 27.1K, Bowers/Kelce 5.6K. Jefferson/CeeDee was only 10 hours old when checked.",
-  "FOOTBALL PUSH opened at 6.5K with 22.7s avg watch (Broncos/Raiders): keep it. GOAL GAP: 17.4K, 8.5K, 4.2K, sliding but fine. Only-QBs exit royale with faces just 1.4K: exit royale works with TEAM LOGOS, not faces.",
-  "NBA keeps lagging (NBA exit royale 1.7K, Jokic/Shai 2.8K). PLINKO retired. Dec 16 experiment: Football Push with player FACES (Henry/Saquon). Judge on Dec 17."
+  "Dec 17 audit: COLLEGE PLAYOFF STILL CARRIES THE PAGE. Texas/Boise St turf 94.0K, CFP exit royale 88.0K (84 comments), Vols/Iowa turf 59.1K, Miami/Texas Tech turf 30.4K in its first day. Keep one CFP turf and one CFP royale a day while the playoff runs.",
+  "FOOTBALL PUSH works: Broncos/Raiders 25.5K on its first try, and Henry/Saquon with faces had the longest watch time of Dec 16 (25.8 s) and 12 comments. GOAL GAP steady at 10K to 17K. Only-QBs exit royale climbed to 8.2K, still far below team logos.",
+  "SWORD DUELS keep dying: Garrett/Parsons 216 views, Jokic/Shai 2.9K. Rested for a week from Dec 17. NBA still lags. Dec 16 afternoon and evening posts (slots 3 to 10) were under 24 hours old when checked, judge them on Dec 18.",
+  "Dec 17 experiment: 4 TEAM TURF WAR (turf4.py, AFC West). Judge it Dec 18 or 19. First full 10 a day was Dec 16."
  ],
  "posts": [
   {
@@ -35,7 +35,7 @@
   {
    "date_posted_utc": "2026-12-04T21:32",
    "buffer_id": "6b16a815d54a672841aa5e79",
-   "caption": "Who’s your take as the leagues true RB1? #nfl",
+   "caption": "Who\u2019s your take as the leagues true RB1? #nfl",
    "format": null,
    "matchup": null,
    "length_sec": 80,
@@ -61,7 +61,7 @@
   {
    "date_posted_utc": "2026-12-04T21:36",
    "buffer_id": "6b16a815d54a672841aa5e5f",
-   "caption": "Who’s the better QB when healthy? #nfl",
+   "caption": "Who\u2019s the better QB when healthy? #nfl",
    "format": null,
    "matchup": null,
    "length_sec": 71,
@@ -74,7 +74,7 @@
   {
    "date_posted_utc": "2026-12-05T17:50",
    "buffer_id": "6b16a815d54a672841aa5e65",
-   "caption": "Hurts or Daniels? Who’s the better QB #nfl",
+   "caption": "Hurts or Daniels? Who\u2019s the better QB #nfl",
    "format": null,
    "matchup": null,
    "length_sec": 71,
@@ -87,7 +87,7 @@
   {
    "date_posted_utc": "2026-12-05T17:51",
    "buffer_id": "6b16a815d54a672841aa5e7b",
-   "caption": "Who’s the better RB currently? #colts #ravens",
+   "caption": "Who\u2019s the better RB currently? #colts #ravens",
    "format": null,
    "matchup": null,
    "length_sec": 82,
@@ -100,7 +100,7 @@
   {
    "date_posted_utc": "2026-12-05T17:52",
    "buffer_id": "6b16a815d54a672841aa5e75",
-   "caption": "Joe Burrow or Josh Allen? Who’s your QB1? #joeburrow #joshallen",
+   "caption": "Joe Burrow or Josh Allen? Who\u2019s your QB1? #joeburrow #joshallen",
    "format": null,
    "matchup": null,
    "length_sec": 80,
@@ -167,7 +167,7 @@
   {
    "date_posted_utc": "2026-12-06T00:40",
    "buffer_id": "6b16a815d54a672841aa5e6d",
-   "caption": "Would do you think is the league’s WR1? #jsn #jamaarchase ",
+   "caption": "Would do you think is the league\u2019s WR1? #jsn #jamaarchase ",
    "format": null,
    "matchup": null,
    "length_sec": 82,
@@ -265,7 +265,7 @@
   {
    "date_posted_utc": "2026-12-06T04:42",
    "buffer_id": "6b16a815d54a672841aa5e5b",
-   "caption": "Who is CFB’s WR1? #collegefootball ",
+   "caption": "Who is CFB\u2019s WR1? #collegefootball ",
    "format": null,
    "matchup": null,
    "length_sec": 82,
@@ -513,7 +513,7 @@
   {
    "date_posted_utc": "2026-12-03T22:43",
    "buffer_id": "6b1749f1d99d5d99ea3b3721",
-   "caption": "Who’s your pick in this battle? #nflqb ",
+   "caption": "Who\u2019s your pick in this battle? #nflqb ",
    "format": null,
    "matchup": null,
    "length_sec": null,
@@ -530,12 +530,12 @@
    "format": "drop race",
    "matchup": "Caleb vs Allen",
    "length_sec": 75,
-   "views": 360,
+   "views": 372,
    "likes": 10,
    "comments": 0,
    "shares": 0,
-   "checked_on": "2026-12-16",
-   "avg_watch_sec": 14.1
+   "checked_on": "2026-12-17",
+   "avg_watch_sec": 13.9
   },
   {
    "date_posted_utc": "2026-12-12T03:00",
@@ -544,11 +544,11 @@
    "format": "turf",
    "matchup": "Amon-Ra vs Jefferson",
    "length_sec": 82,
-   "views": 31270,
-   "likes": 115,
+   "views": 31501,
+   "likes": 116,
    "comments": 4,
    "shares": 3,
-   "checked_on": "2026-12-16",
+   "checked_on": "2026-12-17",
    "avg_watch_sec": 20.2
   },
   {
@@ -558,12 +558,12 @@
    "format": "sword duel",
    "matchup": "Jokic vs Shai",
    "length_sec": 92,
-   "views": 2805,
+   "views": 2883,
    "likes": 23,
    "comments": 2,
    "shares": 1,
-   "checked_on": "2026-12-16",
-   "avg_watch_sec": 21
+   "checked_on": "2026-12-17",
+   "avg_watch_sec": 21.1
   },
   {
    "date_posted_utc": "2026-12-11T18:00",
@@ -572,11 +572,11 @@
    "format": "plinko race",
    "matchup": "Spurs vs Celtics logos",
    "length_sec": 80,
-   "views": 365,
+   "views": 368,
    "likes": 2,
    "comments": 1,
    "shares": 0,
-   "checked_on": "2026-12-16",
+   "checked_on": "2026-12-17",
    "avg_watch_sec": 8.4
   },
   {
@@ -586,12 +586,12 @@
    "format": "turf",
    "matchup": "JSN vs Saquon",
    "length_sec": 82,
-   "views": 8217,
-   "likes": 57,
+   "views": 8416,
+   "likes": 62,
    "comments": 3,
    "shares": 0,
-   "checked_on": "2026-12-16",
-   "avg_watch_sec": 19.2
+   "checked_on": "2026-12-17",
+   "avg_watch_sec": 19.3
   },
   {
    "date_posted_utc": "2026-12-11T00:00",
@@ -600,12 +600,12 @@
    "format": "sword duel",
    "matchup": "Luka vs Ant",
    "length_sec": 81,
-   "views": 4222,
-   "likes": 33,
+   "views": 4441,
+   "likes": 36,
    "comments": 9,
-   "shares": 3,
-   "checked_on": "2026-12-16",
-   "avg_watch_sec": 20.9
+   "shares": 4,
+   "checked_on": "2026-12-17",
+   "avg_watch_sec": 21.0
   },
   {
    "date_posted_utc": "2026-12-11T03:00",
@@ -614,12 +614,12 @@
    "format": "turf",
    "matchup": "Bowers vs McBride",
    "length_sec": 82,
-   "views": 24169,
-   "likes": 287,
+   "views": 24462,
+   "likes": 295,
    "comments": 31,
    "shares": 8,
-   "checked_on": "2026-12-16",
-   "avg_watch_sec": 21.1
+   "checked_on": "2026-12-17",
+   "avg_watch_sec": 21.2
   },
   {
    "date_posted_utc": "2026-12-10T18:00",
@@ -669,10 +669,10 @@
    "caption": "Rams or 49ers Sunday, who you got? #nfl #49ers #rams",
    "format": "turf",
    "matchup": "Stafford vs Purdy",
-   "views": 11812,
-   "likes": 70,
+   "views": 11968,
+   "likes": 71,
    "comments": 1,
-   "checked_on": "2026-12-16",
+   "checked_on": "2026-12-17",
    "avg_watch_sec": 21.0,
    "shares": 6
   },
@@ -682,11 +682,11 @@
    "caption": "Chiefs or Bengals Sunday, who you got? #nfl #chiefs #bengals",
    "format": "plinko race",
    "matchup": "Chiefs @ Bengals logos",
-   "views": 248,
+   "views": 256,
    "likes": 1,
    "comments": 0,
-   "checked_on": "2026-12-16",
-   "avg_watch_sec": 7.9,
+   "checked_on": "2026-12-17",
+   "avg_watch_sec": 8.0,
    "shares": 0
   },
   {
@@ -695,12 +695,12 @@
    "caption": "Only one NFC team survives. Who you got? #nfl #nfc #bears",
    "format": "exit royale",
    "matchup": "NFC top 8",
-   "views": 45325,
-   "likes": 1638,
-   "comments": 67,
-   "checked_on": "2026-12-16",
+   "views": 48535,
+   "likes": 1810,
+   "comments": 78,
+   "checked_on": "2026-12-17",
    "avg_watch_sec": 30.3,
-   "shares": 129
+   "shares": 146
   },
   {
    "date_posted_utc": "2026-12-13T00:00",
@@ -708,10 +708,10 @@
    "caption": "Knicks or Heat tonight, who you got? #nba #knicks #heat",
    "format": "sword duel",
    "matchup": "KAT vs Bam",
-   "views": 4586,
+   "views": 4613,
    "likes": 37,
    "comments": 2,
-   "checked_on": "2026-12-16",
+   "checked_on": "2026-12-17",
    "avg_watch_sec": 14.8,
    "shares": 4
   },
@@ -721,10 +721,10 @@
    "caption": "Bucs or Ravens Sunday, who you got? #nfl #ravens #buccaneers",
    "format": "turf",
    "matchup": "Bucky Irving vs Henry",
-   "views": 27147,
-   "likes": 154,
-   "comments": 31,
-   "checked_on": "2026-12-16",
+   "views": 27398,
+   "likes": 156,
+   "comments": 32,
+   "checked_on": "2026-12-17",
    "avg_watch_sec": 22.6,
    "shares": 13
   },
@@ -734,11 +734,11 @@
    "caption": "Bowers or Kelce, who's the best tight end? #nfl #raiders #chiefs",
    "format": "turf",
    "matchup": "Brock Bowers vs Travis Kelce: WHO'S THE BEST TIGHT END?",
-   "views": 5623,
-   "likes": 20,
+   "views": 6219,
+   "likes": 21,
    "comments": 0,
-   "avg_watch_sec": 17.4,
-   "checked_on": "2026-12-16",
+   "avg_watch_sec": 17.5,
+   "checked_on": "2026-12-17",
    "shares": 0
   },
   {
@@ -747,12 +747,12 @@
    "caption": "Only one CFP team survives. Who you got? #collegefootball #cfp #miami",
    "format": "exit royale",
    "matchup": "CFP first-round 8 (TENN, IOWA, TEX, BSU, MIA, TTU, IU, BYU)",
-   "views": 71940,
-   "likes": 1226,
-   "comments": 72,
-   "avg_watch_sec": 24.4,
-   "checked_on": "2026-12-16",
-   "shares": 67
+   "views": 88018,
+   "likes": 1589,
+   "comments": 84,
+   "avg_watch_sec": 24.8,
+   "checked_on": "2026-12-17",
+   "shares": 97
   },
   {
    "date_posted_utc": "2026-12-14T22:00",
@@ -760,12 +760,12 @@
    "caption": "Vols or Hawkeyes in the CFP, who you got? #collegefootball #tennessee #iowa",
    "format": "turf",
    "matchup": "Tennessee vs Iowa v2",
-   "views": 52169,
-   "likes": 335,
-   "comments": 22,
-   "avg_watch_sec": 24.0,
-   "checked_on": "2026-12-16",
-   "shares": 7
+   "views": 59075,
+   "likes": 388,
+   "comments": 25,
+   "avg_watch_sec": 24.4,
+   "checked_on": "2026-12-17",
+   "shares": 8
   },
   {
    "date_posted_utc": "2026-12-14T21:00",
@@ -773,11 +773,11 @@
    "caption": "Chargers or 49ers Thursday night, who you got? #nfl #49ers #chargers",
    "format": "goal gap",
    "matchup": "TNF Chargers vs 49ers (Thu Dec 17, 8:15 PM), logos",
-   "views": 8541,
-   "likes": 75,
-   "comments": 12,
-   "avg_watch_sec": 27.4,
-   "checked_on": "2026-12-16",
+   "views": 10541,
+   "likes": 97,
+   "comments": 13,
+   "avg_watch_sec": 27.6,
+   "checked_on": "2026-12-17",
    "shares": 2
   },
   {
@@ -786,11 +786,11 @@
    "caption": "Only one NBA contender survives. Who you got? #nba #spurs #thunder",
    "format": "exit royale",
    "matchup": "NBA contenders 8 (OKC, DEN, SAS, BOS, NYK, CLE, HOU, MIN)",
-   "views": 1738,
-   "likes": 41,
+   "views": 2040,
+   "likes": 47,
    "comments": 4,
-   "avg_watch_sec": 20.8,
-   "checked_on": "2026-12-16",
+   "avg_watch_sec": 20.6,
+   "checked_on": "2026-12-17",
    "shares": 6
   },
   {
@@ -799,11 +799,11 @@
    "caption": "Warriors or Grizzlies tonight, who you got? #nba #warriors #grizzlies",
    "format": "plinko race",
    "matchup": "Warriors @ Grizzlies (Mon Dec 14, 8 PM), logos",
-   "views": 415,
+   "views": 438,
    "likes": 5,
    "comments": 0,
-   "avg_watch_sec": 9.5,
-   "checked_on": "2026-12-16",
+   "avg_watch_sec": 9.8,
+   "checked_on": "2026-12-17",
    "shares": 0
   },
   {
@@ -816,7 +816,7 @@
    "likes": 0,
    "comments": 0,
    "avg_watch_sec": 0,
-   "checked_on": "2026-12-16",
+   "checked_on": "2026-12-17",
    "shares": 0
   },
   {
@@ -825,11 +825,11 @@
    "caption": "Chase or Puka, who's the better receiver? #nfl #bengals #rams",
    "format": "turf",
    "matchup": "Ja'Marr Chase vs Puka Nacua: WHO'S THE BETTER RECEIVER?",
-   "views": 11295,
-   "likes": 58,
-   "comments": 2,
-   "avg_watch_sec": 17.8,
-   "checked_on": "2026-12-16",
+   "views": 11892,
+   "likes": 60,
+   "comments": 3,
+   "avg_watch_sec": 18.1,
+   "checked_on": "2026-12-17",
    "shares": 0
   },
   {
@@ -838,12 +838,12 @@
    "caption": "Only one AFC team survives. Who you got? #nfl #afc #chiefs",
    "format": "exit royale",
    "matchup": "AFC top 8 (BUF, DEN, KC, JAX, PIT, CIN, NE, CLE)",
-   "views": 16514,
-   "likes": 402,
-   "comments": 27,
-   "avg_watch_sec": 27.0,
-   "checked_on": "2026-12-16",
-   "shares": 60
+   "views": 18881,
+   "likes": 500,
+   "comments": 33,
+   "avg_watch_sec": 27.5,
+   "checked_on": "2026-12-17",
+   "shares": 73
   },
   {
    "date_posted_utc": "2026-12-13T21:00",
@@ -851,11 +851,11 @@
    "caption": "Steelers or Jaguars Monday night, who you got? #nfl #jaguars #steelers",
    "format": "goal gap",
    "matchup": "Steelers @ Jaguars (MNF Mon Dec 14, 8:15 PM), logos",
-   "views": 17439,
-   "likes": 125,
+   "views": 17488,
+   "likes": 126,
    "comments": 5,
-   "avg_watch_sec": 27.9,
-   "checked_on": "2026-12-16",
+   "avg_watch_sec": 27.8,
+   "checked_on": "2026-12-17",
    "shares": 12
   },
   {
@@ -864,11 +864,11 @@
    "caption": "Giants or Seahawks today, who you got? #nfl #seahawks #giants",
    "format": "plinko race",
    "matchup": "Giants @ Seahawks (Sun Dec 13, 4:25 PM), logos",
-   "views": 269,
+   "views": 284,
    "likes": 0,
    "comments": 0,
-   "avg_watch_sec": 7.8,
-   "checked_on": "2026-12-16",
+   "avg_watch_sec": 7.5,
+   "checked_on": "2026-12-17",
    "shares": 0
   },
   {
@@ -877,11 +877,11 @@
    "caption": "Colts or Eagles today, who you got? #nfl #eagles #colts",
    "format": "turf",
    "matchup": "Colts @ Eagles (Sun Dec 13, 1 PM): Jonathan Taylor vs Saquon Barkley",
-   "views": 9022,
-   "likes": 48,
+   "views": 9139,
+   "likes": 49,
    "comments": 6,
-   "avg_watch_sec": 18.6,
-   "checked_on": "2026-12-16",
+   "avg_watch_sec": 18.7,
+   "checked_on": "2026-12-17",
    "shares": 1
   },
   {
@@ -891,12 +891,12 @@
    "format": "turf",
    "matchup": "Justin Jefferson vs CeeDee Lamb: WHO'S THE BETTER RECEIVER?",
    "length_sec": 82,
-   "views": 207,
-   "likes": 2,
-   "comments": 0,
-   "shares": 0,
-   "avg_watch_sec": 17.8,
-   "checked_on": "2026-12-16"
+   "views": 7662,
+   "likes": 40,
+   "comments": 1,
+   "shares": 2,
+   "avg_watch_sec": 15.7,
+   "checked_on": "2026-12-17"
   },
   {
    "date_posted_utc": "2026-12-16T00:03",
@@ -905,12 +905,12 @@
    "format": "goal gap",
    "matchup": "Patriots @ Chiefs (MNF Mon Dec 21, 8:15 ET), logos",
    "length_sec": 86,
-   "views": 4236,
-   "likes": 51,
-   "comments": 4,
-   "shares": 2,
-   "avg_watch_sec": 22.0,
-   "checked_on": "2026-12-16"
+   "views": 10112,
+   "likes": 101,
+   "comments": 14,
+   "shares": 8,
+   "avg_watch_sec": 27,
+   "checked_on": "2026-12-17"
   },
   {
    "date_posted_utc": "2026-12-15T21:02",
@@ -919,12 +919,12 @@
    "format": "football push",
    "matchup": "Broncos @ Raiders (Sun Dec 20, 4:25 ET), logos",
    "length_sec": 76,
-   "views": 6506,
-   "likes": 67,
-   "comments": 2,
-   "shares": 1,
-   "avg_watch_sec": 22.7,
-   "checked_on": "2026-12-16"
+   "views": 25482,
+   "likes": 230,
+   "comments": 12,
+   "shares": 5,
+   "avg_watch_sec": 25.0,
+   "checked_on": "2026-12-17"
   },
   {
    "date_posted_utc": "2026-12-15T20:03",
@@ -933,12 +933,12 @@
    "format": "exit royale",
    "matchup": "8 QBs (Allen, Burrow, Mahomes, Caleb, Hurts, Love, Purdy, Herbert), faces",
    "length_sec": 80,
-   "views": 1364,
-   "likes": 51,
-   "comments": 5,
-   "shares": 4,
-   "avg_watch_sec": 22.0,
-   "checked_on": "2026-12-16"
+   "views": 8210,
+   "likes": 279,
+   "comments": 12,
+   "shares": 15,
+   "avg_watch_sec": 22.1,
+   "checked_on": "2026-12-17"
   },
   {
    "date_posted_utc": "2026-12-15T18:02",
@@ -947,12 +947,12 @@
    "format": "plinko race",
    "matchup": "Spurs @ Cavs (Tue Dec 15, 8 ET), logos",
    "length_sec": 80,
-   "views": 407,
+   "views": 478,
    "likes": 10,
    "comments": 0,
    "shares": 0,
-   "avg_watch_sec": 7.3,
-   "checked_on": "2026-12-16"
+   "avg_watch_sec": 7.7,
+   "checked_on": "2026-12-17"
   },
   {
    "date_posted_utc": "2026-12-15T15:02",
@@ -961,12 +961,152 @@
    "format": "turf",
    "matchup": "CFP first round: Texas vs Boise State (Sat Dec 19, 3:30 ET), logos",
    "length_sec": 82,
-   "views": 67976,
-   "likes": 267,
-   "comments": 10,
-   "shares": 7,
-   "avg_watch_sec": 23.0,
-   "checked_on": "2026-12-16"
+   "views": 94027,
+   "likes": 383,
+   "comments": 11,
+   "shares": 12,
+   "avg_watch_sec": 23.2,
+   "checked_on": "2026-12-17"
+  },
+  {
+   "date_posted_utc": "2026-12-17T03:46",
+   "buffer_id": "6b22a474b347765a7fc64ffd",
+   "caption": "Ravens or Steelers Sunday, who you got? #nfl #steelers #ravens",
+   "format": "goal gap",
+   "matchup": "Ravens @ Steelers (Sun Dec 20, 1:00 ET), logos",
+   "length_sec": 85.6,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "avg_watch_sec": 0,
+   "checked_on": "2026-12-17"
+  },
+  {
+   "date_posted_utc": "2026-12-17T02:31",
+   "buffer_id": "6b22a474fa20e540a037405b",
+   "caption": "Only one NFC North team survives. Who you got? #nfl #bears #vikings",
+   "format": "sword royale",
+   "matchup": "NFC North: Bears, Vikings, Lions, Packers, logos",
+   "length_sec": 83.2,
+   "views": 5,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "avg_watch_sec": 35.0,
+   "checked_on": "2026-12-17"
+  },
+  {
+   "date_posted_utc": "2026-12-17T01:16",
+   "buffer_id": "6b22a1855706401b798c893e",
+   "caption": "Gibbs or CMC, who's the better running back? #nfl #lions #49ers",
+   "format": "turf",
+   "matchup": "Jahmyr Gibbs vs Christian McCaffrey: WHO'S THE BETTER RUNNING BACK?",
+   "length_sec": 82,
+   "views": 369,
+   "likes": 6,
+   "comments": 2,
+   "shares": 0,
+   "avg_watch_sec": 22.1,
+   "checked_on": "2026-12-17"
+  },
+  {
+   "date_posted_utc": "2026-12-17T00:02",
+   "buffer_id": "6b22a024a6454a97727a0ad4",
+   "caption": "Only one team wins it all. Who you got? #collegefootball #cfp #texas",
+   "format": "exit royale",
+   "matchup": "CFP top 8 seeds (UGA, UTAH, ND, WAKE, TEX, TENN, MIA, BYU), logos",
+   "length_sec": 80,
+   "views": 1726,
+   "likes": 27,
+   "comments": 3,
+   "shares": 2,
+   "avg_watch_sec": 19.2,
+   "checked_on": "2026-12-17"
+  },
+  {
+   "date_posted_utc": "2026-12-16T22:32",
+   "buffer_id": "6b229d988afa257ee50816a4",
+   "caption": "Allen or Burrow, who's the better QB? #nfl #bills #bengals",
+   "format": "turf",
+   "matchup": "Josh Allen vs Joe Burrow: WHO'S THE BETTER QB?",
+   "length_sec": 82,
+   "views": 1165,
+   "likes": 6,
+   "comments": 2,
+   "shares": 3,
+   "avg_watch_sec": 17.4,
+   "checked_on": "2026-12-17"
+  },
+  {
+   "date_posted_utc": "2026-12-16T21:03",
+   "buffer_id": "6b229cda42d849b43ea90d21",
+   "caption": "Henry or Saquon, who's the better running back? #nfl #ravens #eagles",
+   "format": "football push (faces)",
+   "matchup": "Derrick Henry vs Saquon Barkley: WHO'S THE BETTER RUNNING BACK?",
+   "length_sec": 76.2,
+   "views": 2038,
+   "likes": 31,
+   "comments": 12,
+   "shares": 4,
+   "avg_watch_sec": 25.8,
+   "checked_on": "2026-12-17"
+  },
+  {
+   "date_posted_utc": "2026-12-16T19:32",
+   "buffer_id": "6b229bac8afa257ee5073e2d",
+   "caption": "Cowboys or Rams Sunday, who you got? #nfl #cowboys #rams",
+   "format": "goal gap",
+   "matchup": "Cowboys @ Rams (Sun Dec 20, 4:25 ET), logos",
+   "length_sec": 85.6,
+   "views": 356,
+   "likes": 7,
+   "comments": 2,
+   "shares": 0,
+   "avg_watch_sec": 22.3,
+   "checked_on": "2026-12-17"
+  },
+  {
+   "date_posted_utc": "2026-12-16T18:03",
+   "buffer_id": "6b229a30f64b2df6771f1896",
+   "caption": "Bengals or Panthers Sunday, who you got? #nfl #bengals #panthers",
+   "format": "football push",
+   "matchup": "Bengals @ Panthers (Sun Dec 20, 1:00 ET), logos",
+   "length_sec": 76.2,
+   "views": 345,
+   "likes": 4,
+   "comments": 0,
+   "shares": 0,
+   "avg_watch_sec": 22.8,
+   "checked_on": "2026-12-17"
+  },
+  {
+   "date_posted_utc": "2026-12-16T16:31",
+   "buffer_id": "6b229a2ff64b2df6771f186e",
+   "caption": "Garrett or Parsons, who's the better pass rusher? #nfl #rams #packers",
+   "format": "sword duel",
+   "matchup": "Myles Garrett vs Micah Parsons: WHO'S THE BETTER PASS RUSHER?",
+   "length_sec": 76.9,
+   "views": 216,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "avg_watch_sec": 17.0,
+   "checked_on": "2026-12-17"
+  },
+  {
+   "date_posted_utc": "2026-12-16T15:02",
+   "buffer_id": "6b2299ec9696fa7f52bd0c63",
+   "caption": "Miami or Texas Tech, who you got? CFP first round #collegefootball #miami #texastech",
+   "format": "turf",
+   "matchup": "CFP first round: Miami vs Texas Tech (Sat Dec 19, 7:30 ET), logos",
+   "length_sec": 82,
+   "views": 30402,
+   "likes": 194,
+   "comments": 6,
+   "shares": 3,
+   "avg_watch_sec": 20.8,
+   "checked_on": "2026-12-17"
   }
  ],
  "league": {

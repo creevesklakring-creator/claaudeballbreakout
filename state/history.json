@@ -1171,7 +1171,7 @@
     "length_sec": 82,
     "seed": 16112,
     "buffer_id": "6b2299ec9696fa7f52bd0c63",
-    "status": "scheduled"
+    "status": "sent"
    },
    {
     "slot": 2,
@@ -1187,7 +1187,7 @@
     "length_sec": 76.9,
     "seed": 16462,
     "buffer_id": "6b229a2ff64b2df6771f186e",
-    "status": "scheduled"
+    "status": "sent"
    },
    {
     "slot": 3,
@@ -1203,7 +1203,7 @@
     "length_sec": 76.2,
     "seed": 16335,
     "buffer_id": "6b229a30f64b2df6771f1896",
-    "status": "scheduled"
+    "status": "sent"
    },
    {
     "slot": 4,
@@ -1219,7 +1219,7 @@
     "length_sec": 85.6,
     "seed": 16400,
     "buffer_id": "6b229bac8afa257ee5073e2d",
-    "status": "scheduled"
+    "status": "sent"
    },
    {
     "slot": 5,
@@ -1235,7 +1235,7 @@
     "length_sec": 76.2,
     "seed": 16524,
     "buffer_id": "6b229cda42d849b43ea90d21",
-    "status": "scheduled",
+    "status": "sent",
     "experiment": "FOOTBALL PUSH with player faces instead of logos, player debate with no game attached"
    },
    {
@@ -1252,7 +1252,7 @@
     "length_sec": 82,
     "seed": 16610,
     "buffer_id": "6b229d988afa257ee50816a4",
-    "status": "scheduled"
+    "status": "sent"
    },
    {
     "slot": 7,
@@ -1268,7 +1268,7 @@
     "length_sec": 80,
     "seed": 16700,
     "buffer_id": "6b22a024a6454a97727a0ad4",
-    "status": "scheduled"
+    "status": "sent"
    },
    {
     "slot": 8,
@@ -1284,7 +1284,7 @@
     "length_sec": 82,
     "seed": 16810,
     "buffer_id": "6b22a1855706401b798c893e",
-    "status": "scheduled"
+    "status": "sent"
    },
    {
     "slot": 9,
@@ -1300,7 +1300,7 @@
     "length_sec": 83.2,
     "seed": 16912,
     "buffer_id": "6b22a474fa20e540a037405b",
-    "status": "scheduled"
+    "status": "sent"
    },
    {
     "slot": 10,
@@ -1316,18 +1316,174 @@
     "length_sec": 85.6,
     "seed": 17000,
     "buffer_id": "6b22a474b347765a7fc64ffd",
+    "status": "sent"
+   }
+  ],
+  "2026-12-17": [
+   {
+    "slot": 1,
+    "post_time": "10:00 AM ET",
+    "format": "turf",
+    "matchup": "CFP first round: Indiana vs BYU (Fri Dec 18, 8:00 ET), logos",
+    "winner": "BYU",
+    "winner_rule": "near pick em: BYU -1.5 FanDuel Dec 14, PK Circa Dec 15",
+    "song": "sfx_wood",
+    "caption": "Indiana or BYU, who you got? CFP first round #collegefootball #indiana #byu",
+    "file": "queue/2026-12-17_slot1_iu_byu_turf.mp4",
+    "config": "configs/d1217_t1_iu_byu.json",
+    "length_sec": 82,
+    "seed": 17112,
+    "buffer_id": "6b23e5e2ab927ad60098b9a4",
     "status": "scheduled"
+   },
+   {
+    "slot": 2,
+    "post_time": "11:30 AM ET",
+    "format": "football push (faces)",
+    "matchup": "Mahomes vs Lamar: WHO'S THE BETTER QB?",
+    "winner": "LAMAR",
+    "winner_rule": "fair seeded run",
+    "song": "sfx_pop",
+    "caption": "Mahomes or Lamar, who's the better QB? #nfl #chiefs #ravens",
+    "file": "queue/2026-12-17_slot2_mahomes_lamar_push.mp4",
+    "config": "configs/d1217_n2_mahomes_lamar.json",
+    "length_sec": 76.2,
+    "seed": 17202,
+    "buffer_id": "6b23e7a79589d1069e6102ca",
+    "status": "scheduled"
+   },
+   {
+    "slot": 3,
+    "post_time": "1:00 PM ET",
+    "format": "goal gap",
+    "matchup": "Jaguars @ Texans (Sun Dec 20, 1:00 ET), logos",
+    "winner": "TEXANS",
+    "winner_rule": "Vegas favorite HOU -3 (ESPN)",
+    "song": "built-in sfx",
+    "caption": "Jaguars or Texans Sunday, who you got? #nfl #texans #jaguars",
+    "file": "queue/2026-12-17_slot3_jax_hou_goalgap.mp4",
+    "config": "configs/d1217_g3_jax_hou.json",
+    "length_sec": 85.6,
+    "seed": 17300,
+    "buffer_id": "6b23ea0e23d0df237af42211",
+    "status": "scheduled"
+   },
+   {
+    "slot": 4,
+    "post_time": "2:30 PM ET",
+    "format": "circle royale",
+    "matchup": "All 12 CFP teams, logos, SAME HP for all",
+    "winner": "UTAH",
+    "winner_rule": "Carter: same HP, winner the 2nd or 3rd ranked team",
+    "song": "sfx_wood",
+    "caption": "12 teams, 1 survives. Who wins the natty? #collegefootball #cfp #utah",
+    "file": "queue/2026-12-17_slot4_cfp12_royale.mp4",
+    "config": "configs/d1217_r4_cfp12.json",
+    "length_sec": 79.2,
+    "seed": 20049,
+    "buffer_id": "6b23ea66945e9790e16a655a",
+    "status": "scheduled"
+   },
+   {
+    "slot": 5,
+    "post_time": "4:00 PM ET",
+    "format": "4 team turf war",
+    "matchup": "AFC West: Chiefs, Broncos, Chargers, Raiders, logos",
+    "winner": "CHIEFS",
+    "winner_rule": "Carter's pick",
+    "song": "sfx_kalimba",
+    "caption": "Who runs the AFC West? #nfl #chiefs #broncos",
+    "file": "queue/2026-12-17_slot5_afcwest_turfwar.mp4",
+    "config": "configs/d1217_w5_afcwest.json",
+    "length_sec": 82,
+    "seed": 17502,
+    "buffer_id": null,
+    "status": "planned",
+    "experiment": "first 4 TEAM TURF WAR (turf4.py): turf rules with four balls, four color bar"
+   },
+   {
+    "slot": 6,
+    "post_time": "5:30 PM ET",
+    "format": "football push",
+    "matchup": "Browns @ Giants (Sun Dec 20, 1:00 ET), logos",
+    "winner": "BROWNS",
+    "winner_rule": "Carter's pick over the favorite (NYG -3)",
+    "song": "sfx_drop",
+    "caption": "Browns or Giants Sunday, who you got? #nfl #giants #browns",
+    "file": "queue/2026-12-17_slot6_cle_nyg_push.mp4",
+    "config": "configs/d1217_n6_cle_nyg.json",
+    "length_sec": 79,
+    "seed": 17751,
+    "buffer_id": null,
+    "status": "planned"
+   },
+   {
+    "slot": 7,
+    "post_time": "7:00 PM ET",
+    "format": "exit royale",
+    "matchup": "8 SEC teams (UGA, TEX, TENN, BAMA, OU, LSU, AUB, MISS), logos",
+    "winner": "TENNESSEE",
+    "winner_rule": "Carter's pick",
+    "song": "built-in sfx",
+    "caption": "Only one SEC team survives. Who you got? #collegefootball #sec #vols",
+    "file": "queue/2026-12-17_slot7_sec_exit.mp4",
+    "config": "configs/d1217_x7_sec_exit.json",
+    "length_sec": null,
+    "seed": 17703,
+    "buffer_id": null,
+    "status": "planned"
+   },
+   {
+    "slot": 8,
+    "post_time": "8:15 PM ET",
+    "format": "turf",
+    "matchup": "Puka Nacua vs Jaxon Smith-Njigba: WHO'S THE BETTER RECEIVER?",
+    "winner": "JSN",
+    "winner_rule": "Carter's pick",
+    "song": "sfx_chime",
+    "caption": "Puka or JSN, who's the better receiver? #nfl #rams #seahawks",
+    "file": "queue/2026-12-17_slot8_puka_jsn_turf.mp4",
+    "config": "configs/d1217_t8_puka_jsn.json",
+    "length_sec": 82,
+    "seed": 17818,
+    "buffer_id": null,
+    "status": "planned"
+   },
+   {
+    "slot": 9,
+    "post_time": "9:30 PM ET",
+    "format": "exit royale",
+    "matchup": "8 Super Bowl favorites by odds (SF, BUF, CHI, JAX, KC, CIN, SEA, DEN), logos",
+    "winner": "BEARS",
+    "winner_rule": "Carter's pick",
+    "song": "built-in sfx",
+    "caption": "Only one team wins the Super Bowl. Who you got? #nfl #bears #superbowl",
+    "file": "queue/2026-12-17_slot9_sb_favorites_exit.mp4",
+    "config": "configs/d1217_x9_sb_favs.json",
+    "length_sec": null,
+    "seed": 17988,
+    "buffer_id": null,
+    "status": "planned"
+   },
+   {
+    "slot": 10,
+    "post_time": "10:45 PM ET",
+    "format": "turf",
+    "matchup": "Jeremiah Smith vs Malachi Toney: WHO'S THE BETTER RECEIVER?",
+    "winner": "J. SMITH",
+    "winner_rule": "Carter's pick",
+    "song": "sfx_tap",
+    "caption": "Jeremiah Smith or Malachi Toney, who's the better receiver? #collegefootball #ohiostate #miami",
+    "file": "queue/2026-12-17_slot10_smith_toney_turf.mp4",
+    "config": "configs/d1217_t10_smith_toney.json",
+    "length_sec": 82,
+    "seed": 17914,
+    "buffer_id": null,
+    "status": "planned"
    }
   ]
  },
- "queued_posts": [
-  {
-   "file": "scheduled/2026-12-17_cfp_iu_byu.mp4",
-   "post_on": "2026-12-17",
-   "caption": "Indiana or BYU, who you got? CFP first round #collegefootball #indiana #byu",
-   "note": "Line FLIPPED (checked Dec 16): BYU is now a slight favorite, -1.5 (SI Dec 14, CLEATZ Dec 13); ESPN Dec 9 had Indiana -1.5. Game is Fri Dec 18, 8:00 ET in Provo. Re-check the line on Dec 17 before picking the winner, and do not post this old file: remake it as turf."
-  }
- ],
+ "queued_posts": [],
  "league_posts": [
   {
    "date": "2026-12-09",
@@ -1346,7 +1502,7 @@
    "file": "queue/2026-12-09_league_slot1_pebble_zap.mp4",
    "length_sec": 82,
    "seed": 7104,
-   "status": "scheduled",
+   "status": "sent",
    "text_v2": "Dec 9 re-render with smaller header text (Carter: text too big, keep clear of TikTok UI)",
    "buffer_id": "6b1963112e24f26c52605945"
   },
@@ -1368,7 +1524,7 @@
    "length_sec": 82,
    "seed": 7304,
    "note": "first render (seed 7300) ping-ponged on horizontal lines; added start-angle motion check to physics/turf.py",
-   "status": "scheduled",
+   "status": "sent",
    "text_v2": "Dec 9 re-render with smaller header text (Carter: text too big, keep clear of TikTok UI)",
    "buffer_id": "6b196312dbc5704602a06d06"
   },
@@ -1389,7 +1545,7 @@
    "length_sec": 86,
    "seed": 7509,
    "why": "Bad Bunny named Spotify Wrapped 2026 global top artist (Dec 2)",
-   "status": "scheduled",
+   "status": "sent",
    "note": "Carter sent his PNG (library/people/badbunny.png); face ball via new 'photo' entity kind, ball_r 50",
    "text_v2": "Dec 9 re-render with smaller header text (Carter: text too big, keep clear of TikTok UI)",
    "buffer_id": "6b1965a080fb2e9b88a5a9af"
@@ -1499,7 +1655,8 @@
    "Carter (Dec 15): melodies on wall bounces are PAUSED (RUNBOOK section 3). The pre-made CFP videos in scheduled/ (Texas vs Boise St Dec 15, Miami vs Texas Tech Dec 16, Indiana vs BYU Dec 17) are old logo sword duels with melody songs: do NOT post them as-is. Remake each on its day as TURF with a bounce sound (not sfx_marble), favorite wins, like the Tennessee vs Iowa remake on Dec 14, then delete the old file."
   ],
   "2026-12-17": [
-   "Carter (Dec 15): melodies on wall bounces are PAUSED (RUNBOOK section 3). The pre-made CFP videos in scheduled/ (Texas vs Boise St Dec 15, Miami vs Texas Tech Dec 16, Indiana vs BYU Dec 17) are old logo sword duels with melody songs: do NOT post them as-is. Remake each on its day as TURF with a bounce sound (not sfx_marble), favorite wins, like the Tennessee vs Iowa remake on Dec 14, then delete the old file."
+   "Carter (Dec 15): melodies on wall bounces are PAUSED (RUNBOOK section 3). The pre-made CFP videos in scheduled/ (Texas vs Boise St Dec 15, Miami vs Texas Tech Dec 16, Indiana vs BYU Dec 17) are old logo sword duels with melody songs: do NOT post them as-is. Remake each on its day as TURF with a bounce sound (not sfx_marble), favorite wins, like the Tennessee vs Iowa remake on Dec 14, then delete the old file.",
+   "Carter (Dec 17, morning reply): 12 team CFP royale with the SAME HP for every team, winner the 2nd or 3rd seed. Picks: Chiefs (AFC West), Browns over Giants, Tennessee (SEC), JSN, Bears (Super Bowl favorites), Jeremiah Smith."
   ]
  }
 }

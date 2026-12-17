@@ -6,11 +6,11 @@
 - USED 2026-12-16 (Buffer TikTok 6b2299f4b4ef050d105c31b3, Instagram 6b2299f5f64b2df6771efb1f), 5:00 PM: top girl names since 1950. File stats/queue/girl_names.mp4. Caption: Did your name ever make the top 10? #babynames #names #stats
 - USED 2026-12-16 (Buffer TikTok 6b2299f7f64b2df6771efc74, Instagram 6b2299fb8a97d892a87c620b), 7:30 PM: most people by country since 1960. File stats/queue/population.mp4. Caption: Which country makes the top 10 next? #population #geography #stats
 - USED 2026-12-16 (Buffer TikTok 6b229a018a97d892a87c66fe, Instagram 6b229a04b4ef050d105c3a89), 9:45 PM: most solar power by country since 2008. File stats/queue/solar_power.mp4. Caption: Can anyone catch China? #solar #china #stats
-- READY for Dec 17, 12:00 PM: NFL receiving TDs since 2000. File stats/queue/nfl_receiving_tds.mp4. Caption: Who is the best receiver ever? #nfl #randymoss #stats
-- READY for Dec 17, 2:00 PM: countries with the most billionaires since 2020. File stats/queue/billionaires_country.mp4. Caption: Will India ever catch China? #billionaires #money #stats
-- READY for Dec 17, 5:00 PM: most subscribed YouTube channels since 2015. File stats/queue/youtube_channels.mp4. Caption: Will anyone ever pass MrBeast? #mrbeast #youtube #stats
-- READY for Dec 17, 7:30 PM: NFL interceptions thrown since 2000. File stats/queue/nfl_interceptions.mp4. Caption: Will Stafford end up with the most picks? #nfl #elimanning #stats
-- READY for Dec 17, 9:45 PM: countries that emit the most CO2 since 1960. File stats/queue/co2.mp4. Caption: Who is to blame? #co2 #climate #stats
+- USED 2026-12-17 (Buffer TikTok 6b23e435ab927ad600983289, Instagram 6b23e4368d934d231936e075), 12:00 PM: NFL receiving TDs since 2000. File stats/queue/nfl_receiving_tds.mp4. Caption: Who is the best receiver ever? #nfl #randymoss #stats
+- USED 2026-12-17 (Buffer TikTok 6b23e436aee3458837694710, Instagram 6b23e4379589d1069e5ff061), 2:00 PM: countries with the most billionaires since 2020. File stats/queue/billionaires_country.mp4. Caption: Will India ever catch China? #billionaires #money #stats
+- USED 2026-12-17 (Buffer TikTok 6b23e7a79e0b1ec716d54ed5, Instagram 6b23e7a8650b0ae55cceb343), 5:00 PM: most subscribed YouTube channels since 2015. File stats/queue/youtube_channels_photos.mp4 (channel photos added, Carter Dec 17). Caption: Will anyone ever pass MrBeast? #mrbeast #youtube #stats
+- USED 2026-12-17 (Buffer TikTok 6b23e437ab927ad60098329d, Instagram 6b23e438ab927ad60098329e), 7:30 PM: NFL interceptions thrown since 2000. File stats/queue/nfl_interceptions.mp4. Caption: Will Stafford end up with the most picks? #nfl #elimanning #stats
+- USED 2026-12-17 (Buffer TikTok 6b23e438650b0ae55ccd97c3, Instagram 6b23e439ab927ad6009832a1), 9:45 PM: countries that emit the most CO2 since 1960. File stats/queue/co2.mp4. Caption: Who is to blame? #co2 #climate #stats
 
 Pick by the daily mix: 2 sports, 1 money, 1 pop culture, 1 world. (OK) = source reached and working Dec 15. (FIND) = a good source still has to be found and checked. EST = estimates between real counts allowed, see the runbook.
 

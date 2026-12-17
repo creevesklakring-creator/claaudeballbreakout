@@ -4,7 +4,7 @@
  "note": "TRILLIONS OF U.S. DOLLARS, NO SOVIET UNION DATA",
  "end_line": "WILL CHINA EVER PASS THE U.S.?",
  "prefix": "$",
- "suffix": "T",
+ "suffix": "",
  "decimals": 2,
  "source": "World Bank GDP in current U.S. dollars via datasets/gdp, 1960 to 2025. Russia starts in 1988, no Soviet Union data",
  "csv": "stats/data/gdp.csv",

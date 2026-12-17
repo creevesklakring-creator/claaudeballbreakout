@@ -52,3 +52,11 @@
 - Tyrese Maxey (PHI #0): Black, medium-dark brown skin; cornrows pulled back with thin braids hanging behind the ears; small chin beard (headshot checked Dec 16).
 - Joel Embiid (PHI #21): Black, dark-brown skin; short twists all over; full beard (headshot checked Dec 16).
 - LeBron James (PHI): medium-brown skin; very short receding hair; full thick beard (headshot checked Dec 16; drawn with no number).
+- Derrick Henry (BAL #22): medium-brown skin; thin cornrows pulled straight back; full black beard; big build (headshot checked Dec 17).
+- Jesse Minter (BAL coach): drawn as white, short brown hair, stubble. FROM MEMORY, NOT CHECKED against a photo.
+- Yaxel Lendeborg (GSW #1) update: light-brown skin; big messy curly twists on top, short sides; small chin beard (headshot checked Dec 17, drawn in s202.py YL_()).
+- Steve Kerr (GSW coach): white; short light gray-blond hair; stubble. FROM MEMORY, NOT CHECKED against a photo.
+- Bronny James (LAL #9): Black, medium-dark brown skin; short curly twists; thin mustache and chin beard (ESPN headshot viewed Dec 17, not in library yet; drawn with made-up number 0).
+- JJ Redick (LAL coach): white; dark brown hair; stubble. FROM MEMORY, NOT CHECKED against a photo.
+- Trey McBride (ARI #85): white; messy dirty-blond hair, longer at the sides and back; short blond-brown beard (headshot checked Dec 17, drawn in s204.py TM()).
+- Mike LaFleur (ARI coach): white; short dark brown hair; stubble. FROM MEMORY, NOT CHECKED against a photo.
