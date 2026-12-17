@@ -1,0 +1,32 @@
+{
+ "title": "CFP FRIDAY 8:00 ET: WHO WINS?",
+ "end_line": "INDIANA OR BYU? COMMENT IT",
+ "winner": "right",
+ "seed": 17110,
+ "song": "sfx_wood",
+ "left": {
+  "kind": "logo",
+  "name": "INDIANA",
+  "img": "library/cfb/logos/iu.png",
+  "color": "#E0182D",
+  "win_text": "INDIANA WINS!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "BYU",
+  "img": "library/cfb/logos/byu.png",
+  "color": "#2F7BFF",
+  "win_text": "BYU WINS!"
+ },
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ]
+}

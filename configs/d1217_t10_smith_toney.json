@@ -1,0 +1,32 @@
+{
+ "title": "WHO'S THE BETTER RECEIVER?",
+ "end_line": "SMITH OR TONEY? COMMENT IT",
+ "winner": "left",
+ "seed": 17910,
+ "song": "sfx_tap",
+ "left": {
+  "kind": "player",
+  "name": "J. SMITH",
+  "img": "library/cfb/players/osu_jeremiah-smith.png",
+  "color": "#D8142C",
+  "win_text": "J. SMITH WINS!"
+ },
+ "right": {
+  "kind": "player",
+  "name": "TONEY",
+  "img": "library/cfb/players/mia_malachi-toney.png",
+  "color": "#12A35A",
+  "win_text": "TONEY WINS!"
+ },
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ]
+}

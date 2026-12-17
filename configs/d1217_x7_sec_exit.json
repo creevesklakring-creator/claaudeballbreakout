@@ -1,0 +1,70 @@
+{
+ "format": "exit_royale",
+ "duration": 80,
+ "title": "SEC: ONLY ONE SURVIVES",
+ "rules": "GO THROUGH THE EXIT AND YOU'RE OUT | LAST ONE INSIDE WINS",
+ "end_line": "WHO RUNS THE SEC? COMMENT IT",
+ "bg": "field",
+ "seed": 17700,
+ "tries": 800,
+ "ring_color": "#E8A317",
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "GEORGIA",
+   "img": "library/cfb/logos/uga.png",
+   "color": "#E4002B",
+   "win_text": "GEORGIA WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "TEXAS",
+   "img": "library/cfb/logos/tex.png",
+   "color": "#E8700A",
+   "win_text": "TEXAS WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "TENNESSEE",
+   "img": "library/cfb/logos/tenn.png",
+   "color": "#FFA040",
+   "win_text": "TENNESSEE WINS!",
+   "winner": true
+  },
+  {
+   "kind": "logo",
+   "name": "ALABAMA",
+   "img": "library/cfb/logos/bama.png",
+   "color": "#C2185B",
+   "win_text": "ALABAMA WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "OKLAHOMA",
+   "img": "library/cfb/logos/ou.png",
+   "color": "#FF4D4D",
+   "win_text": "OKLAHOMA WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "LSU",
+   "img": "library/cfb/logos/lsu.png",
+   "color": "#8A5CF0",
+   "win_text": "LSU WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "AUBURN",
+   "img": "library/cfb/logos/aub.png",
+   "color": "#2F7BFF",
+   "win_text": "AUBURN WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "OLE MISS",
+   "img": "library/cfb/logos/miss.png",
+   "color": "#3FB6FF",
+   "win_text": "OLE MISS WINS!"
+  }
+ ]
+}

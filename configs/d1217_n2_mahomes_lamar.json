@@ -1,0 +1,30 @@
+{
+ "title": "WHO'S THE BETTER QB?",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "MAHOMES OR LAMAR? COMMENT IT",
+ "winner": "any",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 17200,
+ "tries": 1500,
+ "song": "sfx_pop",
+ "left": {
+  "kind": "player",
+  "name": "MAHOMES",
+  "img": "library/nfl/players/kc_patrick-mahomes.png",
+  "color": "#E31837",
+  "win_text": "MAHOMES WINS!",
+  "logo_bg": "library/nfl/logos/kc.png"
+ },
+ "right": {
+  "kind": "player",
+  "name": "LAMAR",
+  "img": "library/nfl/players/bal_lamar-jackson.png",
+  "color": "#8A5CF0",
+  "win_text": "LAMAR WINS!",
+  "logo_bg": "library/nfl/logos/bal.png"
+ },
+ "min_td": 3
+}

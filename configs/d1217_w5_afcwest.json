@@ -1,0 +1,43 @@
+{
+ "title": "WHO RUNS THE AFC WEST?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHO YOU GOT? COMMENT IT",
+ "seed": 17500,
+ "tries": 300,
+ "song": "sfx_kalimba",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "CHIEFS",
+   "img": "library/nfl/logos/kc.png",
+   "color": "#E31837",
+   "win_text": "CHIEFS WIN!",
+   "winner": true
+  },
+  {
+   "kind": "logo",
+   "name": "BRONCOS",
+   "img": "library/nfl/logos/den.png",
+   "color": "#FB7A14",
+   "win_text": "BRONCOS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "CHARGERS",
+   "img": "library/nfl/logos/lac.png",
+   "color": "#1FA3E8",
+   "win_text": "CHARGERS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "RAIDERS",
+   "img": "library/nfl/logos/lv.png",
+   "color": "#A9B0B7",
+   "win_text": "RAIDERS WIN!"
+  }
+ ]
+}

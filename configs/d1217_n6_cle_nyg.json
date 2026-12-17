@@ -1,0 +1,28 @@
+{
+ "title": "BROWNS @ GIANTS | SUN 1:00 ET",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "BROWNS OR GIANTS? COMMENT IT",
+ "winner": "left",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 17600,
+ "tries": 1500,
+ "song": "sfx_drop",
+ "left": {
+  "kind": "logo",
+  "name": "BROWNS",
+  "img": "library/nfl/logos/cle.png",
+  "color": "#FF5A1F",
+  "win_text": "BROWNS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "GIANTS",
+  "img": "library/nfl/logos/nyg.png",
+  "color": "#2F6BFF",
+  "win_text": "GIANTS WIN!"
+ },
+ "min_td": 3
+}

@@ -5,5 +5,217 @@
  "end_line": "WILL ANYONE EVER PASS MRBEAST?",
  "suffix": "M",
  "source": "Wikipedia, List of most-subscribed YouTube channels: the counts in the page as it stood at the end of each quarter, Mar 2015 to Dec 15 2026 (stats/data/youtube_source.txt). Artist channels use the VEVO count until YouTube merged them in 2018",
- "csv": "stats/data/youtube_channels.csv"
+ "csv": "stats/data/youtube_channels.csv",
+ "looks": {
+  "MrBeast": [
+   [
+    2015.24,
+    "1F5CB0",
+    "library/logos/youtube/mrbeast.png"
+   ]
+  ],
+  "T-Series": [
+   [
+    2015.24,
+    "B0203F",
+    "library/logos/youtube/t-series.png"
+   ]
+  ],
+  "Cocomelon": [
+   [
+    2015.24,
+    "2F7050",
+    "library/logos/youtube/cocomelon.png"
+   ]
+  ],
+  "SET India": [
+   [
+    2015.24,
+    "5F35A0",
+    "library/logos/youtube/set-india.png"
+   ]
+  ],
+  "Vlad and Niki": [
+   [
+    2015.24,
+    "E0500F",
+    "library/logos/youtube/vlad-and-niki.png"
+   ]
+  ],
+  "Stokes Twins": [
+   [
+    2015.24,
+    "007C88",
+    "library/logos/youtube/stokes-twins.png"
+   ]
+  ],
+  "Kids Diana Show": [
+   [
+    2015.24,
+    "B88A10",
+    "library/logos/youtube/kids-diana-show.png"
+   ]
+  ],
+  "KIMPRO": [
+   [
+    2015.24,
+    "C8102E",
+    "library/logos/youtube/kimpro.png"
+   ]
+  ],
+  "Like Nastya": [
+   [
+    2015.24,
+    "3F8F2A",
+    "library/logos/youtube/like-nastya.png"
+   ]
+  ],
+  "Alejo Igoa": [
+   [
+    2015.24,
+    "2456C4",
+    "library/logos/youtube/alejo-igoa.png"
+   ]
+  ],
+  "Zee Music Company": [
+   [
+    2015.24,
+    "8A4B1F",
+    "library/logos/youtube/zee-music-company.png"
+   ]
+  ],
+  "WWE": [
+   [
+    2015.24,
+    "A0347E",
+    "library/logos/youtube/wwe.png"
+   ]
+  ],
+  "PewDiePie": [
+   [
+    2015.24,
+    "0080C6",
+    "library/logos/youtube/pewdiepie.png"
+   ]
+  ],
+  "5-Minute Crafts": [
+   [
+    2015.24,
+    "7C858C",
+    "library/logos/youtube/5-minute-crafts.png"
+   ]
+  ],
+  "Justin Bieber": [
+   [
+    2015.24,
+    "1F5CB0",
+    "library/logos/youtube/justin-bieber.png"
+   ]
+  ],
+  "Canal KondZilla": [
+   [
+    2015.24,
+    "B0203F",
+    "library/logos/youtube/canal-kondzilla.png"
+   ]
+  ],
+  "Dude Perfect": [
+   [
+    2015.24,
+    "2F7050",
+    "library/logos/youtube/dude-perfect.png"
+   ]
+  ],
+  "Ed Sheeran": [
+   [
+    2015.24,
+    "5F35A0",
+    "library/logos/youtube/ed-sheeran.png"
+   ]
+  ],
+  "HolaSoyGerman": [
+   [
+    2015.24,
+    "E0500F",
+    "library/logos/youtube/holasoygerman.png"
+   ]
+  ],
+  "Eminem": [
+   [
+    2015.24,
+    "007C88",
+    "library/logos/youtube/eminem.png"
+   ]
+  ],
+  "whinderssonnunes": [
+   [
+    2015.24,
+    "B88A10",
+    "library/logos/youtube/whinderssonnunes.png"
+   ]
+  ],
+  "elrubiusOMG": [
+   [
+    2015.24,
+    "C8102E",
+    "library/logos/youtube/elrubiusomg.png"
+   ]
+  ],
+  "Katy Perry": [
+   [
+    2015.24,
+    "3F8F2A",
+    "library/logos/youtube/katy-perry.png"
+   ]
+  ],
+  "Taylor Swift": [
+   [
+    2015.24,
+    "2456C4",
+    "library/logos/youtube/taylor-swift.png"
+   ]
+  ],
+  "Rihanna": [
+   [
+    2015.24,
+    "8A4B1F",
+    "library/logos/youtube/rihanna.png"
+   ]
+  ],
+  "YouTube": [
+   [
+    2015.24,
+    "A0347E",
+    "library/logos/youtube/youtube.png"
+   ]
+  ],
+  "One Direction": [
+   [
+    2015.24,
+    "0080C6",
+    "library/logos/youtube/one-direction.png"
+   ]
+  ],
+  "Smosh": [
+   [
+    2015.24,
+    "7C858C",
+    "library/logos/youtube/smosh.png"
+   ]
+  ],
+  "nigahiga": [
+   [
+    2015.24,
+    "1F5CB0",
+    "library/logos/youtube/nigahiga.png"
+   ]
+  ],
+  "JennaMarbles": [
+   [
+    2015.24,
+    "B0203F",
+    "library/logos/youtube/jennamarbles.png"
+   ]
+  ]
+ }
 }

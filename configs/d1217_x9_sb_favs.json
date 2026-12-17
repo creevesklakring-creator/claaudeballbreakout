@@ -1,0 +1,70 @@
+{
+ "format": "exit_royale",
+ "duration": 80,
+ "title": "SUPER BOWL FAVORITES: ONE SURVIVES",
+ "rules": "GO THROUGH THE EXIT AND YOU'RE OUT | LAST ONE INSIDE WINS",
+ "end_line": "WHO WINS IT ALL? COMMENT IT",
+ "bg": "field",
+ "seed": 17950,
+ "tries": 800,
+ "ring_color": "#E8A317",
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "49ERS",
+   "img": "library/nfl/logos/sf.png",
+   "color": "#E0202C",
+   "win_text": "49ERS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "BILLS",
+   "img": "library/nfl/logos/buf.png",
+   "color": "#2F6BFF",
+   "win_text": "BILLS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "BEARS",
+   "img": "library/nfl/logos/chi.png",
+   "color": "#FF7A2F",
+   "win_text": "BEARS WIN!",
+   "winner": true
+  },
+  {
+   "kind": "logo",
+   "name": "JAGUARS",
+   "img": "library/nfl/logos/jax.png",
+   "color": "#00A3B4",
+   "win_text": "JAGUARS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "CHIEFS",
+   "img": "library/nfl/logos/kc.png",
+   "color": "#FF3B4E",
+   "win_text": "CHIEFS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "BENGALS",
+   "img": "library/nfl/logos/cin.png",
+   "color": "#FB5A14",
+   "win_text": "BENGALS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "SEAHAWKS",
+   "img": "library/nfl/logos/sea.png",
+   "color": "#69BE28",
+   "win_text": "SEAHAWKS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "BRONCOS",
+   "img": "library/nfl/logos/den.png",
+   "color": "#FF9040",
+   "win_text": "BRONCOS WIN!"
+  }
+ ]
+}
