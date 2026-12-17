@@ -1,0 +1,132 @@
+{
+ "title": "BIGGEST ECONOMIES",
+ "subtitle": "BY GDP SINCE 1960",
+ "note": "TRILLIONS OF U.S. DOLLARS, NO SOVIET UNION DATA",
+ "end_line": "WILL CHINA EVER PASS THE U.S.?",
+ "prefix": "$",
+ "suffix": "T",
+ "decimals": 2,
+ "source": "World Bank GDP in current U.S. dollars via datasets/gdp, 1960 to 2025. Russia starts in 1988, no Soviet Union data",
+ "csv": "stats/data/gdp.csv",
+ "looks": {
+  "Germany": [
+   [
+    1960.0,
+    "8A6A10",
+    "library/flags_png/de.png"
+   ]
+  ],
+  "France": [
+   [
+    1960.0,
+    "2F5FC0",
+    "library/flags_png/fr.png"
+   ]
+  ],
+  "Canada": [
+   [
+    1960.0,
+    "D01C33",
+    "library/flags_png/ca.png"
+   ]
+  ],
+  "Italy": [
+   [
+    1960.0,
+    "2F7050",
+    "library/flags_png/it.png"
+   ]
+  ],
+  "United States": [
+   [
+    1960.0,
+    "2648B0",
+    "library/flags_png/us.png"
+   ]
+  ],
+  "Brazil": [
+   [
+    1960.0,
+    "2F8F3A",
+    "library/flags_png/br.png"
+   ]
+  ],
+  "India": [
+   [
+    1960.0,
+    "E0700F",
+    "library/flags_png/in.png"
+   ]
+  ],
+  "South Korea": [
+   [
+    1960.0,
+    "3F6FC0",
+    "library/flags_png/kr.png"
+   ]
+  ],
+  "United Kingdom": [
+   [
+    1960.0,
+    "5F35A0",
+    "library/flags_png/gb.png"
+   ]
+  ],
+  "Netherlands": [
+   [
+    1960.0,
+    "7C858C",
+    "library/flags_png/nl.png"
+   ]
+  ],
+  "Mexico": [
+   [
+    1960.0,
+    "007C58",
+    "library/flags_png/mx.png"
+   ]
+  ],
+  "Russia": [
+   [
+    1960.0,
+    "4B62B0",
+    "library/flags_png/ru.png"
+   ]
+  ],
+  "Argentina": [
+   [
+    1960.0,
+    "7C858C",
+    "library/flags_png/ar.png"
+   ]
+  ],
+  "Spain": [
+   [
+    1960.0,
+    "C8541A",
+    "library/flags_png/es.png"
+   ]
+  ],
+  "Japan": [
+   [
+    1960.0,
+    "B0203F",
+    "library/flags_png/jp.png"
+   ]
+  ],
+  "Australia": [
+   [
+    1960.0,
+    "1F3F8F",
+    "library/flags_png/au.png"
+   ]
+  ],
+  "China": [
+   [
+    1960.0,
+    "C8102E",
+    "library/flags_png/cn.png"
+   ]
+  ]
+ }
+}
