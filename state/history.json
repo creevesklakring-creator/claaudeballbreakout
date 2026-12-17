@@ -1397,8 +1397,8 @@
     "config": "configs/d1217_w5_afcwest.json",
     "length_sec": 82,
     "seed": 17502,
-    "buffer_id": null,
-    "status": "planned",
+    "buffer_id": "6b23ee3c30192ae66daff155",
+    "status": "scheduled",
     "experiment": "first 4 TEAM TURF WAR (turf4.py): turf rules with four balls, four color bar"
    },
    {
@@ -1414,8 +1414,8 @@
     "config": "configs/d1217_n6_cle_nyg.json",
     "length_sec": 79,
     "seed": 17751,
-    "buffer_id": null,
-    "status": "planned"
+    "buffer_id": "6b23efd1df6b24cbe64646a7",
+    "status": "scheduled"
    },
    {
     "slot": 7,
@@ -1428,10 +1428,10 @@
     "caption": "Only one SEC team survives. Who you got? #collegefootball #sec #vols",
     "file": "queue/2026-12-17_slot7_sec_exit.mp4",
     "config": "configs/d1217_x7_sec_exit.json",
-    "length_sec": null,
+    "length_sec": 80,
     "seed": 17703,
-    "buffer_id": null,
-    "status": "planned"
+    "buffer_id": "6b23efd1da8ae13cd658ac43",
+    "status": "scheduled"
    },
    {
     "slot": 8,
@@ -1446,8 +1446,8 @@
     "config": "configs/d1217_t8_puka_jsn.json",
     "length_sec": 82,
     "seed": 17818,
-    "buffer_id": null,
-    "status": "planned"
+    "buffer_id": "6b23eff9d61e4070028d0e83",
+    "status": "scheduled"
    },
    {
     "slot": 9,
@@ -1460,10 +1460,10 @@
     "caption": "Only one team wins the Super Bowl. Who you got? #nfl #bears #superbowl",
     "file": "queue/2026-12-17_slot9_sb_favorites_exit.mp4",
     "config": "configs/d1217_x9_sb_favs.json",
-    "length_sec": null,
+    "length_sec": 80,
     "seed": 17988,
-    "buffer_id": null,
-    "status": "planned"
+    "buffer_id": "6b23f1b8bf80dbf1b5dddc75",
+    "status": "scheduled"
    },
    {
     "slot": 10,
@@ -1478,8 +1478,8 @@
     "config": "configs/d1217_t10_smith_toney.json",
     "length_sec": 82,
     "seed": 17914,
-    "buffer_id": null,
-    "status": "planned"
+    "buffer_id": "6b23f1b970b907478f247126",
+    "status": "scheduled"
    }
   ]
  },
