@@ -50,5 +50,5 @@ D=pd.read_pickle('/tmp/st/wd.pkl'); nm=json.load(open('/tmp/st/wn.json'))
 D['mackenzie-scott']=D['mackenzie-scott'].fillna(D['mackenzie-bezos']); D=D.drop(columns='mackenzie-bezos')   # one person, two Forbes profiles
 D.loc[D.index<'2024-03-30','elaine-marshall']=np.nan   # Forbes did not list her from July 2021 to March 2024
 D=D.interpolate(limit_area='inside',limit=130); M=D.groupby(D.index.to_period('M')).last(); M.index=[2020.0]+[p.year+(p.month-.5)/12 for p in M.index][1:-1]+[2026.96]
-M=M[list(ever(M))]; M.columns=[nm[c][0].replace('Francoise','Françoise').replace('Charlene de Carvalho-Heineken','Charlene de Carvalho') for c in M]
+M=M[list(ever(M))]; M.columns=[nm[c][0].replace(' & family','').replace('Francoise','Françoise').replace('Charlene de Carvalho-Heineken','Charlene de Carvalho') for c in M]
 save('richest_women',M.round(3),dict(title='RICHEST WOMEN',subtitle='SINCE 2020',note='NET WORTH, FORBES REAL-TIME ESTIMATES',end_line='WHO IS NUMBER ONE NEXT?',prefix='$',suffix='B',source='Forbes real-time billionaires via komed3/rtb-api, Jan 2020 to Dec 17 2026; final top 10 order checked on forbes.com Dec 17 2026'))

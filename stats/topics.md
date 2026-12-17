@@ -11,17 +11,20 @@
 - USED 2026-12-17 (Buffer TikTok 6b23e7a79e0b1ec716d54ed5, Instagram 6b23e7a8650b0ae55cceb343), 5:00 PM: most subscribed YouTube channels since 2015. File stats/queue/youtube_channels_photos.mp4 (channel photos added, Carter Dec 17). Caption: Will anyone ever pass MrBeast? #mrbeast #youtube #stats
 - USED 2026-12-17 (Buffer TikTok 6b23e437ab927ad60098329d, Instagram 6b23e438ab927ad60098329e), 7:30 PM: NFL interceptions thrown since 2000. File stats/queue/nfl_interceptions.mp4. Caption: Will Stafford end up with the most picks? #nfl #elimanning #stats
 - USED 2026-12-17 (Buffer TikTok 6b23e438650b0ae55ccd97c3, Instagram 6b23e439ab927ad6009832a1), 9:45 PM: countries that emit the most CO2 since 1960. File stats/queue/co2.mp4. Caption: Who is to blame? #co2 #climate #stats
+- READY for Dec 18, 12:00 PM: NFL rushing TDs by a quarterback since 2000. File stats/queue/nfl_qb_rushing_tds.mp4. Caption: Will anyone ever catch Josh Allen? #nfl #joshallen #stats
+- READY for Dec 18, 2:00 PM: richest women since 2020. File stats/queue/richest_women.mp4. Caption: Who will be the richest woman next? #richest #money #stats
+- READY for Dec 18, 5:00 PM: top boy names since 1950. File stats/queue/boy_names.mp4. Caption: Is your name on the list? #babynames #names #stats
+- READY for Dec 18, 7:30 PM: most NFL wins by team since 2000. File stats/queue/nfl_team_wins.mp4. Caption: Will anyone catch the Patriots? #nfl #patriots #stats
+- READY for Dec 18, 9:45 PM: biggest economies by GDP since 1960. File stats/queue/gdp.mp4. Caption: Will China ever pass the U.S.? #economy #china #stats
 
 Pick by the daily mix: 2 sports, 1 money, 1 pop culture, 1 world. (OK) = source reached and working Dec 15. (FIND) = a good source still has to be found and checked. EST = estimates between real counts allowed, see the runbook.
 
 ## Sports
-- NFL rushing TDs by a quarterback since 2000 (nflverse, OK)
 - NFL receptions since 2000 (nflverse, check totals)
 - NFL sacks since 2000 (nflverse, check totals)
 - NFL field goals made since 2000 (nflverse, check totals)
 - NFL passing yards since 2000 (nflverse, check totals)
 - NFL receiving yards since 2000 (nflverse, check totals)
-- Most NFL wins by team since 2000 (FIND)
 - Most Super Bowl wins by team (FIND)
 - NBA all-time points (FIND)
 - NBA career threes (FIND)
@@ -31,7 +34,6 @@ Pick by the daily mix: 2 sports, 1 money, 1 pop culture, 1 world. (OK) = source 
 - College football national titles (FIND, sources disagree on early years)
 
 ## Money and business
-- Richest women in the world (komed3/rtb-api, OK)
 - Richest people in tech (komed3/rtb-api, OK)
 - Richest people under 40 (komed3/rtb-api, check ages)
 - Most valuable companies (FIND)
@@ -41,7 +43,6 @@ Pick by the daily mix: 2 sports, 1 money, 1 pop culture, 1 world. (OK) = source 
 - Most valuable sports teams (FIND)
 
 ## Pop culture
-- Top BOY names since 1950. Data and config already made (stats/configs/boy_names.json), just render. Not the same day as girl names
 - Most popular names, boys and girls together (SSA file through Chrome, OK)
 - Highest grossing movies (FIND)
 - Artists with the most #1 hits (FIND)
@@ -52,7 +53,6 @@ Pick by the daily mix: 2 sports, 1 money, 1 pop culture, 1 world. (OK) = source 
 - Best selling music artists (FIND, claims vary a lot)
 
 ## Countries and world
-- Biggest economies by GDP since 1960 (World Bank, OK, no Soviet Union data, say so)
 - Countries that use the most oil (owid, OK)
 - Countries that make the most nuclear power (owid, OK)
 - Countries that make the most wind power (owid, OK)
@@ -72,3 +72,5 @@ Pick by the daily mix: 2 sports, 1 money, 1 pop culture, 1 world. (OK) = source 
 ## Source notes
 - YouTube channels: every old version of Wikipedia's "List of most-subscribed YouTube channels" is readable through Chrome (api.php, prop=revisions with rvstart, then action=parse with oldid). That gives real counts every quarter. The same trick works for other "list of most" pages (most followed Instagram, TikTok, X accounts). Watch for merged cells (rowspan) when reading the tables.
 - komed3/rtb-api country counts (api/stats/country/xx) stopped on Aug 31 2026. The note on the video says so.
+- Women and other rtb-api groups: api/filter/woman lists every profile, past and present. MacKenzie Scott has two profiles (mackenzie-bezos before July 2020), join them. nflverse game results (nfldata/data/games.csv) are good for team wins. stats/data/build_2026-12-17.py shows how the Dec 18 five were built.
+- Channel photos (Carter, Dec 17): YouTube channel pictures come from each channel page through Chrome, all drawn on one sheet and downloaded once. Saved as circles in library/logos/youtube/.
