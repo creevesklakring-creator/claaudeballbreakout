@@ -1,4 +1,5 @@
 # Beastly Stats topics (take from the top, mix sports and non-sports)
+DEC 18 IS DONE: Carter had all 5 scheduled on Dec 17. The Dec 18 run must NOT schedule them again or add more for Dec 18, only build Dec 19.
 5 a day from Dec 16, 2026. Never two of the same kind in a row. Sources marked OK were reachable from the cloud shell on Dec 15; the rest must be found and verified first. Sites the shell cannot reach (SSA, Wikipedia and so on) can be opened in Claude in Chrome on Carter's computer.
 - USED 2026-12-15 (Buffer TikTok 6b215d26e20bdfa217bfb768, Instagram 6b215c467c485ae5ee8057e5): NFL passing TDs since 2000. File stats/queue/nfl_passing_tds.mp4. Caption: Will anyone ever catch Brady? #nfl #tombrady #stats
 - USED 2026-12-16 (Buffer TikTok 6b2299ecb4ef050d105c2d0a, Instagram 6b2299eff64b2df6771ef522), 12:00 PM: richest people since 2020. File stats/queue/richest_people.mp4. Caption: Will Elon be the first trillionaire? #elonmusk #money #stats
@@ -11,11 +12,11 @@
 - USED 2026-12-17 (Buffer TikTok 6b23e7a79e0b1ec716d54ed5, Instagram 6b23e7a8650b0ae55cceb343), 5:00 PM: most subscribed YouTube channels since 2015. File stats/queue/youtube_channels_photos.mp4 (channel photos added, Carter Dec 17). Caption: Will anyone ever pass MrBeast? #mrbeast #youtube #stats
 - USED 2026-12-17 (Buffer TikTok 6b23e437ab927ad60098329d, Instagram 6b23e438ab927ad60098329e), 7:30 PM: NFL interceptions thrown since 2000. File stats/queue/nfl_interceptions.mp4. Caption: Will Stafford end up with the most picks? #nfl #elimanning #stats
 - USED 2026-12-17 (Buffer TikTok 6b23e438650b0ae55ccd97c3, Instagram 6b23e439ab927ad6009832a1), 9:45 PM: countries that emit the most CO2 since 1960. File stats/queue/co2.mp4. Caption: Who is to blame? #co2 #climate #stats
-- READY for Dec 18, 12:00 PM: NFL rushing TDs by a quarterback since 2000. File stats/queue/nfl_qb_rushing_tds.mp4. Caption: Will anyone ever catch Josh Allen? #nfl #joshallen #stats
-- READY for Dec 18, 2:00 PM: richest women since 2020. File stats/queue/richest_women.mp4. Caption: Who will be the richest woman next? #richest #money #stats
-- READY for Dec 18, 5:00 PM: top boy names since 1950. File stats/queue/boy_names.mp4. Caption: Is your name on the list? #babynames #names #stats
-- READY for Dec 18, 7:30 PM: most NFL wins by team since 2000. File stats/queue/nfl_team_wins.mp4. Caption: Will anyone catch the Patriots? #nfl #patriots #stats
-- READY for Dec 18, 9:45 PM: biggest economies by GDP since 1960. File stats/queue/gdp.mp4. Caption: Will China ever pass the U.S.? #economy #china #stats
+- USED 2026-12-18, ALREADY SCHEDULED on Dec 17 (Buffer TikTok 6b23f31f70b907478f24e442, Instagram 6b23f320bf80dbf1b5de486c), 12:00 PM: NFL rushing TDs by a quarterback since 2000. File stats/queue/nfl_qb_rushing_tds.mp4. Caption: Will anyone ever catch Josh Allen? #nfl #joshallen #stats
+- USED 2026-12-18, ALREADY SCHEDULED on Dec 17 (Buffer TikTok 6b23f321bf80dbf1b5de486f, Instagram 6b23f321bf80dbf1b5de4872), 2:00 PM: richest women since 2020. File stats/queue/richest_women.mp4. Caption: Who will be the richest woman next? #richest #money #stats
+- USED 2026-12-18, ALREADY SCHEDULED on Dec 17 (Buffer TikTok 6b23f322d61e4070028e027e, Instagram 6b23f322df6b24cbe6476b8f), 5:00 PM: top boy names since 1950. File stats/queue/boy_names.mp4. Caption: Is your name on the list? #babynames #names #stats
+- USED 2026-12-18, ALREADY SCHEDULED on Dec 17 (Buffer TikTok 6b23f322df6b24cbe6476b91, Instagram 6b23f323bf80dbf1b5de4876), 7:30 PM: most NFL wins by team since 2000. File stats/queue/nfl_team_wins.mp4. Caption: Will anyone catch the Patriots? #nfl #patriots #stats
+- USED 2026-12-18, ALREADY SCHEDULED on Dec 17 (Buffer TikTok 6b23f32373c6a9a12687d75b, Instagram 6b23f32473c6a9a12687d75c), 9:45 PM: biggest economies by GDP since 1960. File stats/queue/gdp.mp4. Caption: Will China ever pass the U.S.? #economy #china #stats
 
 Pick by the daily mix: 2 sports, 1 money, 1 pop culture, 1 world. (OK) = source reached and working Dec 15. (FIND) = a good source still has to be found and checked. EST = estimates between real counts allowed, see the runbook.
 

@@ -25,6 +25,7 @@ Slots, Eastern: 12:00 PM, 2:00 PM, 5:00 PM, 7:30 PM, 9:45 PM. That is 5 videos a
 - Include everyone who was EVER in the top 10 at any point, not only today's top 10 (about 15 to 60 names). Leaving one out makes the ranking wrong.
 - If the count starts at a certain year, say so in the subtitle ("SINCE 2000").
 - Avoid topics with little movement. The still command prints lead changes; a good one has several names moving through the top 10.
+- ALWAYS PICTURES FOR CHANNELS AND COMPANIES (Carter, Dec 17: "you should always do that"): every chart about channels, companies, brands, apps or teams gets the real channel photo or logo for every name, like stats/configs/youtube_channels.json. Official channel photos from the channel page are allowed, even when a person is in the photo. Charts of people (richest, names) still follow the rule below.
 - PICTURES (Carter, Dec 15, wants more of them): company, team and channel logos and flags can come from the internet through Chrome; save them in library/. Photos of real people are not pulled from the web: use a face only if Carter put the picture in library/ or C:\Users\creev\Downloads himself, and ask him for the ones you need by name. All names in one chart get a picture or none do. No pictures is fine, the bars use the full width.
 
 ## Making one
