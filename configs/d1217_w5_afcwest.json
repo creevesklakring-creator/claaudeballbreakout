@@ -2,7 +2,7 @@
  "title": "WHO RUNS THE AFC WEST?",
  "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
  "end_line": "WHO YOU GOT? COMMENT IT",
- "seed": 17500,
+ "seed": 17502,
  "tries": 300,
  "song": "sfx_kalimba",
  "play_sec": 76,
@@ -39,5 +39,6 @@
    "color": "#A9B0B7",
    "win_text": "RAIDERS WIN!"
   }
- ]
+ ],
+ "bg": "field"
 }
