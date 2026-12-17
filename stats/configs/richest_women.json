@@ -1,0 +1,10 @@
+{
+ "title": "RICHEST WOMEN",
+ "subtitle": "SINCE 2020",
+ "note": "NET WORTH, FORBES REAL-TIME ESTIMATES",
+ "end_line": "WHO IS NUMBER ONE NEXT?",
+ "prefix": "$",
+ "suffix": "B",
+ "source": "Forbes real-time billionaires via komed3/rtb-api, Jan 2020 to Dec 17 2026; final top 10 order checked on forbes.com Dec 17 2026",
+ "csv": "stats/data/richest_women.csv"
+}
