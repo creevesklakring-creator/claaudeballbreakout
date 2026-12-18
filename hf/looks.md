@@ -60,3 +60,9 @@
 - JJ Redick (LAL coach): white; dark brown hair; stubble. FROM MEMORY, NOT CHECKED against a photo.
 - Trey McBride (ARI #85): white; messy dirty-blond hair, longer at the sides and back; short blond-brown beard (headshot checked Dec 17, drawn in s204.py TM()).
 - Mike LaFleur (ARI coach): white; short dark brown hair; stubble. FROM MEMORY, NOT CHECKED against a photo.
+- Gunnar Helm (TEN TE): white; short light brown hair; light stubble. FROM MEMORY, NOT CHECKED against a photo (espncdn blocked Dec 18; drawn in s205.py).
+- Tucker Kraft (GB #85): white; shaggy dirty-blond hair; full reddish-blond beard. FROM MEMORY, NOT CHECKED (drawn in s206.py).
+- Matt LaFleur (GB coach): white; short dark hair; headset; visor/cap. FROM MEMORY, NOT CHECKED (drawn in s206.py).
+- Karl-Anthony Towns (NYK #32): Black/Dominican, medium-brown skin; short curly dark hair; full beard (face in library; drawn in s207.py).
+- Jalen Brunson (NYK #11): Black, medium-brown skin; braids pulled back; headband optional (s207.py JB()). Josh Hart (NYK #3): headband, short hair, beard (s207.py JH()).
+- Cooper Flagg (DAL #32): white; short light-brown hair; clean-shaven, young face (drawn in s208.py).
