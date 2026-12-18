@@ -1,0 +1,30 @@
+{
+ "title": "WHO'S THE BETTER RUNNING BACK?",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "BIJAN OR JT? COMMENT IT",
+ "winner": "any",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 18600,
+ "tries": 1500,
+ "song": "sfx_drop",
+ "left": {
+  "kind": "player",
+  "name": "BIJAN",
+  "img": "library/nfl/players/atl_bijan-robinson.png",
+  "color": "#E0202C",
+  "logo_bg": "library/nfl/logos/atl.png",
+  "win_text": "BIJAN WINS!"
+ },
+ "right": {
+  "kind": "player",
+  "name": "JT",
+  "img": "library/nfl/players/ind_jonathan-taylor.png",
+  "color": "#2F6BFF",
+  "logo_bg": "library/nfl/logos/ind.png",
+  "win_text": "JT WINS!"
+ },
+ "min_td": 3
+}

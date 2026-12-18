@@ -1,0 +1,34 @@
+{
+ "title": "WHO'S THE BETTER QB?",
+ "end_line": "GOFF OR STROUD? COMMENT IT",
+ "winner": "any",
+ "seed": 18810,
+ "song": "sfx_kalimba",
+ "left": {
+  "kind": "player",
+  "name": "GOFF",
+  "img": "library/nfl/players/det_jared-goff.png",
+  "color": "#2E9BE8",
+  "logo_bg": "library/nfl/logos/det.png",
+  "win_text": "GOFF WINS!"
+ },
+ "right": {
+  "kind": "player",
+  "name": "STROUD",
+  "img": "library/nfl/players/hou_cj-stroud.png",
+  "color": "#E0202C",
+  "logo_bg": "library/nfl/logos/hou.png",
+  "win_text": "STROUD WINS!"
+ },
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ]
+}

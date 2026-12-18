@@ -1,0 +1,40 @@
+{
+ "format": "puck_goal",
+ "theme": "football",
+ "info": "LIONS @ VIKINGS | SUN DEC 20 8:20 ET",
+ "rule_line": "THROUGH THE GAP = TOUCHDOWN",
+ "end_line": "LIONS OR VIKINGS? COMMENT IT",
+ "seed": 18300,
+ "period_sec": 14.5,
+ "goals": [
+  [
+   1
+  ],
+  [
+   0
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1
+  ]
+ ],
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "LIONS",
+   "img": "library/nfl/logos/det.png",
+   "color": "#2E9BE8",
+   "win_text": "LIONS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "VIKINGS",
+   "img": "library/nfl/logos/min.png",
+   "color": "#8A5CF0",
+   "win_text": "VIKINGS WIN!"
+  }
+ ]
+}

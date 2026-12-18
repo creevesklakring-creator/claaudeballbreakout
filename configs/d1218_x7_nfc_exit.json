@@ -1,0 +1,70 @@
+{
+ "format": "exit_royale",
+ "duration": 80,
+ "title": "NFC: ONLY ONE SURVIVES",
+ "rules": "GO THROUGH THE EXIT AND YOU'RE OUT | LAST ONE INSIDE WINS",
+ "end_line": "WHO WINS THE NFC? COMMENT IT",
+ "bg": "field",
+ "seed": 18700,
+ "tries": 800,
+ "ring_color": "#E8A317",
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "49ERS",
+   "img": "library/nfl/logos/sf.png",
+   "color": "#E0202C",
+   "win_text": "49ERS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "BEARS",
+   "img": "library/nfl/logos/chi.png",
+   "color": "#FF7A2F",
+   "win_text": "BEARS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "SEAHAWKS",
+   "img": "library/nfl/logos/sea.png",
+   "color": "#69BE28",
+   "win_text": "SEAHAWKS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "LIONS",
+   "img": "library/nfl/logos/det.png",
+   "color": "#2E9BE8",
+   "win_text": "LIONS WIN!",
+   "winner": true
+  },
+  {
+   "kind": "logo",
+   "name": "VIKINGS",
+   "img": "library/nfl/logos/min.png",
+   "color": "#8A5CF0",
+   "win_text": "VIKINGS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "RAMS",
+   "img": "library/nfl/logos/lar.png",
+   "color": "#2F6BFF",
+   "win_text": "RAMS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "PACKERS",
+   "img": "library/nfl/logos/gb.png",
+   "color": "#2F8F3A",
+   "win_text": "PACKERS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "EAGLES",
+   "img": "library/nfl/logos/phi.png",
+   "color": "#1FA38C",
+   "win_text": "EAGLES WIN!"
+  }
+ ]
+}

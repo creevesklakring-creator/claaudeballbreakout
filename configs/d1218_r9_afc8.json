@@ -1,0 +1,102 @@
+{
+ "title": "WHO WINS THE AFC?",
+ "rules": "SAME HP FOR ALL 8  |  SWORD HIT = -5  |  LAST TEAM STANDING WINS",
+ "end_line": "WHO YOU GOT? COMMENT IT",
+ "players": [
+  {
+   "kind": "logo",
+   "name": "BILLS",
+   "img": "library/nfl/logos/buf.png",
+   "color": "#2F6BFF",
+   "win_text": "BILLS WIN!",
+   "rank": 1,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "CHIEFS",
+   "img": "library/nfl/logos/kc.png",
+   "color": "#E31837",
+   "win_text": "CHIEFS WIN!",
+   "rank": 2,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "JAGUARS",
+   "img": "library/nfl/logos/jax.png",
+   "color": "#00A3B4",
+   "win_text": "JAGUARS WIN!",
+   "rank": 3,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "BENGALS",
+   "img": "library/nfl/logos/cin.png",
+   "color": "#FB5A14",
+   "win_text": "BENGALS WIN!",
+   "rank": 4,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "BRONCOS",
+   "img": "library/nfl/logos/den.png",
+   "color": "#FB7A14",
+   "win_text": "BRONCOS WIN!",
+   "rank": 5,
+   "hp": 100,
+   "winner": true
+  },
+  {
+   "kind": "logo",
+   "name": "STEELERS",
+   "img": "library/nfl/logos/pit.png",
+   "color": "#FFB612",
+   "win_text": "STEELERS WIN!",
+   "rank": 6,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "TEXANS",
+   "img": "library/nfl/logos/hou.png",
+   "color": "#C8102E",
+   "win_text": "TEXANS WIN!",
+   "rank": 7,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "RAVENS",
+   "img": "library/nfl/logos/bal.png",
+   "color": "#8A5CF0",
+   "win_text": "RAVENS WIN!",
+   "rank": 8,
+   "hp": 100
+  }
+ ],
+ "arena": [
+  60,
+  640,
+  1020,
+  1720
+ ],
+ "ball_r": 46,
+ "sword": 58,
+ "spin": 0.06,
+ "speed": 6.0,
+ "dmg": 5,
+ "seek": 0.005,
+ "max_sec": 110,
+ "finish_sec": [
+  68,
+  86
+ ],
+ "first_out": 10,
+ "max_gap": 9,
+ "song": "sfx_wood",
+ "seed": 21000,
+ "tries": 6000
+}

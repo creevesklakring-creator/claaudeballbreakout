@@ -1,0 +1,32 @@
+{
+ "title": "SEAHAWKS @ EAGLES | SAT 5:00 ET",
+ "end_line": "SEAHAWKS OR EAGLES? COMMENT IT",
+ "winner": "left",
+ "seed": 18110,
+ "song": "sfx_wood",
+ "left": {
+  "kind": "logo",
+  "name": "SEAHAWKS",
+  "img": "library/nfl/logos/sea.png",
+  "color": "#69BE28",
+  "win_text": "SEAHAWKS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "EAGLES",
+  "img": "library/nfl/logos/phi.png",
+  "color": "#1FA38C",
+  "win_text": "EAGLES WIN!"
+ },
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ]
+}

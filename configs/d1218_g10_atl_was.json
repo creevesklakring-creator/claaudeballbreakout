@@ -1,0 +1,40 @@
+{
+ "format": "puck_goal",
+ "theme": "football",
+ "info": "FALCONS @ COMMANDERS | SUN DEC 20 1:00 ET",
+ "rule_line": "THROUGH THE GAP = TOUCHDOWN",
+ "end_line": "FALCONS OR COMMANDERS? COMMENT IT",
+ "seed": 19000,
+ "period_sec": 14.5,
+ "goals": [
+  [
+   1
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   1
+  ],
+  [
+   0
+  ]
+ ],
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "FALCONS",
+   "img": "library/nfl/logos/atl.png",
+   "color": "#E0202C",
+   "win_text": "FALCONS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "COMMANDERS",
+   "img": "library/nfl/logos/was.png",
+   "color": "#FFB612",
+   "win_text": "COMMANDERS WIN!"
+  }
+ ]
+}
