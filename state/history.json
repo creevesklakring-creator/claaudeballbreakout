@@ -1490,11 +1490,11 @@
     "matchup": "Seahawks @ Eagles",
     "winner": "SEAHAWKS",
     "winner_rule": "fair run / Carter OK'd",
-    "caption": "Seahawks or Eagles, who you got?",
+    "caption": "Seahawks or Eagles Saturday, who you got? #nfl #seahawks #eagles",
     "file": "queue/2026-12-18_slot1_sea_phi_turf.mp4",
     "config": "configs/d1218_t1_sea_phi.json",
     "buffer_id": "6b254b2acfbb9784f4bcec9d",
-    "status": "scheduled"
+    "status": "sent"
    },
    {
     "slot": 2,
