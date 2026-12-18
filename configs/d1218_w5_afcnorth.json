@@ -29,7 +29,8 @@
    "name": "BENGALS",
    "img": "library/nfl/logos/cin.png",
    "color": "#FB5A14",
-   "win_text": "BENGALS WIN!"
+   "win_text": "BENGALS WIN!",
+   "winner": true
   },
   {
    "kind": "logo",
