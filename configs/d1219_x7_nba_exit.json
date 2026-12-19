@@ -1,0 +1,70 @@
+{
+ "format": "exit_royale",
+ "duration": 80,
+ "title": "NBA: ONLY ONE SURVIVES",
+ "rules": "GO THROUGH THE EXIT AND YOU'RE OUT | LAST ONE INSIDE WINS",
+ "end_line": "WHO WINS IT ALL? COMMENT IT",
+ "bg": "field",
+ "seed": 19700,
+ "tries": 800,
+ "ring_color": "#E8A317",
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "LAKERS",
+   "img": "library/nba/logos/lal.png",
+   "color": "#8A5CF0",
+   "win_text": "LAKERS WIN!",
+   "winner": true
+  },
+  {
+   "kind": "logo",
+   "name": "THUNDER",
+   "img": "library/nba/logos/okc.png",
+   "color": "#2E9BE8",
+   "win_text": "THUNDER WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "NUGGETS",
+   "img": "library/nba/logos/den.png",
+   "color": "#FEC524",
+   "win_text": "NUGGETS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "KNICKS",
+   "img": "library/nba/logos/nyk.png",
+   "color": "#F58426",
+   "win_text": "KNICKS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "CELTICS",
+   "img": "library/nba/logos/bos.png",
+   "color": "#2F8F3A",
+   "win_text": "CELTICS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "CAVS",
+   "img": "library/nba/logos/cle.png",
+   "color": "#A0203F",
+   "win_text": "CAVS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "WARRIORS",
+   "img": "library/nba/logos/gsw.png",
+   "color": "#2F6BFF",
+   "win_text": "WARRIORS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "ROCKETS",
+   "img": "library/nba/logos/hou.png",
+   "color": "#E0202C",
+   "win_text": "ROCKETS WIN!"
+  }
+ ]
+}

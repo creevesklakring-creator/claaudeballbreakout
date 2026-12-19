@@ -1,0 +1,34 @@
+{
+ "title": "WHO'S THE BETTER TIGHT END?",
+ "end_line": "MCBRIDE OR WARREN? COMMENT IT",
+ "winner": "any",
+ "seed": 19810,
+ "song": "sfx_tap",
+ "left": {
+  "kind": "player",
+  "name": "MCBRIDE",
+  "img": "library/nfl/players/ari_trey-mcbride.png",
+  "color": "#C8102E",
+  "logo_bg": "library/nfl/logos/ari.png",
+  "win_text": "MCBRIDE WINS!"
+ },
+ "right": {
+  "kind": "player",
+  "name": "WARREN",
+  "img": "library/nfl/players/ind_tyler-warren.png",
+  "color": "#2F6BFF",
+  "logo_bg": "library/nfl/logos/ind.png",
+  "win_text": "WARREN WINS!"
+ },
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ]
+}

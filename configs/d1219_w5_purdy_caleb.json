@@ -1,0 +1,46 @@
+{
+ "title": "WHO'S THE BETTER QB?",
+ "rules": "SWORD HITS = -9 HP | EVERY HIT MAKES YOUR SWORD LONGER",
+ "end_line": "PURDY OR CALEB? COMMENT IT",
+ "players": [
+  {
+   "kind": "player",
+   "name": "PURDY",
+   "img": "library/nfl/players/sf_brock-purdy.png",
+   "color": "#E0202C",
+   "logo_bg": "library/nfl/logos/sf.png",
+   "win_text": "PURDY WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "CALEB",
+   "img": "library/nfl/players/chi_caleb-williams.png",
+   "color": "#FF7A2F",
+   "logo_bg": "library/nfl/logos/chi.png",
+   "win_text": "CALEB WINS!"
+  }
+ ],
+ "bg": "field",
+ "arena": [
+  60,
+  620,
+  1020,
+  1700
+ ],
+ "ball_r": 85,
+ "sword": 55,
+ "grow": 7,
+ "spin": 0.055,
+ "speed": 6.0,
+ "dmg": 9,
+ "max_sec": 120,
+ "finish_sec": [
+  66,
+  82
+ ],
+ "max_gap": 12.5,
+ "seed": 19501,
+ "tries": 600,
+ "seek": 0,
+ "song": "sfx_tap"
+}

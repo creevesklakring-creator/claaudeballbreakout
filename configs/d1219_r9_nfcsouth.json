@@ -1,0 +1,66 @@
+{
+ "title": "WHO WINS THE NFC SOUTH?",
+ "rules": "SAME HP FOR ALL 4  |  SWORD HIT = -5  |  LAST TEAM STANDING WINS",
+ "end_line": "WHO WINS THE SOUTH? COMMENT IT",
+ "players": [
+  {
+   "kind": "logo",
+   "name": "BUCS",
+   "img": "library/nfl/logos/tb.png",
+   "color": "#E0202C",
+   "win_text": "BUCS WIN!",
+   "rank": 1,
+   "hp": 100,
+   "winner": true
+  },
+  {
+   "kind": "logo",
+   "name": "PANTHERS",
+   "img": "library/nfl/logos/car.png",
+   "color": "#1FA3E0",
+   "win_text": "PANTHERS WIN!",
+   "rank": 2,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "FALCONS",
+   "img": "library/nfl/logos/atl.png",
+   "color": "#A0A0A0",
+   "win_text": "FALCONS WIN!",
+   "rank": 3,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "SAINTS",
+   "img": "library/nfl/logos/no.png",
+   "color": "#D3BC8D",
+   "win_text": "SAINTS WIN!",
+   "rank": 4,
+   "hp": 100
+  }
+ ],
+ "arena": [
+  60,
+  640,
+  1020,
+  1720
+ ],
+ "ball_r": 60,
+ "sword": 58,
+ "spin": 0.06,
+ "speed": 6.0,
+ "dmg": 5,
+ "seek": 0.005,
+ "max_sec": 110,
+ "finish_sec": [
+  68,
+  86
+ ],
+ "first_out": 10,
+ "max_gap": 9,
+ "song": "sfx_pop",
+ "seed": 19900,
+ "tries": 6000
+}

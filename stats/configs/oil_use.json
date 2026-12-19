@@ -1,0 +1,143 @@
+{
+ "title": "MOST OIL USED",
+ "subtitle": "BY COUNTRY SINCE 1965",
+ "note": "TERAWATT HOURS OF OIL A YEAR, NO SOVIET UNION DATA",
+ "end_line": "WILL CHINA PASS THE U.S.?",
+ "source": "Our World in Data energy dataset (Energy Institute Statistical Review), 1965 to 2025",
+ "csv": "stats/data/oil_use.csv",
+ "looks": {
+  "Saudi Arabia": [
+   [
+    1965.0,
+    "1E6A42",
+    "library/flags_png/sa.png"
+   ]
+  ],
+  "France": [
+   [
+    1965.0,
+    "2F5FC0",
+    "library/flags_png/fr.png"
+   ]
+  ],
+  "Japan": [
+   [
+    1965.0,
+    "B0203F",
+    "library/flags_png/jp.png"
+   ]
+  ],
+  "Canada": [
+   [
+    1965.0,
+    "D01C33",
+    "library/flags_png/ca.png"
+   ]
+  ],
+  "China": [
+   [
+    1965.0,
+    "C8102E",
+    "library/flags_png/cn.png"
+   ]
+  ],
+  "Spain": [
+   [
+    1965.0,
+    "C8541A",
+    "library/flags_png/es.png"
+   ]
+  ],
+  "Italy": [
+   [
+    1965.0,
+    "2F7050",
+    "library/flags_png/it.png"
+   ]
+  ],
+  "United Kingdom": [
+   [
+    1965.0,
+    "5F35A0",
+    "library/flags_png/gb.png"
+   ]
+  ],
+  "Argentina": [
+   [
+    1965.0,
+    "7C858C",
+    "library/flags_png/ar.png"
+   ]
+  ],
+  "South Korea": [
+   [
+    1965.0,
+    "3F6FC0",
+    "library/flags_png/kr.png"
+   ]
+  ],
+  "Russia": [
+   [
+    1965.0,
+    "4B62B0",
+    "library/flags_png/ru.png"
+   ]
+  ],
+  "Ukraine": [
+   [
+    1965.0,
+    "7C858C",
+    "library/flags_png/ua.png"
+   ]
+  ],
+  "United States": [
+   [
+    1965.0,
+    "2648B0",
+    "library/flags_png/us.png"
+   ]
+  ],
+  "Sweden": [
+   [
+    1965.0,
+    "7C858C",
+    "library/flags_png/se.png"
+   ]
+  ],
+  "Mexico": [
+   [
+    1965.0,
+    "007C58",
+    "library/flags_png/mx.png"
+   ]
+  ],
+  "India": [
+   [
+    1965.0,
+    "E0700F",
+    "library/flags_png/in.png"
+   ]
+  ],
+  "Germany": [
+   [
+    1965.0,
+    "8A6A10",
+    "library/flags_png/de.png"
+   ]
+  ],
+  "Netherlands": [
+   [
+    1965.0,
+    "7C858C",
+    "library/flags_png/nl.png"
+   ]
+  ],
+  "Brazil": [
+   [
+    1965.0,
+    "2F8F3A",
+    "library/flags_png/br.png"
+   ]
+  ]
+ }
+}

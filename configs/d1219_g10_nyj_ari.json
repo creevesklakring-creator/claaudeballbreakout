@@ -1,0 +1,40 @@
+{
+ "format": "puck_goal",
+ "theme": "football",
+ "info": "JETS @ CARDINALS | SUN DEC 20 4:05 ET",
+ "rule_line": "THROUGH THE GAP = TOUCHDOWN",
+ "end_line": "JETS OR CARDINALS? COMMENT IT",
+ "seed": 19950,
+ "period_sec": 14.5,
+ "goals": [
+  [
+   0
+  ],
+  [
+   1
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0
+  ]
+ ],
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "JETS",
+   "img": "library/nfl/logos/nyj.png",
+   "color": "#2F8F3A",
+   "win_text": "JETS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "CARDINALS",
+   "img": "library/nfl/logos/ari.png",
+   "color": "#C8102E",
+   "win_text": "CARDINALS WIN!"
+  }
+ ]
+}

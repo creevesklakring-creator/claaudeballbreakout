@@ -1,0 +1,129 @@
+{
+ "title": "MOST COAL BURNED",
+ "subtitle": "BY COUNTRY SINCE 1965",
+ "note": "TERAWATT HOURS OF COAL A YEAR, NO SOVIET UNION DATA",
+ "end_line": "WILL INDIA EVER CATCH CHINA?",
+ "source": "Our World in Data energy dataset (Energy Institute Statistical Review), 1965 to 2024",
+ "csv": "stats/data/coal_use.csv",
+ "looks": {
+  "France": [
+   [
+    1965.0,
+    "2F5FC0",
+    "library/flags_png/fr.png"
+   ]
+  ],
+  "Japan": [
+   [
+    1965.0,
+    "B0203F",
+    "library/flags_png/jp.png"
+   ]
+  ],
+  "China": [
+   [
+    1965.0,
+    "C8102E",
+    "library/flags_png/cn.png"
+   ]
+  ],
+  "Poland": [
+   [
+    1965.0,
+    "7C858C",
+    "library/flags_png/pl.png"
+   ]
+  ],
+  "Turkey": [
+   [
+    1965.0,
+    "7C858C",
+    "library/flags_png/tr.png"
+   ]
+  ],
+  "Australia": [
+   [
+    1965.0,
+    "1F3F8F",
+    "library/flags_png/au.png"
+   ]
+  ],
+  "Indonesia": [
+   [
+    1965.0,
+    "B01010",
+    "library/flags_png/id.png"
+   ]
+  ],
+  "United Kingdom": [
+   [
+    1965.0,
+    "5F35A0",
+    "library/flags_png/gb.png"
+   ]
+  ],
+  "South Africa": [
+   [
+    1965.0,
+    "7C858C",
+    "library/flags_png/za.png"
+   ]
+  ],
+  "Czechia": [
+   [
+    1965.0,
+    "7C858C",
+    "library/flags_png/cz.png"
+   ]
+  ],
+  "Russia": [
+   [
+    1965.0,
+    "4B62B0",
+    "library/flags_png/ru.png"
+   ]
+  ],
+  "Ukraine": [
+   [
+    1965.0,
+    "7C858C",
+    "library/flags_png/ua.png"
+   ]
+  ],
+  "Vietnam": [
+   [
+    1965.0,
+    "7C858C",
+    "library/flags_png/vn.png"
+   ]
+  ],
+  "United States": [
+   [
+    1965.0,
+    "2648B0",
+    "library/flags_png/us.png"
+   ]
+  ],
+  "India": [
+   [
+    1965.0,
+    "E0700F",
+    "library/flags_png/in.png"
+   ]
+  ],
+  "Germany": [
+   [
+    1965.0,
+    "8A6A10",
+    "library/flags_png/de.png"
+   ]
+  ],
+  "South Korea": [
+   [
+    1965.0,
+    "3F6FC0",
+    "library/flags_png/kr.png"
+   ]
+  ]
+ }
+}

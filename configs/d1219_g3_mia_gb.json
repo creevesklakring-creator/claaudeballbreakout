@@ -1,0 +1,39 @@
+{
+ "format": "puck_goal",
+ "theme": "football",
+ "info": "DOLPHINS @ PACKERS | SUN DEC 20 1:00 ET",
+ "rule_line": "THROUGH THE GAP = TOUCHDOWN",
+ "end_line": "DOLPHINS OR PACKERS? COMMENT IT",
+ "seed": 19300,
+ "period_sec": 14.5,
+ "goals": [
+  [
+   1
+  ],
+  [
+   1
+  ],
+  [
+   0
+  ],
+  [
+   1
+  ]
+ ],
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "DOLPHINS",
+   "img": "library/nfl/logos/mia.png",
+   "color": "#00A3AD",
+   "win_text": "DOLPHINS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "PACKERS",
+   "img": "library/nfl/logos/gb.png",
+   "color": "#2F8F3A",
+   "win_text": "PACKERS WIN!"
+  }
+ ]
+}

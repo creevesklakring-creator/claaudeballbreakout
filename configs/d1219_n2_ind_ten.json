@@ -1,0 +1,28 @@
+{
+ "title": "COLTS @ TITANS | SUN 1:00 ET",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "COLTS OR TITANS? COMMENT IT",
+ "winner": "left",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 19200,
+ "tries": 1500,
+ "song": "sfx_pop",
+ "left": {
+  "kind": "logo",
+  "name": "COLTS",
+  "img": "library/nfl/logos/ind.png",
+  "color": "#2F6BFF",
+  "win_text": "COLTS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "TITANS",
+  "img": "library/nfl/logos/ten.png",
+  "color": "#4BB4E6",
+  "win_text": "TITANS WIN!"
+ },
+ "min_td": 3
+}
