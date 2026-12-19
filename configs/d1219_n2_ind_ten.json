@@ -3,11 +3,11 @@
  "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
  "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
  "end_line": "COLTS OR TITANS? COMMENT IT",
- "winner": "left",
+ "winner": "right",
  "play_sec": 66,
  "ball_r": 80,
  "speed": 9.5,
- "seed": 19200,
+ "seed": 19210,
  "tries": 1500,
  "song": "sfx_pop",
  "left": {

@@ -10,8 +10,7 @@
    "color": "#E0202C",
    "win_text": "BUCS WIN!",
    "rank": 1,
-   "hp": 100,
-   "winner": true
+   "hp": 100
   },
   {
    "kind": "logo",
@@ -20,7 +19,8 @@
    "color": "#1FA3E0",
    "win_text": "PANTHERS WIN!",
    "rank": 2,
-   "hp": 100
+   "hp": 100,
+   "winner": true
   },
   {
    "kind": "logo",
@@ -61,6 +61,6 @@
  "first_out": 10,
  "max_gap": 9,
  "song": "sfx_pop",
- "seed": 19900,
+ "seed": 19910,
  "tries": 6000
 }
