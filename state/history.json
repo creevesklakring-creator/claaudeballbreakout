@@ -1613,6 +1613,138 @@
     "buffer_id": "6b2553dea03edf1240c23756",
     "status": "scheduled"
    }
+  ],
+  "2026-12-19": [
+   {
+    "slot": 1,
+    "post_time": "10:00 AM ET",
+    "format": "turf (faces)",
+    "matchup": "Ja'Marr Chase vs Justin Jefferson: WHO'S THE BETTER RECEIVER?",
+    "winner": "JEFFERSON",
+    "winner_rule": "fair seeded run",
+    "caption": "Chase or Jefferson, who's the better receiver? #nfl #bengals #vikings",
+    "file": "queue/2026-12-19_slot1_chase_jj_turf.mp4",
+    "config": "configs/d1219_t1_chase_jj.json",
+    "buffer_id": "6b2600b2b69b913abb9d87b2",
+    "status": "scheduled"
+   },
+   {
+    "slot": 2,
+    "post_time": "11:30 AM ET",
+    "format": "football push",
+    "matchup": "Colts @ Titans (Sun Dec 20, 1:00 ET), logos",
+    "winner": "COLTS 14-7",
+    "winner_rule": "Vegas favorite IND -1.5 (SBR bet365 Dec 18, ESPN ML)",
+    "caption": "Colts or Titans Sunday, who you got? #nfl #colts #titans",
+    "file": "queue/2026-12-19_slot2_ind_ten_push.mp4",
+    "config": "configs/d1219_n2_ind_ten.json",
+    "buffer_id": "6b2601e926775268ff25ddc5",
+    "status": "scheduled"
+   },
+   {
+    "slot": 3,
+    "post_time": "1:00 PM ET",
+    "format": "goal gap",
+    "matchup": "Dolphins @ Packers (Sun Dec 20, 1:00 ET), logos",
+    "winner": "PACKERS 21-7",
+    "winner_rule": "Vegas favorite GB -13.5",
+    "caption": "Dolphins or Packers Sunday, who you got? #nfl #packers #dolphins",
+    "file": "queue/2026-12-19_slot3_mia_gb_goalgap.mp4",
+    "config": "configs/d1219_g3_mia_gb.json",
+    "buffer_id": "6b260311a35e6e409d9c86fa",
+    "status": "scheduled"
+   },
+   {
+    "slot": 4,
+    "post_time": "2:30 PM ET",
+    "format": "turf (faces)",
+    "matchup": "James Cook vs Chuba Hubbard: WHO'S THE BETTER RUNNING BACK?",
+    "winner": "COOK",
+    "winner_rule": "fair seeded run (re-rendered with silver Panthers color for contrast)",
+    "caption": "Cook or Hubbard, who's the better running back? #nfl #bills #panthers",
+    "file": "queue/2026-12-19_slot4b_cook_hubbard_turf.mp4",
+    "config": "configs/d1219_t4_cook_hubbard.json",
+    "buffer_id": "6b2606114d1fecd24a861310",
+    "status": "scheduled"
+   },
+   {
+    "slot": 5,
+    "post_time": "4:00 PM ET",
+    "format": "sword duel",
+    "matchup": "Brock Purdy vs Caleb Williams: WHO'S THE BETTER QB?",
+    "winner": "CALEB",
+    "winner_rule": "fair seeded run",
+    "caption": "Purdy or Caleb, who's the better QB? #nfl #49ers #bears",
+    "file": "queue/2026-12-19_slot5_purdy_caleb_sword.mp4",
+    "config": "configs/d1219_w5_purdy_caleb.json",
+    "buffer_id": "6b26059a26775268ff270db5",
+    "status": "scheduled"
+   },
+   {
+    "slot": 6,
+    "post_time": "5:30 PM ET",
+    "format": "football push",
+    "matchup": "Saints @ Buccaneers (Sun Dec 20, 1:00 ET), logos",
+    "winner": "BUCS 14-7",
+    "winner_rule": "Vegas favorite TB -6.5",
+    "caption": "Saints or Bucs Sunday, who you got? #nfl #buccaneers #saints",
+    "file": "queue/2026-12-19_slot6_no_tb_push.mp4",
+    "config": "configs/d1219_n6_no_tb.json",
+    "buffer_id": "6b26067e4d1fecd24a8626fc",
+    "status": "scheduled"
+   },
+   {
+    "slot": 7,
+    "post_time": "7:00 PM ET",
+    "format": "exit royale",
+    "matchup": "NBA 8 teams (LAL, OKC, DEN, NYK, BOS, CLE, GSW, HOU), logos",
+    "winner": "LAKERS",
+    "winner_rule": "big field, Carter likes Luka's team",
+    "caption": "8 NBA teams, only one survives. Who wins it all? #nba #lakers #thunder",
+    "file": "queue/2026-12-19_slot7_nba_exit.mp4",
+    "config": "configs/d1219_x7_nba_exit.json",
+    "buffer_id": "6b26075eb69b913abb9f9640",
+    "status": "scheduled"
+   },
+   {
+    "slot": 8,
+    "post_time": "8:15 PM ET",
+    "format": "turf (faces)",
+    "matchup": "Trey McBride vs Tyler Warren: WHO'S THE BETTER TIGHT END?",
+    "winner": "MCBRIDE",
+    "winner_rule": "fair seeded run",
+    "caption": "McBride or Warren, who's the better tight end? #nfl #cardinals #colts",
+    "file": "queue/2026-12-19_slot8_mcbride_warren_turf.mp4",
+    "config": "configs/d1219_t8_mcbride_warren.json",
+    "buffer_id": "6b260884b69b913abb9fea4c",
+    "status": "scheduled"
+   },
+   {
+    "slot": 9,
+    "post_time": "9:30 PM ET",
+    "format": "circle royale",
+    "matchup": "NFC South, same HP for all 4, logos",
+    "winner": "BUCS",
+    "winner_rule": "division, TB favored this week",
+    "caption": "Who wins the NFC South? #nfl #buccaneers #panthers",
+    "file": "queue/2026-12-19_slot9_nfcsouth_royale.mp4",
+    "config": "configs/d1219_r9_nfcsouth.json",
+    "buffer_id": "6b2609b026775268ff28429a",
+    "status": "scheduled"
+   },
+   {
+    "slot": 10,
+    "post_time": "10:45 PM ET",
+    "format": "goal gap",
+    "matchup": "Jets @ Cardinals (Sun Dec 20, 4:05 ET), logos",
+    "winner": "JETS 21-14",
+    "winner_rule": "Vegas favorite NYJ -5.5",
+    "caption": "Jets or Cardinals Sunday, who you got? #nfl #jets #cardinals",
+    "file": "queue/2026-12-19_slot10_nyj_ari_goalgap.mp4",
+    "config": "configs/d1219_g10_nyj_ari.json",
+    "buffer_id": "6b260a4787352906befd9e87",
+    "status": "scheduled"
+   }
   ]
  },
  "queued_posts": [],
@@ -1789,6 +1921,9 @@
   "2026-12-17": [
    "Carter (Dec 15): melodies on wall bounces are PAUSED (RUNBOOK section 3). The pre-made CFP videos in scheduled/ (Texas vs Boise St Dec 15, Miami vs Texas Tech Dec 16, Indiana vs BYU Dec 17) are old logo sword duels with melody songs: do NOT post them as-is. Remake each on its day as TURF with a bounce sound (not sfx_marble), favorite wins, like the Tennessee vs Iowa remake on Dec 14, then delete the old file.",
    "Carter (Dec 17, morning reply): 12 team CFP royale with the SAME HP for every team, winner the 2nd or 3rd seed. Picks: Chiefs (AFC West), Browns over Giants, Tennessee (SEC), JSN, Bears (Super Bowl favorites), Jeremiah Smith."
+  ],
+  "2026-12-19": [
+   "Carter (Dec 18, 10:40 PM): away from laptop and phone until about 2 PM Dec 19, asked for the Dec 19 run to be done the night before. All 10 SBB and 4 Beastly Stats were scheduled Dec 18 night (see daily_plans and stats/topics.md): do NOT schedule them again. HF #209 to #212 are scripted, scened and voiced but not rendered (MP3s are in Carter's Downloads, the desktop bridge was off). Only remaining Dec 19 work: render and schedule those 4."
   ]
  }
 }
