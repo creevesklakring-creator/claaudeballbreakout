@@ -18,11 +18,16 @@ DEC 18 IS DONE: Carter had all 5 scheduled on Dec 17. The Dec 18 run must NOT sc
 - USED 2026-12-18, ALREADY SCHEDULED on Dec 17 (Buffer TikTok 6b23f322df6b24cbe6476b91, Instagram 6b23f323bf80dbf1b5de4876), 7:30 PM: most NFL wins by team since 2000. File stats/queue/nfl_team_wins.mp4. Caption: Will anyone catch the Patriots? #nfl #patriots #stats
 - USED 2026-12-18, ALREADY SCHEDULED on Dec 17 (Buffer TikTok 6b23f32373c6a9a12687d75b, Instagram 6b23f32473c6a9a12687d75c), 9:45 PM: biggest economies by GDP since 1960. File stats/queue/gdp.mp4. Caption: Will China ever pass the U.S.? #economy #china #stats
 
+- USED 2026-12-19, scheduled Dec 18 night (Buffer TikTok 6b26023326775268ff25f530, Instagram 6b260234d0c4ec9f2a35c0ca), 12:00 PM: NFL playoff wins by team since 2000 (2000 to 2025 seasons). File stats/queue/nfl_playoff_wins.mp4. Caption: Will anyone catch the Patriots? #nfl #playoffs #stats
+- USED 2026-12-19 (Buffer TikTok 6b2602204d1fecd24a85122a, Instagram 6b2602214d1fecd24a85122b), 2:00 PM: most oil used by country since 1965. File stats/queue/oil_use.mp4. Caption: Will China ever pass the U.S.? #oil #energy #stats
+- USED 2026-12-19 (Buffer TikTok 6b26043ed0c4ec9f2a365141, Instagram 6b26043fb69b913abb9ea2ea), 5:00 PM: most field goals since 2000. File stats/queue/nfl_field_goals.mp4. Caption: Who is the best kicker ever? #nfl #kicker #stats
+- USED 2026-12-19 (Buffer TikTok 6b2602bea35e6e409d9c6c4d, Instagram 6b2602bf4d1fecd24a853c50), 7:30 PM: most coal burned by country since 1965. File stats/queue/coal_use.mp4. Caption: Will India ever catch China? #coal #energy #stats
+- Dec 19 had only 4 (no 9:45 PM): no money or pop culture topic could be verified in time. Built stats/data/build_2026-12-18.py.
 Pick by the daily mix: 2 sports, 1 money, 1 pop culture, 1 world. (OK) = source reached and working Dec 15. (FIND) = a good source still has to be found and checked. EST = estimates between real counts allowed, see the runbook.
 
 ## Sports
-- NFL receptions since 2000 (nflverse, check totals)
-- NFL sacks since 2000 (nflverse, check totals)
+- NFL receptions since 2000 (nflverse, check totals). Built Dec 18 (stats/configs/nfl_receptions.json) but NOT posted: Boldin shows 1,077 vs 1,076 official and Gonzalez's since-2000 total looks 4 short. Check before using.
+- NFL sacks since 2000: REJECTED Dec 18, nflverse half sacks do not match official totals (Ware 139 vs 138.5, Suggs 138 vs 139).
 - NFL field goals made since 2000 (nflverse, check totals)
 - NFL passing yards since 2000 (nflverse, check totals)
 - NFL receiving yards since 2000 (nflverse, check totals)
