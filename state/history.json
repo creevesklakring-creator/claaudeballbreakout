@@ -1745,6 +1745,138 @@
     "buffer_id": "6b260a4787352906befd9e87",
     "status": "scheduled"
    }
+  ],
+  "2026-12-20": [
+   {
+    "slot": 1,
+    "post_time": "10:05 AM ET",
+    "format": "turf (faces)",
+    "matchup": "Justin Herbert vs Bo Nix: WHO'S THE BETTER QB?",
+    "winner": "HERBERT",
+    "winner_rule": "fair seeded run",
+    "caption": "Herbert or Nix, who's the better QB? #nfl #chargers #broncos",
+    "file": "queue/2026-12-20_slot1_herbert_nix_turf.mp4",
+    "config": "configs/d1220_t1_herbert_nix.json",
+    "buffer_id": "6b27ece2ba690c34a152c904",
+    "status": "scheduled"
+   },
+   {
+    "slot": 2,
+    "post_time": "11:30 AM ET",
+    "format": "football push (faces)",
+    "matchup": "Puka Nacua vs George Pickens: WHO'S THE BETTER RECEIVER?",
+    "winner": "PUKA 14-7",
+    "winner_rule": "fair seeded run",
+    "caption": "Puka or Pickens, who's the better receiver? #nfl #rams #cowboys",
+    "file": "queue/2026-12-20_slot2_puka_pickens_push.mp4",
+    "config": "configs/d1220_n2_puka_pickens.json",
+    "buffer_id": "6b27ee3fba690c34a153be13",
+    "status": "scheduled"
+   },
+   {
+    "slot": 3,
+    "post_time": "1:00 PM ET",
+    "format": "goal gap",
+    "matchup": "Bears vs Packers rivalry (no game this week)",
+    "winner": "BEARS 21-14",
+    "winner_rule": "rivalry pick",
+    "caption": "Bears or Packers, who owns the rivalry? #nfl #bears #packers",
+    "file": "queue/2026-12-20_slot3_chi_gb_goalgap.mp4",
+    "config": "configs/d1220_g3_chi_gb.json",
+    "buffer_id": "6b27eec4ba690c34a1540a3d",
+    "status": "scheduled"
+   },
+   {
+    "slot": 4,
+    "post_time": "2:30 PM ET",
+    "format": "turf (faces)",
+    "matchup": "Ashton Jeanty vs Cam Skattebo: WHO'S THE BETTER RUNNING BACK?",
+    "winner": "SKATTEBO",
+    "winner_rule": "fair seeded run",
+    "caption": "Jeanty or Skattebo, who's the better running back? #nfl #raiders #giants",
+    "file": "queue/2026-12-20_slot4_jeanty_skattebo_turf.mp4",
+    "config": "configs/d1220_t4_jeanty_skattebo.json",
+    "buffer_id": "6b27ef511ade8fa540a29e93",
+    "status": "scheduled"
+   },
+   {
+    "slot": 5,
+    "post_time": "4:00 PM ET",
+    "format": "4 team turf war",
+    "matchup": "AFC East",
+    "winner": "BILLS",
+    "winner_rule": "division leader pick",
+    "caption": "Who runs the AFC East? #nfl #bills #dolphins",
+    "file": "queue/2026-12-20_slot5_afceast_turfwar.mp4",
+    "config": "configs/d1220_w5_afceast.json",
+    "buffer_id": "6b27f023ba690c34a1549fec",
+    "status": "scheduled"
+   },
+   {
+    "slot": 6,
+    "post_time": "5:30 PM ET",
+    "format": "sword duel",
+    "matchup": "Travis Kelce vs Sam LaPorta: WHO'S THE BETTER TIGHT END?",
+    "winner": "LAPORTA",
+    "winner_rule": "fair seeded run",
+    "caption": "Kelce or LaPorta, who's the better tight end? #nfl #chiefs #lions",
+    "file": "queue/2026-12-20_slot6_kelce_laporta_sword.mp4",
+    "config": "configs/d1220_s6_kelce_laporta.json",
+    "buffer_id": "6b27f0c1cdca2b4c2a929ad5",
+    "status": "scheduled"
+   },
+   {
+    "slot": 7,
+    "post_time": "7:00 PM ET",
+    "format": "exit royale",
+    "matchup": "8 NBA stars (Luka, SGA, Jokic, Giannis, Wemby, Ant, Curry, Tatum), faces",
+    "winner": "LUKA",
+    "winner_rule": "Carter likes Luka to win",
+    "caption": "8 NBA stars, only one survives. Who's the best in the league? #nba #luka #shai",
+    "file": "queue/2026-12-20_slot7_nba_stars_exit.mp4",
+    "config": "configs/d1220_x7_nba_stars.json",
+    "buffer_id": "6b27f183cdca2b4c2a92eae1",
+    "status": "scheduled"
+   },
+   {
+    "slot": 8,
+    "post_time": "8:15 PM ET",
+    "format": "turf (faces)",
+    "matchup": "Emeka Egbuka vs Luther Burden: WHO'S THE BETTER RECEIVER?",
+    "winner": "BURDEN",
+    "winner_rule": "fair seeded run",
+    "caption": "Egbuka or Burden, who's the better young receiver? #nfl #buccaneers #bears",
+    "file": "queue/2026-12-20_slot8_egbuka_burden_turf.mp4",
+    "config": "configs/d1220_t8_egbuka_burden.json",
+    "buffer_id": "6b27f2e1ba690c34a1558c75",
+    "status": "scheduled"
+   },
+   {
+    "slot": 9,
+    "post_time": "9:30 PM ET",
+    "format": "circle royale",
+    "matchup": "NFC West, same HP for all 4",
+    "winner": "SEAHAWKS",
+    "winner_rule": "defending champs pick",
+    "caption": "Who wins the NFC West? #nfl #seahawks #49ers",
+    "file": "queue/2026-12-20_slot9_nfcwest_royale.mp4",
+    "config": "configs/d1220_r9_nfcwest.json",
+    "buffer_id": "6b27f41ac7a6e541bd45a728",
+    "status": "scheduled"
+   },
+   {
+    "slot": 10,
+    "post_time": "10:45 PM ET",
+    "format": "goal gap",
+    "matchup": "Cowboys vs Eagles rivalry (no game this week)",
+    "winner": "EAGLES 21-14",
+    "winner_rule": "rivalry pick",
+    "caption": "Cowboys or Eagles, who owns the NFC East? #nfl #eagles #cowboys",
+    "file": "queue/2026-12-20_slot10_dal_phi_goalgap.mp4",
+    "config": "configs/d1220_g10_dal_phi.json",
+    "buffer_id": "6b27f4ab1ade8fa540a4a15f",
+    "status": "scheduled"
+   }
   ]
  },
  "queued_posts": [],
@@ -1925,6 +2057,9 @@
   "2026-12-19": [
    "Carter (Dec 18, 10:40 PM): away from laptop and phone until about 2 PM Dec 19, asked for the Dec 19 run to be done the night before. All 10 SBB and 4 Beastly Stats were scheduled Dec 18 night (see daily_plans and stats/topics.md): do NOT schedule them again. HF #209 to #212 are scripted, scened and voiced but not rendered (MP3s are in Carter's Downloads, the desktop bridge was off). Only remaining Dec 19 work: render and schedule those 4.",
    "Carter (Dec 19, early morning): PAUSE the Hypothetically videos for Dec 19 only. Do not make or post any HF on Dec 19. Go back to the normal 4 HF videos on Dec 20. The four ready scripts (#209 Mahomes, #210 Plum, #211 Edwards, #212 Hurts) and scenes s209-s212 are done and voiced (MP3s in Carter's Downloads / ElevenLabs history), so Dec 20 can use them. Also flipped Dec 19 SBB winners at his request: Titans over Colts, Hubbard over Cook, Panthers win the NFC South."
+  ],
+  "2026-12-20": [
+   "Daily scheduled task did not run Dec 19 or 20 (it requires Carter's laptop and suspended itself while the laptop was off). Dec 20 batch made by hand in this session starting 9:50 AM. All Sunday NFL games had already been made this week, so the day used player debates, division royales and two rivalry goal gaps. Carter sent 4 new HF hooks Dec 20 (Tennessee, Jay Huff, Ant/Luka, Kirk Cousins Opium) and they were used Dec 20. The 4 voiced HF videos from Dec 18 night (#209 Mahomes, #210 Plum, #211 Edwards, #212 Hurts) are still unused: their MP3s are in /home/claude/vo and Carter's Downloads (ElevenLabs_2026-12-19T03_59 to 04_01)."
   ]
  }
 }

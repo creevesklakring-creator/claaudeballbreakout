@@ -23,6 +23,11 @@ DEC 18 IS DONE: Carter had all 5 scheduled on Dec 17. The Dec 18 run must NOT sc
 - USED 2026-12-19 (Buffer TikTok 6b26043ed0c4ec9f2a365141, Instagram 6b26043fb69b913abb9ea2ea), 5:00 PM: most field goals since 2000. File stats/queue/nfl_field_goals.mp4. Caption: Who is the best kicker ever? #nfl #kicker #stats
 - USED 2026-12-19 (Buffer TikTok 6b2602bea35e6e409d9c6c4d, Instagram 6b2602bf4d1fecd24a853c50), 7:30 PM: most coal burned by country since 1965. File stats/queue/coal_use.mp4. Caption: Will India ever catch China? #coal #energy #stats
 - Dec 19 had only 4 (no 9:45 PM): no money or pop culture topic could be verified in time. Built stats/data/build_2026-12-18.py.
+- USED 2026-12-20 (Buffer TikTok 6b27ee77ba690c34a153d82a, Instagram 6b27ee771ade8fa540a23b06), 12:00 PM: NFL points scored by team since 2000. File stats/queue/nfl_team_points.mp4. Caption: Who catches the Patriots? #nfl #patriots #stats
+- USED 2026-12-20 (Buffer TikTok 6b27ee790a2e7b2b4276c15e, Instagram 6b27ee79544619e160176e4c), 2:00 PM: wind power by country since 2000. File stats/queue/wind_power.mp4. Caption: Can anyone catch China? #wind #energy #stats
+- USED 2026-12-20 (Buffer TikTok 6b27ee7a1ade8fa540a23b68, Instagram 6b27ee7acdca2b4c2a91ba6d), 5:00 PM: NFL playoff trips by team since 2000. File stats/queue/nfl_playoff_trips.mp4. Caption: Which team makes the playoffs the most? #nfl #playoffs #stats
+- USED 2026-12-20 (Buffer TikTok 6b27ee7b1ade8fa540a23b76, Instagram 6b27ee7c544619e160176eaa), 7:30 PM: electricity made by country since 1990. File stats/queue/electricity.mp4. Caption: Will anyone catch China? #electricity #energy #stats
+- Dec 20 had 4 again (no money or pop culture topic verified in time). Built by stats/data/build_2026-12-20.py.
 Pick by the daily mix: 2 sports, 1 money, 1 pop culture, 1 world. (OK) = source reached and working Dec 15. (FIND) = a good source still has to be found and checked. EST = estimates between real counts allowed, see the runbook.
 
 ## Sports

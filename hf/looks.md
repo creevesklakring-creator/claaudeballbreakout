@@ -66,3 +66,6 @@
 - Karl-Anthony Towns (NYK #32): Black/Dominican, medium-brown skin; short curly dark hair; full beard (face in library; drawn in s207.py).
 - Jalen Brunson (NYK #11): Black, medium-brown skin; braids pulled back; headband optional (s207.py JB()). Josh Hart (NYK #3): headband, short hair, beard (s207.py JH()).
 - Cooper Flagg (DAL #32): white; short light-brown hair; clean-shaven, young face (drawn in s208.py).
+- Jay Huff (IND center): white; short brown hair; light stubble. Drawn as a literal square in s214.py (no jersey number). FROM MEMORY, NOT CHECKED.
+- Kirk Cousins (MIN QB, Dec 2026): white; short brown hair; clean-shaven. Emo version in s216.py. FROM MEMORY, NOT CHECKED.
+- Luka Doncic (LAL #77): white; brown swoop hair; full brown beard (s215.py).
