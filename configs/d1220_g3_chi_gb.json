@@ -1,0 +1,40 @@
+{
+ "format": "puck_goal",
+ "theme": "football",
+ "info": "THE OLDEST RIVALRY | WHO WINS IT?",
+ "rule_line": "THROUGH THE GAP = TOUCHDOWN",
+ "end_line": "BEARS OR PACKERS? COMMENT IT",
+ "seed": 20300,
+ "period_sec": 14.5,
+ "goals": [
+  [
+   0
+  ],
+  [
+   1
+  ],
+  [
+   0
+  ],
+  [
+   0,
+   1
+  ]
+ ],
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "BEARS",
+   "img": "library/nfl/logos/chi.png",
+   "color": "#FF7A2F",
+   "win_text": "BEARS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "PACKERS",
+   "img": "library/nfl/logos/gb.png",
+   "color": "#2F8F3A",
+   "win_text": "PACKERS WIN!"
+  }
+ ]
+}

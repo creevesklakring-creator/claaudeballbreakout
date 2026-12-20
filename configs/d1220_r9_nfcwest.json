@@ -1,0 +1,66 @@
+{
+ "title": "WHO WINS THE NFC WEST?",
+ "rules": "SAME HP FOR ALL 4  |  SWORD HIT = -5  |  LAST TEAM STANDING WINS",
+ "end_line": "WHO WINS THE WEST? COMMENT IT",
+ "players": [
+  {
+   "kind": "logo",
+   "name": "SEAHAWKS",
+   "img": "library/nfl/logos/sea.png",
+   "color": "#69BE28",
+   "win_text": "SEAHAWKS WIN!",
+   "rank": 1,
+   "hp": 100,
+   "winner": true
+  },
+  {
+   "kind": "logo",
+   "name": "49ERS",
+   "img": "library/nfl/logos/sf.png",
+   "color": "#E0202C",
+   "win_text": "49ERS WIN!",
+   "rank": 2,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "RAMS",
+   "img": "library/nfl/logos/lar.png",
+   "color": "#2F6BFF",
+   "win_text": "RAMS WIN!",
+   "rank": 3,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "CARDINALS",
+   "img": "library/nfl/logos/ari.png",
+   "color": "#A0203F",
+   "win_text": "CARDINALS WIN!",
+   "rank": 4,
+   "hp": 100
+  }
+ ],
+ "arena": [
+  60,
+  640,
+  1020,
+  1720
+ ],
+ "ball_r": 60,
+ "sword": 58,
+ "spin": 0.06,
+ "speed": 6.0,
+ "dmg": 5,
+ "seek": 0.005,
+ "max_sec": 110,
+ "finish_sec": [
+  68,
+  86
+ ],
+ "first_out": 10,
+ "max_gap": 9,
+ "song": "sfx_pop",
+ "seed": 20900,
+ "tries": 6000
+}

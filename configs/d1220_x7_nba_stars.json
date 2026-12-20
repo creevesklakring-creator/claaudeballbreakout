@@ -1,0 +1,78 @@
+{
+ "format": "exit_royale",
+ "duration": 80,
+ "title": "NBA STARS: ONLY ONE SURVIVES",
+ "rules": "GO THROUGH THE EXIT AND YOU'RE OUT | LAST ONE INSIDE WINS",
+ "end_line": "WHO IS THE BEST IN THE NBA? COMMENT IT",
+ "bg": "field",
+ "seed": 20700,
+ "tries": 800,
+ "ring_color": "#E8A317",
+ "teams": [
+  {
+   "kind": "player",
+   "name": "LUKA",
+   "img": "library/nba/players/lal_luka-doncic.png",
+   "color": "#8A5CF0",
+   "logo_bg": "library/nba/logos/lal.png",
+   "win_text": "LUKA WINS!",
+   "winner": true
+  },
+  {
+   "kind": "player",
+   "name": "SGA",
+   "img": "library/nba/players/okc_shai-gilgeous-alexander.png",
+   "color": "#2E9BE8",
+   "logo_bg": "library/nba/logos/okc.png",
+   "win_text": "SGA WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "JOKIC",
+   "img": "library/nba/players/den_nikola-jokic.png",
+   "color": "#FEC524",
+   "logo_bg": "library/nba/logos/den.png",
+   "win_text": "JOKIC WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "GIANNIS",
+   "img": "library/nba/players/mia_giannis-antetokounmpo.png",
+   "color": "#E0202C",
+   "logo_bg": "library/nba/logos/mia.png",
+   "win_text": "GIANNIS WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "WEMBY",
+   "img": "library/nba/players/sas_victor-wembanyama.png",
+   "color": "#B8BEC4",
+   "logo_bg": "library/nba/logos/sas.png",
+   "win_text": "WEMBY WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "ANT",
+   "img": "library/nba/players/min_anthony-edwards.png",
+   "color": "#2F8F3A",
+   "logo_bg": "library/nba/logos/min.png",
+   "win_text": "ANT WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "CURRY",
+   "img": "library/nba/players/gsw_stephen-curry.png",
+   "color": "#2F6BFF",
+   "logo_bg": "library/nba/logos/gsw.png",
+   "win_text": "CURRY WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "TATUM",
+   "img": "library/nba/players/bos_jayson-tatum.png",
+   "color": "#1E7A52",
+   "logo_bg": "library/nba/logos/bos.png",
+   "win_text": "TATUM WINS!"
+  }
+ ]
+}

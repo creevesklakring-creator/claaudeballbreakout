@@ -1,0 +1,200 @@
+{
+ "title": "MOST PLAYOFF TRIPS",
+ "subtitle": "BY TEAM SINCE 2000",
+ "note": "SEASONS WITH A PLAYOFF GAME, 2000 TO 2025",
+ "end_line": "WHICH TEAM IS NEXT?",
+ "label_mode": "cumulative",
+ "source": "nflverse game results, playoffs of the 2000 to 2025 seasons",
+ "csv": "stats/data/nfl_playoff_trips.csv",
+ "looks": {
+  "Raiders": [
+   [
+    2001.0,
+    "7C858C",
+    "library/nfl/logos/lv.png"
+   ]
+  ],
+  "Giants": [
+   [
+    2001.0,
+    "2648B0",
+    "library/nfl/logos/nyg.png"
+   ]
+  ],
+  "Rams": [
+   [
+    2001.0,
+    "2456C4",
+    "library/nfl/logos/lar.png"
+   ]
+  ],
+  "Dolphins": [
+   [
+    2001.0,
+    "008E97",
+    "library/nfl/logos/mia.png"
+   ]
+  ],
+  "Cowboys": [
+   [
+    2001.0,
+    "2F5FA8",
+    "library/nfl/logos/dal.png"
+   ]
+  ],
+  "Falcons": [
+   [
+    2001.0,
+    "C8102E",
+    "library/nfl/logos/atl.png"
+   ]
+  ],
+  "Eagles": [
+   [
+    2001.0,
+    "0A6570",
+    "library/nfl/logos/phi.png"
+   ]
+  ],
+  "Patriots": [
+   [
+    2001.0,
+    "34589C",
+    "library/nfl/logos/ne.png"
+   ]
+  ],
+  "Chargers": [
+   [
+    2001.0,
+    "0080C6",
+    "library/nfl/logos/lac.png"
+   ]
+  ],
+  "Titans": [
+   [
+    2001.0,
+    "4B92DB",
+    "library/nfl/logos/ten.png"
+   ]
+  ],
+  "Chiefs": [
+   [
+    2001.0,
+    "D01C33",
+    "library/nfl/logos/kc.png"
+   ]
+  ],
+  "Buccaneers": [
+   [
+    2001.0,
+    "C41230",
+    "library/nfl/logos/tb.png"
+   ]
+  ],
+  "Browns": [
+   [
+    2001.0,
+    "8A4B1F",
+    "library/nfl/logos/cle.png"
+   ]
+  ],
+  "Colts": [
+   [
+    2001.0,
+    "1F5CB0",
+    "library/nfl/logos/ind.png"
+   ]
+  ],
+  "Seahawks": [
+   [
+    2001.0,
+    "3F8F2A",
+    "library/nfl/logos/sea.png"
+   ]
+  ],
+  "Panthers": [
+   [
+    2001.0,
+    "0085CA",
+    "library/nfl/logos/car.png"
+   ]
+  ],
+  "Jets": [
+   [
+    2001.0,
+    "1E7A52",
+    "library/nfl/logos/nyj.png"
+   ]
+  ],
+  "Vikings": [
+   [
+    2001.0,
+    "5F35A0",
+    "library/nfl/logos/min.png"
+   ]
+  ],
+  "Broncos": [
+   [
+    2001.0,
+    "E0500F",
+    "library/nfl/logos/den.png"
+   ]
+  ],
+  "Bills": [
+   [
+    2001.0,
+    "1C55C0",
+    "library/nfl/logos/buf.png"
+   ]
+  ],
+  "Steelers": [
+   [
+    2001.0,
+    "B88A10",
+    "library/nfl/logos/pit.png"
+   ]
+  ],
+  "Bengals": [
+   [
+    2001.0,
+    "E8500F",
+    "library/nfl/logos/cin.png"
+   ]
+  ],
+  "Ravens": [
+   [
+    2001.0,
+    "4B35A8",
+    "library/nfl/logos/bal.png"
+   ]
+  ],
+  "Cardinals": [
+   [
+    2001.0,
+    "B0203F",
+    "library/nfl/logos/ari.png"
+   ]
+  ],
+  "Bears": [
+   [
+    2001.0,
+    "C8541A",
+    "library/nfl/logos/chi.png"
+   ]
+  ],
+  "Packers": [
+   [
+    2001.0,
+    "2F7050",
+    "library/nfl/logos/gb.png"
+   ]
+  ],
+  "Saints": [
+   [
+    2001.0,
+    "A88F55",
+    "library/nfl/logos/no.png"
+   ]
+  ]
+ }
+}

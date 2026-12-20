@@ -1,0 +1,129 @@
+{
+ "title": "MOST WIND POWER",
+ "subtitle": "BY COUNTRY SINCE 2000",
+ "note": "TERAWATT HOURS OF ELECTRICITY A YEAR",
+ "end_line": "CAN ANYONE CATCH CHINA?",
+ "source": "Our World in Data energy dataset (Ember and Energy Institute), 2000 to 2025",
+ "csv": "stats/data/wind_power.csv",
+ "looks": {
+  "United States": [
+   [
+    2000.0,
+    "2648B0",
+    "library/flags_png/us.png"
+   ]
+  ],
+  "Spain": [
+   [
+    2000.0,
+    "C8541A",
+    "library/flags_png/es.png"
+   ]
+  ],
+  "Turkey": [
+   [
+    2000.0,
+    "7C858C",
+    "library/flags_png/tr.png"
+   ]
+  ],
+  "Netherlands": [
+   [
+    2000.0,
+    "7C858C",
+    "library/flags_png/nl.png"
+   ]
+  ],
+  "Greece": [
+   [
+    2000.0,
+    "7C858C",
+    "library/flags_png/gr.png"
+   ]
+  ],
+  "Japan": [
+   [
+    2000.0,
+    "B0203F",
+    "library/flags_png/jp.png"
+   ]
+  ],
+  "Canada": [
+   [
+    2000.0,
+    "D01C33",
+    "library/flags_png/ca.png"
+   ]
+  ],
+  "India": [
+   [
+    2000.0,
+    "E0700F",
+    "library/flags_png/in.png"
+   ]
+  ],
+  "Italy": [
+   [
+    2000.0,
+    "2F7050",
+    "library/flags_png/it.png"
+   ]
+  ],
+  "United Kingdom": [
+   [
+    2000.0,
+    "5F35A0",
+    "library/flags_png/gb.png"
+   ]
+  ],
+  "China": [
+   [
+    2000.0,
+    "C8102E",
+    "library/flags_png/cn.png"
+   ]
+  ],
+  "Brazil": [
+   [
+    2000.0,
+    "2F8F3A",
+    "library/flags_png/br.png"
+   ]
+  ],
+  "Denmark": [
+   [
+    2000.0,
+    "7C858C",
+    "library/flags_png/dk.png"
+   ]
+  ],
+  "Germany": [
+   [
+    2000.0,
+    "8A6A10",
+    "library/flags_png/de.png"
+   ]
+  ],
+  "Sweden": [
+   [
+    2000.0,
+    "7C858C",
+    "library/flags_png/se.png"
+   ]
+  ],
+  "Portugal": [
+   [
+    2000.0,
+    "7C858C",
+    "library/flags_png/pt.png"
+   ]
+  ],
+  "France": [
+   [
+    2000.0,
+    "2F5FC0",
+    "library/flags_png/fr.png"
+   ]
+  ]
+ }
+}

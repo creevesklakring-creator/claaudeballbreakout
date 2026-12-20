@@ -1,0 +1,34 @@
+{
+ "title": "WHO'S THE BETTER RUNNING BACK?",
+ "end_line": "JEANTY OR SKATTEBO? COMMENT IT",
+ "winner": "any",
+ "seed": 20410,
+ "song": "sfx_chime",
+ "left": {
+  "kind": "player",
+  "name": "JEANTY",
+  "img": "library/nfl/players/lv_ashton-jeanty.png",
+  "color": "#B8BEC4",
+  "logo_bg": "library/nfl/logos/lv.png",
+  "win_text": "JEANTY WINS!"
+ },
+ "right": {
+  "kind": "player",
+  "name": "SKATTEBO",
+  "img": "library/nfl/players/nyg_cam-skattebo.png",
+  "color": "#2F6BFF",
+  "logo_bg": "library/nfl/logos/nyg.png",
+  "win_text": "SKATTEBO WINS!"
+ },
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ]
+}
