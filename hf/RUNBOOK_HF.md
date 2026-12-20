@@ -58,6 +58,7 @@ Wait. If he edits a hook, use his version exactly. Only after POST: write, voice
 - Captions should provoke: "Would this make Arch Manning a FRAUD?" style, not "Is this valid?".
 
 ## 5. Voice (needs Carter's computer)
+- ALWAYS the Liam voice ("Liam - Energetic, Social Media Creator", Eleven v4). Carter, Dec 20: "make sure you're always using the Liam voice." Check the voice name on the page before every Generate; if anything else is selected, switch to Liam first. Never use another voice, even if an older MP3 in Downloads used one.
 - Open https://elevenlabs.io/app/speech-synthesis/text-to-speech in Claude in Chrome (new tab). Voice "Liam - Energetic, Social Media Creator", model Eleven v4 (should already be set). Paste ONE script (Ctrl+A then type), click Generate speech, wait, then click the download icon in the bottom player bar.
 - The MP3 lands in Carter's Downloads folder. Read it from there with the mcp__remote-devices__ file tools (stage it into the workspace). Chrome cannot hand the file over directly: do not try base64 or other workarounds.
 - If the Downloads folder or Chrome is not reachable: write the 4 scripts in one copyable block, send them to Carter, and ask him to upload the MP3s. Do not skip silently.
