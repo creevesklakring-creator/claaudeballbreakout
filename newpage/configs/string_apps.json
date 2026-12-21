@@ -1,0 +1,101 @@
+{
+ "title": "WHICH APP STEALS THEM ALL?",
+ "balls": {
+  "tiktok": [
+   "TIKTOK",
+   "#F5F5F5",
+   "#FFFFFF",
+   "#111111"
+  ],
+  "instagram": [
+   "INSTAGRAM",
+   "#F0368F",
+   "#FFFFFF",
+   "#E1306C"
+  ],
+  "snapchat": [
+   "SNAPCHAT",
+   "#FFF200",
+   "#111111",
+   "#FFFC00"
+  ],
+  "youtube": [
+   "YOUTUBE",
+   "#FF2A2A",
+   "#FFFFFF",
+   "#FF0000"
+  ],
+  "facebook": [
+   "FACEBOOK",
+   "#2F80FF",
+   "#FFFFFF",
+   "#1877F2"
+  ],
+  "reddit": [
+   "REDDIT",
+   "#FF6A2B",
+   "#FFFFFF",
+   "#FF4500"
+  ],
+  "discord": [
+   "DISCORD",
+   "#7C87FF",
+   "#FFFFFF",
+   "#5865F2"
+  ],
+  "whatsapp": [
+   "WHATSAPP",
+   "#25D366",
+   "#FFFFFF",
+   "#25D366"
+  ],
+  "telegram": [
+   "TELEGRAM",
+   "#3EC1F3",
+   "#FFFFFF",
+   "#26A5E4"
+  ],
+  "pinterest": [
+   "PINTEREST",
+   "#B3122B",
+   "#FFFFFF",
+   "#BD081C"
+  ],
+  "twitch": [
+   "TWITCH",
+   "#A25BFF",
+   "#FFFFFF",
+   "#9146FF"
+  ],
+  "spotify": [
+   "SPOTIFY",
+   "#13A84A",
+   "#111111",
+   "#1ED760"
+  ],
+  "netflix": [
+   "NETFLIX",
+   "#8E0A10",
+   "#E50914",
+   "#111111"
+  ],
+  "steam": [
+   "STEAM",
+   "#6E8CA8",
+   "#FFFFFF",
+   "#1B2838"
+  ],
+  "applemusic": [
+   "APPLE MUSIC",
+   "#FF9AB0",
+   "#FFFFFF",
+   "#FA243C"
+  ],
+  "roblox": [
+   "ROBLOX",
+   "#B8BEC6",
+   "#111111",
+   "#E6E9ED"
+  ]
+ }
+}

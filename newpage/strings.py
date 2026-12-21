@@ -2,8 +2,13 @@
 import sys,math,numpy as np
 from kit import *
 sys.path.insert(0,REPO);from teams import NFL
-T='bal buf cin cle den hou ind jax kc lac lv mia ne nyj pit ten'.split()
-C={'bal':'#7B5CFF','buf':'#2F7BFF','cin':'#FF7A1F','cle':'#A8622E','den':'#FF9A3D','hou':'#E0334C','ind':'#7FB2FF','jax':'#12C2B0','kc':'#FF2F45','lac':'#38C6FF','lv':'#C9D0D8','mia':'#1FE0C8','ne':'#8898C8','nyj':'#2FBF71','pit':'#FFD21F','ten':'#5AA0FF'}
+import json,os,io
+CFG=json.load(open(os.environ['CFG'])) if os.environ.get('CFG') else None
+if CFG:
+    T=list(CFG['balls']);C={t:v[1] for t,v in CFG['balls'].items()}
+else:
+    T='bal buf cin cle den hou ind jax kc lac lv mia ne nyj pit ten'.split()
+    C={'bal':'#7B5CFF','buf':'#2F7BFF','cin':'#FF7A1F','cle':'#A8622E','den':'#FF9A3D','hou':'#E0334C','ind':'#7FB2FF','jax':'#12C2B0','kc':'#FF2F45','lac':'#38C6FF','lv':'#C9D0D8','mia':'#1FE0C8','ne':'#8898C8','nyj':'#2FBF71','pit':'#FFD21F','ten':'#5AA0FF'}
 N=16;PEG=112;R0=455;CX,CY=540,930;SUB=2;MAXT=160;SPEED=10.5
 RD=int(7.5*FPS);FIN=int(13*FPS)
 ANG=np.arange(PEG)*2*math.pi/PEG-math.pi/2;P=np.stack([np.cos(ANG),np.sin(ANG)],1)*R0
@@ -55,14 +60,20 @@ def sim(seed,maxt=MAXT):
         F.append((p.copy(),own.copy(),al.copy(),r,last.copy(),dead));f+=1
         if al.sum()==1:return F,ev,int(np.where(al)[0][0])
     return None
-LG=[img(REPO+f'library/nfl/logos/{t}.png',200) for t in T];K=[rgb(C[t]) for t in T]
+def svg(t):
+    import cairosvg
+    x=open(REPO+f'library/logos/simple/{t}.svg').read().replace('<path','<path fill="'+CFG['balls'][t][2]+'"')
+    return img(io.BytesIO(cairosvg.svg2png(bytestring=x.encode(),output_width=300)),200)
+LG=[svg(t) if CFG else img(REPO+f'library/nfl/logos/{t}.png',200) for t in T]
+def nm(i):return CFG['balls'][T[i]][0] if CFG else NFL[T[i]][0]
+TITLE=CFG['title'] if CFG else 'WHICH AFC TEAM STEALS THEM ALL?';WT='WINS!' if CFG else 'WIN!';K=[rgb(C[t]) for t in T]
 INT=0;OUT=5*FPS
 def draw(F,f,win):
     p,own,al,r,last,dead=F[min(f,len(F)-1)];sf,c=new();c.set_source_rgb(.03,.035,.06);c.paint();done=f>=len(F)
-    text(c,W/2,225,'WHICH AFC TEAM STEALS THEM ALL?',62,(1,.83,.2),maxw=880)
+    text(c,W/2,225,TITLE,62,(1,.83,.2),maxw=880)
     text(c,W/2,290,'Run through a string to steal it. Fewest at the buzzer = out.',34,(.88,.93,1),maxw=880)
     n=al.sum();
-    if done:text(c,W/2,390,NFL[T[win]][0]+' WIN!',92,K[win],stroke=8,maxw=880)
+    if done:text(c,W/2,390,nm(win)+' '+WT,92,K[win],stroke=8,maxw=880)
     else:
         sec=(dead-f)/FPS;tie=sec<=0;cn=np.bincount(own,minlength=N);mn=cn[al].min();lo=np.where(al&(cn==mn))[0]
         text(c,120,385,'TIED!' if tie else 'OUT IN',40,(.75,.8,.9),al='l')
@@ -81,11 +92,13 @@ def draw(F,f,win):
             c.stroke()
         c.set_source_rgb(*K[i]);c.arc(x,y,7,0,7);c.fill()
     for i in np.where(al)[0]:
-        x,y=p[i]+(CX,CY);c.set_source_rgba(*K[i],.25);c.arc(x,y,r+9,0,7);c.fill();c.set_source_rgb(.96,.97,1);c.arc(x,y,r,0,7);c.fill_preserve();c.set_source_rgb(*K[i]);c.set_line_width(6);c.stroke();put(c,LG[i],x,y,r*1.5)
+        x,y=p[i]+(CX,CY);c.set_source_rgba(*K[i],.25);c.arc(x,y,r+9,0,7);c.fill();c.set_source_rgb(*((rgb(CFG['balls'][T[i]][3])) if CFG else (.96,.97,1)));c.arc(x,y,r,0,7);c.fill_preserve();c.set_source_rgb(*K[i]);c.set_line_width(6);c.stroke();put(c,LG[i],x,y,r*(1.15 if CFG else 1.5))
         if not done and dead-f<3*FPS and i in lo and (f//5)%2==0:c.set_source_rgb(1,.2,.2);c.set_line_width(9);c.arc(x,y,r+10,0,7);c.stroke()
     cnt=np.bincount(own,minlength=N);o=np.argsort(-cnt)[:3];x=170
     for z,i in enumerate(o):
-        if cnt[i]:put(c,LG[i],190+z*265,1480,76);text(c,240+z*265,1480,str(cnt[i]),58,K[i],al='l')
+        if cnt[i]:
+            if CFG:c.set_source_rgb(*rgb(CFG['balls'][T[i]][3]));c.arc(190+z*265,1480,42,0,7);c.fill()
+            put(c,LG[i],190+z*265,1480,56 if CFG else 76);text(c,245+z*265,1480,str(cnt[i]),58,K[i],al='l')
     return sf
 def main(out,seed,st=None):
     F,ev,win=sim(seed);tot=len(F)+OUT;print(seed,T[win],tot/FPS)

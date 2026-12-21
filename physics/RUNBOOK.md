@@ -1,3 +1,11 @@
+> **RELAUNCH, SETUP ONLY (Carter, Dec 21, 2026).** This page is coming back on the TikTok and Instagram that used to be his Underdog accounts. The old the.ball.league account and Buffer channel are not used. Do NOT make or post videos for it until Carter says go. `physics/page.json` stays `enabled: false` until then.
+> - Theme: pop culture (music, artists, movies, apps, brands, games, food, some teams). Be creative, try many formats, keep what gets views.
+> - Carter gives the ideas. Send ideas as text and get his OK before rendering anything new.
+> - NEVER use gods, idols, mythology or anything religious.
+> - Real people are always their face, from a PNG he sent. Copyrighted characters are not drawn.
+> - No ElevenLabs. Every video over 1 minute.
+> - New formats ready in `newpage/`: String Steal (`strings.py`, brands via CFG=configs/string_apps.json), plain-arena territory (`pop_turf.py`).
+
 # The Ball League: second page runbook (pure physics, no sports framing)
 
 Carter's second TikTok page. Handle and Buffer channel live in `physics/page.json`. If `enabled` is false, skip this page entirely.
