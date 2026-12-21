@@ -1,0 +1,34 @@
+{
+ "title": "WHO'S THE BETTER QB?",
+ "end_line": "LOVE OR CALEB? COMMENT IT",
+ "winner": "right",
+ "seed": 21110,
+ "song": "sfx_wood",
+ "left": {
+  "kind": "player",
+  "name": "LOVE",
+  "img": "library/nfl/players/gb_jordan-love.png",
+  "color": "#2F8F3A",
+  "logo_bg": "library/nfl/logos/gb.png",
+  "win_text": "LOVE WINS!"
+ },
+ "right": {
+  "kind": "player",
+  "name": "CALEB",
+  "img": "library/nfl/players/chi_caleb-williams.png",
+  "color": "#FF7A2F",
+  "logo_bg": "library/nfl/logos/chi.png",
+  "win_text": "CALEB WINS!"
+ },
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ]
+}

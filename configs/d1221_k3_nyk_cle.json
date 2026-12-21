@@ -1,0 +1,32 @@
+{
+ "title": "KNICKS @ CAVS | TONIGHT 7:00 ET",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST COURT AT 0:00 WINS",
+ "end_line": "KNICKS OR CAVS? COMMENT IT",
+ "winner": "left",
+ "bg": "court",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "seed": 21310,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ],
+ "left": {
+  "kind": "logo",
+  "name": "KNICKS",
+  "img": "library/nba/logos/nyk.png",
+  "color": "#F58426",
+  "win_text": "KNICKS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "CAVS",
+  "img": "library/nba/logos/cle.png",
+  "color": "#A0203F",
+  "win_text": "CAVS WIN!"
+ },
+ "song": "sfx_wood"
+}

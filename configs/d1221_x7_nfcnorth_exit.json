@@ -1,0 +1,42 @@
+{
+ "format": "exit_royale",
+ "duration": 80,
+ "title": "NFC EAST: ONLY ONE SURVIVES",
+ "rules": "GO THROUGH THE EXIT AND YOU'RE OUT | LAST ONE INSIDE WINS",
+ "end_line": "WHO RUNS THE EAST? COMMENT IT",
+ "bg": "field",
+ "seed": 21720,
+ "tries": 800,
+ "ring_color": "#E8A317",
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "GIANTS",
+   "img": "library/nfl/logos/nyg.png",
+   "color": "#2F6BFF",
+   "win_text": "GIANTS WIN!",
+   "winner": true
+  },
+  {
+   "kind": "logo",
+   "name": "COMMANDERS",
+   "img": "library/nfl/logos/was.png",
+   "color": "#8A1E32",
+   "win_text": "COMMANDERS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "COWBOYS",
+   "img": "library/nfl/logos/dal.png",
+   "color": "#B8BEC4",
+   "win_text": "COWBOYS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "EAGLES",
+   "img": "library/nfl/logos/phi.png",
+   "color": "#1FA38C",
+   "win_text": "EAGLES WIN!"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "format": "exit_royale",
+ "duration": 80,
+ "title": "CHRISTMAS WEEK: ONLY ONE SURVIVES",
+ "rules": "GO THROUGH THE EXIT AND YOU'RE OUT | LAST ONE INSIDE WINS",
+ "end_line": "WHO WINS IT ALL? COMMENT IT",
+ "bg": "field",
+ "seed": 21700,
+ "tries": 800,
+ "ring_color": "#E8A317",
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "BEARS",
+   "img": "library/nfl/logos/chi.png",
+   "color": "#FF7A2F",
+   "win_text": "BEARS WIN!",
+   "winner": true
+  },
+  {
+   "kind": "logo",
+   "name": "PACKERS",
+   "img": "library/nfl/logos/gb.png",
+   "color": "#2F8F3A",
+   "win_text": "PACKERS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "BILLS",
+   "img": "library/nfl/logos/buf.png",
+   "color": "#2F6BFF",
+   "win_text": "BILLS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "BRONCOS",
+   "img": "library/nfl/logos/den.png",
+   "color": "#FB7A14",
+   "win_text": "BRONCOS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "RAMS",
+   "img": "library/nfl/logos/lar.png",
+   "color": "#3F74F0",
+   "win_text": "RAMS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "SEAHAWKS",
+   "img": "library/nfl/logos/sea.png",
+   "color": "#69BE28",
+   "win_text": "SEAHAWKS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "TEXANS",
+   "img": "library/nfl/logos/hou.png",
+   "color": "#E0202C",
+   "win_text": "TEXANS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "EAGLES",
+   "img": "library/nfl/logos/phi.png",
+   "color": "#1FA38C",
+   "win_text": "EAGLES WIN!"
+  }
+ ]
+}

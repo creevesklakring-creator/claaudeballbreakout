@@ -1,0 +1,28 @@
+{
+ "title": "RAMS @ SEAHAWKS | CHRISTMAS 8:15 ET",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "RAMS OR SEAHAWKS? COMMENT IT",
+ "winner": "left",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 22000,
+ "tries": 1500,
+ "song": "sfx_drop",
+ "left": {
+  "kind": "logo",
+  "name": "RAMS",
+  "img": "library/nfl/logos/lar.png",
+  "color": "#3F74F0",
+  "win_text": "RAMS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "SEAHAWKS",
+  "img": "library/nfl/logos/sea.png",
+  "color": "#69BE28",
+  "win_text": "SEAHAWKS WIN!"
+ },
+ "min_td": 3
+}

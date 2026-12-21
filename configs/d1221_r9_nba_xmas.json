@@ -1,0 +1,102 @@
+{
+ "title": "NBA CHRISTMAS: WHO WINS?",
+ "rules": "SAME HP FOR ALL 8  |  SWORD HIT = -5  |  LAST TEAM STANDING WINS",
+ "end_line": "WHO WINS CHRISTMAS? COMMENT IT",
+ "players": [
+  {
+   "kind": "logo",
+   "name": "THUNDER",
+   "img": "library/nba/logos/okc.png",
+   "color": "#2E9BE8",
+   "win_text": "THUNDER WIN!",
+   "rank": 1,
+   "hp": 100,
+   "winner": true
+  },
+  {
+   "kind": "logo",
+   "name": "SPURS",
+   "img": "library/nba/logos/sas.png",
+   "color": "#B8BEC4",
+   "win_text": "SPURS WIN!",
+   "rank": 2,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "KNICKS",
+   "img": "library/nba/logos/nyk.png",
+   "color": "#F58426",
+   "win_text": "KNICKS WIN!",
+   "rank": 3,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "HEAT",
+   "img": "library/nba/logos/mia.png",
+   "color": "#C8102E",
+   "win_text": "HEAT WIN!",
+   "rank": 4,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "CELTICS",
+   "img": "library/nba/logos/bos.png",
+   "color": "#2F8F3A",
+   "win_text": "CELTICS WIN!",
+   "rank": 5,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "SIXERS",
+   "img": "library/nba/logos/phi.png",
+   "color": "#2F6BFF",
+   "win_text": "SIXERS WIN!",
+   "rank": 6,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "LAKERS",
+   "img": "library/nba/logos/lal.png",
+   "color": "#8A5CF0",
+   "win_text": "LAKERS WIN!",
+   "rank": 7,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "WOLVES",
+   "img": "library/nba/logos/min.png",
+   "color": "#1E7A52",
+   "win_text": "WOLVES WIN!",
+   "rank": 8,
+   "hp": 100
+  }
+ ],
+ "arena": [
+  60,
+  640,
+  1020,
+  1720
+ ],
+ "ball_r": 46,
+ "sword": 58,
+ "spin": 0.06,
+ "speed": 6.0,
+ "dmg": 5,
+ "seek": 0.005,
+ "max_sec": 110,
+ "finish_sec": [
+  68,
+  86
+ ],
+ "first_out": 10,
+ "max_gap": 9,
+ "song": "sfx_pop",
+ "seed": 21900,
+ "tries": 6000
+}

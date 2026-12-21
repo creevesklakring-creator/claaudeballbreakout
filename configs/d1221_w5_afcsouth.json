@@ -1,0 +1,44 @@
+{
+ "title": "WHO RUNS THE AFC SOUTH?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHO YOU GOT? COMMENT IT",
+ "seed": 21500,
+ "tries": 300,
+ "song": "sfx_tap",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "JAGUARS",
+   "img": "library/nfl/logos/jax.png",
+   "color": "#00A3B4",
+   "win_text": "JAGUARS WIN!",
+   "winner": true
+  },
+  {
+   "kind": "logo",
+   "name": "TEXANS",
+   "img": "library/nfl/logos/hou.png",
+   "color": "#E0202C",
+   "win_text": "TEXANS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "COLTS",
+   "img": "library/nfl/logos/ind.png",
+   "color": "#2F6BFF",
+   "win_text": "COLTS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "TITANS",
+   "img": "library/nfl/logos/ten.png",
+   "color": "#B8BEC4",
+   "win_text": "TITANS WIN!"
+  }
+ ],
+ "bg": "field"
+}

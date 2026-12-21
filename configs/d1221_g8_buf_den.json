@@ -1,0 +1,40 @@
+{
+ "format": "puck_goal",
+ "theme": "football",
+ "info": "BILLS @ BRONCOS | CHRISTMAS 4:30 ET",
+ "rule_line": "THROUGH THE GAP = TOUCHDOWN",
+ "end_line": "BILLS OR BRONCOS? COMMENT IT",
+ "seed": 21800,
+ "period_sec": 14.5,
+ "goals": [
+  [
+   0
+  ],
+  [
+   1
+  ],
+  [
+   0
+  ],
+  [
+   0,
+   1
+  ]
+ ],
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "BILLS",
+   "img": "library/nfl/logos/buf.png",
+   "color": "#2F6BFF",
+   "win_text": "BILLS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "BRONCOS",
+   "img": "library/nfl/logos/den.png",
+   "color": "#FB7A14",
+   "win_text": "BRONCOS WIN!"
+  }
+ ]
+}

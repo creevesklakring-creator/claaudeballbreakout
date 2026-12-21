@@ -1,0 +1,28 @@
+{
+ "title": "TEXANS @ EAGLES | THU 8:15 ET",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "TEXANS OR EAGLES? COMMENT IT",
+ "winner": "left",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 21200,
+ "tries": 1500,
+ "song": "sfx_pop",
+ "left": {
+  "kind": "logo",
+  "name": "TEXANS",
+  "img": "library/nfl/logos/hou.png",
+  "color": "#E0202C",
+  "win_text": "TEXANS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "EAGLES",
+  "img": "library/nfl/logos/phi.png",
+  "color": "#1FA38C",
+  "win_text": "EAGLES WIN!"
+ },
+ "min_td": 3
+}

@@ -1,3 +1,5 @@
+> **DEC 21, 2026: this day is being run by hand in a live session. If you are the scheduled run on Dec 21, check Buffer for Dec 21 posts; if there are any, stop and do nothing.**
+
 # Sports Ball Breakout: scheduled video runbook
 
 Carter's TikTok: @sportsballbreakout_ (Sports Ball Breakout). Physics-sim sports videos: real players/teams are balls, the result settles a debate.
