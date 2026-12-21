@@ -1,0 +1,322 @@
+{
+ "title": "MOST COACH WINS",
+ "subtitle": "HEAD COACHES SINCE 2000",
+ "note": "REGULAR SEASON ONLY, THROUGH DEC 20, 2026",
+ "end_line": "CAN ANYONE CATCH ANDY REID?",
+ "label_mode": "cumulative",
+ "source": "nflverse game results (head coach), 2000 through Dec 20, 2026",
+ "csv": "stats/data/nfl_coach_wins.csv",
+ "looks": {
+  "Dick Jauron": [
+   [
+    2000.2941,
+    "C8541A",
+    "library/nfl/logos/chi.png"
+   ],
+   [
+    2005.9412,
+    "0076B6",
+    "library/nfl/logos/det.png"
+   ],
+   [
+    2006.1176,
+    "1C55C0",
+    "library/nfl/logos/buf.png"
+   ]
+  ],
+  "Bill Belichick": [
+   [
+    2000.2941,
+    "34589C",
+    "library/nfl/logos/ne.png"
+   ]
+  ],
+  "Tony Dungy": [
+   [
+    2000.0588,
+    "C41230",
+    "library/nfl/logos/tb.png"
+   ],
+   [
+    2002.0588,
+    "1F5CB0",
+    "library/nfl/logos/ind.png"
+   ]
+  ],
+  "Dennis Green": [
+   [
+    2000.0588,
+    "5F35A0",
+    "library/nfl/logos/min.png"
+   ],
+   [
+    2004.2353,
+    "B0203F",
+    "library/nfl/logos/ari.png"
+   ]
+  ],
+  "Lovie Smith": [
+   [
+    2004.1176,
+    "C8541A",
+    "library/nfl/logos/chi.png"
+   ],
+   [
+    2014.2353,
+    "C41230",
+    "library/nfl/logos/tb.png"
+   ],
+   [
+    2022.2778,
+    "A71930",
+    "library/nfl/logos/hou.png"
+   ]
+  ],
+  "John Harbaugh": [
+   [
+    2008.0588,
+    "4B35A8",
+    "library/nfl/logos/bal.png"
+   ],
+   [
+    2026.0556,
+    "2648B0",
+    "library/nfl/logos/nyg.png"
+   ]
+  ],
+  "Pete Carroll": [
+   [
+    2010.0588,
+    "3F8F2A",
+    "library/nfl/logos/sea.png"
+   ],
+   [
+    2025.0556,
+    "7C858C",
+    "library/nfl/logos/lv.png"
+   ]
+  ],
+  "Andy Reid": [
+   [
+    2000.0588,
+    "0A6570",
+    "library/nfl/logos/phi.png"
+   ],
+   [
+    2013.0588,
+    "D01C33",
+    "library/nfl/logos/kc.png"
+   ]
+  ],
+  "Sean Payton": [
+   [
+    2006.0588,
+    "A88F55",
+    "library/nfl/logos/no.png"
+   ],
+   [
+    2023.2222,
+    "E0500F",
+    "library/nfl/logos/den.png"
+   ]
+  ],
+  "Jim Haslett": [
+   [
+    2000.1176,
+    "A88F55",
+    "library/nfl/logos/no.png"
+   ],
+   [
+    2008.3529,
+    "2456C4",
+    "library/nfl/logos/lar.png"
+   ]
+  ],
+  "Mike McCarthy": [
+   [
+    2006.1765,
+    "2F7050",
+    "library/nfl/logos/gb.png"
+   ],
+   [
+    2020.1176,
+    "2F5FA8",
+    "library/nfl/logos/dal.png"
+   ],
+   [
+    2026.0556,
+    "B88A10",
+    "library/nfl/logos/pit.png"
+   ]
+  ],
+  "Dave Wannstedt": [
+   [
+    2000.0588,
+    "008E97",
+    "library/nfl/logos/mia.png"
+   ]
+  ],
+  "Tom Coughlin": [
+   [
+    2000.0588,
+    "007C88",
+    "library/nfl/logos/jax.png"
+   ],
+   [
+    2004.1176,
+    "2648B0",
+    "library/nfl/logos/nyg.png"
+   ]
+  ],
+  "Jim Fassel": [
+   [
+    2000.0588,
+    "2648B0",
+    "library/nfl/logos/nyg.png"
+   ]
+  ],
+  "Mike Shanahan": [
+   [
+    2000.1176,
+    "E0500F",
+    "library/nfl/logos/den.png"
+   ],
+   [
+    2010.0588,
+    "7E2530",
+    "library/nfl/logos/was.png"
+   ]
+  ],
+  "Jon Gruden": [
+   [
+    2000.0588,
+    "7C858C",
+    "library/nfl/logos/lv.png"
+   ],
+   [
+    2002.1176,
+    "C41230",
+    "library/nfl/logos/tb.png"
+   ],
+   [
+    2018.2353,
+    "7C858C",
+    "library/nfl/logos/lv.png"
+   ]
+  ],
+  "Bill Cowher": [
+   [
+    2000.2941,
+    "B88A10",
+    "library/nfl/logos/pit.png"
+   ]
+  ],
+  "Marvin Lewis": [
+   [
+    2003.2353,
+    "E8500F",
+    "library/nfl/logos/cin.png"
+   ]
+  ],
+  "Mike Holmgren": [
+   [
+    2000.1765,
+    "3F8F2A",
+    "library/nfl/logos/sea.png"
+   ]
+  ],
+  "Brian Billick": [
+   [
+    2000.0588,
+    "4B35A8",
+    "library/nfl/logos/bal.png"
+   ]
+  ],
+  "Al Groh": [
+   [
+    2000.0588,
+    "1E7A52",
+    "library/nfl/logos/nyj.png"
+   ]
+  ],
+  "Mike Martz": [
+   [
+    2000.0588,
+    "2456C4",
+    "library/nfl/logos/lar.png"
+   ]
+  ],
+  "Steve Mariucci": [
+   [
+    2000.2353,
+    "B01010",
+    "library/nfl/logos/sf.png"
+   ],
+   [
+    2003.0588,
+    "0076B6",
+    "library/nfl/logos/det.png"
+   ]
+  ],
+  "Mike Sherman": [
+   [
+    2000.1765,
+    "2F7050",
+    "library/nfl/logos/gb.png"
+   ]
+  ],
+  "Mike Tomlin": [
+   [
+    2007.0588,
+    "B88A10",
+    "library/nfl/logos/pit.png"
+   ]
+  ],
+  "Jeff Fisher": [
+   [
+    2000.1176,
+    "4B92DB",
+    "library/nfl/logos/ten.png"
+   ],
+   [
+    2012.1176,
+    "2456C4",
+    "library/nfl/logos/lar.png"
+   ]
+  ],
+  "Jim Mora": [
+   [
+    2000.0588,
+    "1F5CB0",
+    "library/nfl/logos/ind.png"
+   ],
+   [
+    2004.0588,
+    "C8102E",
+    "library/nfl/logos/atl.png"
+   ],
+   [
+    2009.0588,
+    "3F8F2A",
+    "library/nfl/logos/sea.png"
+   ]
+  ],
+  "John Fox": [
+   [
+    2002.0588,
+    "0085CA",
+    "library/nfl/logos/car.png"
+   ],
+   [
+    2011.1176,
+    "E0500F",
+    "library/nfl/logos/den.png"
+   ],
+   [
+    2015.2353,
+    "C8541A",
+    "library/nfl/logos/chi.png"
+   ]
+  ]
+ }
+}

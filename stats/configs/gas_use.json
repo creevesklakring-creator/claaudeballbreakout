@@ -1,0 +1,115 @@
+{
+ "title": "MOST NATURAL GAS USED",
+ "subtitle": "BY COUNTRY SINCE 1990",
+ "note": "TERAWATT HOURS OF ENERGY A YEAR",
+ "end_line": "WILL ANYONE CATCH THE USA?",
+ "source": "Our World in Data energy dataset (Energy Institute), 1990 to 2024",
+ "csv": "stats/data/gas_use.csv",
+ "looks": {
+  "United Kingdom": [
+   [
+    1990.0,
+    "5F35A0",
+    "library/flags_png/gb.png"
+   ]
+  ],
+  "Ukraine": [
+   [
+    1990.0,
+    "7C858C",
+    "library/flags_png/ua.png"
+   ]
+  ],
+  "Iran": [
+   [
+    1990.0,
+    "1E8A52",
+    "library/flags_png/ir.png"
+   ]
+  ],
+  "Mexico": [
+   [
+    1990.0,
+    "007C58",
+    "library/flags_png/mx.png"
+   ]
+  ],
+  "Germany": [
+   [
+    1990.0,
+    "8A6A10",
+    "library/flags_png/de.png"
+   ]
+  ],
+  "Uzbekistan": [
+   [
+    1990.0,
+    "7C858C",
+    "library/flags_png/uz.png"
+   ]
+  ],
+  "China": [
+   [
+    1990.0,
+    "C8102E",
+    "library/flags_png/cn.png"
+   ]
+  ],
+  "Italy": [
+   [
+    1990.0,
+    "2F7050",
+    "library/flags_png/it.png"
+   ]
+  ],
+  "Russia": [
+   [
+    1990.0,
+    "4B62B0",
+    "library/flags_png/ru.png"
+   ]
+  ],
+  "Netherlands": [
+   [
+    1990.0,
+    "7C858C",
+    "library/flags_png/nl.png"
+   ]
+  ],
+  "Japan": [
+   [
+    1990.0,
+    "B0203F",
+    "library/flags_png/jp.png"
+   ]
+  ],
+  "Saudi Arabia": [
+   [
+    1990.0,
+    "1E6A42",
+    "library/flags_png/sa.png"
+   ]
+  ],
+  "Canada": [
+   [
+    1990.0,
+    "D01C33",
+    "library/flags_png/ca.png"
+   ]
+  ],
+  "United States": [
+   [
+    1990.0,
+    "2648B0",
+    "library/flags_png/us.png"
+   ]
+  ],
+  "United Arab Emirates": [
+   [
+    1990.0,
+    "7C858C",
+    "library/flags_png/ae.png"
+   ]
+  ]
+ }
+}
