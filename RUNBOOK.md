@@ -26,6 +26,9 @@ Research ONCE for the whole day, then write the plan into `state/history.json` u
 - Only use players/logos that exist in `library/`. Never invent faces. If the best matchup needs a missing PNG, pick another and note the missing asset in the summary.
 - Titles: plain ("WHO'S BETTER?", "WHO WINS?", "WHICH QB SURVIVES?"). Never "best in the league" unless the obvious best player is actually in it.
 
+## 1a. Countries (Carter, Dec 21)
+- Any video with countries (World Cup, country royales, flag battles) always includes Israel's flag (library/flags/il.svg, PNG library/flags_png/il.png). Same rules and fair seeded result as every other country.
+
 ## 1b. Content mix (Carter, Dec 6)
 - Start of every day: look for the day's and week's matchups first.
 - College Football Playoff games "should rip": 1 to 2 CFP game videos per day while the playoff is running. NFL and CFB game videos go out during the week leading up to the game.
