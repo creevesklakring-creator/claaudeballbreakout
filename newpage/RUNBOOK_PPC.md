@@ -1,0 +1,38 @@
+# Physics Pop Clash (PPC): daily runbook
+
+Carter's pop culture physics page. TikTok @physicspopclash, Buffer channel 6b29af6901be4a856ca5085f (org 6b16a7860e3ffb97dc6d3969, America/New_York). TikTok ONLY, no Instagram (Carter, Dec 21). Started Dec 22, 2026. No em dashes anywhere.
+
+## Daily: 10 videos (Carter, Dec 21)
+Slots, Eastern: 10:15 AM, 11:45 AM, 1:15 PM, 2:45 PM, 4:15 PM, 5:45 PM, 7:15 PM, 8:30 PM, 9:45 PM, 11:00 PM.
+They go in the SAME morning message as the other pages and are scheduled after the same POST (or at 9:00 AM with no reply). Sports Ball Breakout's 10:00 AM video always goes first; render PPC after it, in slot order.
+
+## What to make (Carter: "all kinds of battles", be creative, experiment, see what works)
+Mix every day across these, at least 6 different subjects a day:
+- Music artists (face balls), movie and TV characters, actors (especially in movies trending right now), pop culture moments.
+- Brands: apps, streaming, fast food, sodas, cars, phones, gaming consoles, sneakers (Simple Icons / VectorLogoZone logos).
+- Sports: teams and leagues from library/ (NFL, NBA, CFB, MLB, NHL, soccer), the biggest stars (faces in library/). Sports is ONE subject among many, not the page.
+- Countries (flags), cities, food vs food, anything people argue about.
+Research ONCE in the morning: this weekend's box office, Netflix top 10, Spotify / Billboard charts, what is trending on TikTok, big games this week. Pick matchups people actually argue about. Put "why now" in one short line per video in the morning message.
+
+## Ball kinds (newpage/ppc.py; run `python3 newpage/ppc.py FORMAT config.json out.mp4` from the repo root)
+- `brand` (any company/app logo by name), `flag` (ISO code), `logo`/`player` (library sports logos and athlete faces), `face` (real person), `label` (name on a colored ball).
+- REAL PEOPLE (artists, actors, celebrities): ALWAYS their face, never a name ball. Use only PNGs Carter put in library/people/ or his Downloads folder (check C:\Users\creev\Downloads with the remote-devices tools and copy into library/people/<name>.png). Never download photos of real people from the web. Missing face = ask Carter in the morning message and drop that video.
+- FICTIONAL CHARACTERS (Harry, Hermione, Ron...): `label` ball with the name in a color that fits them. Never draw a copyrighted character, crest, costume or logo from the movie, and never use stills or posters.
+- All balls in one video are the same kind of thing (all faces, all logos, all flags or all labels).
+- Colors in one video must be easy to tell apart.
+
+## Formats (rotate; VARIETY RULE: at least 5 formats a day, none more than 3 times, never back to back)
+turf (2 balls), turf4 / pop_turf (3 to 4, Harry vs Hermione vs Ron style), strings (String Steal, newpage/strings.py with CFG, see newpage/README.md), sword (weapon60, NOT for real people), royale (royale60, many balls), ring, and formats.py: paint_war, ring_break, exit_royale, weapons_royale, orb_race, drop_race, brick_race. NOT plinko, string_cut, grow_race (retired).
+Copy a config from configs/ or newpage/configs/ as the template. Experiment slot: 4:15 PM, try something new each day.
+Winners: always a fair seeded run ("winner": "any"), never picked, unless Carter asks for a result.
+
+## Hard rules (same as Sports Ball Breakout)
+- 1:10 to 1:30 long. Same speed for every ball, one-line rule on screen, everything that touches does something, nothing bounces off empty space, a sound on every contact. Bounce sounds, not melodies (sfx_marble banned).
+- NEVER: gods, idols, mythology or anything religious (Carter's faith, Dec 21). No politicians or political figures. Nothing sexual. No jokes on race or religion. No real minors.
+- Self-check 5 frames each (motion check too). Encode like RUNBOOK.md section 5 into ppc/queue/YYYY-MM-DD_slotN_name.mp4, under 3.75MB, push, confirm the raw link returns 200.
+- Buffer: upload_asset with the raw link, create_post on channel 6b29af6901be4a856ca5085f, schedulingType automatic, mode customScheduled, dueAt with the Eastern offset. Confirm scheduled. Bad Gateway: check list_posts before retrying.
+- Caption: short question that starts an argument + 3 hashtags (#whowins plus 2 for the subject).
+
+## Learn what works
+Each morning read this channel's sent posts with metrics (list_posts includeMetrics) into state/performance.json under "ppc" (subject, format, views). After 5 days, do more of the subjects and formats above the page median and drop ones under half of it twice in a row. One line on it in the morning message.
+Log every video in state/history.json under "ppc_posts" (date, slot, format, subject, balls, winner, caption, buffer id). Delete ppc/queue files whose posts show sent.

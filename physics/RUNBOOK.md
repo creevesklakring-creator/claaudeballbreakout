@@ -1,3 +1,5 @@
+> **OUT OF DATE. Physics Pop Clash now runs from newpage/RUNBOOK_PPC.md. Use this file only for the physics/ renderers it describes.**
+
 > **RELAUNCH AS PHYSICS POP CLASH (PPC), SETUP ONLY (Carter, Dec 21, 2026).** Profile picture options are in newpage/brand/. This page is coming back on the TikTok and Instagram that used to be his Underdog accounts. The old the.ball.league account and Buffer channel are not used. Do NOT make or post videos for it until Carter says go. `physics/page.json` stays `enabled: false` until then.
 > - Theme: pop culture (music, artists, movies, apps, brands, games, food, some teams). Be creative, try many formats, keep what gets views.
 > - Carter gives the ideas. Send ideas as text and get his OK before rendering anything new.

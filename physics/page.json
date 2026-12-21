@@ -1,5 +1,5 @@
 {
- "enabled": false,
+ "enabled": true,
  "handle": "physicspopclash",
  "buffer_channel_id": "6b29af6901be4a856ca5085f",
  "slots_et": [
@@ -7,6 +7,8 @@
   "15:30",
   "20:00"
  ],
- "note": "Physics Pop Clash TikTok connected in Buffer Dec 21, 2026. TikTok only: Carter does not want Instagram (Dec 21, not worth paying for more Buffer slots). Stays disabled until Carter approves the first ideas.",
- "name": "Physics Pop Clash"
+ "note": "Physics Pop Clash, TikTok only. LIVE from Dec 22, 2026: 10 a day, see newpage/RUNBOOK_PPC.md.",
+ "name": "Physics Pop Clash",
+ "runbook": "newpage/RUNBOOK_PPC.md",
+ "per_day": 10
 }

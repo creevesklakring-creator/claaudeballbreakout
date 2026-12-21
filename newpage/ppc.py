@@ -1,0 +1,80 @@
+"""Physics Pop Clash runner. Uses the Sports Ball Breakout renderers with extra ball kinds:
+  {"kind":"brand","brand":"Netflix"}          Simple Icons logo, white glyph on the brand color (VectorLogoZone fallback: full color on white)
+  {"kind":"flag","code":"br"}                 country flag fills the ball (library/flags/<code>.svg)
+  {"kind":"label","text":"HARRY","color":"#7F0909"}   name ball, for FICTIONAL characters only (no drawn likeness)
+  {"kind":"face","img":"library/people/x.png","color":"#..."}  real person, ONLY from a PNG Carter sent
+  {"kind":"logo","img":...} / {"kind":"player",...}  same as Sports Ball Breakout (team logos, athletes)
+Every spec still needs "name", "color" (ring), "win_text".
+Usage (repo root): python3 newpage/ppc.py FORMAT config.json out.mp4
+FORMAT: turf (2), turf4 (3-4), pop_turf (3-4, plain arena), sword (weapon60, 2-6, no real people), royale (royale60, many),
+        ring (ring60), strings (newpage/strings.py style, see README), or any formats.py name (paint_war, ring_break, exit_royale, ...).
+"""
+import sys, os, io, json, importlib
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, ROOT); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+os.chdir(ROOT)
+from PIL import Image, ImageDraw, ImageFont
+import render_duel as rd
+_orig = rd.make_ball
+IDX = None
+
+def brand_png(name, px=900):
+    """returns (RGBA image, hex) for a brand name"""
+    global IDX
+    import cairosvg
+    if IDX is None:
+        IDX = {}
+        for t, e in json.load(open("library/logos/simple/index.json")).items():
+            for k in [t, e["slug"]] + e.get("aka", []): IDX.setdefault(k.upper().replace(" ", "").replace("'", "").replace("-", "").replace(".", ""), e)
+    k = name.upper().replace(" ", "").replace("'", "").replace("-", "").replace(".", "")
+    e = IDX.get(k)
+    if e:
+        svg = open(f"library/logos/simple/{e['slug']}.svg").read().replace("<svg ", '<svg fill="#FFFFFF" ', 1)
+        return Image.open(io.BytesIO(cairosvg.svg2png(bytestring=svg.encode(), output_width=px, output_height=px))).convert("RGBA"), "#" + e["hex"], "simple"
+    for f in os.listdir("library/logos/vlz"):
+        if f.split(".")[0].replace("-", "").upper() == k:
+            return Image.open(io.BytesIO(cairosvg.svg2png(url=f"library/logos/vlz/{f}", output_width=px))).convert("RGBA"), None, "vlz"
+    raise SystemExit(f"NO LOGO for {name}: ask Carter for a PNG (library/logos/custom/<name>.png) or pick another")
+
+def make_ball(spec, r):
+    k = spec.get("kind")
+    if k in ("logo", "player"): return _orig(spec, r)
+    S = 3; B = 2 * r * S; col = rd.hexc(spec["color"])
+    fill = Image.new("RGBA", (B, B), col)
+    if k == "brand":
+        cust = f"library/logos/custom/{spec['brand'].lower().replace(' ', '')}.png"
+        if os.path.exists(cust): return _orig(dict(spec, kind="logo", img=cust), r)
+        im, hx, src = brand_png(spec["brand"])
+        if src == "vlz": fill = Image.new("RGBA", (B, B), (250, 250, 250, 255))
+        else: fill = Image.new("RGBA", (B, B), rd.hexc(spec.get("ball", hx)))
+        im = im.crop(im.getbbox()); sc = B * .56 / max(im.size); im = im.resize((max(1, int(im.width * sc)), max(1, int(im.height * sc))), Image.LANCZOS)
+        fill.alpha_composite(im, ((B - im.width) // 2, (B - im.height) // 2))
+    elif k == "flag":
+        import cairosvg
+        im = Image.open(io.BytesIO(cairosvg.svg2png(url=f"library/flags/{spec['code']}.svg", output_height=B))).convert("RGBA")
+        fill.alpha_composite(im.resize((int(im.width * B / im.height), B), Image.LANCZOS), (-(int(im.width * B / im.height) - B) // 2, 0))
+    elif k == "label":
+        d = ImageDraw.Draw(fill); t = spec.get("text", spec["name"]); size = int(B * .34)
+        f = ImageFont.truetype("fonts/LilitaOne.ttf", size)
+        while d.textlength(t, font=f) > B * .8 and size > 20: size -= 4; f = ImageFont.truetype("fonts/LilitaOne.ttf", size)
+        d.text((B / 2, B / 2), t, font=f, anchor="mm", fill=rd.hexc(spec.get("text_color", "#FFFFFF")), stroke_width=max(2, size // 12), stroke_fill=(0, 0, 0, 255))
+    elif k == "face":
+        fill.alpha_composite(rd.head_crop(spec["img"]).resize((B, B), Image.LANCZOS))
+    else:
+        return _orig(spec, r)
+    m = Image.new("L", (B, B), 0); ImageDraw.Draw(m).ellipse((0, 0, B - 1, B - 1), fill=255)
+    out = Image.new("RGBA", (B, B), (0, 0, 0, 0)); out.paste(fill, (0, 0), m); d = ImageDraw.Draw(out)
+    ring = int(B * .055); d.ellipse((ring // 2, ring // 2, B - ring // 2, B - ring // 2), outline=col, width=ring)
+    d.ellipse((0, 0, B - 1, B - 1), outline=(12, 22, 40, 255), width=int(B * .025))
+    return out.resize((2 * r, 2 * r), Image.LANCZOS)
+
+rd.make_ball = make_ball
+MOD = {"turf": "turf60", "turf4": "turf4", "sword": "weapon60", "royale": "royale60", "ring": "ring60", "pop_turf": "pop_turf"}
+if __name__ == "__main__":
+    fmt, cfgp, out = sys.argv[1:4]; cfg = json.load(open(cfgp))
+    if fmt in ("sword",) and any(s.get("kind") in ("face", "player") for s in cfg.get("players", cfg.get("teams", []))):
+        raise SystemExit("No swords on real people")
+    import formats as F
+    m = importlib.import_module(MOD[fmt]) if fmt in MOD else None
+    for mod in list(sys.modules.values()):
+        if getattr(mod, "make_ball", None) is _orig: mod.make_ball = make_ball
+    m.main(cfg, out) if m else (F.FORMATS_EXTRA.get(fmt) or getattr(F, fmt))(cfg, out)
