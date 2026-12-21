@@ -109,7 +109,7 @@ def main(cfg, out):
     wav = out.replace(".mp4", ".wav")
     F.write_audio(wav, [(int(a), b, c) for a, b, c in sounds], dur=TOT / FPS)
     # ---- static
-    field = cfg.get("bg", "court") != "court"
+    field = cfg.get("bg", "court") not in ("court", "plain")  # "plain": no court or field lines (Physics Pop Clash)
     if field:
         from PIL import ImageEnhance
         bg, d = F.field_bg(header_h=600)
@@ -136,7 +136,7 @@ def main(cfg, out):
             for x in (aw * .35, aw * .65):
                 for yy in range(y + 21, min(ah, y + 107), 21):
                     ld.line((x - 12, yy, x + 12, yy), fill=(255, 255, 255, 45), width=3)
-    lines_court = not field
+    lines_court = not field and cfg.get("bg") != "plain"
     if lines_court: ld.line((0, ah / 2, aw, ah / 2), fill=lc, width=5)
     if lines_court: ld.ellipse((aw / 2 - 130, ah / 2 - 130, aw / 2 + 130, ah / 2 + 130), outline=lc, width=5)
     for top in ((True, False) if lines_court else ()):

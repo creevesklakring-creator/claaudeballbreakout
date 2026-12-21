@@ -72,13 +72,39 @@ def make_ball(spec, r):
     return out.resize((2 * r, 2 * r), Image.LANCZOS)
 
 rd.make_ball = make_ball
+
+# ---- PPC look (Carter, Dec 21: dark, but a different color scheme and font from Sports Ball Breakout)
+import numpy as _np
+ACCENT = (255, 79, 216, 255)      # hot pink titles (SBB uses yellow)
+ACCENT2 = (61, 232, 255, 255)     # cyan
+rd.FONT = os.path.join(ROOT, "fonts", "Anton.ttf")
+_text = rd.text
+def text(d, xy, s, sz, fill, anchor="mm", stroke=6, sfill=(10, 20, 10, 255)):
+    if tuple(fill)[:3] == (255, 212, 59): fill = ACCENT
+    return _text(d, xy, s, sz, fill, anchor=anchor, stroke=stroke, sfill=(14, 6, 30, 255))
+rd.text = text
+def ppc_bg(header_h=600):
+    """deep violet night with a faint neon grid (replaces courts and fields on this page)"""
+    W, H = 1080, 1920
+    y = _np.linspace(0, 1, H)[:, None, None]
+    top, bot = _np.array([22, 10, 44]), _np.array([6, 4, 16])
+    a = (top * (1 - y) + bot * y) * _np.ones((1, W, 1))
+    g = _np.zeros((H, W), bool); g[::60, :] = True; g[:, ::60] = True
+    a[g] = a[g] * .6 + _np.array([80, 40, 140]) * .4
+    im = Image.fromarray(a.astype(_np.uint8)).convert("RGBA"); d = ImageDraw.Draw(im)
+    d.rectangle((0, header_h - 8, W, header_h), fill=ACCENT)
+    return im, d
 MOD = {"turf": "turf60", "turf4": "turf4", "sword": "weapon60", "royale": "royale60", "ring": "ring60", "pop_turf": "pop_turf"}
 if __name__ == "__main__":
     fmt, cfgp, out = sys.argv[1:4]; cfg = json.load(open(cfgp))
     if fmt in ("sword",) and any(s.get("kind") in ("face", "player") for s in cfg.get("players", cfg.get("teams", []))):
         raise SystemExit("No swords on real people")
     import formats as F
+    F.court_bg = ppc_bg; F.field_bg = ppc_bg
     m = importlib.import_module(MOD[fmt]) if fmt in MOD else None
     for mod in list(sys.modules.values()):
         if getattr(mod, "make_ball", None) is _orig: mod.make_ball = make_ball
+        if getattr(mod, "text", None) is _text: mod.text = text
+        for k in ("court_bg", "field_bg"):
+            if hasattr(mod, k) and mod is not F and getattr(mod, k).__module__ == "formats": setattr(mod, k, ppc_bg)
     m.main(cfg, out) if m else (F.FORMATS_EXTRA.get(fmt) or getattr(F, fmt))(cfg, out)

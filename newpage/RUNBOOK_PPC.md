@@ -12,7 +12,7 @@ Mix every day across these, at least 6 different subjects a day:
 - Brands: apps, streaming, fast food, sodas, cars, phones, gaming consoles, sneakers (Simple Icons / VectorLogoZone logos).
 - Sports: teams and leagues from library/ (NFL, NBA, CFB, MLB, NHL, soccer), the biggest stars (faces in library/). Sports is ONE subject among many, not the page.
 - Countries (flags), cities, food vs food, anything people argue about.
-Research ONCE in the morning: this weekend's box office, Netflix top 10, Spotify / Billboard charts, what is trending on TikTok, big games this week. Pick matchups people actually argue about. Put "why now" in one short line per video in the morning message.
+Research ONCE in the morning (TRENDS FIRST, Carter Dec 21): this weekend's box office, Netflix top 10, Spotify / Billboard charts, what is trending on TikTok, big games this week. Pick matchups people actually argue about. Put "why now" in one short line per video in the morning message.
 
 ## Ball kinds (newpage/ppc.py; run `python3 newpage/ppc.py FORMAT config.json out.mp4` from the repo root)
 - Face PNGs: library/people/ (a solid square photo is used as-is, so crop it tight on the face; a cutout PNG is auto-cropped). Ready Dec 21: chris-evans, robert-downey-jr, doctor-doom, badbunny.
@@ -22,6 +22,12 @@ Research ONCE in the morning: this weekend's box office, Netflix top 10, Spotify
 - MOVIE AND TV CHARACTERS: use the ACTOR'S face (from Carter's PNG) and put the character name in the header and win banner (e.g. Robert Downey Jr.'s face as DOCTOR DOOM). Never draw a copyrighted character, costume or crest yourself and never a name ball. A character image Carter sends (e.g. library/people/doctor-doom.png) is fine to use. No actor PNG = skip it and ask for the PNG.
 - All balls in one video are the same kind of thing (all faces, all logos, all flags or all labels).
 - Colors in one video must be easy to tell apart.
+
+## Look (Carter, Dec 21: dark, but its own color scheme and font, different from Sports Ball Breakout)
+newpage/ppc.py sets it automatically: Anton font, hot pink titles, cyan accents, deep violet background with a faint neon grid. Always set "bg": "plain" in turf configs (no basketball court or football field lines). Never change the look back to the Sports Ball Breakout yellow and Lilita font.
+
+## Carter's PNG drops
+Carter is sending lots of pop culture PNGs (Dec 21). EVERY ball is a picture: faces, characters, logos, flags. Check two places every morning: library/pop/ in the repo and C:\Users\creev\Downloads\PPC on his computer (remote-devices tools). Copy new ones into library/pop/<name>.png (lowercase, dashes; name = what is in the picture), crop solid photos square and tight on the face. Use them in BIG GROUPS (royale, turf4, strings, exit_royale: 6 to 16 balls) and in 1 on 1s. Lean into what is trending: new movies, shows, albums, big games and events this week.
 
 ## Formats (rotate; VARIETY RULE: at least 5 formats a day, none more than 3 times, never back to back)
 turf (2 balls), turf4 / pop_turf (3 to 4 balls), strings (String Steal, newpage/strings.py with CFG, see newpage/README.md), sword (weapon60, NOT for real people), royale (royale60, many balls), ring, and formats.py: paint_war, ring_break, exit_royale, weapons_royale, orb_race, drop_race, brick_race. NOT plinko, string_cut, grow_race (retired).
