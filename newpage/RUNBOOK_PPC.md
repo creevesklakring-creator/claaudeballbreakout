@@ -15,14 +15,15 @@ Mix every day across these, at least 6 different subjects a day:
 Research ONCE in the morning: this weekend's box office, Netflix top 10, Spotify / Billboard charts, what is trending on TikTok, big games this week. Pick matchups people actually argue about. Put "why now" in one short line per video in the morning message.
 
 ## Ball kinds (newpage/ppc.py; run `python3 newpage/ppc.py FORMAT config.json out.mp4` from the repo root)
-- `brand` (any company/app logo by name), `flag` (ISO code), `logo`/`player` (library sports logos and athlete faces), `face` (real person), `label` (name on a colored ball).
+- `brand` (any company/app logo by name), `flag` (ISO code), `logo`/`player` (library sports logos and athlete faces), `face` (real person).
+- NEVER NAME BALLS, NEVER (Carter, Dec 21: "never do it with the words, like never"). Every ball is a picture: a face, a logo or a flag. The `label` kind must not be used on this page.
 - REAL PEOPLE (artists, actors, celebrities): ALWAYS their face, never a name ball. Use only PNGs Carter put in library/people/ or his Downloads folder (check C:\Users\creev\Downloads with the remote-devices tools and copy into library/people/<name>.png). Never download photos of real people from the web. Missing face = ask Carter in the morning message and drop that video.
-- FICTIONAL CHARACTERS (Harry, Hermione, Ron...): `label` ball with the name in a color that fits them. Never draw a copyrighted character, crest, costume or logo from the movie, and never use stills or posters.
+- MOVIE AND TV CHARACTERS: use the ACTOR'S face (from Carter's PNG) and put the character name in the header and win banner (e.g. Robert Downey Jr.'s face as DOCTOR DOOM). Never draw a copyrighted character, costume or crest, never use stills or posters, and never a name ball. No actor PNG = skip it and ask for the PNG.
 - All balls in one video are the same kind of thing (all faces, all logos, all flags or all labels).
 - Colors in one video must be easy to tell apart.
 
 ## Formats (rotate; VARIETY RULE: at least 5 formats a day, none more than 3 times, never back to back)
-turf (2 balls), turf4 / pop_turf (3 to 4, Harry vs Hermione vs Ron style), strings (String Steal, newpage/strings.py with CFG, see newpage/README.md), sword (weapon60, NOT for real people), royale (royale60, many balls), ring, and formats.py: paint_war, ring_break, exit_royale, weapons_royale, orb_race, drop_race, brick_race. NOT plinko, string_cut, grow_race (retired).
+turf (2 balls), turf4 / pop_turf (3 to 4 balls), strings (String Steal, newpage/strings.py with CFG, see newpage/README.md), sword (weapon60, NOT for real people), royale (royale60, many balls), ring, and formats.py: paint_war, ring_break, exit_royale, weapons_royale, orb_race, drop_race, brick_race. NOT plinko, string_cut, grow_race (retired).
 Copy a config from configs/ or newpage/configs/ as the template. Experiment slot: 4:15 PM, try something new each day.
 Winners: always a fair seeded run ("winner": "any"), never picked, unless Carter asks for a result.
 
