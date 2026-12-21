@@ -37,6 +37,8 @@ Config keys: title (2 to 3 words is best), subtitle, note (small gray line: what
 Optional: prefix "$", suffix "M", decimals, divide, label_mode "cumulative" (for running totals where a row means END of that period), looks {"Name": [[from_year, "hexcolor", "library/path.png" or null]]} (color and logo can change over time).
 Example: stats/configs/nfl_passing_tds.json.
 
+> **Dec 21, 2026: the Beastly Stats Instagram channel (6b215a2eb77058c040d2a17f) was removed from Buffer to free a slot. Until Carter reconnects it, post Beastly Stats to TikTok only and say so in the wrap up.**
+
 ## Buffer (since Dec 15, 2026; Metricool is no longer used)
 Organization 6b16a7860e3ffb97dc6d3969, Essentials plan, 5 channels.
 - TikTok: channel 6b2159b6b77058c040d299c7. Its username is thebeastcanclip but the profile name is BeastlyStats with the BS logo. Checked Dec 15: it IS the right account.

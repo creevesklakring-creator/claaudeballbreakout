@@ -1,12 +1,13 @@
 {
  "enabled": false,
- "handle": null,
- "buffer_channel_id": null,
+ "handle": "physicspopclash",
+ "buffer_channel_id": "6b29af6901be4a856ca5085f",
  "slots_et": [
   "12:00",
   "15:30",
   "20:00"
  ],
- "note": "Relaunching Dec 2026 on Carter's former Underdog TikTok and Instagram. Name, handles and Buffer channels not set yet.",
- "name": "Physics Pop Clash"
+ "note": "Physics Pop Clash TikTok connected in Buffer Dec 21, 2026. Instagram not connected yet (plan has 5 channel slots, all used; Beastly Stats Instagram was removed from Buffer Dec 21). Stays disabled until Carter approves the first ideas.",
+ "name": "Physics Pop Clash",
+ "instagram_channel_id": null
 }
