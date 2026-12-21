@@ -1,5 +1,5 @@
 T = lambda i: SENT[i][0]
-PU = (63, 16, 104); OR = (229, 95, 32); BK = (20, 20, 20); KS = (236, 200, 176); KH = (176, 128, 74); CU = (90, 170, 220)
+PU = (63, 16, 104); OR = (229, 95, 32); BK = (20, 20, 20); KS = (236, 200, 176); KH = (26, 22, 20); CU = (90, 170, 220)
 def bp(num, skin, **kw): return dict(player(num, skin, PU, numcol=WHITE, stroke=OR, pants=PU, trim=OR, **kw), bball=True)
 CHARS['kp'] = bp('', KS, hair=KH, style='swoop')
 CHARS['cl'] = civ((150, 104, 76), hair=(30, 22, 16), style='short', beard='stubble', outfit='polo'); CHARS['hc'] = civ((228, 188, 160), hair=(110, 80, 50), style='short', outfit='polo')

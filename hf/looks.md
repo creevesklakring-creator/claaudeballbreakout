@@ -70,3 +70,4 @@
 - Kirk Cousins (MIN QB, Dec 2026): white; short brown hair; clean-shaven. Emo version in s216.py. FROM MEMORY, NOT CHECKED.
 - Luka Doncic (LAL #77): white; brown swoop hair; full brown beard (s215.py).
 - Bam Adebayo (MIA #13): Black, dark-brown skin; very short dark hair; full short beard; big build (used Dec 21, #219).
+- Kelsey Plum (PHX): white; long BLACK hair in a ponytail (Carter, Dec 21: not light brown).
