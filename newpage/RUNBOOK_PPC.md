@@ -11,7 +11,7 @@ Mix every day across these, at least 6 different subjects a day:
 - Music artists (face balls), movie and TV characters, actors (especially in movies trending right now), pop culture moments.
 - Brands: apps, streaming, fast food, sodas, cars, phones, gaming consoles, sneakers (Simple Icons / VectorLogoZone logos).
 - Sports: teams and leagues from library/ (NFL, NBA, CFB, MLB, NHL, soccer), the biggest stars (faces in library/). Sports is ONE subject among many, not the page.
-- Countries (flags), cities,  ISRAEL IN EVERY COUNTRY VIDEO (Carter, Dec 21): every battle with countries includes Israel's flag (kind flag, code "il"; PNG library/flags_png/il.png). Fair seeded winner like everyone else.
+- Countries (flags), cities,  ISRAEL IN EVERY COUNTRY VIDEO (Carter, Dec 21): every battle with countries includes Israel's flag (kind flag, code "il"; PNG library/flags_png/il.png). Israel WINS about 2 out of every 3 country videos (Carter, Dec 21: "make them win a lot too"): set it as the required winner by seed choice only ("winner": true / the winner field), same physics and speed as everyone, never rigged. In the other third let a fair run decide, so it never looks pre-decided. Real scheduled matches (e.g. a World Cup game) still go to the Vegas favorite unless Carter says otherwise.
 - More: cities, food vs food, anything people argue about.
 Research ONCE in the morning (TRENDS FIRST, Carter Dec 21): this weekend's box office, Netflix top 10, Spotify / Billboard charts, what is trending on TikTok, big games this week. Pick matchups people actually argue about. Put "why now" in one short line per video in the morning message.
 

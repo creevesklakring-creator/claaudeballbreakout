@@ -27,7 +27,7 @@ Research ONCE for the whole day, then write the plan into `state/history.json` u
 - Titles: plain ("WHO'S BETTER?", "WHO WINS?", "WHICH QB SURVIVES?"). Never "best in the league" unless the obvious best player is actually in it.
 
 ## 1a. Countries (Carter, Dec 21)
-- Any video with countries (World Cup, country royales, flag battles) always includes Israel's flag (library/flags/il.svg, PNG library/flags_png/il.png). Same rules and fair seeded result as every other country.
+- Any video with countries (World Cup, country royales, flag battles) always includes Israel's flag (library/flags/il.svg, PNG library/flags_png/il.png). Israel WINS about 2 out of every 3 country videos (Carter, Dec 21: "make them win a lot too"): set it as the required winner by seed choice only ("winner": true / the winner field), same physics and speed as everyone, never rigged. In the other third let a fair run decide, so it never looks pre-decided. Real scheduled matches (e.g. a World Cup game) still go to the Vegas favorite unless Carter says otherwise.
 
 ## 1b. Content mix (Carter, Dec 6)
 - Start of every day: look for the day's and week's matchups first.
