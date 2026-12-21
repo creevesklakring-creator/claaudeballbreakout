@@ -15,10 +15,11 @@ Mix every day across these, at least 6 different subjects a day:
 Research ONCE in the morning: this weekend's box office, Netflix top 10, Spotify / Billboard charts, what is trending on TikTok, big games this week. Pick matchups people actually argue about. Put "why now" in one short line per video in the morning message.
 
 ## Ball kinds (newpage/ppc.py; run `python3 newpage/ppc.py FORMAT config.json out.mp4` from the repo root)
+- Face PNGs: library/people/ (a solid square photo is used as-is, so crop it tight on the face; a cutout PNG is auto-cropped). Ready Dec 21: chris-evans, robert-downey-jr, doctor-doom, badbunny.
 - `brand` (any company/app logo by name), `flag` (ISO code), `logo`/`player` (library sports logos and athlete faces), `face` (real person).
 - NEVER NAME BALLS, NEVER (Carter, Dec 21: "never do it with the words, like never"). Every ball is a picture: a face, a logo or a flag. The `label` kind must not be used on this page.
 - REAL PEOPLE (artists, actors, celebrities): ALWAYS their face, never a name ball. Use only PNGs Carter put in library/people/ or his Downloads folder (check C:\Users\creev\Downloads with the remote-devices tools and copy into library/people/<name>.png). Never download photos of real people from the web. Missing face = ask Carter in the morning message and drop that video.
-- MOVIE AND TV CHARACTERS: use the ACTOR'S face (from Carter's PNG) and put the character name in the header and win banner (e.g. Robert Downey Jr.'s face as DOCTOR DOOM). Never draw a copyrighted character, costume or crest, never use stills or posters, and never a name ball. No actor PNG = skip it and ask for the PNG.
+- MOVIE AND TV CHARACTERS: use the ACTOR'S face (from Carter's PNG) and put the character name in the header and win banner (e.g. Robert Downey Jr.'s face as DOCTOR DOOM). Never draw a copyrighted character, costume or crest yourself and never a name ball. A character image Carter sends (e.g. library/people/doctor-doom.png) is fine to use. No actor PNG = skip it and ask for the PNG.
 - All balls in one video are the same kind of thing (all faces, all logos, all flags or all labels).
 - Colors in one video must be easy to tell apart.
 

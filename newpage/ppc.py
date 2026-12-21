@@ -58,7 +58,11 @@ def make_ball(spec, r):
         while d.textlength(t, font=f) > B * .8 and size > 20: size -= 4; f = ImageFont.truetype("fonts/LilitaOne.ttf", size)
         d.text((B / 2, B / 2), t, font=f, anchor="mm", fill=rd.hexc(spec.get("text_color", "#FFFFFF")), stroke_width=max(2, size // 12), stroke_fill=(0, 0, 0, 255))
     elif k == "face":
-        fill.alpha_composite(rd.head_crop(spec["img"]).resize((B, B), Image.LANCZOS))
+        im = Image.open(spec["img"]).convert("RGBA")
+        if im.getchannel("A").getextrema()[0] > 200:   # solid photo: center square crop, already framed on the face
+            s_ = min(im.size); im = im.crop(((im.width - s_) // 2, (im.height - s_) // 2, (im.width + s_) // 2, (im.height + s_) // 2))
+        else: im = rd.head_crop(spec["img"])          # cutout PNG
+        fill.alpha_composite(im.resize((B, B), Image.LANCZOS))
     else:
         return _orig(spec, r)
     m = Image.new("L", (B, B), 0); ImageDraw.Draw(m).ellipse((0, 0, B - 1, B - 1), fill=255)
