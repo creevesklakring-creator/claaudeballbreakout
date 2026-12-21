@@ -1877,7 +1877,104 @@
     "buffer_id": "6b27f4ab1ade8fa540a4a15f",
     "status": "scheduled"
    }
-  ]
+  ],
+  "2026-12-21": {
+   "done_by": "live session 6:20 to 7:20 AM ET",
+   "sbb": [
+    [
+     "10:00",
+     "Caleb beats Love (turf)",
+     "6b29109547258d916e22dbd6"
+    ],
+    [
+     "11:30",
+     "Texans beat Eagles (push)",
+     "6b290f3e5697d6cc92125e61"
+    ],
+    [
+     "1:00",
+     "Knicks beat Cavs (court turf)",
+     "6b29129d0490cf808160a94e"
+    ],
+    [
+     "2:30",
+     "Bijan beats CMC (turf)",
+     "6b2913d45697d6cc9213e888"
+    ],
+    [
+     "4:00",
+     "AFC South turf war, Jaguars",
+     "6b29150547258d916e2458fc"
+    ],
+    [
+     "5:30",
+     "Pickens beats Lamb (sword)",
+     "6b2915060490cf808161b84b"
+    ],
+    [
+     "7:00",
+     "NFC East exit royale, Giants",
+     "6b29163047258d916e2509f4"
+    ],
+    [
+     "8:15",
+     "Bills beat Broncos (goal gap)",
+     "6b29175a0490cf808162ee3e"
+    ],
+    [
+     "9:30",
+     "West top 8 royale, Spurs",
+     "6b2918890490cf8081636f6a"
+    ],
+    [
+     "10:45",
+     "Rams beat Seahawks (push)",
+     "6b29188a47258d916e261585"
+    ]
+   ],
+   "hf": [
+    [
+     "12:00 football",
+     "#217 Bijan spheres",
+     "6b291080757db72e6df6303a"
+    ],
+    [
+     "2:00 basketball",
+     "#219 Bam 83",
+     "6b29100fef20f70279aaa2c0"
+    ],
+    [
+     "6:00 basketball",
+     "#210 Plum curtain (Kobe hook pending)",
+     "6b2912af30765c7d27f38fab"
+    ],
+    [
+     "8:00 football",
+     "#218 Baker competent",
+     "6b29100f30765c7d27f29394"
+    ]
+   ],
+   "stats": [
+    [
+     "12:00",
+     "coach wins since 2000",
+     "6b291182ef20f70279ab2b22",
+     "6b291183757db72e6df66e8c"
+    ],
+    [
+     "5:00",
+     "hydro power",
+     "6b2911830490cf8081604082",
+     "6b291183757db72e6df66e8f"
+    ],
+    [
+     "7:30",
+     "natural gas",
+     "6b29118430765c7d27f33a3c",
+     "6b291184ef20f70279ab2b29"
+    ]
+   ]
+  }
  },
  "queued_posts": [],
  "league_posts": [
@@ -2062,7 +2159,8 @@
    "Daily scheduled task did not run Dec 19 or 20 (it requires Carter's laptop and suspended itself while the laptop was off). Dec 20 batch made by hand in this session starting 9:50 AM. All Sunday NFL games had already been made this week, so the day used player debates, division royales and two rivalry goal gaps. Carter sent 4 new HF hooks Dec 20 (Tennessee, Jay Huff, Ant/Luka, Kirk Cousins Opium) and they were used Dec 20. The 4 voiced HF videos from Dec 18 night (#209 Mahomes, #210 Plum, #211 Edwards, #212 Hurts) are still unused: their MP3s are in /home/claude/vo and Carter's Downloads (ElevenLabs_2026-12-19T03_59 to 04_01)."
   ],
   "2026-12-21": [
-   "DEC 21 IS ALREADY BEING DONE BY HAND in a live session that started 6:20 AM ET (Carter asked: 'make sure this runs today no mess ups'). If the scheduled daily task fires on Dec 21, it must NOT render or schedule anything: check Buffer for Dec 21 posts, and if any exist, stop. Carter's Dec 21 changes: Caleb wins 10:00, Knicks win 1:00 (turf, not goal gap), Bijan wins 2:30, Pickens vs Lamb 5:30, NFC East 7:00, West top 8 royale 9:30 (top-4 team wins), Rams win 10:45. Don't repeat old video ideas."
+   "DEC 21 IS ALREADY BEING DONE BY HAND in a live session that started 6:20 AM ET (Carter asked: 'make sure this runs today no mess ups'). If the scheduled daily task fires on Dec 21, it must NOT render or schedule anything: check Buffer for Dec 21 posts, and if any exist, stop. Carter's Dec 21 changes: Caleb wins 10:00, Knicks win 1:00 (turf, not goal gap), Bijan wins 2:30, Pickens vs Lamb 5:30, NFC East 7:00, West top 8 royale 9:30 (top-4 team wins), Rams win 10:45. Don't repeat old video ideas.",
+   "Dec 21 also: 'be careful not to repeat videos'. Use real standings for any 'top 8' video and have a top-4 team win. Christmas-week grab bags don't make sense to him."
   ]
  }
 }
