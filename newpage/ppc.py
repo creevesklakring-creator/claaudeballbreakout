@@ -95,10 +95,10 @@ def ppc_bg(header_h=600):
     im = Image.fromarray(a.astype(_np.uint8)).convert("RGBA"); d = ImageDraw.Draw(im)
     d.rectangle((0, header_h - 8, W, header_h), fill=ACCENT)
     return im, d
-MOD = {"turf": "turf60", "turf4": "turf4", "sword": "weapon60", "royale": "royale60", "ring": "ring60", "pop_turf": "pop_turf"}
+MOD = {"turf": "turf60", "turf4": "turf4", "sword": "weapon60", "royale": "royale60", "ring": "ring60", "pop_turf": "pop_turf", "push": "push60"}
 if __name__ == "__main__":
     fmt, cfgp, out = sys.argv[1:4]; cfg = json.load(open(cfgp))
-    if fmt in ("sword",) and any(s.get("kind") in ("face", "player") for s in cfg.get("players", cfg.get("teams", []))):
+    if fmt in ("sword", "royale") and any(s.get("real") or s.get("kind") == "player" for s in cfg.get("players", cfg.get("teams", []))):
         raise SystemExit("No swords on real people")
     import formats as F
     F.court_bg = ppc_bg; F.field_bg = ppc_bg

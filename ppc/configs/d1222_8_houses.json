@@ -1,0 +1,43 @@
+{
+ "title": "WHICH HOGWARTS HOUSE WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHICH HOUSE ARE YOU? COMMENT IT",
+ "seed": 32800,
+ "tries": 300,
+ "song": "sfx_pop",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "teams": [
+  {
+   "kind": "logo",
+   "img": "library/pop/gryffindor.png",
+   "name": "GRYFFINDOR",
+   "color": "#B3202A",
+   "win_text": "GRYFFINDOR WINS!"
+  },
+  {
+   "kind": "logo",
+   "img": "library/pop/hufflepuff.png",
+   "name": "HUFFLEPUFF",
+   "color": "#E8C21B",
+   "win_text": "HUFFLEPUFF WINS!"
+  },
+  {
+   "kind": "logo",
+   "img": "library/pop/ravenclaw.png",
+   "name": "RAVENCLAW",
+   "color": "#2F5FD6",
+   "win_text": "RAVENCLAW WINS!"
+  },
+  {
+   "kind": "logo",
+   "img": "library/pop/slytherin.png",
+   "name": "SLYTHERIN",
+   "color": "#1F8A4C",
+   "win_text": "SLYTHERIN WINS!"
+  }
+ ],
+ "bg": "plain"
+}

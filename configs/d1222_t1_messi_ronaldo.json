@@ -1,0 +1,32 @@
+{
+ "title": "MESSI vs RONALDO: WHO'S THE GOAT?",
+ "end_line": "MESSI OR RONALDO? COMMENT IT",
+ "winner": "left",
+ "seed": 22110,
+ "song": "sfx_chime",
+ "left": {
+  "kind": "player",
+  "name": "MESSI",
+  "img": "library/soccer/players/intermiami_lionel-messi.png",
+  "color": "#75AADB",
+  "win_text": "MESSI WINS!"
+ },
+ "right": {
+  "kind": "player",
+  "name": "RONALDO",
+  "img": "library/soccer/players/alnassr_cristiano-ronaldo.png",
+  "color": "#D4243A",
+  "win_text": "RONALDO WINS!"
+ },
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ]
+}

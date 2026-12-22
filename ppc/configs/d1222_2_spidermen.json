@@ -1,0 +1,39 @@
+{
+ "title": "WHICH SPIDER-MAN IS THE BEST?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "TOBEY, ANDREW OR TOM? COMMENT IT",
+ "seed": 32200,
+ "tries": 300,
+ "song": "sfx_chime",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "teams": [
+  {
+   "kind": "face",
+   "img": "library/pop/tobey-maguire.png",
+   "name": "TOBEY",
+   "color": "#C8102E",
+   "win_text": "TOBEY WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/andrew-garfield.png",
+   "name": "ANDREW",
+   "color": "#2F6FD6",
+   "win_text": "ANDREW WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/tom-holland.png",
+   "name": "TOM",
+   "color": "#E8B923",
+   "win_text": "TOM WINS!",
+   "real": true
+  }
+ ],
+ "bg": "plain"
+}

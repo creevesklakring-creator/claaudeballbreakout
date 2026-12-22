@@ -1,0 +1,30 @@
+{
+ "title": "STEINEY vs NETANYAHU",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "STEINEY OR NETANYAHU? COMMENT IT",
+ "winner": "any",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 33000,
+ "tries": 1500,
+ "song": "sfx_pop",
+ "left": {
+  "kind": "face",
+  "img": "library/pop/steiney.png",
+  "name": "STEINEY",
+  "color": "#FF8A1F",
+  "win_text": "STEINEY WINS!",
+  "real": true
+ },
+ "right": {
+  "kind": "face",
+  "img": "library/pop/netanyahu.png",
+  "name": "NETANYAHU",
+  "color": "#2F6FD6",
+  "win_text": "NETANYAHU WINS!",
+  "real": true
+ },
+ "min_td": 3
+}

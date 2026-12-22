@@ -1,0 +1,30 @@
+{
+ "title": "CHRIS EVANS vs RDJ: WHO WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST AT 0:00 WINS",
+ "end_line": "WHO YOU GOT? COMMENT IT",
+ "seed": 61000,
+ "tries": 300,
+ "song": "sfx_chime",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 92,
+ "speed": 9.5,
+ "winner": "any",
+ "bg": "plain",
+ "left": {
+  "kind": "face",
+  "img": "library/people/chris-evans.png",
+  "name": "CHRIS EVANS",
+  "color": "#2F7BFF",
+  "win_text": "CHRIS EVANS WINS!",
+  "real": true
+ },
+ "right": {
+  "kind": "face",
+  "img": "library/people/robert-downey-jr.png",
+  "name": "RDJ",
+  "color": "#E0203A",
+  "win_text": "RDJ WINS!",
+  "real": true
+ }
+}

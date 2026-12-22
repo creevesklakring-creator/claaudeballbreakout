@@ -1,0 +1,28 @@
+{
+ "title": "49ERS @ CHIEFS | SUN 4:25 ET",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "49ERS OR CHIEFS? COMMENT IT",
+ "winner": "left",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 22200,
+ "tries": 1500,
+ "song": "sfx_pop",
+ "left": {
+  "kind": "logo",
+  "name": "49ERS",
+  "img": "library/nfl/logos/sf.png",
+  "color": "#C8102E",
+  "win_text": "49ERS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "CHIEFS",
+  "img": "library/nfl/logos/kc.png",
+  "color": "#FFB81C",
+  "win_text": "CHIEFS WIN!"
+ },
+ "min_td": 3
+}

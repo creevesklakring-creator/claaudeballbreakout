@@ -1,0 +1,42 @@
+{
+ "title": "WHO SURVIVES BIKINI BOTTOM?",
+ "seed": 32500,
+ "end_line": "WHO SHOULD BE NEXT? COMMENT IT",
+ "players": [
+  {
+   "kind": "face",
+   "img": "library/pop/spongebob.png",
+   "name": "SPONGEBOB",
+   "color": "#FFE135",
+   "win_text": "SPONGEBOB WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/patrick.png",
+   "name": "PATRICK",
+   "color": "#7CB342",
+   "win_text": "PATRICK WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/sandy.png",
+   "name": "SANDY",
+   "color": "#C68B59",
+   "win_text": "SANDY WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/mr-krabs.png",
+   "name": "MR. KRABS",
+   "color": "#1E88E5",
+   "win_text": "MR. KRABS WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/plankton.png",
+   "name": "PLANKTON",
+   "color": "#2E9E8F",
+   "win_text": "PLANKTON WINS!"
+  }
+ ]
+}

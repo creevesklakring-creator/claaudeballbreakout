@@ -1,0 +1,40 @@
+{
+ "format": "puck_goal",
+ "theme": "football",
+ "info": "COMMANDERS @ VIKINGS | SAT 8:00 ET",
+ "rule_line": "THROUGH THE GAP = TOUCHDOWN",
+ "end_line": "COMMANDERS OR VIKINGS? COMMENT IT",
+ "seed": 23000,
+ "period_sec": 14.5,
+ "goals": [
+  [
+   1
+  ],
+  [
+   0
+  ],
+  [
+   1
+  ],
+  [
+   0,
+   1
+  ]
+ ],
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "COMMANDERS",
+   "img": "library/nfl/logos/was.png",
+   "color": "#8E2A33",
+   "win_text": "COMMANDERS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "VIKINGS",
+   "img": "library/nfl/logos/min.png",
+   "color": "#7440B8",
+   "win_text": "VIKINGS WIN!"
+  }
+ ]
+}

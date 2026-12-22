@@ -1,0 +1,53 @@
+{
+ "format": "exit_royale",
+ "duration": 80,
+ "title": "WHO SURVIVES DUNDER MIFFLIN?",
+ "rules": "GO THROUGH THE EXIT AND YOU'RE OUT | LAST ONE INSIDE WINS",
+ "end_line": "WHO DESERVED IT? COMMENT IT",
+ "bg": "plain",
+ "seed": 32900,
+ "tries": 800,
+ "ring_color": "#FF4FD8",
+ "teams": [
+  {
+   "kind": "face",
+   "img": "library/pop/michael.png",
+   "name": "MICHAEL",
+   "color": "#3DA9FF",
+   "win_text": "MICHAEL WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/dwight.png",
+   "name": "DWIGHT",
+   "color": "#FFD21F",
+   "win_text": "DWIGHT WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/jim.png",
+   "name": "JIM",
+   "color": "#2FBF71",
+   "win_text": "JIM WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/pam.png",
+   "name": "PAM",
+   "color": "#B65CFF",
+   "win_text": "PAM WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/kevin.png",
+   "name": "KEVIN",
+   "color": "#FF6A2B",
+   "win_text": "KEVIN WINS!",
+   "real": true
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "title": "WOODY vs BUZZ: WHO WINS?",
+ "rules": "SWORD HITS = -9 HP | EVERY HIT MAKES YOUR SWORD LONGER",
+ "end_line": "WOODY OR BUZZ? COMMENT IT",
+ "players": [
+  {
+   "kind": "face",
+   "img": "library/pop/woody.png",
+   "name": "WOODY",
+   "color": "#E8B923",
+   "win_text": "WOODY WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/buzz-lightyear.png",
+   "name": "BUZZ",
+   "color": "#9B5CFF",
+   "win_text": "BUZZ WINS!"
+  }
+ ],
+ "bg": "plain",
+ "arena": [
+  60,
+  620,
+  1020,
+  1700
+ ],
+ "ball_r": 85,
+ "sword": 55,
+ "grow": 7,
+ "spin": 0.055,
+ "speed": 6.0,
+ "dmg": 9,
+ "max_sec": 120,
+ "finish_sec": [
+  66,
+  82
+ ],
+ "max_gap": 12.5,
+ "seed": 32300,
+ "tries": 600,
+ "seek": 0,
+ "song": "sfx_wood"
+}

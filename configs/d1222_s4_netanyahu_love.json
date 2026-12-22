@@ -1,0 +1,46 @@
+{
+ "title": "NETANYAHU vs JORDAN LOVE: WHO WINS?",
+ "rules": "SWORD HITS = -9 HP | EVERY HIT MAKES YOUR SWORD LONGER",
+ "end_line": "WHO YOU GOT? COMMENT IT",
+ "players": [
+  {
+   "kind": "player",
+   "name": "NETANYAHU",
+   "img": "library/people/netanyahu.png",
+   "color": "#2F6FD6",
+   "win_text": "NETANYAHU WINS!",
+   "winner": true
+  },
+  {
+   "kind": "player",
+   "name": "LOVE",
+   "img": "library/nfl/players/gb_jordan-love.png",
+   "color": "#2F8F3A",
+   "win_text": "LOVE WINS!",
+   "logo_bg": "library/nfl/logos/gb.png"
+  }
+ ],
+ "bg": "field",
+ "arena": [
+  60,
+  620,
+  1020,
+  1700
+ ],
+ "ball_r": 85,
+ "sword": 55,
+ "grow": 7,
+ "spin": 0.055,
+ "speed": 6.0,
+ "dmg": 9,
+ "max_sec": 120,
+ "finish_sec": [
+  66,
+  82
+ ],
+ "max_gap": 12.5,
+ "seed": 22400,
+ "tries": 600,
+ "seek": 0,
+ "song": "sfx_wood"
+}

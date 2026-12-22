@@ -1,0 +1,40 @@
+{
+ "format": "puck_goal",
+ "theme": "football",
+ "info": "JAGUARS @ COWBOYS | SNF SUN 8:20 ET",
+ "rule_line": "THROUGH THE GAP = TOUCHDOWN",
+ "end_line": "JAGUARS OR COWBOYS? COMMENT IT",
+ "seed": 22300,
+ "period_sec": 14.5,
+ "goals": [
+  [
+   0
+  ],
+  [
+   1
+  ],
+  [
+   0
+  ],
+  [
+   0,
+   1
+  ]
+ ],
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "JAGUARS",
+   "img": "library/nfl/logos/jax.png",
+   "color": "#0FA3B1",
+   "win_text": "JAGUARS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "COWBOYS",
+   "img": "library/nfl/logos/dal.png",
+   "color": "#C9CED3",
+   "win_text": "COWBOYS WIN!"
+  }
+ ]
+}

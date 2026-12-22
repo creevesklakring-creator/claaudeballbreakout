@@ -1,0 +1,33 @@
+{
+ "title": "TODD BOWLES vs NETANYAHU: WHO WINS?",
+ "end_line": "WHO YOU GOT? COMMENT IT",
+ "winner": "any",
+ "seed": 22800,
+ "song": "sfx_kalimba",
+ "left": {
+  "kind": "player",
+  "name": "BOWLES",
+  "img": "library/nfl/players/tb_todd-bowles.png",
+  "color": "#D50A0A",
+  "win_text": "BOWLES WINS!",
+  "logo_bg": "library/nfl/logos/tb.png"
+ },
+ "right": {
+  "kind": "player",
+  "name": "NETANYAHU",
+  "img": "library/people/netanyahu.png",
+  "color": "#2F6FD6",
+  "win_text": "NETANYAHU WINS!"
+ },
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ]
+}

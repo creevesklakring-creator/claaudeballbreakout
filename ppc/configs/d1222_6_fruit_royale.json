@@ -1,0 +1,102 @@
+{
+ "title": "FRUIT ROYALE: WHO SURVIVES?",
+ "rules": "SAME HP FOR ALL 8  |  SWORD HIT = -5  |  LAST FRUIT STANDING WINS",
+ "end_line": "WHICH FRUIT IS THE BEST? COMMENT IT",
+ "players": [
+  {
+   "kind": "face",
+   "img": "library/pop/fruit-apple.png",
+   "name": "APPLE",
+   "color": "#3FD06A",
+   "win_text": "APPLE WINS!",
+   "hp": 100,
+   "rank": 1
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/fruit-banana.png",
+   "name": "BANANA",
+   "color": "#9B5CFF",
+   "win_text": "BANANA WINS!",
+   "hp": 100,
+   "rank": 2
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/fruit-strawberry.png",
+   "name": "STRAWBERRY",
+   "color": "#00C2A8",
+   "win_text": "STRAWBERRY WINS!",
+   "hp": 100,
+   "rank": 3
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/fruit-orange.png",
+   "name": "ORANGE",
+   "color": "#1E88E5",
+   "win_text": "ORANGE WINS!",
+   "hp": 100,
+   "rank": 4
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/fruit-grape.png",
+   "name": "GRAPE",
+   "color": "#FFD93B",
+   "win_text": "GRAPE WINS!",
+   "hp": 100,
+   "rank": 5
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/fruit-watermelon.png",
+   "name": "WATERMELON",
+   "color": "#FF4FD8",
+   "win_text": "WATERMELON WINS!",
+   "hp": 100,
+   "rank": 6
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/fruit-pineapple.png",
+   "name": "PINEAPPLE",
+   "color": "#C8102E",
+   "win_text": "PINEAPPLE WINS!",
+   "hp": 100,
+   "rank": 7
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/fruit-cherry.png",
+   "name": "CHERRY",
+   "color": "#E8E8E8",
+   "win_text": "CHERRY WINS!",
+   "hp": 100,
+   "rank": 8
+  }
+ ],
+ "arena": [
+  60,
+  640,
+  1020,
+  1720
+ ],
+ "ball_r": 46,
+ "sword": 58,
+ "spin": 0.06,
+ "speed": 6.0,
+ "dmg": 5,
+ "seek": 0.02,
+ "max_sec": 110,
+ "finish_sec": [
+  68,
+  86
+ ],
+ "first_out": 10,
+ "max_gap": 9,
+ "song": "sfx_pop",
+ "seed": 32600,
+ "tries": 6000,
+ "bg": "plain"
+}

@@ -1,0 +1,32 @@
+{
+ "title": "BARCELONA vs REAL MADRID: WHO WINS?",
+ "end_line": "BARCA OR MADRID? COMMENT IT",
+ "winner": "any",
+ "seed": 22600,
+ "song": "sfx_pop",
+ "left": {
+  "kind": "logo",
+  "name": "BARCELONA",
+  "img": "library/soccer/logos/barcelona.png",
+  "color": "#A50044",
+  "win_text": "BARCELONA WINS!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "REAL MADRID",
+  "img": "library/soccer/logos/real-madrid.png",
+  "color": "#FEBE10",
+  "win_text": "REAL MADRID WINS!"
+ },
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "format": "exit_royale",
+ "duration": 80,
+ "title": "WHO SURVIVES HOGWARTS?",
+ "rules": "GO THROUGH THE EXIT AND YOU'RE OUT | LAST ONE INSIDE WINS",
+ "end_line": "WHO SHOULD HAVE WON? COMMENT IT",
+ "bg": "plain",
+ "seed": 32400,
+ "tries": 800,
+ "ring_color": "#FF4FD8",
+ "teams": [
+  {
+   "kind": "face",
+   "img": "library/pop/harry.png",
+   "name": "HARRY",
+   "color": "#B3202A",
+   "win_text": "HARRY WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/hermione.png",
+   "name": "HERMIONE",
+   "color": "#E0A21B",
+   "win_text": "HERMIONE WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/ron.png",
+   "name": "RON",
+   "color": "#E8682A",
+   "win_text": "RON WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/neville.png",
+   "name": "NEVILLE",
+   "color": "#7A3FB8",
+   "win_text": "NEVILLE WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/ginny.png",
+   "name": "GINNY",
+   "color": "#2F7BFF",
+   "win_text": "GINNY WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/luna.png",
+   "name": "LUNA",
+   "color": "#3DE8FF",
+   "win_text": "LUNA WINS!",
+   "real": true
+  }
+ ]
+}

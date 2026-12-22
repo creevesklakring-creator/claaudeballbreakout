@@ -1,0 +1,28 @@
+{
+ "title": "BENGALS @ COLTS | SAT 4:30 ET",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "BENGALS OR COLTS? COMMENT IT",
+ "winner": "left",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 22700,
+ "tries": 1500,
+ "song": "sfx_pop",
+ "left": {
+  "kind": "logo",
+  "name": "BENGALS",
+  "img": "library/nfl/logos/cin.png",
+  "color": "#FB4F14",
+  "win_text": "BENGALS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "COLTS",
+  "img": "library/nfl/logos/ind.png",
+  "color": "#3C7BD6",
+  "win_text": "COLTS WIN!"
+ },
+ "min_td": 3
+}

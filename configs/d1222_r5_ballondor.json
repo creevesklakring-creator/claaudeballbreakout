@@ -1,0 +1,101 @@
+{
+ "title": "BALLON D'OR ROYALE: WHO SURVIVES?",
+ "rules": "SAME HP FOR ALL 9  |  SWORD HIT = -5  |  LAST ONE STANDING WINS",
+ "end_line": "WHO'S THE BEST IN THE WORLD? COMMENT IT",
+ "players": [
+  {
+   "kind": "player",
+   "name": "MESSI",
+   "img": "library/soccer/players/intermiami_lionel-messi.png",
+   "color": "#75AADB",
+   "win_text": "MESSI WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "player",
+   "name": "RONALDO",
+   "img": "library/soccer/players/alnassr_cristiano-ronaldo.png",
+   "color": "#D4243A",
+   "win_text": "RONALDO WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "player",
+   "name": "MBAPPE",
+   "img": "library/soccer/players/rma_kylian-mbappe.png",
+   "color": "#FFFFFF",
+   "win_text": "MBAPPE WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "player",
+   "name": "YAMAL",
+   "img": "library/soccer/players/bar_lamine-yamal.png",
+   "color": "#A50044",
+   "win_text": "YAMAL WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "player",
+   "name": "HAALAND",
+   "img": "library/soccer/players/mci_erling-haaland.png",
+   "color": "#6CABDD",
+   "win_text": "HAALAND WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "player",
+   "name": "BELLINGHAM",
+   "img": "library/soccer/players/rma_jude-bellingham.png",
+   "color": "#FEBE10",
+   "win_text": "BELLINGHAM WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "player",
+   "name": "VINICIUS",
+   "img": "library/soccer/players/rma_vinicius-jr.png",
+   "color": "#00A859",
+   "win_text": "VINICIUS WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "player",
+   "name": "DEMBELE",
+   "img": "library/soccer/players/psg_ousmane-dembele.png",
+   "color": "#1E3A8A",
+   "win_text": "DEMBELE WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "player",
+   "name": "RICE",
+   "img": "library/soccer/players/ars_declan-rice.png",
+   "color": "#EF4135",
+   "win_text": "RICE WINS!",
+   "hp": 100
+  }
+ ],
+ "arena": [
+  60,
+  640,
+  1020,
+  1720
+ ],
+ "ball_r": 46,
+ "sword": 58,
+ "spin": 0.06,
+ "speed": 6.0,
+ "dmg": 5,
+ "seek": 0.005,
+ "max_sec": 110,
+ "finish_sec": [
+  68,
+  86
+ ],
+ "first_out": 10,
+ "max_gap": 9,
+ "song": "sfx_pop",
+ "seed": 22500,
+ "tries": 6000
+}
