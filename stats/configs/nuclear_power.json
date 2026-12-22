@@ -1,0 +1,108 @@
+{
+ "title": "MOST NUCLEAR POWER",
+ "subtitle": "BY COUNTRY SINCE 1985",
+ "note": "TERAWATT HOURS OF ELECTRICITY A YEAR",
+ "end_line": "WILL CHINA PASS THE USA?",
+ "source": "Our World in Data energy dataset (Ember and Energy Institute), 1985 to 2024; Ukraine 2024 from Energoatom (53 billion kWh)",
+ "csv": "stats/data/nuclear_power.csv",
+ "looks": {
+  "India": [
+   [
+    1985.0,
+    "E0700F",
+    "library/flags_png/in.png"
+   ]
+  ],
+  "Spain": [
+   [
+    1985.0,
+    "C8541A",
+    "library/flags_png/es.png"
+   ]
+  ],
+  "Russia": [
+   [
+    1985.0,
+    "4B62B0",
+    "library/flags_png/ru.png"
+   ]
+  ],
+  "China": [
+   [
+    1985.0,
+    "C8102E",
+    "library/flags_png/cn.png"
+   ]
+  ],
+  "Canada": [
+   [
+    1985.0,
+    "D01C33",
+    "library/flags_png/ca.png"
+   ]
+  ],
+  "France": [
+   [
+    1985.0,
+    "2F5FC0",
+    "library/flags_png/fr.png"
+   ]
+  ],
+  "United States": [
+   [
+    1985.0,
+    "2648B0",
+    "library/flags_png/us.png"
+   ]
+  ],
+  "United Kingdom": [
+   [
+    1985.0,
+    "5F35A0",
+    "library/flags_png/gb.png"
+   ]
+  ],
+  "South Korea": [
+   [
+    1985.0,
+    "3F6FC0",
+    "library/flags_png/kr.png"
+   ]
+  ],
+  "Germany": [
+   [
+    1985.0,
+    "8A6A10",
+    "library/flags_png/de.png"
+   ]
+  ],
+  "Sweden": [
+   [
+    1985.0,
+    "7C858C",
+    "library/flags_png/se.png"
+   ]
+  ],
+  "Japan": [
+   [
+    1985.0,
+    "B0203F",
+    "library/flags_png/jp.png"
+   ]
+  ],
+  "Belgium": [
+   [
+    1985.0,
+    "7C858C",
+    "library/flags_png/be.png"
+   ]
+  ],
+  "Ukraine": [
+   [
+    1985.0,
+    "7C858C",
+    "library/flags_png/ua.png"
+   ]
+  ]
+ }
+}
