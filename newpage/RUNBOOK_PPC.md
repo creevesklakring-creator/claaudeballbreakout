@@ -42,13 +42,11 @@ turf (2 balls), turf4 / pop_turf (3 to 4 balls), strings (String Steal, newpage/
 Copy a config from configs/ or newpage/configs/ as the template.
 - `python3 newpage/hot_potato.py config.json out.mp4` (built Dec 21): HOT POTATO v2 (rebuilt after Carter said v1 was terrible): glowing holder with a burning fuse ring, the bomb visibly flies on each pass, explosion with flash, shake and debris, then a new bomb rolls in from the middle. 4 to 10 faces. Fuse auto-scales so it lasts about 75s. Example: ppc/configs/test_hotpotato_office.json.
 
-## EXPERIMENT A LOT (Carter, Dec 21: "be really creative with the formats and experimenting")
-- Every day at least 2 of the 10 are experiments: a NEW format you build that day, or a real twist on an existing one (new arena shape, new rule, mash-up, series episode).
-- Build a new renderer (newpage/NAME.py, in the hot_potato.py style: same speed for all, rule on one line, everything that touches does something, visible timer, 70 to 90s) whenever you have a good idea. Test on one config, look at 5 frames, then use it.
-- Idea list to work through (add your own): king of the circle (stay in the middle longest), snake (grow on every wall hit, hit a tail = out), elevator race (first to the top floor), musical chairs (fewer spots each round), shrinking arena, tug of war (two teams of balls pull a rope), daily bracket (16 in, one round a day), king of the hill (today's winner defends tomorrow), comment-picks-the-next-fight, mash-ups across universes (Pixar vs The Office, Sith vs Hogwarts).
-- Tag each one in state/history.json ppc_posts as "experiment". After 3 posts, a format above the page median joins the rotation; under half the median is dropped. Tell Carter in the morning message what you are trying and why.
-Winners: always a fair seeded run ("winner": "any"), never picked, unless Carter asks for a result.
-
+## ONE new format a day, the rest proven (Carter, Dec 21: "just do one new format per day, the rest proven SBB stuff")
+- Exactly ONE of the 10 is a new format (the 4:15 PM slot): build it in newpage/NAME.py in the hot_potato.py style (same speed for all, one-line rule, everything that touches does something, visible timer, 70 to 90s), test it, look at 5 frames. Hot Potato counts as proven only after it beats the page median.
+- The other 9 use formats that already work on Sports Ball Breakout: turf, turf4 / pop_turf, sword duel and sword royale (no real people), circle royale, String Steal, exit royale, ring escape, paint war.
+- Idea list for the daily new format: king of the circle, snake, elevator race, musical chairs, shrinking arena, tug of war; series ideas (daily bracket, king of the hill, comment-picks-the-next-fight) can use proven formats.
+- Tag the new one in state/history.json ppc_posts as "experiment". A new format above the page median after 3 posts joins the proven list; under half the median is dropped.
 ## Hard rules (same as Sports Ball Breakout)
 - 1:10 to 1:30 long. Same speed for every ball, one-line rule on screen, everything that touches does something, nothing bounces off empty space, a sound on every contact. Bounce sounds, not melodies (sfx_marble banned).
 - NEVER: gods, idols, mythology or anything religious (Carter's faith, Dec 21). No politicians or political figures UNLESS Carter asks for that person by name and sends their picture (Dec 21: Netanyahu). Then keep it a plain battle: no political text, slogans or captions taking sides. Nothing sexual. No jokes on race or religion. No real minors.
