@@ -15,6 +15,11 @@ Mix every day across these, at least 6 different subjects a day:
 - More: cities, food vs food, anything people argue about.
 Research ONCE in the morning (TRENDS FIRST, Carter Dec 21): this weekend's box office, Netflix top 10, Spotify / Billboard charts, what is trending on TikTok, big games this week. Pick matchups people actually argue about. Put "why now" in one short line per video in the morning message.
 
+## Daily Netanyahu video (Carter, Dec 21: "every day do 1 video Netanyahu vs some random person I send you")
+- ONE of the 10 every day: Netanyahu (library/pop/netanyahu.png) vs the newest person Carter sent who has not faced him yet (check state/history.json ppc_posts for past opponents). 1 on 1, rotate the format (turf, ring, paint war, ...), fair seeded winner, neutral caption.
+- If no new person came in, use someone from library/pop or library/people he has not faced yet, and say in the morning message that you need the next opponent.
+- Never repeat an opponent unless Carter asks.
+
 ## Ball kinds (newpage/ppc.py; run `python3 newpage/ppc.py FORMAT config.json out.mp4` from the repo root)
 - Face PNGs: library/people/ (a solid square photo is used as-is, so crop it tight on the face; a cutout PNG is auto-cropped). Ready Dec 21: chris-evans, robert-downey-jr, doctor-doom, badbunny.
 - `brand` (any company/app logo by name), `flag` (ISO code), `logo`/`player` (library sports logos and athlete faces), `face` (real person).
