@@ -101,6 +101,8 @@ if __name__ == "__main__":
     if fmt in ("sword", "royale") and any(s.get("real") or s.get("kind") == "player" for s in cfg.get("players", cfg.get("teams", []))):
         raise SystemExit("No swords on real people")
     import formats as F
+    if cfg.get("duration"):   # same as formats.py __main__ (exit royale etc. default to 60 s otherwise)
+        F.DUR = int(cfg["duration"]); F.NF = F.FPS * F.DUR; F.TS = F.DUR / 60
     F.court_bg = ppc_bg; F.field_bg = ppc_bg
     m = importlib.import_module(MOD[fmt]) if fmt in MOD else None
     for mod in list(sys.modules.values()):
