@@ -1,6 +1,6 @@
 import cairo,numpy as np,subprocess,wave,math,os
 W,H,FPS=1080,1920,30;SR=44100
-REPO='/home/claude/claaudeballbreakout/'
+REPO=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'
 def rgb(h):h=h.lstrip('#');return tuple(int(h[i:i+2],16)/255 for i in(0,2,4))
 class Vid:
     def __init__(s,out,wav=None):
