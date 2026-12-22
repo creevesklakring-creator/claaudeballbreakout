@@ -6,6 +6,11 @@ Carter's pop culture physics page. TikTok @physicspopclash, Buffer channel 6b29a
 Slots, Eastern: 10:15 AM, 11:45 AM, 1:15 PM, 2:45 PM, 4:15 PM, 5:45 PM, 7:15 PM, 8:30 PM, 9:45 PM, 11:00 PM.
 They go in the SAME morning message as the other pages and are scheduled after the same POST (or at 9:00 AM with no reply). Sports Ball Breakout's 10:00 AM video always goes first; render PPC after it, in slot order.
 
+## Direction (Carter, Dec 21): lean into POP CULTURE, WHAT IS TRENDING and MEME CULTURE
+- Every morning check what is viral right now (virlo.ai/trends/<YYYY-MM> lists live TikTok trends; also the box office, charts, and big games) and make at least 3 of the 10 about something trending this week.
+- Recast battles work: same character, different actors (Tobey vs Andrew vs Tom Spider-Man). Look for more (Batmen, Jokers, Bonds, Willy Wonkas).
+- Meme formats: put the meme's main face or object in a battle (e.g. Punch the Monkey, the AI fruit microdrama, McNibble = McDonald's vs Burger King logos). Skip memes about politics, religion, real minors, or anything sexual.
+
 ## What to make (Carter: "all kinds of battles", be creative, experiment, see what works)
 Mix every day across these, at least 6 different subjects a day:
 - Music artists (face balls), movie and TV characters, actors (especially in movies trending right now), pop culture moments.
