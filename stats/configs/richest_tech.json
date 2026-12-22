@@ -1,0 +1,10 @@
+{
+ "title": "RICHEST IN TECH",
+ "subtitle": "SINCE 2020",
+ "note": "NET WORTH, FORBES TECH INDUSTRY ONLY",
+ "end_line": "WHO PASSES BEZOS FIRST?",
+ "prefix": "$",
+ "suffix": "B",
+ "source": "Forbes real-time billionaires (industry: technology) via komed3/rtb-api, Jan 2020 to Dec 22 2026",
+ "csv": "stats/data/richest_tech.csv"
+}
