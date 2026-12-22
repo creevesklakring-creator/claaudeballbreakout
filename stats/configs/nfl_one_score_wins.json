@@ -1,59 +1,17 @@
 {
  "title": "MOST CLOSE GAME WINS",
- "subtitle": "BY TEAM SINCE 2002",
+ "subtitle": "BY TEAM SINCE 2000",
  "note": "REGULAR SEASON WINS BY 8 OR FEWER, THROUGH WEEK 15",
  "end_line": "WHICH TEAM IS THE MOST CLUTCH?",
  "source": "nflverse game results, 2000 to 2026 Week 15",
  "label_mode": "cumulative",
  "csv": "stats/data/nfl_one_score_wins.csv",
  "looks": {
-  "Saints": [
-   [
-    2003.0,
-    "A88F55",
-    "library/nfl/logos/no.png"
-   ]
-  ],
-  "Steelers": [
-   [
-    2003.0,
-    "B88A10",
-    "library/nfl/logos/pit.png"
-   ]
-  ],
-  "Bears": [
-   [
-    2003.0,
-    "C8541A",
-    "library/nfl/logos/chi.png"
-   ]
-  ],
-  "Rams": [
-   [
-    2003.0,
-    "2456C4",
-    "library/nfl/logos/lar.png"
-   ]
-  ],
   "Giants": [
    [
     2003.0,
     "2648B0",
     "library/nfl/logos/nyg.png"
-   ]
-  ],
-  "Packers": [
-   [
-    2003.0,
-    "2F7050",
-    "library/nfl/logos/gb.png"
-   ]
-  ],
-  "Vikings": [
-   [
-    2003.0,
-    "5F35A0",
-    "library/nfl/logos/min.png"
    ]
   ],
   "Jets": [
@@ -63,32 +21,11 @@
     "library/nfl/logos/nyj.png"
    ]
   ],
-  "Falcons": [
+  "Seahawks": [
    [
     2003.0,
-    "C8102E",
-    "library/nfl/logos/atl.png"
-   ]
-  ],
-  "Commanders": [
-   [
-    2003.0,
-    "7E2530",
-    "library/nfl/logos/was.png"
-   ]
-  ],
-  "Titans": [
-   [
-    2003.0,
-    "4B92DB",
-    "library/nfl/logos/ten.png"
-   ]
-  ],
-  "49ers": [
-   [
-    2003.0,
-    "B01010",
-    "library/nfl/logos/sf.png"
+    "3F8F2A",
+    "library/nfl/logos/sea.png"
    ]
   ],
   "Colts": [
@@ -98,39 +35,25 @@
     "library/nfl/logos/ind.png"
    ]
   ],
-  "Seahawks": [
+  "Ravens": [
    [
     2003.0,
-    "3F8F2A",
-    "library/nfl/logos/sea.png"
+    "4B35A8",
+    "library/nfl/logos/bal.png"
    ]
   ],
-  "Jaguars": [
+  "Titans": [
    [
     2003.0,
-    "007C88",
-    "library/nfl/logos/jax.png"
+    "4B92DB",
+    "library/nfl/logos/ten.png"
    ]
   ],
-  "Cowboys": [
+  "Falcons": [
    [
     2003.0,
-    "2F5FA8",
-    "library/nfl/logos/dal.png"
-   ]
-  ],
-  "Dolphins": [
-   [
-    2003.0,
-    "008E97",
-    "library/nfl/logos/mia.png"
-   ]
-  ],
-  "Raiders": [
-   [
-    2003.0,
-    "7C858C",
-    "library/nfl/logos/lv.png"
+    "C8102E",
+    "library/nfl/logos/atl.png"
    ]
   ],
   "Eagles": [
@@ -140,11 +63,46 @@
     "library/nfl/logos/phi.png"
    ]
   ],
-  "Chiefs": [
+  "Saints": [
    [
     2003.0,
-    "D01C33",
-    "library/nfl/logos/kc.png"
+    "A88F55",
+    "library/nfl/logos/no.png"
+   ]
+  ],
+  "Raiders": [
+   [
+    2003.0,
+    "7C858C",
+    "library/nfl/logos/lv.png"
+   ]
+  ],
+  "Vikings": [
+   [
+    2003.0,
+    "5F35A0",
+    "library/nfl/logos/min.png"
+   ]
+  ],
+  "Jaguars": [
+   [
+    2003.0,
+    "007C88",
+    "library/nfl/logos/jax.png"
+   ]
+  ],
+  "Rams": [
+   [
+    2003.0,
+    "2456C4",
+    "library/nfl/logos/lar.png"
+   ]
+  ],
+  "Steelers": [
+   [
+    2003.0,
+    "B88A10",
+    "library/nfl/logos/pit.png"
    ]
   ],
   "Broncos": [
@@ -154,11 +112,60 @@
     "library/nfl/logos/den.png"
    ]
   ],
+  "Cardinals": [
+   [
+    2003.0,
+    "B0203F",
+    "library/nfl/logos/ari.png"
+   ]
+  ],
+  "Bears": [
+   [
+    2003.0,
+    "C8541A",
+    "library/nfl/logos/chi.png"
+   ]
+  ],
   "Bills": [
    [
     2003.0,
     "1C55C0",
     "library/nfl/logos/buf.png"
+   ]
+  ],
+  "Packers": [
+   [
+    2003.0,
+    "2F7050",
+    "library/nfl/logos/gb.png"
+   ]
+  ],
+  "Dolphins": [
+   [
+    2003.0,
+    "008E97",
+    "library/nfl/logos/mia.png"
+   ]
+  ],
+  "Cowboys": [
+   [
+    2003.0,
+    "2F5FA8",
+    "library/nfl/logos/dal.png"
+   ]
+  ],
+  "49ers": [
+   [
+    2003.0,
+    "B01010",
+    "library/nfl/logos/sf.png"
+   ]
+  ],
+  "Chiefs": [
+   [
+    2003.0,
+    "D01C33",
+    "library/nfl/logos/kc.png"
    ]
   ],
   "Patriots": [
@@ -168,18 +175,11 @@
     "library/nfl/logos/ne.png"
    ]
   ],
-  "Ravens": [
+  "Commanders": [
    [
     2003.0,
-    "4B35A8",
-    "library/nfl/logos/bal.png"
-   ]
-  ],
-  "Cardinals": [
-   [
-    2003.0,
-    "B0203F",
-    "library/nfl/logos/ari.png"
+    "7E2530",
+    "library/nfl/logos/was.png"
    ]
   ]
  }

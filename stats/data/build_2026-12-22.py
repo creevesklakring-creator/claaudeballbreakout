@@ -27,9 +27,9 @@ if part in('nfl','all'):
     hw=R.home_score>R.away_score; aw=R.away_score>R.home_score; m=(R.home_score-R.away_score).abs()
     def wins(mask,name,cfg):
         W=pd.concat([R[hw&mask][['p','home_team']].set_axis(['p','t'],axis=1),R[aw&mask][['p','away_team']].set_axis(['p','t'],axis=1)])
-        Q=W.assign(v=1).pivot_table(index='p',columns='t',values='v',aggfunc='sum').fillna(0).cumsum(); Q=Q[Q.index>=2003.0]; Q=Q[list(ever(Q))].astype(int)   # starts 2002 season end of week 1 so early ties don't crowd
+        Q=W.assign(v=1).pivot_table(index='p',columns='t',values='v',aggfunc='sum').fillna(0).cumsum(); Q=Q[Q.index>=2003.0]; Q=Q[list(ever(Q))].astype(int)   # counts are since 2000; the chart starts showing at the 2003 season so early ties don't crowd
         Lk={TN[t]:[[2003.,col.get(LG(t),'7C858C'),LG(t)]] for t in Q}; Q.columns=[TN[t] for t in Q]
         save(name,Q,dict(cfg,label_mode='cumulative'),Lk); print(Q.iloc[-1].sort_values().tail(12))
     pt=R.gametime.str.slice(0,2).astype(int)>=19
-    wins(pt,'nfl_primetime_wins',dict(title='MOST PRIME TIME WINS',subtitle='BY TEAM SINCE 2002',note=f'REGULAR SEASON, KICKOFF 7 PM ET OR LATER, THROUGH WEEK {wk}',end_line='WHO OWNS THE NIGHT GAMES?',source=f'nflverse game results and kickoff times, 2000 to 2026 Week {wk}'))
-    wins(m<=8,'nfl_one_score_wins',dict(title='MOST CLOSE GAME WINS',subtitle='BY TEAM SINCE 2002',note=f'REGULAR SEASON WINS BY 8 OR FEWER, THROUGH WEEK {wk}',end_line='WHICH TEAM IS THE MOST CLUTCH?',source=f'nflverse game results, 2000 to 2026 Week {wk}'))
+    wins(pt,'nfl_primetime_wins',dict(title='MOST PRIME TIME WINS',subtitle='BY TEAM SINCE 2000',note=f'REGULAR SEASON, KICKOFF 7 PM ET OR LATER, THROUGH WEEK {wk}',end_line='WHO OWNS THE NIGHT GAMES?',source=f'nflverse game results and kickoff times, 2000 to 2026 Week {wk}'))
+    wins(m<=8,'nfl_one_score_wins',dict(title='MOST CLOSE GAME WINS',subtitle='BY TEAM SINCE 2000',note=f'REGULAR SEASON WINS BY 8 OR FEWER, THROUGH WEEK {wk}',end_line='WHICH TEAM IS THE MOST CLUTCH?',source=f'nflverse game results, 2000 to 2026 Week {wk}'))

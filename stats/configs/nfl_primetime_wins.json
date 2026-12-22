@@ -1,66 +1,17 @@
 {
  "title": "MOST PRIME TIME WINS",
- "subtitle": "BY TEAM SINCE 2002",
+ "subtitle": "BY TEAM SINCE 2000",
  "note": "REGULAR SEASON, KICKOFF 7 PM ET OR LATER, THROUGH WEEK 15",
  "end_line": "WHO OWNS THE NIGHT GAMES?",
  "source": "nflverse game results and kickoff times, 2000 to 2026 Week 15",
  "label_mode": "cumulative",
  "csv": "stats/data/nfl_primetime_wins.csv",
  "looks": {
-  "Saints": [
-   [
-    2003.0,
-    "A88F55",
-    "library/nfl/logos/no.png"
-   ]
-  ],
-  "Steelers": [
-   [
-    2003.0,
-    "B88A10",
-    "library/nfl/logos/pit.png"
-   ]
-  ],
-  "Bears": [
-   [
-    2003.0,
-    "C8541A",
-    "library/nfl/logos/chi.png"
-   ]
-  ],
-  "Rams": [
-   [
-    2003.0,
-    "2456C4",
-    "library/nfl/logos/lar.png"
-   ]
-  ],
   "Giants": [
    [
     2003.0,
     "2648B0",
     "library/nfl/logos/nyg.png"
-   ]
-  ],
-  "Bills": [
-   [
-    2003.0,
-    "1C55C0",
-    "library/nfl/logos/buf.png"
-   ]
-  ],
-  "Vikings": [
-   [
-    2003.0,
-    "5F35A0",
-    "library/nfl/logos/min.png"
-   ]
-  ],
-  "Packers": [
-   [
-    2003.0,
-    "2F7050",
-    "library/nfl/logos/gb.png"
    ]
   ],
   "Jets": [
@@ -70,88 +21,11 @@
     "library/nfl/logos/nyj.png"
    ]
   ],
-  "Commanders": [
-   [
-    2003.0,
-    "7E2530",
-    "library/nfl/logos/was.png"
-   ]
-  ],
-  "49ers": [
-   [
-    2003.0,
-    "B01010",
-    "library/nfl/logos/sf.png"
-   ]
-  ],
-  "Chargers": [
-   [
-    2003.0,
-    "0080C6",
-    "library/nfl/logos/lac.png"
-   ]
-  ],
   "Seahawks": [
    [
     2003.0,
     "3F8F2A",
     "library/nfl/logos/sea.png"
-   ]
-  ],
-  "Jaguars": [
-   [
-    2003.0,
-    "007C88",
-    "library/nfl/logos/jax.png"
-   ]
-  ],
-  "Patriots": [
-   [
-    2003.0,
-    "34589C",
-    "library/nfl/logos/ne.png"
-   ]
-  ],
-  "Cowboys": [
-   [
-    2003.0,
-    "2F5FA8",
-    "library/nfl/logos/dal.png"
-   ]
-  ],
-  "Raiders": [
-   [
-    2003.0,
-    "7C858C",
-    "library/nfl/logos/lv.png"
-   ]
-  ],
-  "Eagles": [
-   [
-    2003.0,
-    "0A6570",
-    "library/nfl/logos/phi.png"
-   ]
-  ],
-  "Chiefs": [
-   [
-    2003.0,
-    "D01C33",
-    "library/nfl/logos/kc.png"
-   ]
-  ],
-  "Broncos": [
-   [
-    2003.0,
-    "E0500F",
-    "library/nfl/logos/den.png"
-   ]
-  ],
-  "Dolphins": [
-   [
-    2003.0,
-    "008E97",
-    "library/nfl/logos/mia.png"
    ]
   ],
   "Colts": [
@@ -166,6 +40,132 @@
     2003.0,
     "4B35A8",
     "library/nfl/logos/bal.png"
+   ]
+  ],
+  "Eagles": [
+   [
+    2003.0,
+    "0A6570",
+    "library/nfl/logos/phi.png"
+   ]
+  ],
+  "Saints": [
+   [
+    2003.0,
+    "A88F55",
+    "library/nfl/logos/no.png"
+   ]
+  ],
+  "Raiders": [
+   [
+    2003.0,
+    "7C858C",
+    "library/nfl/logos/lv.png"
+   ]
+  ],
+  "Vikings": [
+   [
+    2003.0,
+    "5F35A0",
+    "library/nfl/logos/min.png"
+   ]
+  ],
+  "Jaguars": [
+   [
+    2003.0,
+    "007C88",
+    "library/nfl/logos/jax.png"
+   ]
+  ],
+  "Chargers": [
+   [
+    2003.0,
+    "0080C6",
+    "library/nfl/logos/lac.png"
+   ]
+  ],
+  "Rams": [
+   [
+    2003.0,
+    "2456C4",
+    "library/nfl/logos/lar.png"
+   ]
+  ],
+  "Steelers": [
+   [
+    2003.0,
+    "B88A10",
+    "library/nfl/logos/pit.png"
+   ]
+  ],
+  "Broncos": [
+   [
+    2003.0,
+    "E0500F",
+    "library/nfl/logos/den.png"
+   ]
+  ],
+  "Bears": [
+   [
+    2003.0,
+    "C8541A",
+    "library/nfl/logos/chi.png"
+   ]
+  ],
+  "Bills": [
+   [
+    2003.0,
+    "1C55C0",
+    "library/nfl/logos/buf.png"
+   ]
+  ],
+  "Packers": [
+   [
+    2003.0,
+    "2F7050",
+    "library/nfl/logos/gb.png"
+   ]
+  ],
+  "Dolphins": [
+   [
+    2003.0,
+    "008E97",
+    "library/nfl/logos/mia.png"
+   ]
+  ],
+  "Cowboys": [
+   [
+    2003.0,
+    "2F5FA8",
+    "library/nfl/logos/dal.png"
+   ]
+  ],
+  "49ers": [
+   [
+    2003.0,
+    "B01010",
+    "library/nfl/logos/sf.png"
+   ]
+  ],
+  "Chiefs": [
+   [
+    2003.0,
+    "D01C33",
+    "library/nfl/logos/kc.png"
+   ]
+  ],
+  "Patriots": [
+   [
+    2003.0,
+    "34589C",
+    "library/nfl/logos/ne.png"
+   ]
+  ],
+  "Commanders": [
+   [
+    2003.0,
+    "7E2530",
+    "library/nfl/logos/was.png"
    ]
   ]
  }
