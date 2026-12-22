@@ -90,3 +90,4 @@ Pick by the daily mix: 2 sports, 1 money, 1 pop culture, 1 world. (OK) = source 
 - USED 2026-12-21 (Buffer TikTok 6b29118430765c7d27f33a3c, Instagram 6b291184ef20f70279ab2b29), 7:30 PM: natural gas use by country 1990 to 2024 (OWID has no 2025 gas yet). File stats/queue/gas_use.mp4.
 - REJECTED 2026-12-21: QB wins since 2000 from nflverse games.csv starting QB. It misses some week-17 rest games (Manning 168 vs official 170, Rivers 133 vs 134), which swaps Manning and Rodgers. Needs PFR starter records instead.
 - Dec 21 had 3. Built by stats/data/build_2026-12-21.py. games.csv refreshed from nflverse raw GitHub (through Dec 20).
+- USED 2026-12-22 (Buffer TikTok 6b2a7c9baa26c90240df1667), 12:00 PM: nuclear power by country 1985 to 2024. File stats/queue/nuclear_power.mp4. OWID energy; Ukraine 2024 = 53 TWh from Energoatom (OWID has no 2023-24 value), Germany 2024 = 0 (shut April 2023). Caption: Will China pass the USA in nuclear power? #nuclear #energy #stats
