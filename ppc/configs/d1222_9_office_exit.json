@@ -15,7 +15,8 @@
    "name": "MICHAEL",
    "color": "#3DA9FF",
    "win_text": "MICHAEL WINS!",
-   "real": true
+   "real": true,
+   "winner": true
   },
   {
    "kind": "face",

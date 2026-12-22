@@ -31,7 +31,8 @@
    "name": "RON",
    "color": "#E8682A",
    "win_text": "RON WINS!",
-   "real": true
+   "real": true,
+   "winner": true
   },
   {
    "kind": "face",
