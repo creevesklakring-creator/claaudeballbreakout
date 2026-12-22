@@ -1974,6 +1974,153 @@
      "6b291184ef20f70279ab2b29"
     ]
    ]
+  },
+  "2026-12-22": {
+   "done_by": "live session from 8:30 AM ET (Carter away from laptop, no HF today)",
+   "sbb": [
+    [
+     "10:00",
+     "Messi vs Ronaldo",
+     "turf",
+     "MESSI (Carter's pick)",
+     "6b2a83ddf3df251888177be3"
+    ],
+    [
+     "11:30",
+     "49ers @ Chiefs",
+     "push",
+     "49ERS, Vegas fav",
+     "6b2a849deaf370008999ba1c"
+    ],
+    [
+     "1:00",
+     "Jaguars @ Cowboys",
+     "goal gap",
+     "JAGUARS, Vegas fav",
+     "6b2a849e1ecaf665dc471874"
+    ],
+    [
+     "2:30",
+     "Netanyahu vs Jordan Love",
+     "sword duel",
+     "NETANYAHU (Carter's pick)",
+     "6b2a8629cbde3cf6868fa345"
+    ],
+    [
+     "4:00",
+     "Ballon d'Or 9",
+     "sword royale (experiment)",
+     "BELLINGHAM, fair",
+     "6b2a89d6e9ccb92061e7b1b0"
+    ],
+    [
+     "5:30",
+     "Barcelona vs Real Madrid",
+     "turf",
+     "BARCELONA, fair",
+     "6b2a89d6eaf37000899c4a5e"
+    ],
+    [
+     "7:00",
+     "Bengals @ Colts",
+     "push",
+     "BENGALS, Vegas fav",
+     "6b2a8afeecd38c6af9793de5"
+    ],
+    [
+     "8:15",
+     "Todd Bowles vs Netanyahu",
+     "turf",
+     "BOWLES, fair",
+     "6b2a8afea250282f1de7d32a"
+    ],
+    [
+     "9:30",
+     "Christmas week NFL 8",
+     "exit royale",
+     "BEARS",
+     "6b2a8bb7e9ccb92061e868a1"
+    ],
+    [
+     "10:45",
+     "Commanders @ Vikings",
+     "goal gap",
+     "VIKINGS, Vegas fav",
+     "6b2a8bb8f3df2518881b2059"
+    ]
+   ],
+   "ppc": [
+    [
+     "10:15",
+     "Chris Evans vs RDJ",
+     "turf",
+     "RDJ, fair",
+     "6b2a849df3df25188817e514"
+    ],
+    [
+     "11:45",
+     "Spider-Men",
+     "turf4",
+     "ANDREW, fair",
+     "6b2a84d952db676440bbb06e"
+    ],
+    [
+     "1:15",
+     "Woody vs Buzz",
+     "sword duel",
+     "BUZZ, fair",
+     "6b2a8628cbde3cf6868fa334"
+    ],
+    [
+     "2:45",
+     "Hogwarts 6",
+     "exit royale",
+     "RON, random pick",
+     "6b2a8afff3df2518881acfe5"
+    ],
+    [
+     "4:15",
+     "SpongeBob 5",
+     "hot potato (experiment)",
+     "PLANKTON, fair",
+     "6b2a862952db676440bc538e"
+    ],
+    [
+     "5:45",
+     "Fruit 8",
+     "circle royale",
+     "APPLE, fair",
+     "6b2a8745a250282f1de63968"
+    ],
+    [
+     "7:15",
+     "Doom vs Cap",
+     "turf",
+     "DOOM, fair",
+     "6b2a886da250282f1de6b554"
+    ],
+    [
+     "8:30",
+     "Hogwarts houses",
+     "turf4",
+     "RAVENCLAW, fair",
+     "6b2a89d7a250282f1de75292"
+    ],
+    [
+     "9:45",
+     "Office 5",
+     "exit royale",
+     "MICHAEL, random pick",
+     "6b2a8affe9ccb92061e82481"
+    ],
+    [
+     "11:00",
+     "Steiney vs Netanyahu",
+     "push",
+     "STEINEY, fair",
+     "6b2a89d81ecaf665dc496c19"
+    ]
+   ]
   }
  },
  "queued_posts": [],
@@ -2170,5 +2317,97 @@
    "Sports Ball Breakout (Carter, Dec 21): make NETANYAHU vs JORDAN LOVE, 1 on 1, NETANYAHU WINS (set him as the required winner by seed choice only, physics stays fair). Netanyahu: kind player, img library/people/netanyahu.png (cutout), color #2F6FD6, win_text 'NETANYAHU WINS!'. Jordan Love: library/nfl/players/gb_jordan-love.png with logo_bg library/nfl/logos/gb.png. A format Love has not been in this week. Neutral caption, nothing political. This is a one-off, not daily.",
    "Sports Ball Breakout (Carter, Dec 21): also make TODD BOWLES vs NETANYAHU, 1 on 1. Bowles: kind player, library/nfl/players/tb_todd-bowles.png (Bucs head coach), logo_bg library/nfl/logos/tb.png. Netanyahu: library/people/netanyahu.png. Carter did not say a winner: default fair seeded run unless he says otherwise in his morning reply (he had Netanyahu win vs Jordan Love). Different format and a different time from the Jordan Love video. Neutral caption."
   ]
- }
+ },
+ "ppc_posts": [
+  {
+   "date": "2026-12-22",
+   "slot": "10:15",
+   "format": "turf",
+   "matchup": "Chris Evans vs RDJ",
+   "winner": "RDJ, fair",
+   "buffer_id": "6b2a849df3df25188817e514",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "11:45",
+   "format": "turf4",
+   "matchup": "Spider-Men",
+   "winner": "ANDREW, fair",
+   "buffer_id": "6b2a84d952db676440bbb06e",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "1:15",
+   "format": "sword duel",
+   "matchup": "Woody vs Buzz",
+   "winner": "BUZZ, fair",
+   "buffer_id": "6b2a8628cbde3cf6868fa334",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "2:45",
+   "format": "exit royale",
+   "matchup": "Hogwarts 6",
+   "winner": "RON, random pick",
+   "buffer_id": "6b2a8afff3df2518881acfe5",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "4:15",
+   "format": "hot potato (experiment)",
+   "matchup": "SpongeBob 5",
+   "winner": "PLANKTON, fair",
+   "buffer_id": "6b2a862952db676440bc538e",
+   "experiment": true
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "5:45",
+   "format": "circle royale",
+   "matchup": "Fruit 8",
+   "winner": "APPLE, fair",
+   "buffer_id": "6b2a8745a250282f1de63968",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "7:15",
+   "format": "turf",
+   "matchup": "Doom vs Cap",
+   "winner": "DOOM, fair",
+   "buffer_id": "6b2a886da250282f1de6b554",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "8:30",
+   "format": "turf4",
+   "matchup": "Hogwarts houses",
+   "winner": "RAVENCLAW, fair",
+   "buffer_id": "6b2a89d7a250282f1de75292",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "9:45",
+   "format": "exit royale",
+   "matchup": "Office 5",
+   "winner": "MICHAEL, random pick",
+   "buffer_id": "6b2a8affe9ccb92061e82481",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "11:00",
+   "format": "push",
+   "matchup": "Steiney vs Netanyahu",
+   "winner": "STEINEY, fair",
+   "buffer_id": "6b2a89d81ecaf665dc496c19",
+   "experiment": false
+  }
+ ]
 }
