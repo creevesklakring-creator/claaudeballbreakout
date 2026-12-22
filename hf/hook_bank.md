@@ -57,3 +57,7 @@ NBA:
 - [USED Dec 21: #219, 2:00 PM basketball, post 6b29100fef20f70279aaa2c0] What if Bam Adebayo didn't score 83 points and wasn't a better player all time than Kobe Bryant? (Carter, Dec 21. Bam scored 83 vs the Wizards on March 10, 2026, 36 FTs.)
 - [USED Dec 21: #218, 8:00 PM football, post 6b29100f30765c7d27f29394] What if Baker Mayfield was actually playing competent football? (Carter, Dec 21. Saints won 32-20 at Tampa Dec 20 with 5 forced turnovers; Bucs eliminated.)
 - [WAITING on Carter, Dec 21: Kobe is deceased, asked if he still wants it. Not made.] What if Kobe Bryant got addicted to dropping his pants and pooping on the scoring table when he was assessed a foul? (Carter, Dec 21)
+
+## Carter's hooks, Dec 21 (evening)
+- What if Jalen Brunson smeared poop on Josh Hart's face when he missed a shot? (Carter, Dec 21. NBA. Knicks teammates; verify both are still on the Knicks. SCRIPT/RENDER RULE: cartoon gross-out only, never sexual, clothes on. Carter OK'd gross-out poop hooks on Dec 21 as long as nothing is sexual.)
+- What if Baker Mayfield got angry and started punting his poop into the stands? (Carter, Dec 21. NFL. Buccaneers QB; verify team and status before script. Same rule: cartoon gross-out, never sexual, pants on.)
