@@ -30,3 +30,14 @@ if part in('nfl','all'):
     wins(R[aw][['p','away_team']].set_axis(['p','t'],axis=1),'nfl_road_wins',dict(title='MOST ROAD WINS',subtitle='BY TEAM SINCE 2000',note=f'REGULAR SEASON AWAY WINS, THROUGH WEEK {wk}',end_line='WHO TRAVELS BEST?',source=f'nflverse game results, 2000 to 2026 Week {wk}'))
     dv=R.div_game==1
     wins(pd.concat([R[hw&dv][['p','home_team']].set_axis(['p','t'],axis=1),R[aw&dv][['p','away_team']].set_axis(['p','t'],axis=1)]),'nfl_division_wins',dict(title='MOST DIVISION WINS',subtitle='BY TEAM SINCE 2000',note=f'REGULAR SEASON WINS VS DIVISION RIVALS, THROUGH WEEK {wk}',end_line='WHO OWNS THEIR DIVISION?',source=f'nflverse game results (div_game flag), 2000 to 2026 Week {wk}'))
+if part in('hot100','all'):
+    # Billboard Hot 100 weekly charts (utdata/rwd-billboard-data, hot-100-current.csv), weeks at No. 1 credited to the LEAD artist, since Jan 2000
+    h=pd.read_csv('/tmp/st/hot.csv'); h['chart_week']=pd.to_datetime(h.chart_week)
+    n1=h[(h.current_week==1)&(h.chart_week>='2000-01-01')].copy()
+    n1['lead']=n1.performer.str.replace('Lil Nas X','Lil Nas_X').str.split(r' Featuring | featuring | & | X | x | With | with |, | And ',regex=True).str[0].str.strip().str.replace('Lil Nas_X','Lil Nas X').str.replace('Beyonce','Beyonce')
+    n1['p']=n1.chart_week.dt.year+(n1.chart_week.dt.dayofyear-1)/365.25
+    Q=n1.assign(v=1).pivot_table(index='p',columns='lead',values='v',aggfunc='sum').fillna(0).cumsum()
+    M=Q.groupby((Q.index*12).astype(int)).last(); M.index=M.index/12.0; M=M[M.index>=2001.0]; M=M[list(ever(M))].astype(int)
+    print('last chart',n1.chart_week.max().date(),M.shape)
+    save('hot100_no1_weeks',M,dict(title='MOST WEEKS AT NO. 1',subtitle='BILLBOARD HOT 100 SINCE 2000',note='WEEKS AT NO. 1 AS LEAD ARTIST, THROUGH DEC 26, 2026',end_line='WHO WILL CATCH TAYLOR?',label_mode='cumulative',source='Billboard Hot 100 weekly charts via utdata/rwd-billboard-data, Jan 2000 to chart dated Dec 26 2026; lead artist only'))
+    print(M.iloc[-1].sort_values().tail(12))
