@@ -91,12 +91,12 @@
  "seek": 0.005,
  "max_sec": 110,
  "finish_sec": [
-  68,
-  86
+  64,
+  90
  ],
- "first_out": 10,
- "max_gap": 9,
+ "first_out": 8,
+ "max_gap": 14,
  "song": "sfx_pop",
- "seed": 23800,
- "tries": 6000
+ "seed": 48300,
+ "tries": 3000
 }
