@@ -1,0 +1,10 @@
+{
+ "title": "RICHEST IN FINANCE",
+ "subtitle": "SINCE 2020",
+ "note": "NET WORTH, FORBES FINANCE AND INVESTING ONLY",
+ "end_line": "CAN ANYONE CATCH BUFFETT?",
+ "prefix": "$",
+ "suffix": "B",
+ "source": "Forbes real-time billionaires (industry: finance and investments) via komed3/rtb-api, Jan 2020 to Dec 1 2026",
+ "csv": "stats/data/richest_finance.csv"
+}
