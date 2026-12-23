@@ -87,18 +87,29 @@ def sim(cfg, seed, record=False):
 
 def main(cfg, out):
     S = [cfg["left"], cfg["right"]]; any_ = cfg["winner"] == "any"; win = 0 if cfg["winner"] == "left" else 1  # "any" = first fair seeded run decides
+    # CHOKE (Carter, Dec 23): "choke": "left"/"right" = that side leads at the half and the 3/4 mark, then loses. Seed choice only. Rare (~1 in 200 seeds): tries 6000.
+    ch = cfg.get("choke")
+    if ch: any_ = False; win = 1 if ch == "left" else 0
     END = int(cfg["play_sec"] * FPS); best = None
-    for seed in range(cfg["seed"], cfg["seed"] + cfg.get("tries", 400)):
+    for seed in range(cfg["seed"], cfg["seed"] + cfg.get("tries", 6000 if cfg.get("choke") else 400)):
         T, ev, tds, sc = sim(cfg, seed)
         dur = len(T) / FPS + 6
         if cfg.get("debug"):
             print(seed, sc, tds, len([e for e in ev if e[1] == "push"]), round(dur, 1), flush=True)
         if any_: win = 0 if sc[0] > sc[1] else 1
-        if sc[win] - sc[1 - win] != 7 or not cfg.get('min_td', 5) <= len(tds) <= 8 or not 72 <= dur <= 89: continue
+        if not (0 < sc[win] - sc[1 - win] <= (14 if ch else 7)) or not cfg.get('min_td', 5) <= len(tds) <= 8 or not 72 <= dur <= 89: continue
         if tds[0][0] > 16 * FPS or tds[-1][0] < END * .7: continue
         s = [0, 0]; trail = False
         for _, w_ in tds:
             s[w_] += 1; trail |= s[1 - win] > s[win]
+        if ch:  # choke side ahead at the half-way and 3/4 marks of the clock, then loses
+            def at(fr):
+                s_ = [0, 0]
+                for f_, w_ in tds:
+                    if f_ <= fr: s_[w_] += 7
+                return s_
+            a, b = at(int(.5 * END)), at(int(.75 * END))
+            trail = a[1 - win] > a[win] and b[1 - win] > b[win]
         if trail: best = seed; break
     if best is None: print("found None"); return
     R = cfg["ball_r"]; N = len(T); OUT = 6 * FPS; TOT = N + OUT

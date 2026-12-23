@@ -2443,6 +2443,10 @@
    "Physics Pop Clash (Carter, Dec 21): make STEINEY vs NETANYAHU, 1 on 1 (library/pop/steiney.png, library/pop/netanyahu.png, kind face). Fair seeded winner. Plain caption like 'Steiney or Netanyahu, who you got?' with neutral hashtags, nothing political.",
    "Sports Ball Breakout (Carter, Dec 21): make NETANYAHU vs JORDAN LOVE, 1 on 1, NETANYAHU WINS (set him as the required winner by seed choice only, physics stays fair). Netanyahu: kind player, img library/people/netanyahu.png (cutout), color #2F6FD6, win_text 'NETANYAHU WINS!'. Jordan Love: library/nfl/players/gb_jordan-love.png with logo_bg library/nfl/logos/gb.png. A format Love has not been in this week. Neutral caption, nothing political. This is a one-off, not daily.",
    "Sports Ball Breakout (Carter, Dec 21): also make TODD BOWLES vs NETANYAHU, 1 on 1. Bowles: kind player, library/nfl/players/tb_todd-bowles.png (Bucs head coach), logo_bg library/nfl/logos/tb.png. Netanyahu: library/people/netanyahu.png. Carter did not say a winner: default fair seeded run unless he says otherwise in his morning reply (he had Netanyahu win vs Jordan Love). Different format and a different time from the Jordan Love video. Neutral caption."
+  ],
+  "2026-12-24": [
+   "Sports Ball Breakout (Carter, Dec 23): make MBAPPE vs NETANYAHU, 1 on 1. Mbappe: kind player, library/soccer/players/rma_kylian-mbappe.png, logo_bg library/soccer/logos/real-madrid.png. Netanyahu: kind player, library/people/netanyahu.png, color #2F6FD6, win_text 'NETANYAHU WINS!'. Carter named no winner: fair seeded run unless he says otherwise in his morning reply. A format not used for Mbappe on Dec 23 (that was a sword duel). Neutral caption, nothing political.",
+   "Sports Ball Breakout (Carter, Dec 23): CHOKE GAMES start now, about once every 2 days (RUNBOOK section 1). Dec 24 is a good first one if a choke team (Falcons, Cowboys/Dak) has a close-spread game this week."
   ]
  },
  "ppc_posts": [

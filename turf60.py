@@ -75,10 +75,13 @@ def sim(cfg, seed, record=False):
 def main(cfg, out):
     sides = [cfg["left"], cfg["right"]]
     wins = [0, 1] if cfg["winner"] == "any" else [0 if cfg["winner"] == "left" else 1]
+    # CHOKE (Carter, Dec 23): "choke": "left"/"right" = that side is clearly ahead most of the game, then gets passed late. Seed choice only.
+    ch = cfg.get("choke")
+    if ch: wins = [1 if ch == "left" else 0]
     END = int(cfg["play_sec"] * FPS); TOT = END + int(cfg.get("outro_sec", 6) * FPS)
     lo, hi = cfg.get("win_share", (.52, .60))
     found = None
-    for seed in range(cfg.get("seed", 1), cfg.get("seed", 1) + cfg.get("tries", 200)):
+    for seed in range(cfg.get("seed", 1), cfg.get("seed", 1) + cfg.get("tries", 3000 if cfg.get("choke") else 200)):
         hist, _, _ = sim(cfg, seed)
         win = 0 if hist[-1][0] > hist[-1][1] else 1
         if win not in wins: continue
@@ -87,6 +90,11 @@ def main(cfg, out):
         led = any(hist[f][1 - win] > hist[f][win] + .04 for f in range(int(.3 * END), int(.8 * END)))
         if cfg.get("debug"):
             print(seed, round(share, 3), led, flush=True)
+        if ch:
+            a, b = int(.2 * END), int(.8 * END)
+            ahead = sum(hist[f][1 - win] > hist[f][win] for f in range(a, b)) / (b - a)
+            big = max(hist[f][1 - win] - hist[f][win] for f in range(a, b))
+            led = ahead >= .75 and big >= cfg.get("choke_lead", .10)
         if fw > fl and lo <= share <= hi and led:
             found = seed; break
     if found is None or cfg.get("debug"):
