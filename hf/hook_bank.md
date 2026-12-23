@@ -59,5 +59,5 @@ NBA:
 - [WAITING on Carter, Dec 21: Kobe is deceased, asked if he still wants it. Not made.] What if Kobe Bryant got addicted to dropping his pants and pooping on the scoring table when he was assessed a foul? (Carter, Dec 21)
 
 ## Carter's hooks, Dec 21 (evening)
-- What if Jalen Brunson smeared poop on Josh Hart's face when he missed a shot? (Carter, Dec 21. NBA. Knicks teammates; verify both are still on the Knicks. SCRIPT/RENDER RULE: cartoon gross-out only, never sexual, clothes on. Carter OK'd gross-out poop hooks on Dec 21 as long as nothing is sexual.)
-- What if Baker Mayfield got angry and started punting his poop into the stands? (Carter, Dec 21. NFL. Buccaneers QB; verify team and status before script. Same rule: cartoon gross-out, never sexual, pants on.)
+- [SCRIPT WRITTEN Dec 23: #221, for 2:00 PM basketball, waiting on MP3 (ElevenLabs not reachable). Hart has recent injury news] What if Jalen Brunson smeared poop on Josh Hart's face when he missed a shot? (Carter, Dec 21. NBA. Knicks teammates; verify both are still on the Knicks. SCRIPT/RENDER RULE: cartoon gross-out only, never sexual, clothes on. Carter OK'd gross-out poop hooks on Dec 21 as long as nothing is sexual.)
+- [SCRIPT WRITTEN Dec 23: #220, for 12:00 PM football, waiting on MP3 (ElevenLabs not reachable)] What if Baker Mayfield got angry and started punting his poop into the stands? (Carter, Dec 21. NFL. Buccaneers QB; verify team and status before script. Same rule: cartoon gross-out, never sexual, pants on.)
