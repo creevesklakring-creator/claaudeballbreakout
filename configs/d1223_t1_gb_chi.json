@@ -1,0 +1,32 @@
+{
+ "title": "PACKERS @ BEARS | CHRISTMAS 1:00 ET",
+ "end_line": "PACKERS OR BEARS? COMMENT IT",
+ "winner": "right",
+ "seed": 23110,
+ "song": "sfx_chime",
+ "left": {
+  "kind": "logo",
+  "name": "PACKERS",
+  "img": "library/nfl/logos/gb.png",
+  "color": "#2F8F3A",
+  "win_text": "PACKERS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "BEARS",
+  "img": "library/nfl/logos/chi.png",
+  "color": "#FF7A2F",
+  "win_text": "BEARS WIN!"
+ },
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ]
+}

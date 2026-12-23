@@ -1,0 +1,43 @@
+{
+ "title": "FRANCHISE WARS: WHO WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHICH FRANCHISE IS THE BEST? COMMENT IT",
+ "seed": 43900,
+ "tries": 300,
+ "song": "sfx_pop",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "teams": [
+  {
+   "kind": "logo",
+   "img": "library/pop/marvel.png",
+   "name": "MARVEL",
+   "color": "#EC1D24",
+   "win_text": "MARVEL WINS!"
+  },
+  {
+   "kind": "logo",
+   "img": "library/pop/dc.png",
+   "name": "DC",
+   "color": "#0476F2",
+   "win_text": "DC WINS!"
+  },
+  {
+   "kind": "logo",
+   "img": "library/pop/jurassic-park.png",
+   "name": "JURASSIC PARK",
+   "color": "#FFE600",
+   "win_text": "JURASSIC PARK WINS!"
+  },
+  {
+   "kind": "logo",
+   "img": "library/pop/jurassic-world.png",
+   "name": "JURASSIC WORLD",
+   "color": "#2FBF71",
+   "win_text": "JURASSIC WORLD WINS!"
+  }
+ ],
+ "bg": "plain"
+}

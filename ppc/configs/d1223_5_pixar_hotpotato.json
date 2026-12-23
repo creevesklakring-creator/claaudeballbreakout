@@ -1,0 +1,42 @@
+{
+ "title": "WHO SURVIVES PIXAR?",
+ "seed": 43500,
+ "end_line": "WHO SHOULD BE NEXT? COMMENT IT",
+ "players": [
+  {
+   "kind": "face",
+   "img": "library/pop/woody.png",
+   "name": "WOODY",
+   "color": "#E8B923",
+   "win_text": "WOODY WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/buzz-lightyear.png",
+   "name": "BUZZ",
+   "color": "#9B5CFF",
+   "win_text": "BUZZ WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/remy.png",
+   "name": "REMY",
+   "color": "#FF8A80",
+   "win_text": "REMY WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/mike-wazowski.png",
+   "name": "MIKE",
+   "color": "#1E88E5",
+   "win_text": "MIKE WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/nemo.png",
+   "name": "NEMO",
+   "color": "#2FBF71",
+   "win_text": "NEMO WINS!"
+  }
+ ]
+}

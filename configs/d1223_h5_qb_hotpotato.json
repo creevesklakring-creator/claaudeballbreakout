@@ -1,0 +1,55 @@
+{
+ "title": "QB HOT POTATO: WHO SURVIVES?",
+ "seed": 23500,
+ "end_line": "WHO'S THE BEST QB? COMMENT IT",
+ "players": [
+  {
+   "kind": "player",
+   "name": "MAHOMES",
+   "img": "library/nfl/players/kc_patrick-mahomes.png",
+   "color": "#E31837",
+   "win_text": "MAHOMES WINS!",
+   "logo_bg": "library/nfl/logos/kc.png"
+  },
+  {
+   "kind": "player",
+   "name": "ALLEN",
+   "img": "library/nfl/players/buf_josh-allen.png",
+   "color": "#2F6BFF",
+   "win_text": "ALLEN WINS!",
+   "logo_bg": "library/nfl/logos/buf.png"
+  },
+  {
+   "kind": "player",
+   "name": "LAMAR",
+   "img": "library/nfl/players/bal_lamar-jackson.png",
+   "color": "#7B5CFF",
+   "win_text": "LAMAR WINS!",
+   "logo_bg": "library/nfl/logos/bal.png"
+  },
+  {
+   "kind": "player",
+   "name": "BURROW",
+   "img": "library/nfl/players/cin_joe-burrow.png",
+   "color": "#FF7A1F",
+   "win_text": "BURROW WINS!",
+   "logo_bg": "library/nfl/logos/cin.png"
+  },
+  {
+   "kind": "player",
+   "name": "CALEB",
+   "img": "library/nfl/players/chi_caleb-williams.png",
+   "color": "#C8C8C8",
+   "win_text": "CALEB WINS!",
+   "logo_bg": "library/nfl/logos/chi.png"
+  },
+  {
+   "kind": "player",
+   "name": "MAYE",
+   "img": "library/nfl/players/ne_drake-maye.png",
+   "color": "#8898C8",
+   "win_text": "MAYE WINS!",
+   "logo_bg": "library/nfl/logos/ne.png"
+  }
+ ]
+}

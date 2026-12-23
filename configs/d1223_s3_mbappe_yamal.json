@@ -1,0 +1,44 @@
+{
+ "title": "MBAPPE vs YAMAL: WHO'S BETTER?",
+ "rules": "SWORD HITS = -9 HP | EVERY HIT MAKES YOUR SWORD LONGER",
+ "end_line": "MBAPPE OR YAMAL? COMMENT IT",
+ "players": [
+  {
+   "kind": "player",
+   "name": "MBAPPE",
+   "img": "library/soccer/players/rma_kylian-mbappe.png",
+   "color": "#E8E8E8",
+   "win_text": "MBAPPE WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "YAMAL",
+   "img": "library/soccer/players/bar_lamine-yamal.png",
+   "color": "#A50044",
+   "win_text": "YAMAL WINS!"
+  }
+ ],
+ "bg": "field",
+ "arena": [
+  60,
+  620,
+  1020,
+  1700
+ ],
+ "ball_r": 85,
+ "sword": 55,
+ "grow": 7,
+ "spin": 0.055,
+ "speed": 6.0,
+ "dmg": 9,
+ "max_sec": 120,
+ "finish_sec": [
+  66,
+  82
+ ],
+ "max_gap": 12.5,
+ "seed": 23300,
+ "tries": 600,
+ "seek": 0,
+ "song": "sfx_wood"
+}

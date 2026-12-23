@@ -1,0 +1,28 @@
+{
+ "title": "BUCS @ FALCONS | SUN 1:00 ET",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "BUCS OR FALCONS? COMMENT IT",
+ "winner": "left",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 23200,
+ "tries": 1500,
+ "song": "sfx_pop",
+ "left": {
+  "kind": "logo",
+  "name": "BUCS",
+  "img": "library/nfl/logos/tb.png",
+  "color": "#D50A0A",
+  "win_text": "BUCS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "FALCONS",
+  "img": "library/nfl/logos/atl.png",
+  "color": "#B8BEC4",
+  "win_text": "FALCONS WIN!"
+ },
+ "min_td": 3
+}

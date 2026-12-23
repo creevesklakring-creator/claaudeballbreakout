@@ -1,0 +1,30 @@
+{
+ "title": "JIM vs DWIGHT: WHO WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST AT 0:00 WINS",
+ "end_line": "JIM OR DWIGHT? COMMENT IT",
+ "seed": 43400,
+ "tries": 300,
+ "song": "sfx_kalimba",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 92,
+ "speed": 9.5,
+ "winner": "any",
+ "bg": "plain",
+ "left": {
+  "kind": "face",
+  "img": "library/pop/jim.png",
+  "name": "JIM",
+  "color": "#2FBF71",
+  "win_text": "JIM WINS!",
+  "real": true
+ },
+ "right": {
+  "kind": "face",
+  "img": "library/pop/dwight.png",
+  "name": "DWIGHT",
+  "color": "#FFD21F",
+  "win_text": "DWIGHT WINS!",
+  "real": true
+ }
+}

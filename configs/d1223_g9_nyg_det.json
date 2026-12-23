@@ -1,0 +1,40 @@
+{
+ "format": "puck_goal",
+ "theme": "football",
+ "info": "GIANTS @ LIONS | MNF MON 8:15 ET",
+ "rule_line": "THROUGH THE GAP = TOUCHDOWN",
+ "end_line": "GIANTS OR LIONS? COMMENT IT",
+ "seed": 23900,
+ "period_sec": 14.5,
+ "goals": [
+  [
+   1
+  ],
+  [
+   0
+  ],
+  [
+   1
+  ],
+  [
+   0,
+   1
+  ]
+ ],
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "GIANTS",
+   "img": "library/nfl/logos/nyg.png",
+   "color": "#2B49A8",
+   "win_text": "GIANTS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "LIONS",
+   "img": "library/nfl/logos/det.png",
+   "color": "#5FB6E8",
+   "win_text": "LIONS WIN!"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "format": "exit_royale",
+ "duration": 80,
+ "title": "MARVEL STARS: WHO SURVIVES?",
+ "rules": "GO THROUGH THE EXIT AND YOU'RE OUT | LAST ONE INSIDE WINS",
+ "end_line": "WHO DESERVED IT? COMMENT IT",
+ "bg": "plain",
+ "seed": 43600,
+ "tries": 800,
+ "ring_color": "#FF4FD8",
+ "teams": [
+  {
+   "kind": "face",
+   "img": "library/pop/tobey-maguire.png",
+   "name": "TOBEY",
+   "color": "#C8102E",
+   "win_text": "TOBEY WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/andrew-garfield.png",
+   "name": "ANDREW",
+   "color": "#2F6FD6",
+   "win_text": "ANDREW WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/tom-holland.png",
+   "name": "TOM",
+   "color": "#E8B923",
+   "win_text": "TOM WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/people/chris-evans.png",
+   "name": "EVANS",
+   "color": "#3DE8FF",
+   "win_text": "EVANS WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/people/robert-downey-jr.png",
+   "name": "RDJ",
+   "color": "#FF8A1F",
+   "win_text": "RDJ WINS!",
+   "winner": true
+  }
+ ]
+}

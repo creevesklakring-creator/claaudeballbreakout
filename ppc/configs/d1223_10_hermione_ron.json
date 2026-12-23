@@ -1,0 +1,44 @@
+{
+ "title": "HERMIONE vs RON: WHO WINS?",
+ "rules": "SWORD HITS = -9 HP | EVERY HIT MAKES YOUR SWORD LONGER",
+ "end_line": "HERMIONE OR RON? COMMENT IT",
+ "players": [
+  {
+   "kind": "face",
+   "img": "library/pop/hermione.png",
+   "name": "HERMIONE",
+   "color": "#E0A21B",
+   "win_text": "HERMIONE WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/ron.png",
+   "name": "RON",
+   "color": "#E8682A",
+   "win_text": "RON WINS!"
+  }
+ ],
+ "bg": "plain",
+ "arena": [
+  60,
+  620,
+  1020,
+  1700
+ ],
+ "ball_r": 85,
+ "sword": 55,
+ "grow": 7,
+ "spin": 0.055,
+ "speed": 6.0,
+ "dmg": 9,
+ "max_sec": 120,
+ "finish_sec": [
+  66,
+  82
+ ],
+ "max_gap": 12.5,
+ "seed": 44000,
+ "tries": 600,
+ "seek": 0,
+ "song": "sfx_wood"
+}

@@ -1,0 +1,34 @@
+{
+ "title": "SAQUON vs HENRY: WHO'S THE BETTER RB?",
+ "end_line": "SAQUON OR HENRY? COMMENT IT",
+ "winner": "any",
+ "seed": 23600,
+ "song": "sfx_pop",
+ "left": {
+  "kind": "player",
+  "name": "SAQUON",
+  "img": "library/nfl/players/phi_saquon-barkley.png",
+  "color": "#0E9AA0",
+  "win_text": "SAQUON WINS!",
+  "logo_bg": "library/nfl/logos/phi.png"
+ },
+ "right": {
+  "kind": "player",
+  "name": "HENRY",
+  "img": "library/nfl/players/bal_derrick-henry.png",
+  "color": "#7B5CFF",
+  "win_text": "HENRY WINS!",
+  "logo_bg": "library/nfl/logos/bal.png"
+ },
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ]
+}

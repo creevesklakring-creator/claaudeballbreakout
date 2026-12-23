@@ -1,0 +1,120 @@
+{
+ "title": "OFFICE vs BIKINI BOTTOM ROYALE",
+ "rules": "SAME HP FOR ALL 10  |  SWORD HIT = -5  |  LAST ONE STANDING WINS",
+ "end_line": "WHO SHOULD HAVE WON? COMMENT IT",
+ "players": [
+  {
+   "kind": "face",
+   "img": "library/pop/michael.png",
+   "name": "MICHAEL",
+   "color": "#3DA9FF",
+   "win_text": "MICHAEL WINS!",
+   "hp": 100,
+   "rank": 1
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/dwight.png",
+   "name": "DWIGHT",
+   "color": "#FFD21F",
+   "win_text": "DWIGHT WINS!",
+   "hp": 100,
+   "rank": 2
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/jim.png",
+   "name": "JIM",
+   "color": "#2FBF71",
+   "win_text": "JIM WINS!",
+   "hp": 100,
+   "rank": 3
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/pam.png",
+   "name": "PAM",
+   "color": "#B65CFF",
+   "win_text": "PAM WINS!",
+   "hp": 100,
+   "rank": 4
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/kevin.png",
+   "name": "KEVIN",
+   "color": "#FF6A2B",
+   "win_text": "KEVIN WINS!",
+   "hp": 100,
+   "rank": 5
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/spongebob.png",
+   "name": "SPONGEBOB",
+   "color": "#7A3FB8",
+   "win_text": "SPONGEBOB WINS!",
+   "hp": 100,
+   "rank": 6
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/patrick.png",
+   "name": "PATRICK",
+   "color": "#7CB342",
+   "win_text": "PATRICK WINS!",
+   "hp": 100,
+   "rank": 7
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/sandy.png",
+   "name": "SANDY",
+   "color": "#E8E8E8",
+   "win_text": "SANDY WINS!",
+   "hp": 100,
+   "rank": 8
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/mr-krabs.png",
+   "name": "KRABS",
+   "color": "#1E88E5",
+   "win_text": "KRABS WINS!",
+   "hp": 100,
+   "rank": 9
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/plankton.png",
+   "name": "PLANKTON",
+   "color": "#C8102E",
+   "win_text": "PLANKTON WINS!",
+   "hp": 100,
+   "rank": 10
+  }
+ ],
+ "arena": [
+  60,
+  640,
+  1020,
+  1720
+ ],
+ "ball_r": 46,
+ "sword": 58,
+ "spin": 0.06,
+ "speed": 6.0,
+ "dmg": 5,
+ "seek": 0.02,
+ "max_sec": 110,
+ "finish_sec": [
+  68,
+  86
+ ],
+ "first_out": 10,
+ "max_gap": 9,
+ "song": "sfx_pop",
+ "seed": 43800,
+ "tries": 6000,
+ "bg": "plain"
+}

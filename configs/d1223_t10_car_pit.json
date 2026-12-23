@@ -1,0 +1,32 @@
+{
+ "title": "PANTHERS @ STEELERS | SUN 1:00 ET",
+ "end_line": "PANTHERS OR STEELERS? COMMENT IT",
+ "winner": "left",
+ "seed": 24000,
+ "song": "sfx_kalimba",
+ "left": {
+  "kind": "logo",
+  "name": "PANTHERS",
+  "img": "library/nfl/logos/car.png",
+  "color": "#17A2E8",
+  "win_text": "PANTHERS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "STEELERS",
+  "img": "library/nfl/logos/pit.png",
+  "color": "#FFC21A",
+  "win_text": "STEELERS WIN!"
+ },
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ]
+}

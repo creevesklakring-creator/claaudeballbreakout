@@ -1,0 +1,30 @@
+{
+ "title": "KENDRICK vs DRAKE: WHO WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST AT 0:00 WINS",
+ "end_line": "KENDRICK OR DRAKE? COMMENT IT",
+ "seed": 43100,
+ "tries": 300,
+ "song": "sfx_pop",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 92,
+ "speed": 9.5,
+ "winner": "any",
+ "bg": "plain",
+ "left": {
+  "kind": "face",
+  "img": "library/pop/kendrick-lamar.png",
+  "name": "KENDRICK",
+  "color": "#C8102E",
+  "win_text": "KENDRICK WINS!",
+  "real": true
+ },
+ "right": {
+  "kind": "face",
+  "img": "library/pop/drake.png",
+  "name": "DRAKE",
+  "color": "#E8B923",
+  "win_text": "DRAKE WINS!",
+  "real": true
+ }
+}

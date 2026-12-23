@@ -1,0 +1,30 @@
+{
+ "title": "MRBEAST vs SPEED",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "MRBEAST OR SPEED? COMMENT IT",
+ "winner": "any",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 43200,
+ "tries": 1500,
+ "song": "sfx_pop",
+ "left": {
+  "kind": "face",
+  "img": "library/pop/mrbeast.png",
+  "name": "MRBEAST",
+  "color": "#3DA9FF",
+  "win_text": "MRBEAST WINS!",
+  "real": true
+ },
+ "right": {
+  "kind": "face",
+  "img": "library/pop/ishowspeed.png",
+  "name": "SPEED",
+  "color": "#FF8A1F",
+  "win_text": "SPEED WINS!",
+  "real": true
+ },
+ "min_td": 3
+}
