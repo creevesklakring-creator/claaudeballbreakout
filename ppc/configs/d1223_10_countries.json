@@ -1,0 +1,44 @@
+{
+ "title": "WHICH COUNTRY WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHO SHOULD BE NEXT? COMMENT IT",
+ "seed": 44200,
+ "tries": 300,
+ "song": "sfx_pop",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "teams": [
+  {
+   "kind": "flag",
+   "code": "il",
+   "name": "ISRAEL",
+   "color": "#2F6FD6",
+   "win_text": "ISRAEL WINS!",
+   "winner": true
+  },
+  {
+   "kind": "flag",
+   "code": "us",
+   "name": "USA",
+   "color": "#C8102E",
+   "win_text": "USA WINS!"
+  },
+  {
+   "kind": "flag",
+   "code": "br",
+   "name": "BRAZIL",
+   "color": "#2FBF71",
+   "win_text": "BRAZIL WINS!"
+  },
+  {
+   "kind": "flag",
+   "code": "jp",
+   "name": "JAPAN",
+   "color": "#E8E8E8",
+   "win_text": "JAPAN WINS!"
+  }
+ ],
+ "bg": "plain"
+}

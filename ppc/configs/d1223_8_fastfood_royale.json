@@ -1,0 +1,85 @@
+{
+ "title": "FAST FOOD ROYALE: WHO SURVIVES?",
+ "rules": "SAME HP FOR ALL 6  |  SWORD HIT = -5  |  LAST ONE STANDING WINS",
+ "end_line": "WHAT'S YOUR GO-TO? COMMENT IT",
+ "players": [
+  {
+   "kind": "brand",
+   "brand": "McDonald's",
+   "name": "MCDONALD'S",
+   "color": "#FFC72C",
+   "win_text": "MCDONALD'S WINS!",
+   "ball": "#DA291C",
+   "hp": 100,
+   "rank": 1
+  },
+  {
+   "kind": "brand",
+   "brand": "Burger King",
+   "name": "BURGER KING",
+   "color": "#F5EBDC",
+   "win_text": "BURGER KING WINS!",
+   "hp": 100,
+   "rank": 2
+  },
+  {
+   "kind": "brand",
+   "brand": "Taco Bell",
+   "name": "TACO BELL",
+   "color": "#A77BCA",
+   "win_text": "TACO BELL WINS!",
+   "hp": 100,
+   "rank": 3
+  },
+  {
+   "kind": "brand",
+   "brand": "KFC",
+   "name": "KFC",
+   "color": "#FFFFFF",
+   "win_text": "KFC WINS!",
+   "hp": 100,
+   "rank": 4
+  },
+  {
+   "kind": "brand",
+   "brand": "Starbucks",
+   "name": "STARBUCKS",
+   "color": "#3FD06A",
+   "win_text": "STARBUCKS WINS!",
+   "hp": 100,
+   "rank": 5
+  },
+  {
+   "kind": "brand",
+   "brand": "Coca-Cola",
+   "name": "COCA-COLA",
+   "color": "#FF4FD8",
+   "win_text": "COCA-COLA WINS!",
+   "hp": 100,
+   "rank": 6
+  }
+ ],
+ "arena": [
+  60,
+  640,
+  1020,
+  1720
+ ],
+ "ball_r": 46,
+ "sword": 58,
+ "spin": 0.06,
+ "speed": 6.0,
+ "dmg": 5,
+ "seek": 0.02,
+ "max_sec": 110,
+ "finish_sec": [
+  68,
+  86
+ ],
+ "first_out": 10,
+ "max_gap": 9,
+ "song": "sfx_pop",
+ "seed": 44100,
+ "tries": 6000,
+ "bg": "plain"
+}
