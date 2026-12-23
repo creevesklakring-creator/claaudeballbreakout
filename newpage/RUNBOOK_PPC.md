@@ -6,6 +6,10 @@ Carter's pop culture physics page. TikTok @physicspopclash, Buffer channel 6b29a
 Slots, Eastern: 10:15 AM, 11:45 AM, 1:15 PM, 2:45 PM, 4:15 PM, 5:45 PM, 7:15 PM, 8:30 PM, 9:45 PM, 11:00 PM.
 They go in the SAME morning message as the other pages and are scheduled after the same POST (or at 9:00 AM with no reply). Sports Ball Breakout's 10:00 AM video always goes first; render PPC after it, in slot order.
 
+## Logos and flags every day (Carter, Dec 23: "access that repo of company logos, work in companies, logos, flags, do other stuff too, not only the videos I gave you")
+- At least 3 of the 10 every day are brand logos (kind brand: fast food, sodas, apps, cars, phones, streaming, sneakers) or country flags (kind flag, Israel in every country video). Check a logo exists with newpage/ppc.py brand_png first (Wendy's, Chick-fil-A, Subway, Domino's, Pizza Hut, Popeyes, Chipotle, Dunkin are missing).
+- Mix them with Carter's character pictures; don't make the whole day from his uploads.
+
 ## Direction (Carter, Dec 21): lean into POP CULTURE, WHAT IS TRENDING and MEME CULTURE
 - Every morning check what is viral right now (virlo.ai/trends/<YYYY-MM> lists live TikTok trends; also the box office, charts, and big games) and make at least 3 of the 10 about something trending this week.
 - Recast battles work: same character, different actors (Tobey vs Andrew vs Tom Spider-Man). Look for more (Batmen, Jokers, Bonds, Willy Wonkas).
