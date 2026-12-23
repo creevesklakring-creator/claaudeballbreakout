@@ -2121,6 +2121,133 @@
      "6b2a89d81ecaf665dc496c19"
     ]
    ]
+  },
+  "2026-12-23": {
+   "done_by": "live session from 8:45 AM ET (no HF)",
+   "sbb": [
+    [
+     "a1",
+     "10:00",
+     "gb_chi",
+     "6b2bd51499c01d442d5970f6"
+    ],
+    [
+     "a2",
+     "11:30",
+     "tb_atl",
+     "6b2bd790ff3a78fdea53d7e1"
+    ],
+    [
+     "a3",
+     "1:00",
+     "mbappe_yamal",
+     "6b2bd791ff3a78fdea53d81a"
+    ],
+    [
+     "a4",
+     "2:30",
+     "lac_mia",
+     "6b2bd79105e4ac117508f49f"
+    ],
+    [
+     "a5",
+     "4:00",
+     "qb_hotpotato",
+     "6b2bda0799c01d442d5bfbfc"
+    ],
+    [
+     "a6",
+     "5:30",
+     "saquon_henry",
+     "6b2bda07ff3a78fdea54ea62"
+    ],
+    [
+     "a7",
+     "7:00",
+     "cle_bal",
+     "6b2bda0899c01d442d5bfc1b"
+    ],
+    [
+     "a9",
+     "9:30",
+     "nyg_det",
+     "6b2bdef72753ca5a680e5f08"
+    ],
+    [
+     "a10",
+     "10:45",
+     "car_pit",
+     "6b2bdef83719547220041eba"
+    ],
+    [
+     "a8",
+     "8:15",
+     "nba_xmas",
+     "6b2be26399c01d442d5fde13"
+    ]
+   ],
+   "ppc": [
+    [
+     "b1",
+     "10:15",
+     "kendrick_drake",
+     "6b2bd51605e4ac1175078da5"
+    ],
+    [
+     "b2",
+     "11:45",
+     "mrbeast_speed",
+     "6b2bd79205e4ac117508f4bd"
+    ],
+    [
+     "b4",
+     "2:45",
+     "jim_dwight",
+     "6b2bdd0105e4ac11750b3f9b"
+    ],
+    [
+     "b5",
+     "4:15",
+     "pixar_hotpotato",
+     "6b2bdd0205e4ac11750b3fab"
+    ],
+    [
+     "b6",
+     "5:45",
+     "marvel_exit",
+     "6b2bdd022753ca5a680d5b7b"
+    ],
+    [
+     "b7",
+     "7:15",
+     "netanyahu_kai",
+     "6b2bdef8ff3a78fdea571102"
+    ],
+    [
+     "b3",
+     "1:15",
+     "office_bikini",
+     "6b2be0cfff3a78fdea57c905"
+    ],
+    [
+     "b9",
+     "9:45",
+     "franchise_wars",
+     "6b2be0d0cec113a4e076430f"
+    ],
+    [
+     "b10",
+     "11:00",
+     "countries",
+     "6b2be0d0371954722004f875"
+    ],
+    [
+     "b8",
+     "8:30",
+     "fastfood_royale",
+     "6b2be3443719547220064379"
+    ]
+   ]
   }
  },
  "queued_posts": [],
@@ -2407,6 +2534,76 @@
    "matchup": "Steiney vs Netanyahu",
    "winner": "STEINEY, fair",
    "buffer_id": "6b2a89d81ecaf665dc496c19",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "10:15",
+   "matchup": "kendrick_drake",
+   "buffer_id": "6b2bd51605e4ac1175078da5",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "11:45",
+   "matchup": "mrbeast_speed",
+   "buffer_id": "6b2bd79205e4ac117508f4bd",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "2:45",
+   "matchup": "jim_dwight",
+   "buffer_id": "6b2bdd0105e4ac11750b3f9b",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "4:15",
+   "matchup": "pixar_hotpotato",
+   "buffer_id": "6b2bdd0205e4ac11750b3fab",
+   "experiment": true
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "5:45",
+   "matchup": "marvel_exit",
+   "buffer_id": "6b2bdd022753ca5a680d5b7b",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "7:15",
+   "matchup": "netanyahu_kai",
+   "buffer_id": "6b2bdef8ff3a78fdea571102",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "1:15",
+   "matchup": "office_bikini",
+   "buffer_id": "6b2be0cfff3a78fdea57c905",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "9:45",
+   "matchup": "franchise_wars",
+   "buffer_id": "6b2be0d0cec113a4e076430f",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "11:00",
+   "matchup": "countries",
+   "buffer_id": "6b2be0d0371954722004f875",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "8:30",
+   "matchup": "fastfood_royale",
+   "buffer_id": "6b2be3443719547220064379",
    "experiment": false
   }
  ]
