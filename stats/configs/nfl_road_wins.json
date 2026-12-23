@@ -1,0 +1,165 @@
+{
+ "title": "MOST ROAD WINS",
+ "subtitle": "BY TEAM SINCE 2000",
+ "note": "REGULAR SEASON AWAY WINS, THROUGH WEEK 15",
+ "end_line": "WHO TRAVELS BEST?",
+ "source": "nflverse game results, 2000 to 2026 Week 15",
+ "label_mode": "cumulative",
+ "csv": "stats/data/nfl_road_wins.csv",
+ "looks": {
+  "Panthers": [
+   [
+    2003.0,
+    "0085CA",
+    "library/nfl/logos/car.png"
+   ]
+  ],
+  "Cowboys": [
+   [
+    2003.0,
+    "2F5FA8",
+    "library/nfl/logos/dal.png"
+   ]
+  ],
+  "Colts": [
+   [
+    2003.0,
+    "1F5CB0",
+    "library/nfl/logos/ind.png"
+   ]
+  ],
+  "Raiders": [
+   [
+    2003.0,
+    "7C858C",
+    "library/nfl/logos/lv.png"
+   ]
+  ],
+  "Buccaneers": [
+   [
+    2003.0,
+    "C41230",
+    "library/nfl/logos/tb.png"
+   ]
+  ],
+  "Steelers": [
+   [
+    2003.0,
+    "B88A10",
+    "library/nfl/logos/pit.png"
+   ]
+  ],
+  "Giants": [
+   [
+    2003.0,
+    "2648B0",
+    "library/nfl/logos/nyg.png"
+   ]
+  ],
+  "Saints": [
+   [
+    2003.0,
+    "A88F55",
+    "library/nfl/logos/no.png"
+   ]
+  ],
+  "Packers": [
+   [
+    2003.0,
+    "2F7050",
+    "library/nfl/logos/gb.png"
+   ]
+  ],
+  "Seahawks": [
+   [
+    2003.0,
+    "3F8F2A",
+    "library/nfl/logos/sea.png"
+   ]
+  ],
+  "Eagles": [
+   [
+    2003.0,
+    "0A6570",
+    "library/nfl/logos/phi.png"
+   ]
+  ],
+  "Rams": [
+   [
+    2003.0,
+    "2456C4",
+    "library/nfl/logos/lar.png"
+   ]
+  ],
+  "Dolphins": [
+   [
+    2003.0,
+    "008E97",
+    "library/nfl/logos/mia.png"
+   ]
+  ],
+  "Ravens": [
+   [
+    2003.0,
+    "4B35A8",
+    "library/nfl/logos/bal.png"
+   ]
+  ],
+  "Bears": [
+   [
+    2003.0,
+    "C8541A",
+    "library/nfl/logos/chi.png"
+   ]
+  ],
+  "Chiefs": [
+   [
+    2003.0,
+    "D01C33",
+    "library/nfl/logos/kc.png"
+   ]
+  ],
+  "Patriots": [
+   [
+    2003.0,
+    "34589C",
+    "library/nfl/logos/ne.png"
+   ]
+  ],
+  "Jets": [
+   [
+    2003.0,
+    "1E7A52",
+    "library/nfl/logos/nyj.png"
+   ]
+  ],
+  "Falcons": [
+   [
+    2003.0,
+    "C8102E",
+    "library/nfl/logos/atl.png"
+   ]
+  ],
+  "Titans": [
+   [
+    2003.0,
+    "4B92DB",
+    "library/nfl/logos/ten.png"
+   ]
+  ],
+  "Chargers": [
+   [
+    2003.0,
+    "0080C6",
+    "library/nfl/logos/lac.png"
+   ]
+  ],
+  "Broncos": [
+   [
+    2003.0,
+    "E0500F",
+    "library/nfl/logos/den.png"
+   ]
+  ]
+ }
+}

@@ -18,3 +18,15 @@ if part in('finance','all'):
     M=M[list(ever(M))]; M.columns=[json.load(open(f'/tmp/st/rtb/api/profile/{c}/info'))['name'] for c in M]
     save('richest_finance',M.round(3),dict(title='RICHEST IN FINANCE',subtitle='SINCE 2020',note='NET WORTH, FORBES FINANCE AND INVESTING ONLY',end_line='CAN ANYONE CATCH BUFFETT?',prefix='$',suffix='B',source='Forbes real-time billionaires (industry: finance and investments) via komed3/rtb-api, Jan 2020 to Dec 1 2026'))
     print(M.shape, list(M.columns)); print(M.iloc[-1].sort_values().tail(12).round(1))
+if part in('nfl','all'):
+    src=open('stats/data/build_2026-12-20.py').read(); exec(src[src.index("LG=lambda"):src.index("# 1 points scored")])
+    R=G[(G.game_type=='REG')].copy(); R['p']=(R.season+R.week/np.where(R.season>=2021,18,17)).round(4); wk=int(R[R.season==2026].week.max()); print('last',R.gameday.max(),wk)
+    hw=R.home_score>R.away_score; aw=R.away_score>R.home_score
+    def wins(W,name,cfg,start=2003.0):
+        Q=W.assign(v=1).pivot_table(index='p',columns='t',values='v',aggfunc='sum').fillna(0).cumsum(); Q=Q[Q.index>=start]; Q=Q[list(ever(Q))].astype(int)   # counts are since 2000; shown from 2003 so early ties don't crowd
+        Lk={TN[t]:[[start,col.get(LG(t),'7C858C'),LG(t)]] for t in Q}; Q.columns=[TN[t] for t in Q]
+        save(name,Q,dict(cfg,label_mode='cumulative'),Lk); print(Q.iloc[-1].sort_values().tail(12))
+    # road wins: away team won (neutral-site games count for the listed away team, as in the official record book)
+    wins(R[aw][['p','away_team']].set_axis(['p','t'],axis=1),'nfl_road_wins',dict(title='MOST ROAD WINS',subtitle='BY TEAM SINCE 2000',note=f'REGULAR SEASON AWAY WINS, THROUGH WEEK {wk}',end_line='WHO TRAVELS BEST?',source=f'nflverse game results, 2000 to 2026 Week {wk}'))
+    dv=R.div_game==1
+    wins(pd.concat([R[hw&dv][['p','home_team']].set_axis(['p','t'],axis=1),R[aw&dv][['p','away_team']].set_axis(['p','t'],axis=1)]),'nfl_division_wins',dict(title='MOST DIVISION WINS',subtitle='BY TEAM SINCE 2000',note=f'REGULAR SEASON WINS VS DIVISION RIVALS, THROUGH WEEK {wk}',end_line='WHO OWNS THEIR DIVISION?',source=f'nflverse game results (div_game flag), 2000 to 2026 Week {wk}'))
