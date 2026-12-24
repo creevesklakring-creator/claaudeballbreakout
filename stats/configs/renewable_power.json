@@ -1,0 +1,122 @@
+{
+ "title": "MOST CLEAN POWER",
+ "subtitle": "BY COUNTRY SINCE 2000",
+ "note": "TERAWATT HOURS A YEAR FROM HYDRO, WIND, SOLAR AND OTHER RENEWABLES",
+ "end_line": "CAN ANYONE CATCH CHINA?",
+ "source": "Our World in Data energy dataset (Ember and Energy Institute), renewable electricity, 2000 to 2025",
+ "csv": "stats/data/renewable_power.csv",
+ "looks": {
+  "United States": [
+   [
+    2000.0,
+    "2648B0",
+    "library/flags_png/us.png"
+   ]
+  ],
+  "Canada": [
+   [
+    2000.0,
+    "D01C33",
+    "library/flags_png/ca.png"
+   ]
+  ],
+  "United Kingdom": [
+   [
+    2000.0,
+    "5F35A0",
+    "library/flags_png/gb.png"
+   ]
+  ],
+  "Sweden": [
+   [
+    2000.0,
+    "7C858C",
+    "library/flags_png/se.png"
+   ]
+  ],
+  "Turkey": [
+   [
+    2000.0,
+    "7C858C",
+    "library/flags_png/tr.png"
+   ]
+  ],
+  "Norway": [
+   [
+    2000.0,
+    "7C858C",
+    "library/flags_png/no.png"
+   ]
+  ],
+  "India": [
+   [
+    2000.0,
+    "E0700F",
+    "library/flags_png/in.png"
+   ]
+  ],
+  "Russia": [
+   [
+    2000.0,
+    "4B62B0",
+    "library/flags_png/ru.png"
+   ]
+  ],
+  "Spain": [
+   [
+    2000.0,
+    "C8541A",
+    "library/flags_png/es.png"
+   ]
+  ],
+  "Italy": [
+   [
+    2000.0,
+    "2F7050",
+    "library/flags_png/it.png"
+   ]
+  ],
+  "Japan": [
+   [
+    2000.0,
+    "B0203F",
+    "library/flags_png/jp.png"
+   ]
+  ],
+  "Germany": [
+   [
+    2000.0,
+    "8A6A10",
+    "library/flags_png/de.png"
+   ]
+  ],
+  "France": [
+   [
+    2000.0,
+    "2F5FC0",
+    "library/flags_png/fr.png"
+   ]
+  ],
+  "Brazil": [
+   [
+    2000.0,
+    "2F8F3A",
+    "library/flags_png/br.png"
+   ]
+  ],
+  "Venezuela": [
+   [
+    2000.0,
+    "7C858C",
+    "library/flags_png/ve.png"
+   ]
+  ],
+  "China": [
+   [
+    2000.0,
+    "C8102E",
+    "library/flags_png/cn.png"
+   ]
+  ]
+ }
+}
