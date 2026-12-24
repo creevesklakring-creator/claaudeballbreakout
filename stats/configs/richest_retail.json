@@ -1,0 +1,10 @@
+{
+ "title": "RICHEST IN RETAIL",
+ "subtitle": "SINCE 2020",
+ "note": "NET WORTH, FORBES FASHION AND RETAIL ONLY",
+ "end_line": "ZARA OR WALMART, WHO FINISHES ON TOP?",
+ "prefix": "$",
+ "suffix": "B",
+ "source": "Forbes real-time billionaires (industry: fashion and retail) via komed3/rtb-api, Jan 2020 to Dec 24 2026",
+ "csv": "stats/data/richest_retail.csv"
+}

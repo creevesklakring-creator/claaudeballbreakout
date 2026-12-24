@@ -42,7 +42,7 @@ if part in('top10','all'):
     Q=t.assign(v=1).pivot_table(index='p',columns='lead',values='v',aggfunc='sum').fillna(0).cumsum()
     M=Q.groupby((Q.index*12).astype(int)).last(); M.index=M.index/12.0; M=M[M.index>=2001.0]; M=M[list(ever(M))].astype(int)
     print('last chart',h.chart_week.max().date(),M.shape)
-    save('hot100_top10_hits',M,dict(title='MOST TOP 10 HITS',subtitle='BILLBOARD HOT 100 SINCE 2000',note='SONGS THAT REACHED THE TOP 10 AS LEAD ARTIST, THROUGH DEC 26, 2026',end_line='WHO CATCHES DRAKE?',label_mode='cumulative',source='Billboard Hot 100 weekly charts via utdata/rwd-billboard-data, Jan 2000 to chart dated Dec 26 2026; songs that first reached the top 10 since 2000, lead artist only'))
+    save('hot100_top10_hits',M,dict(title='MOST TOP 10 HITS',subtitle='AS LEAD ARTIST SINCE 2000',note='BILLBOARD HOT 100 SONGS THAT REACHED THE TOP 10 AS LEAD ARTIST, THROUGH DEC 26, 2026',end_line='CAN DRAKE CATCH TAYLOR?',label_mode='cumulative',source='Billboard Hot 100 weekly charts via utdata/rwd-billboard-data, Jan 2000 to chart dated Dec 26 2026; songs that first reached the top 10 since 2000, lead artist only'))
     print(M.iloc[-1].sort_values().tail(14))
 if part in('renew','all'):
     d=pd.read_csv('/tmp/st/en.csv',usecols=['country','year','iso_code','renewables_electricity']); d=d[d.iso_code.notna()&~d.iso_code.astype(str).str.startswith('OWID')]
