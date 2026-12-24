@@ -2248,6 +2248,154 @@
      "6b2be3443719547220064379"
     ]
    ]
+  },
+  "2026-12-24": {
+   "done_by": "main session from 9:57 AM ET (Carter: run it now, no HF)",
+   "sbb": [
+    [
+     "10:35",
+     "NBA stars hot potato",
+     "hot potato (sbb style)",
+     "LUKA (Carter likes Luka)",
+     "6b2d38de61e424a9f89e1344"
+    ],
+    [
+     "11:30",
+     "Bowers vs McBride",
+     "turf",
+     "BOWERS, fair",
+     "6b2d3ec3799bc4be8f210412"
+    ],
+    [
+     "1:00",
+     "Texans @ Eagles",
+     "goal gap",
+     "TEXANS, Vegas fav -7",
+     "6b2d460c780f48bf2a6bf0f4"
+    ],
+    [
+     "4:00",
+     "Dak vs Lawrence (JAX @ DAL)",
+     "push",
+     "LAWRENCE, Jaguars Vegas fav -3.5 (not a choke; LaFleur was the day's choke)",
+     "6b2d4caf799bc4be8f261cc6"
+    ],
+    [
+     "5:30",
+     "Allen vs Nix (BUF @ DEN)",
+     "sword duel",
+     "ALLEN, Bills Vegas fav -3",
+     "6b2d4fbabc1a406ff0aee2f7"
+    ],
+    [
+     "6:15",
+     "LaFleur vs Netanyahu",
+     "turf choke (other session)",
+     "NETANYAHU",
+     "6b2d42269b795f9a8dacc085"
+    ],
+    [
+     "7:00",
+     "Rams @ Seahawks",
+     "goal gap",
+     "SEAHAWKS, Vegas fav -3.5",
+     "6b2d535f799bc4be8f28eacc"
+    ],
+    [
+     "8:15",
+     "NFL Christmas 4 (GB CHI BUF SEA)",
+     "turf4",
+     "BILLS (big field)",
+     "6b2d552817c09749fe0c0c11"
+    ],
+    [
+     "9:30",
+     "Wemby vs Shai",
+     "turf",
+     "SHAI, fair",
+     "6b2d55287d6a8c0c22817dbd"
+    ],
+    [
+     "10:45",
+     "Patriots @ Jets",
+     "push",
+     "JETS, Vegas fav -3.5",
+     "6b2d4fbd9b795f9a8db13bdc"
+    ]
+   ],
+   "sbb_note": "2:30 PM empty: Mbappe vs Netanyahu dropped (Carter swapped it for LaFleur in the other session). Christmas sword royale replaced by turf4 (seed search ran 30+ min).",
+   "ppc": [
+    [
+     "11:20",
+     "Tom Holland vs Tobey",
+     "turf",
+     "TOM HOLLAND, fair",
+     "6b2d43cc61e424a9f8a1f3bd"
+    ],
+    [
+     "11:45",
+     "Countries 8 (Israel in)",
+     "exit royale",
+     "CANADA, random pick (fair third)",
+     "6b2d47fda2e9933895f200f5"
+    ],
+    [
+     "1:15",
+     "Streaming: Netflix, YouTube, Paramount+",
+     "turf4",
+     "PARAMOUNT+, fair",
+     "6b2d4ad3780f48bf2a6dbd14"
+    ],
+    [
+     "2:45",
+     "Villain royale 7",
+     "sword royale",
+     "DOOM, fair",
+     "6b2d4ad4780f48bf2a6dbd1d"
+    ],
+    [
+     "4:15",
+     "SpongeBob vs Patrick",
+     "ring break (new on PPC)",
+     "SPONGEBOB",
+     "6b2d4df8bc1a406ff0ae33f9"
+    ],
+    [
+     "5:45",
+     "Coke vs Pepsi",
+     "paint war",
+     "COKE",
+     "6b2d5175a2e9933895f5abc7"
+    ],
+    [
+     "7:15",
+     "Netanyahu vs Gordon Ramsay",
+     "turf",
+     "NETANYAHU, fair",
+     "6b2d5360bc1a406ff0b068c2"
+    ],
+    [
+     "8:30",
+     "Soccer stars 8",
+     "exit royale",
+     "MBAPPE, random pick",
+     "6b2d553e61e424a9f8a8c2da"
+    ],
+    [
+     "9:45",
+     "Hogwarts 4",
+     "turf4",
+     "NEVILLE, fair",
+     "6b2d53617d6a8c0c2280e53f"
+    ],
+    [
+     "11:00",
+     "Apple vs Samsung",
+     "turf",
+     "SAMSUNG, fair",
+     "6b2d51779b795f9a8db20789"
+    ]
+   ]
   }
  },
  "queued_posts": [],
@@ -2447,7 +2595,8 @@
   "2026-12-24": [
    "Sports Ball Breakout (Carter, Dec 23): make MBAPPE vs NETANYAHU, 1 on 1. Mbappe: kind player, library/soccer/players/rma_kylian-mbappe.png, logo_bg library/soccer/logos/real-madrid.png. Netanyahu: kind player, library/people/netanyahu.png, color #2F6FD6, win_text 'NETANYAHU WINS!'. Carter named no winner: fair seeded run unless he says otherwise in his morning reply. A format not used for Mbappe on Dec 23 (that was a sword duel). Neutral caption, nothing political.",
    "Sports Ball Breakout (Carter, Dec 23): CHOKE GAMES start now, about once every 2 days (RUNBOOK section 1). Dec 24 is a good first one if a choke team (Falcons, Cowboys/Dak) has a close-spread game this week.",
-   "DONE (second session, 11:02 AM): Carter replaced Mbappe with MATT LAFLEUR, LaFleur blows a lead vs Netanyahu. Choke turf, configs/d1224_t6_lafleur_netanyahu.json, face library/nfl/players/gb_matt-lafleur.png (Packers.com photo), scheduled 6:15 PM on SBB, Buffer 6b2d42269b795f9a8dacc085. Do not make Mbappe vs Netanyahu unless Carter asks again. HF MP3s for #220 Baker and #221 Brunson are in Downloads (ElevenLabs 15_47_48 and 15_50_40)."
+   "DONE (second session, 11:02 AM): Carter replaced Mbappe with MATT LAFLEUR, LaFleur blows a lead vs Netanyahu. Choke turf, configs/d1224_t6_lafleur_netanyahu.json, face library/nfl/players/gb_matt-lafleur.png (Packers.com photo), scheduled 6:15 PM on SBB, Buffer 6b2d42269b795f9a8dacc085. Do not make Mbappe vs Netanyahu unless Carter asks again. HF MP3s for #220 Baker and #221 Brunson are in Downloads (ElevenLabs 15_47_48 and 15_50_40).",
+   "Netanyahu daily PPC opponent Dec 24: Gordon Ramsay (Carter's photo, library/people/gordon-ramsay.png). Next opponent needed (unused Downloads photo: elon.jpg, skipped as a political figure; ask Carter)."
   ]
  },
  "ppc_posts": [
@@ -2609,6 +2758,96 @@
    "slot": "8:30",
    "matchup": "fastfood_royale",
    "buffer_id": "6b2be3443719547220064379",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "11:20",
+   "format": "turf",
+   "matchup": "Tom Holland vs Tobey",
+   "winner": "TOM HOLLAND, fair",
+   "buffer_id": "6b2d43cc61e424a9f8a1f3bd",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "11:45",
+   "format": "exit royale",
+   "matchup": "Countries 8 (Israel in)",
+   "winner": "CANADA, random pick (fair third)",
+   "buffer_id": "6b2d47fda2e9933895f200f5",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "1:15",
+   "format": "turf4",
+   "matchup": "Streaming: Netflix, YouTube, Paramount+",
+   "winner": "PARAMOUNT+, fair",
+   "buffer_id": "6b2d4ad3780f48bf2a6dbd14",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "2:45",
+   "format": "sword royale",
+   "matchup": "Villain royale 7",
+   "winner": "DOOM, fair",
+   "buffer_id": "6b2d4ad4780f48bf2a6dbd1d",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "4:15",
+   "format": "ring break (new on PPC)",
+   "matchup": "SpongeBob vs Patrick",
+   "winner": "SPONGEBOB",
+   "buffer_id": "6b2d4df8bc1a406ff0ae33f9",
+   "experiment": true
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "5:45",
+   "format": "paint war",
+   "matchup": "Coke vs Pepsi",
+   "winner": "COKE",
+   "buffer_id": "6b2d5175a2e9933895f5abc7",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "7:15",
+   "format": "turf",
+   "matchup": "Netanyahu vs Gordon Ramsay",
+   "winner": "NETANYAHU, fair",
+   "buffer_id": "6b2d5360bc1a406ff0b068c2",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "8:30",
+   "format": "exit royale",
+   "matchup": "Soccer stars 8",
+   "winner": "MBAPPE, random pick",
+   "buffer_id": "6b2d553e61e424a9f8a8c2da",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "9:45",
+   "format": "turf4",
+   "matchup": "Hogwarts 4",
+   "winner": "NEVILLE, fair",
+   "buffer_id": "6b2d53617d6a8c0c2280e53f",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "11:00",
+   "format": "turf",
+   "matchup": "Apple vs Samsung",
+   "winner": "SAMSUNG, fair",
+   "buffer_id": "6b2d51779b795f9a8db20789",
    "experiment": false
   }
  ]
