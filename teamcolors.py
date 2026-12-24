@@ -17,10 +17,15 @@ NBA = {  # official primary, secondary
 }
 TABLE = {"nfl": {k: (v[1], v[2]) for k, v in NFL.items()}, "nba": NBA}
 def _rgb(h): h = h.lstrip("#"); return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
+def lum(h):
+    c = [x / 255 for x in _rgb(h)]; c = [x / 12.92 if x <= .04045 else ((x + .055) / 1.055) ** 2.4 for x in c]
+    return .2126 * c[0] + .7152 * c[1] + .0722 * c[2]
 def pick(league, team):
     p, s = TABLE[league][team]
-    return s if max(_rgb(p)) < 50 else p   # near-black primary (Bears navy, Raiders, Nets...) -> official secondary
-OFFICIAL = {_rgb(c) for l in TABLE for t in TABLE[l] for c in TABLE[l][t] if max(_rgb(c)) >= 50}
+    # too dark to read on the dark background (navy like Seahawks/Patriots, black like Raiders/Nets) -> the official secondary.
+    # Packers green (lum .033) stays green on purpose (Carter, Dec 23).
+    return s if lum(p) < .03 and lum(s) > lum(p) else p
+OFFICIAL = {_rgb(c) for l in TABLE for t in TABLE[l] for c in TABLE[l][t] if lum(c) >= .03}
 PAT = re.compile(r"library/(nfl|nba)/(?:logos|players)/([a-z]+)(?:_|\.png)")
 def _dist(a, b): return sum((x - y) ** 2 for x, y in zip(_rgb(a), _rgb(b))) ** .5
 def fix(o, seen=None):
@@ -33,7 +38,7 @@ def fix(o, seen=None):
                     lg, tm = m.group(1), m.group(2); c = pick(lg, tm)
                     if any(_dist(c, x) < 80 for x in seen):   # two teams too alike (Cowboys vs Giants): use the official secondary
                         p, s2 = TABLE[lg][tm]; alt = s2 if c == p else p
-                        if max(_rgb(alt)) >= 50: c = alt
+                        if lum(alt) >= .03: c = alt
                     o["color"] = c; seen.append(c); break
         for v in o.values(): fix(v, seen)
     elif isinstance(o, list):
