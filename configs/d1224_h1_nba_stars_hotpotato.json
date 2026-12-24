@@ -1,0 +1,65 @@
+{
+ "title": "NBA STARS HOT POTATO: WHO SURVIVES?",
+ "seed": 24104,
+ "end_line": "WHO'S THE BEST IN THE NBA? COMMENT IT",
+ "style": "sbb",
+ "bg": "court",
+ "players": [
+  {
+   "kind": "player",
+   "name": "LUKA",
+   "img": "library/nba/players/lal_luka-doncic.png",
+   "color": "#552583",
+   "win_text": "LUKA WINS!",
+   "logo_bg": "library/nba/logos/lal.png"
+  },
+  {
+   "kind": "player",
+   "name": "JOKIC",
+   "img": "library/nba/players/den_nikola-jokic.png",
+   "color": "#0E2240",
+   "win_text": "JOKIC WINS!",
+   "logo_bg": "library/nba/logos/den.png"
+  },
+  {
+   "kind": "player",
+   "name": "SHAI",
+   "img": "library/nba/players/okc_shai-gilgeous-alexander.png",
+   "color": "#007AC1",
+   "win_text": "SHAI WINS!",
+   "logo_bg": "library/nba/logos/okc.png"
+  },
+  {
+   "kind": "player",
+   "name": "GIANNIS",
+   "img": "library/nba/players/mia_giannis-antetokounmpo.png",
+   "color": "#98002E",
+   "win_text": "GIANNIS WINS!",
+   "logo_bg": "library/nba/logos/mia.png"
+  },
+  {
+   "kind": "player",
+   "name": "CURRY",
+   "img": "library/nba/players/gsw_stephen-curry.png",
+   "color": "#FFC72C",
+   "win_text": "CURRY WINS!",
+   "logo_bg": "library/nba/logos/gsw.png"
+  },
+  {
+   "kind": "player",
+   "name": "WEMBY",
+   "img": "library/nba/players/sas_victor-wembanyama.png",
+   "color": "#C4CED4",
+   "win_text": "WEMBY WINS!",
+   "logo_bg": "library/nba/logos/sas.png"
+  },
+  {
+   "kind": "player",
+   "name": "LEBRON",
+   "img": "library/nba/players/phi_lebron-james.png",
+   "color": "#ED174C",
+   "win_text": "LEBRON WINS!",
+   "logo_bg": "library/nba/logos/phi.png"
+  }
+ ]
+}
