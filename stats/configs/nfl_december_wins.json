@@ -1,0 +1,144 @@
+{
+ "title": "MOST DECEMBER WINS",
+ "subtitle": "BY TEAM SINCE 2000",
+ "note": "REGULAR SEASON GAMES PLAYED IN DECEMBER, THROUGH WEEK 15",
+ "end_line": "WHO GETS HOT IN DECEMBER?",
+ "source": "nflverse game results, December games 2000 to 2026 Week 15",
+ "label_mode": "cumulative",
+ "csv": "stats/data/nfl_december_wins.csv",
+ "looks": {
+  "Ravens": [
+   [
+    2003.0,
+    "4B35A8",
+    "library/nfl/logos/bal.png"
+   ]
+  ],
+  "Raiders": [
+   [
+    2003.0,
+    "7C858C",
+    "library/nfl/logos/lv.png"
+   ]
+  ],
+  "Eagles": [
+   [
+    2003.0,
+    "0A6570",
+    "library/nfl/logos/phi.png"
+   ]
+  ],
+  "Seahawks": [
+   [
+    2003.0,
+    "3F8F2A",
+    "library/nfl/logos/sea.png"
+   ]
+  ],
+  "Patriots": [
+   [
+    2003.0,
+    "34589C",
+    "library/nfl/logos/ne.png"
+   ]
+  ],
+  "Buccaneers": [
+   [
+    2003.0,
+    "C41230",
+    "library/nfl/logos/tb.png"
+   ]
+  ],
+  "Dolphins": [
+   [
+    2003.0,
+    "008E97",
+    "library/nfl/logos/mia.png"
+   ]
+  ],
+  "Packers": [
+   [
+    2003.0,
+    "2F7050",
+    "library/nfl/logos/gb.png"
+   ]
+  ],
+  "Titans": [
+   [
+    2003.0,
+    "4B92DB",
+    "library/nfl/logos/ten.png"
+   ]
+  ],
+  "Broncos": [
+   [
+    2003.0,
+    "E0500F",
+    "library/nfl/logos/den.png"
+   ]
+  ],
+  "49ers": [
+   [
+    2003.0,
+    "B01010",
+    "library/nfl/logos/sf.png"
+   ]
+  ],
+  "Rams": [
+   [
+    2003.0,
+    "2456C4",
+    "library/nfl/logos/lar.png"
+   ]
+  ],
+  "Giants": [
+   [
+    2003.0,
+    "2648B0",
+    "library/nfl/logos/nyg.png"
+   ]
+  ],
+  "Chargers": [
+   [
+    2003.0,
+    "0080C6",
+    "library/nfl/logos/lac.png"
+   ]
+  ],
+  "Panthers": [
+   [
+    2003.0,
+    "0085CA",
+    "library/nfl/logos/car.png"
+   ]
+  ],
+  "Bears": [
+   [
+    2003.0,
+    "C8541A",
+    "library/nfl/logos/chi.png"
+   ]
+  ],
+  "Steelers": [
+   [
+    2003.0,
+    "B88A10",
+    "library/nfl/logos/pit.png"
+   ]
+  ],
+  "Colts": [
+   [
+    2003.0,
+    "1F5CB0",
+    "library/nfl/logos/ind.png"
+   ]
+  ],
+  "Chiefs": [
+   [
+    2003.0,
+    "D01C33",
+    "library/nfl/logos/kc.png"
+   ]
+  ]
+ }
+}
