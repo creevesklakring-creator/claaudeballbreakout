@@ -33,6 +33,9 @@ def sim(cfg, seed):
     v = np.stack([np.cos(th), np.sin(th)], 1) * SP
     fuse = cfg.get("fuse", 64.0 / (N - 1)) * FPS
     al = np.ones(N, bool); hold = -1; last = -1; t = fuse
+    # EVERY new touch with the holder passes the bomb (default). Optional "passback_sec" blocks pass-backs for that long and shows it on screen (Carter, Dec 24: with 2 left, the old rule blocked the
+    # pass-back FOREVER, so Lamar was touched 7 times and the bomb never moved). "blocked" logs every touch that did not pass.
+    PB = int(cfg.get("passback_sec", 0) * FPS); pf = -10 ** 9
     bp = np.array([CX, CY], float); a0 = rng.uniform(0, 2 * np.pi); bv = np.array([math.cos(a0), math.sin(a0)]) * SP; BR = 34
     F, ev, touch, f = [], [], set(), 0
     while al.sum() > 1 and f < 130 * FPS:
@@ -52,7 +55,7 @@ def sim(cfg, seed):
                     if u > 0: bv -= 2 * u * n
                     bp = (CX, CY) + n * (RA - BR)
                 for i in np.where(al)[0]:
-                    if np.hypot(*(p[i] - bp)) < R + BR: hold = i; last = -1; t = fuse; ev.append((f, "grab", i)); break
+                    if np.hypot(*(p[i] - bp)) < R + BR: hold = i; last = -1; pf = -10 ** 9; t = fuse; ev.append((f, "grab", i)); break
             now = set(); I = np.where(al)[0]
             for a in range(len(I)):
                 for b in range(a + 1, len(I)):
@@ -63,13 +66,14 @@ def sim(cfg, seed):
                         if u < 0: v[i] += u * n; v[j] -= u * n; ev.append((f, "hit", i))
                         if (i, j) not in touch and hold in (i, j):
                             o = j if hold == i else i
-                            if o != last: last, hold = hold, o; ev.append((f, "pass", o, last))
+                            if o != last or f - pf >= PB: last, hold = hold, o; pf = f; ev.append((f, "pass", o, last))
+                            else: ev.append((f, "blocked", o))
             touch = now; v = v / np.linalg.norm(v, axis=1, keepdims=True) * SP
         if hold >= 0:
             t -= 1
             if t <= 0:
                 al[hold] = False; ev.append((f, "boom", hold, tuple(p[hold]))); bp = np.array([CX, CY], float)
-                a0 = rng.uniform(0, 2 * np.pi); bv = np.array([math.cos(a0), math.sin(a0)]) * SP; hold = -1; last = -1; t = fuse
+                a0 = rng.uniform(0, 2 * np.pi); bv = np.array([math.cos(a0), math.sin(a0)]) * SP; hold = -1; last = -1; pf = -10 ** 9; t = fuse
         F.append((p.copy(), al.copy(), hold, t / FPS, bp.copy(), R)); f += 1
     return F, ev, int(np.where(al)[0][0]), fuse / FPS
 def main(cfg, out):
@@ -77,7 +81,11 @@ def main(cfg, out):
         F, ev, win, FU = sim(cfg, s)
         passes = sum(1 for e in ev if e[1] == "pass"); n = len(cfg["players"])
         if 68 <= len(F) / FPS <= 84 and passes >= 5 * n: break
-    print("seed", s, "winner", cfg["players"][win]["name"], round(len(F) / FPS + 5, 1), "passes", passes)
+    PB = int(cfg.get("passback_sec", 0) * FPS); lastpass = {}
+    for e in ev:
+        if e[1] == "pass": lastpass = {"f": e[0]}
+        if e[1] == "blocked": assert e[0] - lastpass.get("f", -10 ** 9) < PB, "a touch on the bomb holder did not pass the bomb"
+    print("seed", s, "winner", cfg["players"][win]["name"], round(len(F) / FPS + 5, 1), "passes", passes, "blocked", sum(e[1] == "blocked" for e in ev))
     pl = cfg["players"]; R = F[0][5]; OUT = 5 * FPS
     # STYLE (Carter, Dec 23): on Sports Ball Breakout set "style": "sbb" (+ "bg": "court" or "field") so the font and colors
     # match the other SBB videos: Lilita One, gold #FFD43B title, white rules, dark header with red line, court/field floor.
@@ -123,7 +131,7 @@ def main(cfg, out):
         if danger: c.set_source_rgba(1, .1, .15, .10 + .10 * math.sin(f * .9)); c.paint()
         text(c, W / 2, 215, cfg["title"], 60 if sbb else 66, TITLE, maxw=840 if sbb else 900, font=FT, stroke=8 if sbb else 5)
         text(c, W / 2, 285, "TOUCH SOMEONE = THE BOMB JUMPS TO THEM  |  HOLD IT AT 0 = OUT", 30, (1, 1, 1) if sbb else (.92, .92, 1), maxw=840 if sbb else 900, font=FT, stroke=6 if sbb else 0)
-        text(c, W / 2, 322, "NO INSTANT PASS-BACKS", 24, SUB, font=FT, stroke=4 if sbb else 0)
+        if cfg.get("passback_sec"): text(c, W / 2, 322, f"NO PASS-BACK FOR {cfg['passback_sec']:g} SEC", 24, SUB, font=FT, stroke=4 if sbb else 0)
         k = len(pl); gap = min(116, 920 / k)
         for i in range(k):
             x = W / 2 + (i - (k - 1) / 2) * gap; c.set_source_surface(mini[i], x - 36, 352); c.paint_with_alpha(1 if al[i] else .22)
