@@ -62,7 +62,8 @@ VARIETY RULE (Carter, Dec 9, he was frustrated: "all I've seen is 2 different fo
 - weapon60.py: set `"winner": true` on a player to require that winner, and `"out_first": true` to require that player be knocked out first. Both only pick which seed is used; physics is never changed. Conference logos (SEC, Big Ten, Big 12, ACC) are in `library/logos/conf/`.
 - Sounds: `library/sounds/oof.wav` (Roblox oof) and `library/sounds/wilhelm.wav` are Carter's real files, committed Dec 8. Keep them in the repo.
 - Winner banner grammar: set `"win_text"` on every player/team spec ("INDIANA WINS!", "PACKERS WIN!"). Logo balls default to "WIN", which is wrong for schools and cities.
-- NFL players: add `logo_bg` (team logo behind face). Colors: team colors, bright enough to read on dark backgrounds, and the two sides clearly different.
+- NFL players: add `logo_bg` (team logo behind face).
+- TEAM COLORS ARE EXACT (Carter, Dec 23: "if you put Jordan Love, make sure it's actually Packers green... color match it to the actual colors the team uses"). teamcolors.py does this automatically for every renderer: any ball whose img or logo_bg is an NFL/NBA team file gets the official primary color (official secondary only if the primary is near-black, like Bears navy, or if it would look the same as the other team's color, like Cowboys vs Giants). The renderers no longer lighten these. Don't hand-pick brighter shades; put "keep_color": true on a spec only for a real reason (and never for a team). Soccer/other teams: look up the club's official hex and use it.
 
 ## 3. Hard rules (Carter's, non-negotiable)
 - NEVER post a real person as a name ball (Carter, Dec 9: "don't ever do that Bad Bunny thing without a picture, it looks terrible"). A real person is ALWAYS their face. If there is no PNG in library/, ask Carter for it in the morning message and leave that video out until he sends it. Applies to both pages.

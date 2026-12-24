@@ -7,6 +7,7 @@ Everyone moves at the same speed; winner comes only from the seed. Usage: python
 """
 import sys, os, json, math, numpy as np, cairo
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import ppc, kit
 from kit import Vid, new, text, W, H, FPS
 CX, CY, RA = 540, 1080, 480
@@ -192,4 +193,4 @@ def main(cfg, out):
             text(c, W / 2, 1680, cfg.get("end_line", "WHO SHOULD BE IN NEXT? COMMENT IT"), 46, ENDC, maxw=840 if sbb else 900, font=FT, stroke=6 if sbb else 5)
         v.add(sf)
     v.close(snd)
-if __name__ == "__main__": main(json.load(open(sys.argv[1])), sys.argv[2])
+if __name__ == "__main__": main(__import__('teamcolors').load(sys.argv[1]), sys.argv[2])

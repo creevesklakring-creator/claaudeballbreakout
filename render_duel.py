@@ -26,6 +26,10 @@ def hexc(h, a=255):
 
 
 def lighten(c, f):
+    try:
+        from teamcolors import OFFICIAL
+        if tuple(c[:3]) in OFFICIAL: return tuple(c[:3]) + (255,)   # real team colors stay exact (Carter, Dec 23)
+    except ImportError: pass
     return tuple(int(v + (255 - v) * f) for v in c[:3]) + (255,)
 
 

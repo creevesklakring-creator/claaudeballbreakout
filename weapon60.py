@@ -314,4 +314,4 @@ def main(cfg, out):
 
 
 if __name__ == "__main__":
-    main(json.load(open(sys.argv[1])), sys.argv[2])
+    main(__import__('teamcolors').load(sys.argv[1]), sys.argv[2])

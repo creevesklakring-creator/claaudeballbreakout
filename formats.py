@@ -3258,7 +3258,7 @@ FORMATS_EXTRA["string_cut"] = string_cut
 
 
 if __name__ == "__main__":
-    cfg = json.load(open(sys.argv[1]))
+    cfg = __import__('teamcolors').load(sys.argv[1])
     if cfg.get("duration"):
         DUR = int(cfg["duration"]); NF = FPS * DUR; TS = DUR / 60
     fn = {"paint_war": paint_war, "ring_escape": ring_escape, "plinko": plinko, "battle_royale": battle_royale, **FORMATS_EXTRA}[cfg["format"]]
