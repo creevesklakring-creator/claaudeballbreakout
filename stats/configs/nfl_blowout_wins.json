@@ -1,0 +1,144 @@
+{
+ "title": "MOST BLOWOUT WINS",
+ "subtitle": "BY TEAM SINCE 2000",
+ "note": "REGULAR SEASON WINS BY 21 OR MORE, THROUGH WEEK 15",
+ "end_line": "WHO RUNS UP THE SCORE?",
+ "source": "nflverse game results, 2000 to 2026 Week 15",
+ "label_mode": "cumulative",
+ "csv": "stats/data/nfl_blowout_wins.csv",
+ "looks": {
+  "Patriots": [
+   [
+    2003.0,
+    "34589C",
+    "library/nfl/logos/ne.png"
+   ]
+  ],
+  "Saints": [
+   [
+    2003.0,
+    "A88F55",
+    "library/nfl/logos/no.png"
+   ]
+  ],
+  "Broncos": [
+   [
+    2003.0,
+    "E0500F",
+    "library/nfl/logos/den.png"
+   ]
+  ],
+  "Ravens": [
+   [
+    2003.0,
+    "4B35A8",
+    "library/nfl/logos/bal.png"
+   ]
+  ],
+  "Colts": [
+   [
+    2003.0,
+    "1F5CB0",
+    "library/nfl/logos/ind.png"
+   ]
+  ],
+  "Packers": [
+   [
+    2003.0,
+    "2F7050",
+    "library/nfl/logos/gb.png"
+   ]
+  ],
+  "Chargers": [
+   [
+    2003.0,
+    "0080C6",
+    "library/nfl/logos/lac.png"
+   ]
+  ],
+  "Raiders": [
+   [
+    2003.0,
+    "7C858C",
+    "library/nfl/logos/lv.png"
+   ]
+  ],
+  "Eagles": [
+   [
+    2003.0,
+    "0A6570",
+    "library/nfl/logos/phi.png"
+   ]
+  ],
+  "Rams": [
+   [
+    2003.0,
+    "2456C4",
+    "library/nfl/logos/lar.png"
+   ]
+  ],
+  "Cowboys": [
+   [
+    2003.0,
+    "2F5FA8",
+    "library/nfl/logos/dal.png"
+   ]
+  ],
+  "Dolphins": [
+   [
+    2003.0,
+    "008E97",
+    "library/nfl/logos/mia.png"
+   ]
+  ],
+  "Bills": [
+   [
+    2003.0,
+    "1C55C0",
+    "library/nfl/logos/buf.png"
+   ]
+  ],
+  "Bears": [
+   [
+    2003.0,
+    "C8541A",
+    "library/nfl/logos/chi.png"
+   ]
+  ],
+  "Chiefs": [
+   [
+    2003.0,
+    "D01C33",
+    "library/nfl/logos/kc.png"
+   ]
+  ],
+  "Steelers": [
+   [
+    2003.0,
+    "B88A10",
+    "library/nfl/logos/pit.png"
+   ]
+  ],
+  "49ers": [
+   [
+    2003.0,
+    "B01010",
+    "library/nfl/logos/sf.png"
+   ]
+  ],
+  "Buccaneers": [
+   [
+    2003.0,
+    "C41230",
+    "library/nfl/logos/tb.png"
+   ]
+  ],
+  "Seahawks": [
+   [
+    2003.0,
+    "3F8F2A",
+    "library/nfl/logos/sea.png"
+   ]
+  ]
+ }
+}

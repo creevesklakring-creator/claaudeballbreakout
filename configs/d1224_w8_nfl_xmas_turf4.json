@@ -1,0 +1,44 @@
+{
+ "title": "NFL CHRISTMAS: WHO WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHO WINS CHRISTMAS? COMMENT IT",
+ "seed": 24850,
+ "tries": 300,
+ "song": "sfx_pop",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "PACKERS",
+   "img": "library/nfl/logos/gb.png",
+   "color": "#FFFFFF",
+   "win_text": "PACKERS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "BEARS",
+   "img": "library/nfl/logos/chi.png",
+   "color": "#FFFFFF",
+   "win_text": "BEARS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "BILLS",
+   "img": "library/nfl/logos/buf.png",
+   "color": "#FFFFFF",
+   "win_text": "BILLS WIN!",
+   "winner": true
+  },
+  {
+   "kind": "logo",
+   "name": "SEAHAWKS",
+   "img": "library/nfl/logos/sea.png",
+   "color": "#FFFFFF",
+   "win_text": "SEAHAWKS WIN!"
+  }
+ ],
+ "bg": "field"
+}

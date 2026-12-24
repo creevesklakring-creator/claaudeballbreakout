@@ -7,8 +7,8 @@
  "play_sec": 66,
  "ball_r": 80,
  "speed": 9.5,
- "seed": 24500,
- "tries": 6000,
+ "seed": 25600,
+ "tries": 1500,
  "song": "sfx_drop",
  "left": {
   "kind": "player",
@@ -26,6 +26,5 @@
   "logo_bg": "library/nfl/logos/jax.png",
   "win_text": "LAWRENCE WINS!"
  },
- "min_td": 3,
- "choke": "left"
+ "min_td": 3
 }
