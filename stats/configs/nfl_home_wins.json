@@ -1,0 +1,165 @@
+{
+ "title": "MOST HOME WINS",
+ "subtitle": "BY TEAM SINCE 2000",
+ "note": "REGULAR SEASON HOME WINS, THROUGH WEEK 15",
+ "end_line": "WHO HAS THE TOUGHEST STADIUM?",
+ "source": "nflverse game results, 2000 to 2026 Week 15",
+ "label_mode": "cumulative",
+ "csv": "stats/data/nfl_home_wins.csv",
+ "looks": {
+  "Ravens": [
+   [
+    2003.0,
+    "4B35A8",
+    "library/nfl/logos/bal.png"
+   ]
+  ],
+  "Raiders": [
+   [
+    2003.0,
+    "7C858C",
+    "library/nfl/logos/lv.png"
+   ]
+  ],
+  "Colts": [
+   [
+    2003.0,
+    "1F5CB0",
+    "library/nfl/logos/ind.png"
+   ]
+  ],
+  "Eagles": [
+   [
+    2003.0,
+    "0A6570",
+    "library/nfl/logos/phi.png"
+   ]
+  ],
+  "Seahawks": [
+   [
+    2003.0,
+    "3F8F2A",
+    "library/nfl/logos/sea.png"
+   ]
+  ],
+  "Patriots": [
+   [
+    2003.0,
+    "34589C",
+    "library/nfl/logos/ne.png"
+   ]
+  ],
+  "Cardinals": [
+   [
+    2003.0,
+    "B0203F",
+    "library/nfl/logos/ari.png"
+   ]
+  ],
+  "Buccaneers": [
+   [
+    2003.0,
+    "C41230",
+    "library/nfl/logos/tb.png"
+   ]
+  ],
+  "Dolphins": [
+   [
+    2003.0,
+    "008E97",
+    "library/nfl/logos/mia.png"
+   ]
+  ],
+  "Packers": [
+   [
+    2003.0,
+    "2F7050",
+    "library/nfl/logos/gb.png"
+   ]
+  ],
+  "Titans": [
+   [
+    2003.0,
+    "4B92DB",
+    "library/nfl/logos/ten.png"
+   ]
+  ],
+  "Vikings": [
+   [
+    2003.0,
+    "5F35A0",
+    "library/nfl/logos/min.png"
+   ]
+  ],
+  "49ers": [
+   [
+    2003.0,
+    "B01010",
+    "library/nfl/logos/sf.png"
+   ]
+  ],
+  "Rams": [
+   [
+    2003.0,
+    "2456C4",
+    "library/nfl/logos/lar.png"
+   ]
+  ],
+  "Cowboys": [
+   [
+    2003.0,
+    "2F5FA8",
+    "library/nfl/logos/dal.png"
+   ]
+  ],
+  "Falcons": [
+   [
+    2003.0,
+    "C8102E",
+    "library/nfl/logos/atl.png"
+   ]
+  ],
+  "Saints": [
+   [
+    2003.0,
+    "A88F55",
+    "library/nfl/logos/no.png"
+   ]
+  ],
+  "Chargers": [
+   [
+    2003.0,
+    "0080C6",
+    "library/nfl/logos/lac.png"
+   ]
+  ],
+  "Bears": [
+   [
+    2003.0,
+    "C8541A",
+    "library/nfl/logos/chi.png"
+   ]
+  ],
+  "Steelers": [
+   [
+    2003.0,
+    "B88A10",
+    "library/nfl/logos/pit.png"
+   ]
+  ],
+  "Broncos": [
+   [
+    2003.0,
+    "E0500F",
+    "library/nfl/logos/den.png"
+   ]
+  ],
+  "Chiefs": [
+   [
+    2003.0,
+    "D01C33",
+    "library/nfl/logos/kc.png"
+   ]
+  ]
+ }
+}
