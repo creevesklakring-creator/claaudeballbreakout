@@ -365,7 +365,7 @@ def paint_war(cfg, out):
             dd.rounded_rectangle((min(bx1 - 40, mid), by + 6, bx1 - 6, by + 64), 29, fill=tuple(pcols[1]) + (255,))
             text(dd, (bx0 + 110, by + 35), f"{p0:.0f}%", 44, WHITE, stroke=5)
             text(dd, (bx1 - 110, by + 35), f"{p1:.0f}%", 44, WHITE, stroke=5)
-            text(dd, (W // 2, 610), "MOST TURF WINS | 0:%02d" % max(0, math.ceil((END - f) / FPS)), 42, GOLD, stroke=5)
+            text(dd, (W // 2, 610), "MOST TURF WINS | %d:%02d" % divmod(max(0, math.ceil((END - f) / FPS)), 60), 42, GOLD, stroke=5)
         else:
             win_banner(dd, f, END + 15, sides[winner], cfg["end_line"])
         for i in range(2):
