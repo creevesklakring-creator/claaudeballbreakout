@@ -1,0 +1,34 @@
+{
+ "title": "LAFLEUR vs NETANYAHU: WHO WINS?",
+ "end_line": "LAFLEUR OR NETANYAHU? COMMENT IT",
+ "winner": "right",
+ "seed": 24611,
+ "song": "sfx_tap",
+ "left": {
+  "kind": "player",
+  "name": "LAFLEUR",
+  "img": "library/nfl/players/gb_matt-lafleur.png",
+  "color": "#FFB612",
+  "win_text": "LAFLEUR WINS!",
+  "keep_color": true
+ },
+ "right": {
+  "kind": "player",
+  "name": "NETANYAHU",
+  "img": "library/people/netanyahu.png",
+  "color": "#2F6FD6",
+  "win_text": "NETANYAHU WINS!"
+ },
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "tries": 3000,
+ "win_share": [
+  0.52,
+  0.6
+ ],
+ "choke": "left"
+}
