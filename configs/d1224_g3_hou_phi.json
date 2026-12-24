@@ -1,0 +1,40 @@
+{
+ "format": "puck_goal",
+ "theme": "football",
+ "info": "TEXANS @ EAGLES | TONIGHT 8:15 ET",
+ "rule_line": "THROUGH THE GAP = TOUCHDOWN",
+ "end_line": "TEXANS OR EAGLES? COMMENT IT",
+ "seed": 24300,
+ "period_sec": 14.5,
+ "goals": [
+  [
+   0
+  ],
+  [
+   1
+  ],
+  [
+   0
+  ],
+  [
+   1,
+   0
+  ]
+ ],
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "TEXANS",
+   "img": "library/nfl/logos/hou.png",
+   "color": "#FFFFFF",
+   "win_text": "TEXANS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "EAGLES",
+   "img": "library/nfl/logos/phi.png",
+   "color": "#FFFFFF",
+   "win_text": "EAGLES WIN!"
+  }
+ ]
+}

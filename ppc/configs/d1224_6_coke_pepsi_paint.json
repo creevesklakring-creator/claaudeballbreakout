@@ -1,0 +1,25 @@
+{
+ "format": "paint_war",
+ "title": "COKE vs PEPSI: WHO WINS?",
+ "rules": "WHATEVER YOU ROLL OVER IS YOURS | MOST PAINT AT 0:00 WINS",
+ "end_line": "COKE OR PEPSI? COMMENT IT",
+ "bg": "plain",
+ "seed": 62900,
+ "winner": "left",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "left": {
+  "kind": "brand",
+  "brand": "Coca-Cola",
+  "name": "COKE",
+  "color": "#E41E2B",
+  "win_text": "COKE WINS!"
+ },
+ "right": {
+  "kind": "brand",
+  "brand": "Pepsi",
+  "name": "PEPSI",
+  "color": "#1E5BC6",
+  "win_text": "PEPSI WINS!"
+ }
+}

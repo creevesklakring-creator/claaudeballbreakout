@@ -1,0 +1,28 @@
+{
+ "title": "APPLE vs SAMSUNG: WHO WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST AT 0:00 WINS",
+ "end_line": "IPHONE OR GALAXY? COMMENT IT",
+ "seed": 63300,
+ "tries": 300,
+ "song": "sfx_pop",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 92,
+ "speed": 9.5,
+ "winner": "any",
+ "bg": "plain",
+ "left": {
+  "kind": "brand",
+  "brand": "Apple",
+  "name": "APPLE",
+  "color": "#E6E6E6",
+  "win_text": "APPLE WINS!"
+ },
+ "right": {
+  "kind": "brand",
+  "brand": "Samsung",
+  "name": "SAMSUNG",
+  "color": "#1E5BC6",
+  "win_text": "SAMSUNG WINS!"
+ }
+}

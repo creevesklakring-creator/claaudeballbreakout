@@ -1,0 +1,78 @@
+{
+ "format": "exit_royale",
+ "duration": 80,
+ "title": "WHICH SOCCER STAR SURVIVES?",
+ "rules": "GO THROUGH THE EXIT AND YOU'RE OUT | LAST ONE INSIDE WINS",
+ "end_line": "WHO'S THE BEST IN THE WORLD? COMMENT IT",
+ "bg": "plain",
+ "seed": 63100,
+ "tries": 800,
+ "ring_color": "#FF4FD8",
+ "teams": [
+  {
+   "kind": "face",
+   "img": "library/pop/lionel-messi.png",
+   "name": "MESSI",
+   "color": "#75AADB",
+   "win_text": "MESSI WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/cristiano-ronaldo.png",
+   "name": "RONALDO",
+   "color": "#E8112D",
+   "win_text": "RONALDO WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/kylian-mbappe.png",
+   "name": "MBAPPE",
+   "color": "#1E3FAF",
+   "win_text": "MBAPPE WINS!",
+   "real": true,
+   "winner": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/erling-haaland.png",
+   "name": "HAALAND",
+   "color": "#6CABDD",
+   "win_text": "HAALAND WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/vinicius-jr.png",
+   "name": "VINI JR",
+   "color": "#FEBE10",
+   "win_text": "VINI JR WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/jude-bellingham.png",
+   "name": "BELLINGHAM",
+   "color": "#FFFFFF",
+   "win_text": "BELLINGHAM WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/lamine-yamal.png",
+   "name": "YAMAL",
+   "color": "#A50044",
+   "win_text": "YAMAL WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/ousmane-dembele.png",
+   "name": "DEMBELE",
+   "color": "#004170",
+   "win_text": "DEMBELE WINS!",
+   "real": true
+  }
+ ]
+}

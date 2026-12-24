@@ -1,0 +1,31 @@
+{
+ "title": "JAGUARS @ COWBOYS | SUN 8:20 ET",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "DAK OR LAWRENCE? COMMENT IT",
+ "winner": "right",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 24500,
+ "tries": 6000,
+ "song": "sfx_drop",
+ "left": {
+  "kind": "player",
+  "name": "DAK",
+  "img": "library/nfl/players/dal_dak-prescott.png",
+  "color": "#FFFFFF",
+  "logo_bg": "library/nfl/logos/dal.png",
+  "win_text": "DAK WINS!"
+ },
+ "right": {
+  "kind": "player",
+  "name": "LAWRENCE",
+  "img": "library/nfl/players/jax_trevor-lawrence.png",
+  "color": "#FFFFFF",
+  "logo_bg": "library/nfl/logos/jax.png",
+  "win_text": "LAWRENCE WINS!"
+ },
+ "min_td": 3,
+ "choke": "left"
+}

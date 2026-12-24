@@ -1,0 +1,28 @@
+{
+ "title": "PATRIOTS @ JETS | SUN 1:00 ET",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "PATRIOTS OR JETS? COMMENT IT",
+ "winner": "right",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 25000,
+ "tries": 1500,
+ "song": "sfx_tap",
+ "left": {
+  "kind": "logo",
+  "name": "PATRIOTS",
+  "img": "library/nfl/logos/ne.png",
+  "color": "#FFFFFF",
+  "win_text": "PATRIOTS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "JETS",
+  "img": "library/nfl/logos/nyj.png",
+  "color": "#FFFFFF",
+  "win_text": "JETS WIN!"
+ },
+ "min_td": 3
+}

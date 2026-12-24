@@ -1,0 +1,36 @@
+{
+ "title": "WHICH STREAMING APP WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHAT DO YOU WATCH MOST? COMMENT IT",
+ "seed": 62650,
+ "tries": 300,
+ "song": "sfx_pop",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "teams": [
+  {
+   "kind": "brand",
+   "brand": "Netflix",
+   "name": "NETFLIX",
+   "color": "#E50914",
+   "win_text": "NETFLIX WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "YouTube",
+   "name": "YOUTUBE",
+   "color": "#FFFFFF",
+   "win_text": "YOUTUBE WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Paramount+",
+   "name": "PARAMOUNT+",
+   "color": "#0064FF",
+   "win_text": "PARAMOUNT+ WINS!"
+  }
+ ],
+ "bg": "plain"
+}

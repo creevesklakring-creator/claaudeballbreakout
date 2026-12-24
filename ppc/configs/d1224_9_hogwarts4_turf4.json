@@ -1,0 +1,47 @@
+{
+ "title": "WHICH HOGWARTS STUDENT WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHO'S YOUR FAVORITE? COMMENT IT",
+ "seed": 63200,
+ "tries": 300,
+ "song": "sfx_chime",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "teams": [
+  {
+   "kind": "face",
+   "img": "library/pop/harry.png",
+   "name": "HARRY",
+   "color": "#C8102E",
+   "win_text": "HARRY WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/hermione.png",
+   "name": "HERMIONE",
+   "color": "#B65CFF",
+   "win_text": "HERMIONE WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/ron.png",
+   "name": "RON",
+   "color": "#FF8C1A",
+   "win_text": "RON WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/neville.png",
+   "name": "NEVILLE",
+   "color": "#2FA84F",
+   "win_text": "NEVILLE WINS!",
+   "real": true
+  }
+ ],
+ "bg": "plain"
+}

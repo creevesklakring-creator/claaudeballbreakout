@@ -1,0 +1,70 @@
+{
+ "format": "exit_royale",
+ "duration": 80,
+ "title": "WHICH COUNTRY SURVIVES?",
+ "rules": "GO THROUGH THE EXIT AND YOU'RE OUT | LAST ONE INSIDE WINS",
+ "end_line": "WHICH COUNTRY SHOULD BE NEXT? COMMENT IT",
+ "bg": "plain",
+ "seed": 62500,
+ "tries": 800,
+ "ring_color": "#FF4FD8",
+ "teams": [
+  {
+   "kind": "flag",
+   "code": "il",
+   "name": "ISRAEL",
+   "color": "#2F6FD6",
+   "win_text": "ISRAEL WINS!"
+  },
+  {
+   "kind": "flag",
+   "code": "us",
+   "name": "USA",
+   "color": "#C8102E",
+   "win_text": "USA WINS!"
+  },
+  {
+   "kind": "flag",
+   "code": "br",
+   "name": "BRAZIL",
+   "color": "#2FA84F",
+   "win_text": "BRAZIL WINS!"
+  },
+  {
+   "kind": "flag",
+   "code": "jp",
+   "name": "JAPAN",
+   "color": "#FFFFFF",
+   "win_text": "JAPAN WINS!"
+  },
+  {
+   "kind": "flag",
+   "code": "fr",
+   "name": "FRANCE",
+   "color": "#1E3FAF",
+   "win_text": "FRANCE WINS!"
+  },
+  {
+   "kind": "flag",
+   "code": "it",
+   "name": "ITALY",
+   "color": "#008C45",
+   "win_text": "ITALY WINS!"
+  },
+  {
+   "kind": "flag",
+   "code": "ca",
+   "name": "CANADA",
+   "color": "#E8112D",
+   "win_text": "CANADA WINS!",
+   "winner": true
+  },
+  {
+   "kind": "flag",
+   "code": "mx",
+   "name": "MEXICO",
+   "color": "#006847",
+   "win_text": "MEXICO WINS!"
+  }
+ ]
+}

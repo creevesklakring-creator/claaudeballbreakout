@@ -1,0 +1,84 @@
+{
+ "title": "NFL CHRISTMAS: WHO WINS?",
+ "rules": "SAME HP FOR ALL 6  |  SWORD HIT = -5  |  LAST TEAM STANDING WINS",
+ "end_line": "WHO WINS CHRISTMAS? COMMENT IT",
+ "players": [
+  {
+   "kind": "logo",
+   "name": "PACKERS",
+   "img": "library/nfl/logos/gb.png",
+   "color": "#FFFFFF",
+   "win_text": "PACKERS WIN!",
+   "rank": 1,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "BEARS",
+   "img": "library/nfl/logos/chi.png",
+   "color": "#FFFFFF",
+   "win_text": "BEARS WIN!",
+   "rank": 2,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "BILLS",
+   "img": "library/nfl/logos/buf.png",
+   "color": "#FFFFFF",
+   "win_text": "BILLS WIN!",
+   "rank": 3,
+   "hp": 100,
+   "winner": true
+  },
+  {
+   "kind": "logo",
+   "name": "BRONCOS",
+   "img": "library/nfl/logos/den.png",
+   "color": "#FFFFFF",
+   "win_text": "BRONCOS WIN!",
+   "rank": 4,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "RAMS",
+   "img": "library/nfl/logos/lar.png",
+   "color": "#FFFFFF",
+   "win_text": "RAMS WIN!",
+   "rank": 5,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "SEAHAWKS",
+   "img": "library/nfl/logos/sea.png",
+   "color": "#FFFFFF",
+   "win_text": "SEAHAWKS WIN!",
+   "rank": 6,
+   "hp": 100
+  }
+ ],
+ "arena": [
+  60,
+  640,
+  1020,
+  1720
+ ],
+ "ball_r": 46,
+ "sword": 58,
+ "spin": 0.06,
+ "speed": 6.0,
+ "dmg": 5,
+ "seek": 0.005,
+ "max_sec": 110,
+ "finish_sec": [
+  64,
+  90
+ ],
+ "first_out": 8,
+ "max_gap": 14,
+ "song": "sfx_pop",
+ "seed": 24800,
+ "tries": 3000
+}

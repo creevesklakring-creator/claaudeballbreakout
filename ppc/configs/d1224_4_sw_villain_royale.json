@@ -1,0 +1,86 @@
+{
+ "title": "VILLAIN ROYALE: WHO SURVIVES?",
+ "rules": "SAME HP FOR ALL 7  |  SWORD HIT = -5  |  LAST VILLAIN STANDING WINS",
+ "end_line": "WHO'S THE BEST VILLAIN? COMMENT IT",
+ "players": [
+  {
+   "kind": "face",
+   "img": "library/pop/darth-vader.png",
+   "name": "VADER",
+   "color": "#C8102E",
+   "win_text": "VADER WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/palpatine.png",
+   "name": "PALPATINE",
+   "color": "#B65CFF",
+   "win_text": "PALPATINE WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/darth-maul.png",
+   "name": "MAUL",
+   "color": "#FFD21F",
+   "win_text": "MAUL WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/count-dooku.png",
+   "name": "DOOKU",
+   "color": "#8A5A3C",
+   "win_text": "DOOKU WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/general-grievous.png",
+   "name": "GRIEVOUS",
+   "color": "#9FB3A8",
+   "win_text": "GRIEVOUS WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/plankton.png",
+   "name": "PLANKTON",
+   "color": "#2E9E8F",
+   "win_text": "PLANKTON WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "face",
+   "img": "library/people/doctor-doom.png",
+   "name": "DOOM",
+   "color": "#3E8E41",
+   "win_text": "DOOM WINS!",
+   "hp": 100
+  }
+ ],
+ "arena": [
+  60,
+  640,
+  1020,
+  1720
+ ],
+ "ball_r": 46,
+ "sword": 58,
+ "spin": 0.06,
+ "speed": 6.0,
+ "dmg": 5,
+ "seek": 0.005,
+ "max_sec": 110,
+ "finish_sec": [
+  64,
+  90
+ ],
+ "first_out": 8,
+ "max_gap": 14,
+ "song": "sfx_pop",
+ "seed": 62700,
+ "tries": 3000,
+ "bg": "plain"
+}

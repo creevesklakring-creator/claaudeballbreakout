@@ -1,0 +1,47 @@
+{
+ "title": "BILLS @ BRONCOS | CHRISTMAS 4:30 ET",
+ "rules": "SWORD HITS = -9 HP | EVERY HIT MAKES YOUR SWORD LONGER",
+ "end_line": "ALLEN OR NIX? COMMENT IT",
+ "players": [
+  {
+   "kind": "player",
+   "name": "ALLEN",
+   "img": "library/nfl/players/buf_josh-allen.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nfl/logos/buf.png",
+   "win_text": "ALLEN WINS!",
+   "winner": true
+  },
+  {
+   "kind": "player",
+   "name": "NIX",
+   "img": "library/nfl/players/den_bo-nix.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nfl/logos/den.png",
+   "win_text": "NIX WINS!"
+  }
+ ],
+ "bg": "field",
+ "arena": [
+  60,
+  620,
+  1020,
+  1700
+ ],
+ "ball_r": 85,
+ "sword": 55,
+ "grow": 7,
+ "spin": 0.055,
+ "speed": 6.0,
+ "dmg": 9,
+ "max_sec": 120,
+ "finish_sec": [
+  66,
+  82
+ ],
+ "max_gap": 12.5,
+ "seed": 24600,
+ "tries": 600,
+ "seek": 0,
+ "song": "sfx_wood"
+}
