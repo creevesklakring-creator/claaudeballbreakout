@@ -1,4 +1,4 @@
-> **DEC 21, 2026: this day is being run by hand in a live session. If you are the scheduled run on Dec 21, check Buffer for Dec 21 posts; if there are any, stop and do nothing.**
+> **CARTER'S TRIP, DEC 29, 2026 TO JAN 11, 2027 (he said Dec 25): every day of the trip is PRE-MADE and pre-scheduled in Buffer before he leaves: Sports Ball Breakout 7 a day, Physics Pop Clash 7 a day, Beastly Stats up to 5 a day, Hypothetically Football and Basketball 1 a day each (his hooks). His laptop is off or with him, so the daily run normally will not fire. If you ARE a scheduled run on one of those dates: list that day's Buffer posts first. If the day is already filled, do NOTHING except a quick check that nothing errored; never add or remake posts. Daily runs go back to normal on Jan 12, 2027. Trip slots, Eastern: SBB 10:00 AM, 12:00 PM, 2:30 PM, 4:30 PM, 6:30 PM, 8:30 PM, 10:30 PM. PPC 10:30 AM, 12:30 PM, 3:00 PM, 5:00 PM, 7:00 PM, 9:00 PM, 11:00 PM.**
 
 # Sports Ball Breakout: scheduled video runbook
 
