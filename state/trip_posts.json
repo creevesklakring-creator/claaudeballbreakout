@@ -1021,6 +1021,57 @@
     "winner": "fair run",
     "buffer_id": "6b2eca7220526577bb7a2e5f"
    }
+  ],
+  "2027-01-04": [
+   {
+    "slot": "10:30",
+    "file": "ppc/queue/trip/2027-01-04_s1_nvidia_amd.mp4",
+    "caption": "Nvidia or AMD? #whowins #nvidia #amd",
+    "winner": "fair run",
+    "buffer_id": "6b2ecd0173b72b98a4d07481"
+   },
+   {
+    "slot": "12:30",
+    "file": "ppc/queue/trip/2027-01-04_s2_countries-royale.mp4",
+    "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+    "winner": "ISRAEL (set)",
+    "buffer_id": "6b2ecd012b0a871074f446e7"
+   },
+   {
+    "slot": "3:00",
+    "file": "ppc/queue/trip/2027-01-04_s3_luna_ginny.mp4",
+    "caption": "Luna or Ginny? #whowins #harrypotter #lunalovegood",
+    "winner": "fair run",
+    "buffer_id": "6b2ecd0120526577bb7b7208"
+   },
+   {
+    "slot": "5:00",
+    "file": "ppc/queue/trip/2027-01-04_s4_king-of-the-circle.mp4",
+    "caption": "King of the Circle: Bikini Bottom \ud83d\udc51 #whowins #spongebob #patrick",
+    "winner": "fair run",
+    "buffer_id": "6b2ecd029150bd720a62246e"
+   },
+   {
+    "slot": "7:00",
+    "file": "ppc/queue/trip/2027-01-04_s5_tech-giant-royale.mp4",
+    "caption": "Tech giant royale \ud83d\udcbb Who survives? #whowins #apple #nvidia",
+    "winner": "fair run",
+    "buffer_id": "6b2ecd023b7750b7eab093aa"
+   },
+   {
+    "slot": "9:00",
+    "file": "ppc/queue/trip/2027-01-04_s6_netanyahu_messi.mp4",
+    "caption": "Netanyahu or Messi? Who wins? #whowins #netanyahu #messi",
+    "winner": "fair run",
+    "buffer_id": "6b2ecd0373b72b98a4d0749c"
+   },
+   {
+    "slot": "11:00",
+    "file": "ppc/queue/trip/2027-01-04_s7_who-survives-hogwarts.mp4",
+    "caption": "Who survives Hogwarts? \u26a1 #whowins #harrypotter #hogwarts",
+    "winner": "NEVILLE (random pick)",
+    "buffer_id": "6b2ecd033b7750b7eab09512"
+   }
   ]
  }
 }
