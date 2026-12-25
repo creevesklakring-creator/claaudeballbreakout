@@ -1,0 +1,32 @@
+{
+ "title": "WHO'S BETTER?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "BELLINGHAM OR RICE? COMMENT IT",
+ "winner": "any",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "seed": 38300,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ],
+ "left": {
+  "kind": "player",
+  "name": "BELLINGHAM",
+  "img": "library/soccer/players/rma_jude-bellingham.png",
+  "color": "#FFFFFF",
+  "win_text": "BELLINGHAM WINS!"
+ },
+ "right": {
+  "kind": "player",
+  "name": "RICE",
+  "img": "library/soccer/players/ars_declan-rice.png",
+  "color": "#FFFFFF",
+  "win_text": "RICE WINS!"
+ },
+ "song": "sfx_drop"
+}

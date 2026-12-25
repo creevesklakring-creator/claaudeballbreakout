@@ -1,0 +1,78 @@
+{
+ "title": "TECH GIANT ROYALE",
+ "rules": "SAME HP FOR ALL 6  |  SWORD HIT = -5  |  LAST ONE STANDING WINS",
+ "end_line": "WHO WINS TECH? COMMENT IT",
+ "players": [
+  {
+   "kind": "brand",
+   "brand": "Apple",
+   "name": "APPLE",
+   "color": "#BDBDBD",
+   "win_text": "APPLE WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "brand",
+   "brand": "Google",
+   "name": "GOOGLE",
+   "color": "#4285F4",
+   "win_text": "GOOGLE WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "brand",
+   "brand": "Amazon",
+   "name": "AMAZON",
+   "color": "#FF9900",
+   "win_text": "AMAZON WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "brand",
+   "brand": "Nvidia",
+   "name": "NVIDIA",
+   "color": "#76B900",
+   "win_text": "NVIDIA WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "brand",
+   "brand": "Samsung",
+   "name": "SAMSUNG",
+   "color": "#1428A0",
+   "win_text": "SAMSUNG WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "brand",
+   "brand": "Tesla",
+   "name": "TESLA",
+   "color": "#E82127",
+   "win_text": "TESLA WINS!",
+   "hp": 100
+  }
+ ],
+ "arena": [
+  60,
+  640,
+  1020,
+  1720
+ ],
+ "ball_r": 46,
+ "sword": 58,
+ "spin": 0.06,
+ "speed": 6.0,
+ "dmg": 5,
+ "seek": 0.02,
+ "max_sec": 110,
+ "finish_sec": [
+  68,
+  86
+ ],
+ "first_out": 10,
+ "max_gap": 9,
+ "song": "sfx_kalimba",
+ "seed": 74600,
+ "tries": 6000,
+ "bg": "plain"
+}

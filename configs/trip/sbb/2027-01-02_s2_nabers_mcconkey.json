@@ -1,0 +1,34 @@
+{
+ "title": "WHO'S THE BETTER WR?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "NABERS OR MCCONKEY? COMMENT IT",
+ "winner": "any",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "seed": 32900,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ],
+ "left": {
+  "kind": "player",
+  "name": "NABERS",
+  "img": "library/nfl/players/nyg_malik-nabers.png",
+  "color": "#FFFFFF",
+  "win_text": "NABERS WINS!",
+  "logo_bg": "library/nfl/logos/nyg.png"
+ },
+ "right": {
+  "kind": "player",
+  "name": "MCCONKEY",
+  "img": "library/nfl/players/lac_ladd-mcconkey.png",
+  "color": "#FFFFFF",
+  "win_text": "MCCONKEY WINS!",
+  "logo_bg": "library/nfl/logos/lac.png"
+ },
+ "song": "sfx_drop"
+}

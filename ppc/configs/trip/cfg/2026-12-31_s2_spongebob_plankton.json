@@ -1,0 +1,29 @@
+{
+ "title": "SPONGEBOB vs PLANKTON: WHO WINS?",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "SPONGEBOB OR PLANKTON? COMMENT IT",
+ "winner": "any",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 71500,
+ "tries": 1500,
+ "song": "sfx_pop",
+ "left": {
+  "kind": "face",
+  "img": "library/pop/spongebob.png",
+  "name": "SPONGEBOB",
+  "color": "#1E88E5",
+  "win_text": "SPONGEBOB WINS!"
+ },
+ "right": {
+  "kind": "face",
+  "img": "library/pop/plankton.png",
+  "name": "PLANKTON",
+  "color": "#43A047",
+  "win_text": "PLANKTON WINS!"
+ },
+ "min_td": 3,
+ "bg": "plain"
+}

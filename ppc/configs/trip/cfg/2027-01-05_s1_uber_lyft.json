@@ -1,0 +1,25 @@
+{
+ "format": "ring_break",
+ "duration": 80,
+ "title": "UBER vs LYFT: WHO BREAKS OUT?",
+ "rules": "EVERY BOUNCE BREAKS THE RING | FIRST ONE OUT WINS",
+ "end_line": "UBER OR LYFT? COMMENT IT",
+ "bg": "plain",
+ "seed": 74900,
+ "winner": "left",
+ "left": {
+  "kind": "brand",
+  "brand": "Uber",
+  "name": "UBER",
+  "color": "#FFFFFF",
+  "win_text": "UBER WINS!"
+ },
+ "right": {
+  "kind": "brand",
+  "brand": "Lyft",
+  "name": "LYFT",
+  "color": "#FF00BF",
+  "win_text": "LYFT WINS!"
+ },
+ "subline": "EVERY BOUNCE BREAKS THE RING | FIRST ONE OUT WINS"
+}

@@ -1,0 +1,45 @@
+{
+ "title": "KING OF THE CIRCLE: STAR WARS",
+ "end_line": "WHO'S THE BEST VILLAIN? COMMENT IT",
+ "seed": 73100,
+ "tries": 400,
+ "play_sec": 76,
+ "players": [
+  {
+   "kind": "face",
+   "img": "library/pop/darth-vader.png",
+   "name": "VADER",
+   "color": "#E53935",
+   "win_text": "VADER WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/palpatine.png",
+   "name": "PALPATINE",
+   "color": "#7E57C2",
+   "win_text": "PALPATINE WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/darth-maul.png",
+   "name": "MAUL",
+   "color": "#FFC107",
+   "win_text": "MAUL WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/count-dooku.png",
+   "name": "DOOKU",
+   "color": "#29B6F6",
+   "win_text": "DOOKU WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/general-grievous.png",
+   "name": "GRIEVOUS",
+   "color": "#43A047",
+   "win_text": "GRIEVOUS WINS!"
+  }
+ ],
+ "bg": "plain"
+}

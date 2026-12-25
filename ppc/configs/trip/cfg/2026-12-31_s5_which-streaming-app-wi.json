@@ -1,0 +1,43 @@
+{
+ "title": "WHICH STREAMING APP WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHAT DO YOU WATCH MOST? COMMENT IT",
+ "seed": 71800,
+ "tries": 300,
+ "song": "sfx_wood",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "teams": [
+  {
+   "kind": "brand",
+   "brand": "Netflix",
+   "name": "NETFLIX",
+   "color": "#E50914",
+   "win_text": "NETFLIX WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "YouTube",
+   "name": "YOUTUBE",
+   "color": "#FFFFFF",
+   "win_text": "YOUTUBE WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "HBO Max",
+   "name": "HBO MAX",
+   "color": "#7E57C2",
+   "win_text": "HBO MAX WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Apple TV",
+   "name": "APPLE TV",
+   "color": "#9E9E9E",
+   "win_text": "APPLE TV WINS!"
+  }
+ ],
+ "bg": "plain"
+}

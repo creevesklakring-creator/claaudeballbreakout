@@ -1,0 +1,44 @@
+{
+ "title": "APPLE vs BANANA: WHO WINS?",
+ "rules": "SWORD HITS = -9 HP | EVERY HIT MAKES YOUR SWORD LONGER",
+ "end_line": "APPLE OR BANANA? COMMENT IT",
+ "players": [
+  {
+   "kind": "face",
+   "img": "library/pop/fruit-apple.png",
+   "name": "APPLE",
+   "color": "#43A047",
+   "win_text": "APPLE WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/fruit-banana.png",
+   "name": "BANANA",
+   "color": "#7E57C2",
+   "win_text": "BANANA WINS!"
+  }
+ ],
+ "bg": "plain",
+ "arena": [
+  60,
+  620,
+  1020,
+  1700
+ ],
+ "ball_r": 85,
+ "sword": 55,
+ "grow": 7,
+ "spin": 0.055,
+ "speed": 6.0,
+ "dmg": 9,
+ "max_sec": 120,
+ "finish_sec": [
+  66,
+  82
+ ],
+ "max_gap": 12.5,
+ "seed": 76400,
+ "tries": 600,
+ "seek": 0,
+ "song": "sfx_kalimba"
+}

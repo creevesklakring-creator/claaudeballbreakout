@@ -1,0 +1,28 @@
+{
+ "title": "COMMANDERS @ JAGUARS | SAT 4:30 ET",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "COMMANDERS OR JAGUARS? COMMENT IT",
+ "winner": "right",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 30900,
+ "tries": 1500,
+ "song": "sfx_pop",
+ "left": {
+  "kind": "logo",
+  "name": "COMMANDERS",
+  "img": "library/nfl/logos/was.png",
+  "color": "#FFFFFF",
+  "win_text": "COMMANDERS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "JAGUARS",
+  "img": "library/nfl/logos/jax.png",
+  "color": "#FFFFFF",
+  "win_text": "JAGUARS WIN!"
+ },
+ "min_td": 3
+}

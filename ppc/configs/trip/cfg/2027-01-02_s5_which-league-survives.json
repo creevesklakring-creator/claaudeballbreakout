@@ -1,0 +1,56 @@
+{
+ "format": "exit_royale",
+ "duration": 80,
+ "title": "WHICH LEAGUE SURVIVES?",
+ "rules": "GO THROUGH THE EXIT AND YOU'RE OUT | LAST ONE INSIDE WINS",
+ "end_line": "WHAT'S THE BEST LEAGUE? COMMENT IT",
+ "bg": "plain",
+ "seed": 73200,
+ "tries": 800,
+ "ring_color": "#FF4FD8",
+ "teams": [
+  {
+   "kind": "brand",
+   "brand": "NBA",
+   "name": "NBA",
+   "color": "#1D428A",
+   "win_text": "NBA WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "MLB",
+   "name": "MLB",
+   "color": "#E53935",
+   "win_text": "MLB WINS!",
+   "winner": true
+  },
+  {
+   "kind": "brand",
+   "brand": "NHL",
+   "name": "NHL",
+   "color": "#BDBDBD",
+   "win_text": "NHL WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "UFC",
+   "name": "UFC",
+   "color": "#D20A0A",
+   "win_text": "UFC WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Premier League",
+   "name": "PREMIER LEAGUE",
+   "color": "#7E57C2",
+   "win_text": "PREMIER LEAGUE WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "WWE",
+   "name": "WWE",
+   "color": "#FFB300",
+   "win_text": "WWE WINS!"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "title": "CFP HOT POTATO: WHO SURVIVES?",
+ "seed": 30300,
+ "end_line": "WHO WINS THE TITLE? COMMENT IT",
+ "style": "sbb",
+ "bg": "field",
+ "players": [
+  {
+   "kind": "logo",
+   "name": "MIAMI",
+   "img": "library/cfb/logos/mia.png",
+   "color": "#FFFFFF",
+   "win_text": "MIAMI WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "UTAH",
+   "img": "library/cfb/logos/utah.png",
+   "color": "#FFFFFF",
+   "win_text": "UTAH WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "IOWA",
+   "img": "library/cfb/logos/iowa.png",
+   "color": "#FFFFFF",
+   "win_text": "IOWA WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "NOTRE DAME",
+   "img": "library/cfb/logos/nd.png",
+   "color": "#FFFFFF",
+   "win_text": "NOTRE DAME WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "BYU",
+   "img": "library/cfb/logos/byu.png",
+   "color": "#FFFFFF",
+   "win_text": "BYU WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "GEORGIA",
+   "img": "library/cfb/logos/uga.png",
+   "color": "#FFFFFF",
+   "win_text": "GEORGIA WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "TEXAS",
+   "img": "library/cfb/logos/tex.png",
+   "color": "#FFFFFF",
+   "win_text": "TEXAS WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "WAKE FOREST",
+   "img": "library/cfb/logos/wake.png",
+   "color": "#FFFFFF",
+   "win_text": "WAKE FOREST WINS!"
+  }
+ ],
+ "tries": 600,
+ "not_winner": [
+  "GEORGIA"
+ ]
+}

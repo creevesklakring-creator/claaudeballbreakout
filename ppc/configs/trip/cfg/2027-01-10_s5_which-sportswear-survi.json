@@ -1,0 +1,56 @@
+{
+ "format": "exit_royale",
+ "duration": 80,
+ "title": "WHICH SPORTSWEAR SURVIVES?",
+ "rules": "GO THROUGH THE EXIT AND YOU'RE OUT | LAST ONE INSIDE WINS",
+ "end_line": "WHAT DO YOU WEAR? COMMENT IT",
+ "bg": "plain",
+ "seed": 78800,
+ "tries": 800,
+ "ring_color": "#FF4FD8",
+ "teams": [
+  {
+   "kind": "brand",
+   "brand": "Nike",
+   "name": "NIKE",
+   "color": "#FF6F00",
+   "win_text": "NIKE WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Adidas",
+   "name": "ADIDAS",
+   "color": "#1E88E5",
+   "win_text": "ADIDAS WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Puma",
+   "name": "PUMA",
+   "color": "#43A047",
+   "win_text": "PUMA WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "New Balance",
+   "name": "NEW BALANCE",
+   "color": "#CF0A2C",
+   "win_text": "NEW BALANCE WINS!",
+   "winner": true
+  },
+  {
+   "kind": "brand",
+   "brand": "Under Armour",
+   "name": "UNDER ARMOUR",
+   "color": "#9E9E9E",
+   "win_text": "UNDER ARMOUR WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Jordan",
+   "name": "JORDAN",
+   "color": "#8E24AA",
+   "win_text": "JORDAN WINS!"
+  }
+ ]
+}

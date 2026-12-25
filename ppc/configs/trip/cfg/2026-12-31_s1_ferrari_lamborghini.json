@@ -1,0 +1,28 @@
+{
+ "title": "FERRARI vs LAMBORGHINI: WHO WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST AT 0:00 WINS",
+ "end_line": "FERRARI OR LAMBORGHINI? COMMENT IT",
+ "seed": 71400,
+ "tries": 300,
+ "song": "sfx_chime",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 92,
+ "speed": 9.5,
+ "winner": "any",
+ "bg": "plain",
+ "left": {
+  "kind": "brand",
+  "brand": "Ferrari",
+  "name": "FERRARI",
+  "color": "#DC0000",
+  "win_text": "FERRARI WINS!"
+ },
+ "right": {
+  "kind": "brand",
+  "brand": "Lamborghini",
+  "name": "LAMBORGHINI",
+  "color": "#DDB321",
+  "win_text": "LAMBORGHINI WINS!"
+ }
+}

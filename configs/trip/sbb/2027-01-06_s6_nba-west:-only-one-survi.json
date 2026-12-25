@@ -1,0 +1,70 @@
+{
+ "format": "exit_royale",
+ "duration": 80,
+ "title": "NBA WEST: ONLY ONE SURVIVES",
+ "rules": "GO THROUGH THE EXIT AND YOU'RE OUT | LAST ONE INSIDE WINS",
+ "end_line": "WHO WINS THE WEST? COMMENT IT",
+ "bg": "court",
+ "seed": 36100,
+ "tries": 800,
+ "ring_color": "#E8A317",
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "THUNDER",
+   "img": "library/nba/logos/okc.png",
+   "color": "#FFFFFF",
+   "win_text": "THUNDER WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "NUGGETS",
+   "img": "library/nba/logos/den.png",
+   "color": "#FFFFFF",
+   "win_text": "NUGGETS WIN!",
+   "winner": true
+  },
+  {
+   "kind": "logo",
+   "name": "LAKERS",
+   "img": "library/nba/logos/lal.png",
+   "color": "#FFFFFF",
+   "win_text": "LAKERS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "ROCKETS",
+   "img": "library/nba/logos/hou.png",
+   "color": "#FFFFFF",
+   "win_text": "ROCKETS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "TIMBERWOLVES",
+   "img": "library/nba/logos/min.png",
+   "color": "#FFFFFF",
+   "win_text": "TIMBERWOLVES WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "WARRIORS",
+   "img": "library/nba/logos/gsw.png",
+   "color": "#FFFFFF",
+   "win_text": "WARRIORS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "SPURS",
+   "img": "library/nba/logos/sas.png",
+   "color": "#FFFFFF",
+   "win_text": "SPURS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "SUNS",
+   "img": "library/nba/logos/phx.png",
+   "color": "#FFFFFF",
+   "win_text": "SUNS WIN!"
+  }
+ ]
+}

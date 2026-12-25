@@ -1,0 +1,43 @@
+{
+ "title": "WHICH PAYMENT APP WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHAT DO YOU PAY WITH? COMMENT IT",
+ "seed": 75300,
+ "tries": 300,
+ "song": "sfx_drop",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "teams": [
+  {
+   "kind": "brand",
+   "brand": "Venmo",
+   "name": "VENMO",
+   "color": "#008CFF",
+   "win_text": "VENMO WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Cash App",
+   "name": "CASH APP",
+   "color": "#00D632",
+   "win_text": "CASH APP WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "PayPal",
+   "name": "PAYPAL",
+   "color": "#FFB300",
+   "win_text": "PAYPAL WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Visa",
+   "name": "VISA",
+   "color": "#1A1F71",
+   "win_text": "VISA WINS!"
+  }
+ ],
+ "bg": "plain"
+}

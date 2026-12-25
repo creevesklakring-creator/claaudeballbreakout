@@ -1,0 +1,27 @@
+{
+ "format": "paint_war",
+ "title": "REAL MADRID vs BARCELONA: WHO WINS?",
+ "rules": "WHATEVER YOU ROLL OVER IS YOURS | MOST PAINT AT 0:00 WINS",
+ "end_line": "REAL MADRID OR BARCELONA? COMMENT IT",
+ "bg": "plain",
+ "seed": 79100,
+ "winner": "right",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "left": {
+  "kind": "logo",
+  "img": "library/pop/real-madrid.png",
+  "name": "REAL MADRID",
+  "color": "#FEBE10",
+  "win_text": "REAL MADRID WINS!"
+ },
+ "right": {
+  "kind": "logo",
+  "img": "library/pop/barcelona.png",
+  "name": "BARCELONA",
+  "color": "#A50044",
+  "win_text": "BARCELONA WINS!"
+ },
+ "subline": "WHATEVER YOU ROLL OVER IS YOURS | MOST PAINT AT 0:00 WINS",
+ "tries": 400
+}

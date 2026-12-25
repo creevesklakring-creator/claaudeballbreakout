@@ -1,0 +1,43 @@
+{
+ "title": "PIXAR HOT POTATO 2",
+ "seed": 75200,
+ "end_line": "WHO'S THE BEST PIXAR CHARACTER? COMMENT IT",
+ "players": [
+  {
+   "kind": "face",
+   "img": "library/pop/woody.png",
+   "name": "WOODY",
+   "color": "#E8B923",
+   "win_text": "WOODY WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/buzz-lightyear.png",
+   "name": "BUZZ",
+   "color": "#9B5CFF",
+   "win_text": "BUZZ WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/mike-wazowski.png",
+   "name": "MIKE",
+   "color": "#29B6F6",
+   "win_text": "MIKE WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/remy.png",
+   "name": "REMY",
+   "color": "#FF7043",
+   "win_text": "REMY WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/nemo.png",
+   "name": "NEMO",
+   "color": "#1E88E5",
+   "win_text": "NEMO WINS!"
+  }
+ ],
+ "bg": "plain"
+}

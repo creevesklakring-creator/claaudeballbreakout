@@ -1,0 +1,43 @@
+{
+ "title": "WHICH AIRLINE WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHAT'S THE BEST AIRLINE? COMMENT IT",
+ "seed": 73900,
+ "tries": 300,
+ "song": "sfx_pop",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "teams": [
+  {
+   "kind": "brand",
+   "brand": "Delta",
+   "name": "DELTA",
+   "color": "#C8102E",
+   "win_text": "DELTA WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "United Airlines",
+   "name": "UNITED",
+   "color": "#1E88E5",
+   "win_text": "UNITED WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "American Airlines",
+   "name": "AMERICAN",
+   "color": "#9E9E9E",
+   "win_text": "AMERICAN WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Southwest Airlines",
+   "name": "SOUTHWEST",
+   "color": "#FFBF27",
+   "win_text": "SOUTHWEST WINS!"
+  }
+ ],
+ "bg": "plain"
+}

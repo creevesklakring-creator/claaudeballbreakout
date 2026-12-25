@@ -1,0 +1,49 @@
+{
+ "format": "exit_royale",
+ "duration": 80,
+ "title": "WHO SURVIVES THE OFFICE?",
+ "rules": "GO THROUGH THE EXIT AND YOU'RE OUT | LAST ONE INSIDE WINS",
+ "end_line": "WHO'S THE BEST CHARACTER? COMMENT IT",
+ "bg": "plain",
+ "seed": 73400,
+ "tries": 800,
+ "ring_color": "#FF4FD8",
+ "teams": [
+  {
+   "kind": "face",
+   "img": "library/pop/michael.png",
+   "name": "MICHAEL",
+   "color": "#1E88E5",
+   "win_text": "MICHAEL WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/dwight.png",
+   "name": "DWIGHT",
+   "color": "#FFB300",
+   "win_text": "DWIGHT WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/jim.png",
+   "name": "JIM",
+   "color": "#43A047",
+   "win_text": "JIM WINS!",
+   "winner": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/pam.png",
+   "name": "PAM",
+   "color": "#EC407A",
+   "win_text": "PAM WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/kevin.png",
+   "name": "KEVIN",
+   "color": "#FF7043",
+   "win_text": "KEVIN WINS!"
+  }
+ ]
+}

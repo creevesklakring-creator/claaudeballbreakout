@@ -1,0 +1,44 @@
+{
+ "title": "NFC WEST: WHO WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHO WINS THE NFC WEST? COMMENT IT",
+ "seed": 35400,
+ "tries": 300,
+ "song": "sfx_wood",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "SEAHAWKS",
+   "img": "library/nfl/logos/sea.png",
+   "color": "#FFFFFF",
+   "win_text": "SEAHAWKS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "RAMS",
+   "img": "library/nfl/logos/lar.png",
+   "color": "#FFFFFF",
+   "win_text": "RAMS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "49ERS",
+   "img": "library/nfl/logos/sf.png",
+   "color": "#FFFFFF",
+   "win_text": "49ERS WIN!",
+   "winner": true
+  },
+  {
+   "kind": "logo",
+   "name": "CARDINALS",
+   "img": "library/nfl/logos/ari.png",
+   "color": "#FFFFFF",
+   "win_text": "CARDINALS WIN!"
+  }
+ ],
+ "bg": "field"
+}

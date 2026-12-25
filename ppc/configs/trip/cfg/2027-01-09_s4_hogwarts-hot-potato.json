@@ -1,0 +1,50 @@
+{
+ "title": "HOGWARTS HOT POTATO",
+ "seed": 78000,
+ "end_line": "WHO'S THE BEST AT HOGWARTS? COMMENT IT",
+ "players": [
+  {
+   "kind": "face",
+   "img": "library/pop/harry.png",
+   "name": "HARRY",
+   "color": "#E53935",
+   "win_text": "HARRY WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/hermione.png",
+   "name": "HERMIONE",
+   "color": "#EC407A",
+   "win_text": "HERMIONE WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/ron.png",
+   "name": "RON",
+   "color": "#FF7043",
+   "win_text": "RON WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/neville.png",
+   "name": "NEVILLE",
+   "color": "#FFB300",
+   "win_text": "NEVILLE WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/luna.png",
+   "name": "LUNA",
+   "color": "#7E57C2",
+   "win_text": "LUNA WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/ginny.png",
+   "name": "GINNY",
+   "color": "#43A047",
+   "win_text": "GINNY WINS!"
+  }
+ ],
+ "bg": "plain"
+}

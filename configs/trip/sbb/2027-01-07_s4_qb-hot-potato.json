@@ -1,0 +1,74 @@
+{
+ "title": "QB HOT POTATO: WHO SURVIVES?",
+ "seed": 36600,
+ "end_line": "WHO'S THE BEST QB? COMMENT IT",
+ "style": "sbb",
+ "bg": "field",
+ "players": [
+  {
+   "kind": "player",
+   "name": "ALLEN",
+   "img": "library/nfl/players/buf_josh-allen.png",
+   "color": "#FFFFFF",
+   "win_text": "ALLEN WINS!",
+   "logo_bg": "library/nfl/logos/buf.png"
+  },
+  {
+   "kind": "player",
+   "name": "MAHOMES",
+   "img": "library/nfl/players/kc_patrick-mahomes.png",
+   "color": "#FFFFFF",
+   "win_text": "MAHOMES WINS!",
+   "logo_bg": "library/nfl/logos/kc.png"
+  },
+  {
+   "kind": "player",
+   "name": "LAMAR",
+   "img": "library/nfl/players/bal_lamar-jackson.png",
+   "color": "#FFFFFF",
+   "win_text": "LAMAR WINS!",
+   "logo_bg": "library/nfl/logos/bal.png"
+  },
+  {
+   "kind": "player",
+   "name": "BURROW",
+   "img": "library/nfl/players/cin_joe-burrow.png",
+   "color": "#FFFFFF",
+   "win_text": "BURROW WINS!",
+   "logo_bg": "library/nfl/logos/cin.png"
+  },
+  {
+   "kind": "player",
+   "name": "HERBERT",
+   "img": "library/nfl/players/lac_justin-herbert.png",
+   "color": "#FFFFFF",
+   "win_text": "HERBERT WINS!",
+   "logo_bg": "library/nfl/logos/lac.png"
+  },
+  {
+   "kind": "player",
+   "name": "STROUD",
+   "img": "library/nfl/players/hou_cj-stroud.png",
+   "color": "#FFFFFF",
+   "win_text": "STROUD WINS!",
+   "logo_bg": "library/nfl/logos/hou.png"
+  },
+  {
+   "kind": "player",
+   "name": "HURTS",
+   "img": "library/nfl/players/phi_jalen-hurts.png",
+   "color": "#FFFFFF",
+   "win_text": "HURTS WINS!",
+   "logo_bg": "library/nfl/logos/phi.png"
+  },
+  {
+   "kind": "player",
+   "name": "GOFF",
+   "img": "library/nfl/players/det_jared-goff.png",
+   "color": "#FFFFFF",
+   "win_text": "GOFF WINS!",
+   "logo_bg": "library/nfl/logos/det.png"
+  }
+ ],
+ "tries": 600
+}

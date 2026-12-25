@@ -1,0 +1,39 @@
+{
+ "title": "WHICH SPIDER-MAN WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHO'S THE BEST SPIDER-MAN? COMMENT IT",
+ "seed": 70600,
+ "tries": 300,
+ "song": "sfx_wood",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "teams": [
+  {
+   "kind": "face",
+   "img": "library/pop/tobey-maguire.png",
+   "name": "TOBEY",
+   "color": "#E53935",
+   "win_text": "TOBEY WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/andrew-garfield.png",
+   "name": "ANDREW",
+   "color": "#1E88E5",
+   "win_text": "ANDREW WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/tom-holland.png",
+   "name": "TOM HOLLAND",
+   "color": "#FFB300",
+   "win_text": "TOM HOLLAND WINS!",
+   "real": true
+  }
+ ],
+ "bg": "plain"
+}

@@ -1,0 +1,32 @@
+{
+ "title": "WHO'S BETTER?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "YAMAL OR DEMBELE? COMMENT IT",
+ "winner": "any",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "seed": 36200,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ],
+ "left": {
+  "kind": "player",
+  "name": "YAMAL",
+  "img": "library/soccer/players/bar_lamine-yamal.png",
+  "color": "#FFFFFF",
+  "win_text": "YAMAL WINS!"
+ },
+ "right": {
+  "kind": "player",
+  "name": "DEMBELE",
+  "img": "library/soccer/players/psg_ousmane-dembele.png",
+  "color": "#FFFFFF",
+  "win_text": "DEMBELE WINS!"
+ },
+ "song": "sfx_chime"
+}

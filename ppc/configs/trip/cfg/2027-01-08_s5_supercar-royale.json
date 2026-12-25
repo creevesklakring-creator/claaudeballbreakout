@@ -1,0 +1,78 @@
+{
+ "title": "SUPERCAR ROYALE: WHO SURVIVES?",
+ "rules": "SAME HP FOR ALL 6  |  SWORD HIT = -5  |  LAST ONE STANDING WINS",
+ "end_line": "WHAT'S YOUR DREAM CAR? COMMENT IT",
+ "players": [
+  {
+   "kind": "brand",
+   "brand": "Ferrari",
+   "name": "FERRARI",
+   "color": "#DC0000",
+   "win_text": "FERRARI WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "brand",
+   "brand": "Lamborghini",
+   "name": "LAMBORGHINI",
+   "color": "#DDB321",
+   "win_text": "LAMBORGHINI WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "brand",
+   "brand": "Porsche",
+   "name": "PORSCHE",
+   "color": "#9E9E9E",
+   "win_text": "PORSCHE WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "brand",
+   "brand": "BMW",
+   "name": "BMW",
+   "color": "#1C69D4",
+   "win_text": "BMW WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "brand",
+   "brand": "Audi",
+   "name": "AUDI",
+   "color": "#7E57C2",
+   "win_text": "AUDI WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "brand",
+   "brand": "Tesla",
+   "name": "TESLA",
+   "color": "#43A047",
+   "win_text": "TESLA WINS!",
+   "hp": 100
+  }
+ ],
+ "arena": [
+  60,
+  640,
+  1020,
+  1720
+ ],
+ "ball_r": 46,
+ "sword": 58,
+ "spin": 0.06,
+ "speed": 6.0,
+ "dmg": 5,
+ "seek": 0.02,
+ "max_sec": 110,
+ "finish_sec": [
+  68,
+  86
+ ],
+ "first_out": 10,
+ "max_gap": 9,
+ "song": "sfx_chime",
+ "seed": 77400,
+ "tries": 6000,
+ "bg": "plain"
+}

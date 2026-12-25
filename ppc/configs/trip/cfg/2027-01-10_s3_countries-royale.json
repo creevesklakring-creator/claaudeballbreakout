@@ -1,0 +1,79 @@
+{
+ "title": "FLAG ROYALE: WHO SURVIVES?",
+ "rules": "SAME HP FOR ALL 6  |  SWORD HIT = -5  |  LAST ONE STANDING WINS",
+ "end_line": "WHICH COUNTRY SHOULD BE NEXT? COMMENT IT",
+ "players": [
+  {
+   "kind": "flag",
+   "code": "il",
+   "name": "ISRAEL",
+   "color": "#2F6FD6",
+   "win_text": "ISRAEL WINS!",
+   "winner": true,
+   "hp": 100
+  },
+  {
+   "kind": "flag",
+   "code": "se",
+   "name": "SWEDEN",
+   "color": "#FECC00",
+   "win_text": "SWEDEN WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "flag",
+   "code": "no",
+   "name": "NORWAY",
+   "color": "#BA0C2F",
+   "win_text": "NORWAY WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "flag",
+   "code": "ie",
+   "name": "IRELAND",
+   "color": "#169B62",
+   "win_text": "IRELAND WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "flag",
+   "code": "nl",
+   "name": "NETHERLANDS",
+   "color": "#FF6F00",
+   "win_text": "NETHERLANDS WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "flag",
+   "code": "de",
+   "name": "GERMANY",
+   "color": "#FFCE00",
+   "win_text": "GERMANY WINS!",
+   "hp": 100
+  }
+ ],
+ "arena": [
+  60,
+  640,
+  1020,
+  1720
+ ],
+ "ball_r": 46,
+ "sword": 58,
+ "spin": 0.06,
+ "speed": 6.0,
+ "dmg": 5,
+ "seek": 0.02,
+ "max_sec": 110,
+ "finish_sec": [
+  68,
+  86
+ ],
+ "first_out": 10,
+ "max_gap": 9,
+ "song": "sfx_chime",
+ "seed": 78600,
+ "tries": 6000,
+ "bg": "plain"
+}

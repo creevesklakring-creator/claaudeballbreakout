@@ -1,0 +1,30 @@
+{
+ "title": "WHO'S THE BETTER WR?",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "PICKENS OR HIGGINS? COMMENT IT",
+ "winner": "any",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 35800,
+ "tries": 1500,
+ "song": "sfx_kalimba",
+ "left": {
+  "kind": "player",
+  "name": "PICKENS",
+  "img": "library/nfl/players/dal_george-pickens.png",
+  "color": "#FFFFFF",
+  "win_text": "PICKENS WINS!",
+  "logo_bg": "library/nfl/logos/dal.png"
+ },
+ "right": {
+  "kind": "player",
+  "name": "HIGGINS",
+  "img": "library/nfl/players/cin_tee-higgins.png",
+  "color": "#FFFFFF",
+  "win_text": "HIGGINS WINS!",
+  "logo_bg": "library/nfl/logos/cin.png"
+ },
+ "min_td": 3
+}

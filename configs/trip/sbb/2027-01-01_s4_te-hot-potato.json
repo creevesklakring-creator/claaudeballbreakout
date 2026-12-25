@@ -1,0 +1,74 @@
+{
+ "title": "TE HOT POTATO: WHO SURVIVES?",
+ "seed": 32400,
+ "end_line": "WHO'S THE BEST TE? COMMENT IT",
+ "style": "sbb",
+ "bg": "field",
+ "players": [
+  {
+   "kind": "player",
+   "name": "BOWERS",
+   "img": "library/nfl/players/lv_brock-bowers.png",
+   "color": "#FFFFFF",
+   "win_text": "BOWERS WINS!",
+   "logo_bg": "library/nfl/logos/lv.png"
+  },
+  {
+   "kind": "player",
+   "name": "KELCE",
+   "img": "library/nfl/players/kc_travis-kelce.png",
+   "color": "#FFFFFF",
+   "win_text": "KELCE WINS!",
+   "logo_bg": "library/nfl/logos/kc.png"
+  },
+  {
+   "kind": "player",
+   "name": "KITTLE",
+   "img": "library/nfl/players/sf_george-kittle.png",
+   "color": "#FFFFFF",
+   "win_text": "KITTLE WINS!",
+   "logo_bg": "library/nfl/logos/sf.png"
+  },
+  {
+   "kind": "player",
+   "name": "MCBRIDE",
+   "img": "library/nfl/players/ari_trey-mcbride.png",
+   "color": "#FFFFFF",
+   "win_text": "MCBRIDE WINS!",
+   "logo_bg": "library/nfl/logos/ari.png"
+  },
+  {
+   "kind": "player",
+   "name": "LAPORTA",
+   "img": "library/nfl/players/det_sam-laporta.png",
+   "color": "#FFFFFF",
+   "win_text": "LAPORTA WINS!",
+   "logo_bg": "library/nfl/logos/det.png"
+  },
+  {
+   "kind": "player",
+   "name": "WARREN",
+   "img": "library/nfl/players/ind_tyler-warren.png",
+   "color": "#FFFFFF",
+   "win_text": "WARREN WINS!",
+   "logo_bg": "library/nfl/logos/ind.png"
+  },
+  {
+   "kind": "player",
+   "name": "PITTS",
+   "img": "library/nfl/players/atl_kyle-pitts.png",
+   "color": "#FFFFFF",
+   "win_text": "PITTS WINS!",
+   "logo_bg": "library/nfl/logos/atl.png"
+  },
+  {
+   "kind": "player",
+   "name": "LOVELAND",
+   "img": "library/nfl/players/chi_colston-loveland.png",
+   "color": "#FFFFFF",
+   "win_text": "LOVELAND WINS!",
+   "logo_bg": "library/nfl/logos/chi.png"
+  }
+ ],
+ "tries": 600
+}

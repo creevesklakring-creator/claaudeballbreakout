@@ -1,0 +1,43 @@
+{
+ "title": "WHICH RIDE APP WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHAT DO YOU USE MOST? COMMENT IT",
+ "seed": 78100,
+ "tries": 300,
+ "song": "sfx_pop",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "teams": [
+  {
+   "kind": "brand",
+   "brand": "Uber",
+   "name": "UBER",
+   "color": "#FFFFFF",
+   "win_text": "UBER WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Lyft",
+   "name": "LYFT",
+   "color": "#FF00BF",
+   "win_text": "LYFT WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "DoorDash",
+   "name": "DOORDASH",
+   "color": "#FF3008",
+   "win_text": "DOORDASH WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Uber Eats",
+   "name": "UBER EATS",
+   "color": "#06C167",
+   "win_text": "UBER EATS WINS!"
+  }
+ ],
+ "bg": "plain"
+}

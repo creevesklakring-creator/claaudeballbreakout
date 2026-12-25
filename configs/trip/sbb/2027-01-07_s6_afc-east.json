@@ -1,0 +1,44 @@
+{
+ "title": "AFC EAST: WHO WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHO WINS THE AFC EAST? COMMENT IT",
+ "seed": 36800,
+ "tries": 300,
+ "song": "sfx_chime",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "BILLS",
+   "img": "library/nfl/logos/buf.png",
+   "color": "#FFFFFF",
+   "win_text": "BILLS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "DOLPHINS",
+   "img": "library/nfl/logos/mia.png",
+   "color": "#FFFFFF",
+   "win_text": "DOLPHINS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "PATRIOTS",
+   "img": "library/nfl/logos/ne.png",
+   "color": "#FFFFFF",
+   "win_text": "PATRIOTS WIN!",
+   "winner": true
+  },
+  {
+   "kind": "logo",
+   "name": "JETS",
+   "img": "library/nfl/logos/nyj.png",
+   "color": "#FFFFFF",
+   "win_text": "JETS WIN!"
+  }
+ ],
+ "bg": "field"
+}

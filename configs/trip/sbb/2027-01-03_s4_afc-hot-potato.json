@@ -1,0 +1,66 @@
+{
+ "title": "AFC HOT POTATO: WHO SURVIVES?",
+ "seed": 33800,
+ "end_line": "WHO WINS THE AFC? COMMENT IT",
+ "style": "sbb",
+ "bg": "field",
+ "players": [
+  {
+   "kind": "logo",
+   "name": "BILLS",
+   "img": "library/nfl/logos/buf.png",
+   "color": "#FFFFFF",
+   "win_text": "BILLS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "BRONCOS",
+   "img": "library/nfl/logos/den.png",
+   "color": "#FFFFFF",
+   "win_text": "BRONCOS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "JAGUARS",
+   "img": "library/nfl/logos/jax.png",
+   "color": "#FFFFFF",
+   "win_text": "JAGUARS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "CHIEFS",
+   "img": "library/nfl/logos/kc.png",
+   "color": "#FFFFFF",
+   "win_text": "CHIEFS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "BENGALS",
+   "img": "library/nfl/logos/cin.png",
+   "color": "#FFFFFF",
+   "win_text": "BENGALS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "STEELERS",
+   "img": "library/nfl/logos/pit.png",
+   "color": "#FFFFFF",
+   "win_text": "STEELERS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "TEXANS",
+   "img": "library/nfl/logos/hou.png",
+   "color": "#FFFFFF",
+   "win_text": "TEXANS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "CHARGERS",
+   "img": "library/nfl/logos/lac.png",
+   "color": "#FFFFFF",
+   "win_text": "CHARGERS WIN!"
+  }
+ ],
+ "tries": 600
+}

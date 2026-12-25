@@ -1,0 +1,74 @@
+{
+ "title": "NBA GUARDS HOT POTATO",
+ "seed": 34500,
+ "end_line": "WHO'S THE BEST GUARD? COMMENT IT",
+ "style": "sbb",
+ "bg": "court",
+ "players": [
+  {
+   "kind": "player",
+   "name": "CURRY",
+   "img": "library/nba/players/gsw_stephen-curry.png",
+   "color": "#FFFFFF",
+   "win_text": "CURRY WINS!",
+   "logo_bg": "library/nba/logos/gsw.png"
+  },
+  {
+   "kind": "player",
+   "name": "BRUNSON",
+   "img": "library/nba/players/nyk_jalen-brunson.png",
+   "color": "#FFFFFF",
+   "win_text": "BRUNSON WINS!",
+   "logo_bg": "library/nba/logos/nyk.png"
+  },
+  {
+   "kind": "player",
+   "name": "SHAI",
+   "img": "library/nba/players/okc_shai-gilgeous-alexander.png",
+   "color": "#FFFFFF",
+   "win_text": "SHAI WINS!",
+   "logo_bg": "library/nba/logos/okc.png"
+  },
+  {
+   "kind": "player",
+   "name": "ANT",
+   "img": "library/nba/players/min_anthony-edwards.png",
+   "color": "#FFFFFF",
+   "win_text": "ANT WINS!",
+   "logo_bg": "library/nba/logos/min.png"
+  },
+  {
+   "kind": "player",
+   "name": "MAXEY",
+   "img": "library/nba/players/phi_tyrese-maxey.png",
+   "color": "#FFFFFF",
+   "win_text": "MAXEY WINS!",
+   "logo_bg": "library/nba/logos/phi.png"
+  },
+  {
+   "kind": "player",
+   "name": "MITCHELL",
+   "img": "library/nba/players/cle_donovan-mitchell.png",
+   "color": "#FFFFFF",
+   "win_text": "MITCHELL WINS!",
+   "logo_bg": "library/nba/logos/cle.png"
+  },
+  {
+   "kind": "player",
+   "name": "BOOKER",
+   "img": "library/nba/players/phx_devin-booker.png",
+   "color": "#FFFFFF",
+   "win_text": "BOOKER WINS!",
+   "logo_bg": "library/nba/logos/phx.png"
+  },
+  {
+   "kind": "player",
+   "name": "JA",
+   "img": "library/nba/players/por_ja-morant.png",
+   "color": "#FFFFFF",
+   "win_text": "JA WINS!",
+   "logo_bg": "library/nba/logos/por.png"
+  }
+ ],
+ "tries": 600
+}

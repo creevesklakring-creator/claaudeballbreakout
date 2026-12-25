@@ -1,0 +1,74 @@
+{
+ "title": "NBA FORWARDS HOT POTATO",
+ "seed": 35900,
+ "end_line": "WHO'S THE BEST FORWARD? COMMENT IT",
+ "style": "sbb",
+ "bg": "court",
+ "players": [
+  {
+   "kind": "player",
+   "name": "GIANNIS",
+   "img": "library/nba/players/mia_giannis-antetokounmpo.png",
+   "color": "#FFFFFF",
+   "win_text": "GIANNIS WINS!",
+   "logo_bg": "library/nba/logos/mia.png"
+  },
+  {
+   "kind": "player",
+   "name": "TATUM",
+   "img": "library/nba/players/bos_jayson-tatum.png",
+   "color": "#FFFFFF",
+   "win_text": "TATUM WINS!",
+   "logo_bg": "library/nba/logos/bos.png"
+  },
+  {
+   "kind": "player",
+   "name": "KD",
+   "img": "library/nba/players/hou_kevin-durant.png",
+   "color": "#FFFFFF",
+   "win_text": "KD WINS!",
+   "logo_bg": "library/nba/logos/hou.png"
+  },
+  {
+   "kind": "player",
+   "name": "LEBRON",
+   "img": "library/nba/players/phi_lebron-james.png",
+   "color": "#FFFFFF",
+   "win_text": "LEBRON WINS!",
+   "logo_bg": "library/nba/logos/phi.png"
+  },
+  {
+   "kind": "player",
+   "name": "JAYLEN BROWN",
+   "img": "library/nba/players/phi_jaylen-brown.png",
+   "color": "#FFFFFF",
+   "win_text": "JAYLEN BROWN WINS!",
+   "logo_bg": "library/nba/logos/phi.png"
+  },
+  {
+   "kind": "player",
+   "name": "SIAKAM",
+   "img": "library/nba/players/ind_pascal-siakam.png",
+   "color": "#FFFFFF",
+   "win_text": "SIAKAM WINS!",
+   "logo_bg": "library/nba/logos/ind.png"
+  },
+  {
+   "kind": "player",
+   "name": "PAOLO",
+   "img": "library/nba/players/orl_paolo-banchero.png",
+   "color": "#FFFFFF",
+   "win_text": "PAOLO WINS!",
+   "logo_bg": "library/nba/logos/orl.png"
+  },
+  {
+   "kind": "player",
+   "name": "FRANZ",
+   "img": "library/nba/players/orl_franz-wagner.png",
+   "color": "#FFFFFF",
+   "win_text": "FRANZ WINS!",
+   "logo_bg": "library/nba/logos/orl.png"
+  }
+ ],
+ "tries": 600
+}

@@ -1,0 +1,36 @@
+{
+ "title": "WHICH STREAMING SITE WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHERE DO YOU WATCH STREAMS? COMMENT IT",
+ "seed": 79500,
+ "tries": 300,
+ "song": "sfx_drop",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "teams": [
+  {
+   "kind": "brand",
+   "brand": "Twitch",
+   "name": "TWITCH",
+   "color": "#9146FF",
+   "win_text": "TWITCH WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Kick",
+   "name": "KICK",
+   "color": "#53FC18",
+   "win_text": "KICK WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "YouTube",
+   "name": "YOUTUBE",
+   "color": "#FF0000",
+   "win_text": "YOUTUBE WINS!"
+  }
+ ],
+ "bg": "plain"
+}

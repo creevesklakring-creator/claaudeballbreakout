@@ -1,0 +1,44 @@
+{
+ "title": "GRIEVOUS vs DARTH MAUL: WHO WINS?",
+ "rules": "SWORD HITS = -9 HP | EVERY HIT MAKES YOUR SWORD LONGER",
+ "end_line": "GRIEVOUS OR DARTH MAUL? COMMENT IT",
+ "players": [
+  {
+   "kind": "face",
+   "img": "library/pop/general-grievous.png",
+   "name": "GRIEVOUS",
+   "color": "#FFC107",
+   "win_text": "GRIEVOUS WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/darth-maul.png",
+   "name": "DARTH MAUL",
+   "color": "#E53935",
+   "win_text": "DARTH MAUL WINS!"
+  }
+ ],
+ "bg": "plain",
+ "arena": [
+  60,
+  620,
+  1020,
+  1700
+ ],
+ "ball_r": 85,
+ "sword": 55,
+ "grow": 7,
+ "spin": 0.055,
+ "speed": 6.0,
+ "dmg": 9,
+ "max_sec": 120,
+ "finish_sec": [
+  66,
+  82
+ ],
+ "max_gap": 12.5,
+ "seed": 73600,
+ "tries": 600,
+ "seek": 0,
+ "song": "sfx_wood"
+}

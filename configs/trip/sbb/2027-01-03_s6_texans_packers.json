@@ -1,0 +1,45 @@
+{
+ "title": "TEXANS @ PACKERS | MON 8:15 ET",
+ "rules": "SWORD HITS = -9 HP | EVERY HIT MAKES YOUR SWORD LONGER",
+ "end_line": "TEXANS OR PACKERS? COMMENT IT",
+ "players": [
+  {
+   "kind": "logo",
+   "name": "TEXANS",
+   "img": "library/nfl/logos/hou.png",
+   "color": "#FFFFFF",
+   "win_text": "TEXANS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "PACKERS",
+   "img": "library/nfl/logos/gb.png",
+   "color": "#FFFFFF",
+   "win_text": "PACKERS WIN!",
+   "winner": true
+  }
+ ],
+ "bg": "field",
+ "arena": [
+  60,
+  620,
+  1020,
+  1700
+ ],
+ "ball_r": 85,
+ "sword": 55,
+ "grow": 7,
+ "spin": 0.055,
+ "speed": 6.0,
+ "dmg": 9,
+ "max_sec": 120,
+ "finish_sec": [
+  66,
+  82
+ ],
+ "max_gap": 12.5,
+ "seed": 34000,
+ "tries": 600,
+ "seek": 0,
+ "song": "sfx_kalimba"
+}

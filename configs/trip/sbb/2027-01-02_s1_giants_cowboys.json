@@ -1,0 +1,40 @@
+{
+ "format": "puck_goal",
+ "theme": "football",
+ "info": "GIANTS @ COWBOYS | SUN 1:00 ET",
+ "rule_line": "THROUGH THE GAP = TOUCHDOWN",
+ "end_line": "GIANTS OR COWBOYS? COMMENT IT",
+ "seed": 32800,
+ "period_sec": 14.5,
+ "goals": [
+  [
+   1
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   1
+  ],
+  [
+   0
+  ]
+ ],
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "GIANTS",
+   "img": "library/nfl/logos/nyg.png",
+   "color": "#FFFFFF",
+   "win_text": "GIANTS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "COWBOYS",
+   "img": "library/nfl/logos/dal.png",
+   "color": "#FFFFFF",
+   "win_text": "COWBOYS WIN!"
+  }
+ ]
+}

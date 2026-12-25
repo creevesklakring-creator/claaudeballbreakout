@@ -1,0 +1,45 @@
+{
+ "title": "KING OF THE CIRCLE: BIKINI BOTTOM",
+ "end_line": "WHO RULES BIKINI BOTTOM? COMMENT IT",
+ "seed": 74500,
+ "tries": 400,
+ "play_sec": 76,
+ "players": [
+  {
+   "kind": "face",
+   "img": "library/pop/spongebob.png",
+   "name": "SPONGEBOB",
+   "color": "#1E88E5",
+   "win_text": "SPONGEBOB WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/patrick.png",
+   "name": "PATRICK",
+   "color": "#7CB342",
+   "win_text": "PATRICK WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/sandy.png",
+   "name": "SANDY",
+   "color": "#EC407A",
+   "win_text": "SANDY WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/mr-krabs.png",
+   "name": "MR. KRABS",
+   "color": "#1E88E5",
+   "win_text": "MR. KRABS WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/plankton.png",
+   "name": "PLANKTON",
+   "color": "#FFB300",
+   "win_text": "PLANKTON WINS!"
+  }
+ ],
+ "bg": "plain"
+}

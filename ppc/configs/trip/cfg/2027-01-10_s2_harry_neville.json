@@ -1,0 +1,29 @@
+{
+ "title": "HARRY vs NEVILLE: WHO WINS?",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "HARRY OR NEVILLE? COMMENT IT",
+ "winner": "any",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 78500,
+ "tries": 1500,
+ "song": "sfx_tap",
+ "left": {
+  "kind": "face",
+  "img": "library/pop/harry.png",
+  "name": "HARRY",
+  "color": "#E53935",
+  "win_text": "HARRY WINS!"
+ },
+ "right": {
+  "kind": "face",
+  "img": "library/pop/neville.png",
+  "name": "NEVILLE",
+  "color": "#FFB300",
+  "win_text": "NEVILLE WINS!"
+ },
+ "min_td": 3,
+ "bg": "plain"
+}

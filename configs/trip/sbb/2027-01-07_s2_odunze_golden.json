@@ -1,0 +1,46 @@
+{
+ "title": "WHO'S THE BETTER WR?",
+ "rules": "SWORD HITS = -9 HP | EVERY HIT MAKES YOUR SWORD LONGER",
+ "end_line": "ODUNZE OR GOLDEN? COMMENT IT",
+ "players": [
+  {
+   "kind": "player",
+   "name": "ODUNZE",
+   "img": "library/nfl/players/chi_rome-odunze.png",
+   "color": "#FFFFFF",
+   "win_text": "ODUNZE WINS!",
+   "logo_bg": "library/nfl/logos/chi.png"
+  },
+  {
+   "kind": "player",
+   "name": "GOLDEN",
+   "img": "library/nfl/players/gb_matthew-golden.png",
+   "color": "#FFFFFF",
+   "win_text": "GOLDEN WINS!",
+   "logo_bg": "library/nfl/logos/gb.png"
+  }
+ ],
+ "bg": "field",
+ "arena": [
+  60,
+  620,
+  1020,
+  1700
+ ],
+ "ball_r": 85,
+ "sword": 55,
+ "grow": 7,
+ "spin": 0.055,
+ "speed": 6.0,
+ "dmg": 9,
+ "max_sec": 120,
+ "finish_sec": [
+  66,
+  82
+ ],
+ "max_gap": 12.5,
+ "seed": 36400,
+ "tries": 600,
+ "seek": 0,
+ "song": "sfx_kalimba"
+}

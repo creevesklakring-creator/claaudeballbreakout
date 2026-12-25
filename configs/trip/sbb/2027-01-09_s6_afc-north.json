@@ -1,0 +1,44 @@
+{
+ "title": "AFC NORTH: WHO WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHO WINS THE AFC NORTH? COMMENT IT",
+ "seed": 38200,
+ "tries": 300,
+ "song": "sfx_kalimba",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "RAVENS",
+   "img": "library/nfl/logos/bal.png",
+   "color": "#FFFFFF",
+   "win_text": "RAVENS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "BENGALS",
+   "img": "library/nfl/logos/cin.png",
+   "color": "#FFFFFF",
+   "win_text": "BENGALS WIN!",
+   "winner": true
+  },
+  {
+   "kind": "logo",
+   "name": "BROWNS",
+   "img": "library/nfl/logos/cle.png",
+   "color": "#FFFFFF",
+   "win_text": "BROWNS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "STEELERS",
+   "img": "library/nfl/logos/pit.png",
+   "color": "#FFFFFF",
+   "win_text": "STEELERS WIN!"
+  }
+ ],
+ "bg": "field"
+}

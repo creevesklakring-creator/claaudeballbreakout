@@ -1,0 +1,30 @@
+{
+ "title": "NETANYAHU vs BELLINGHAM: WHO WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST AT 0:00 WINS",
+ "end_line": "NETANYAHU OR BELLINGHAM? COMMENT IT",
+ "seed": 78900,
+ "tries": 300,
+ "song": "sfx_drop",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 92,
+ "speed": 9.5,
+ "winner": "any",
+ "bg": "plain",
+ "left": {
+  "kind": "face",
+  "img": "library/pop/netanyahu.png",
+  "name": "NETANYAHU",
+  "color": "#2F6FD6",
+  "win_text": "NETANYAHU WINS!",
+  "real": true
+ },
+ "right": {
+  "kind": "face",
+  "img": "library/pop/jude-bellingham.png",
+  "name": "BELLINGHAM",
+  "color": "#FFFFFF",
+  "win_text": "BELLINGHAM WINS!",
+  "real": true
+ }
+}

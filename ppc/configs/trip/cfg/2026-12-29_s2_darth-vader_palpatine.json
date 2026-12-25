@@ -1,0 +1,44 @@
+{
+ "title": "DARTH VADER vs PALPATINE: WHO WINS?",
+ "rules": "SWORD HITS = -9 HP | EVERY HIT MAKES YOUR SWORD LONGER",
+ "end_line": "DARTH VADER OR PALPATINE? COMMENT IT",
+ "players": [
+  {
+   "kind": "face",
+   "img": "library/pop/darth-vader.png",
+   "name": "DARTH VADER",
+   "color": "#E53935",
+   "win_text": "DARTH VADER WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/palpatine.png",
+   "name": "PALPATINE",
+   "color": "#7E57C2",
+   "win_text": "PALPATINE WINS!"
+  }
+ ],
+ "bg": "plain",
+ "arena": [
+  60,
+  620,
+  1020,
+  1700
+ ],
+ "ball_r": 85,
+ "sword": 55,
+ "grow": 7,
+ "spin": 0.055,
+ "speed": 6.0,
+ "dmg": 9,
+ "max_sec": 120,
+ "finish_sec": [
+  66,
+  82
+ ],
+ "max_gap": 12.5,
+ "seed": 70100,
+ "tries": 600,
+ "seek": 0,
+ "song": "sfx_tap"
+}

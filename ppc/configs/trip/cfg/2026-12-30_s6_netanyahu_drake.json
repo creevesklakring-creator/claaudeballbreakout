@@ -1,0 +1,29 @@
+{
+ "format": "paint_war",
+ "title": "NETANYAHU vs DRAKE: WHO WINS?",
+ "rules": "WHATEVER YOU ROLL OVER IS YOURS | MOST PAINT AT 0:00 WINS",
+ "end_line": "NETANYAHU OR DRAKE? COMMENT IT",
+ "bg": "plain",
+ "seed": 71200,
+ "winner": "left",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "left": {
+  "kind": "face",
+  "img": "library/pop/netanyahu.png",
+  "name": "NETANYAHU",
+  "color": "#2F6FD6",
+  "win_text": "NETANYAHU WINS!",
+  "real": true
+ },
+ "right": {
+  "kind": "face",
+  "img": "library/pop/drake.png",
+  "name": "DRAKE",
+  "color": "#FFB300",
+  "win_text": "DRAKE WINS!",
+  "real": true
+ },
+ "subline": "WHATEVER YOU ROLL OVER IS YOURS | MOST PAINT AT 0:00 WINS",
+ "tries": 400
+}

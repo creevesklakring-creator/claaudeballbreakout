@@ -1,0 +1,28 @@
+{
+ "title": "VENMO vs CASH APP: WHO WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST AT 0:00 WINS",
+ "end_line": "VENMO OR CASH APP? COMMENT IT",
+ "seed": 78400,
+ "tries": 300,
+ "song": "sfx_wood",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 92,
+ "speed": 9.5,
+ "winner": "any",
+ "bg": "plain",
+ "left": {
+  "kind": "brand",
+  "brand": "Venmo",
+  "name": "VENMO",
+  "color": "#008CFF",
+  "win_text": "VENMO WINS!"
+ },
+ "right": {
+  "kind": "brand",
+  "brand": "Cash App",
+  "name": "CASH APP",
+  "color": "#00D632",
+  "win_text": "CASH APP WINS!"
+ }
+}

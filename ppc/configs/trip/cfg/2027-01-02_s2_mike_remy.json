@@ -1,0 +1,29 @@
+{
+ "title": "MIKE vs REMY: WHO WINS?",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "MIKE OR REMY? COMMENT IT",
+ "winner": "any",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 72900,
+ "tries": 1500,
+ "song": "sfx_drop",
+ "left": {
+  "kind": "face",
+  "img": "library/pop/mike-wazowski.png",
+  "name": "MIKE",
+  "color": "#29B6F6",
+  "win_text": "MIKE WINS!"
+ },
+ "right": {
+  "kind": "face",
+  "img": "library/pop/remy.png",
+  "name": "REMY",
+  "color": "#FF7043",
+  "win_text": "REMY WINS!"
+ },
+ "min_td": 3,
+ "bg": "plain"
+}

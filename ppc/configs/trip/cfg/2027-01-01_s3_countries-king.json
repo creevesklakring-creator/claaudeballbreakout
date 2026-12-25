@@ -1,0 +1,53 @@
+{
+ "title": "KING OF THE CIRCLE: COUNTRIES",
+ "end_line": "WHICH COUNTRY SHOULD BE NEXT? COMMENT IT",
+ "seed": 72300,
+ "tries": 400,
+ "play_sec": 76,
+ "players": [
+  {
+   "kind": "flag",
+   "code": "il",
+   "name": "ISRAEL",
+   "color": "#2F6FD6",
+   "win_text": "ISRAEL WINS!",
+   "winner": true
+  },
+  {
+   "kind": "flag",
+   "code": "br",
+   "name": "BRAZIL",
+   "color": "#2FA84F",
+   "win_text": "BRAZIL WINS!"
+  },
+  {
+   "kind": "flag",
+   "code": "jp",
+   "name": "JAPAN",
+   "color": "#FFFFFF",
+   "win_text": "JAPAN WINS!"
+  },
+  {
+   "kind": "flag",
+   "code": "au",
+   "name": "AUSTRALIA",
+   "color": "#00843D",
+   "win_text": "AUSTRALIA WINS!"
+  },
+  {
+   "kind": "flag",
+   "code": "ca",
+   "name": "CANADA",
+   "color": "#E8112D",
+   "win_text": "CANADA WINS!"
+  },
+  {
+   "kind": "flag",
+   "code": "de",
+   "name": "GERMANY",
+   "color": "#FFCE00",
+   "win_text": "GERMANY WINS!"
+  }
+ ],
+ "bg": "plain"
+}

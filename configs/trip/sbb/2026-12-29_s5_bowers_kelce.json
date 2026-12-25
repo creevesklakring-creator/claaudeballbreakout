@@ -1,0 +1,34 @@
+{
+ "title": "WHO'S THE BETTER TE?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "BOWERS OR KELCE? COMMENT IT",
+ "winner": "any",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "seed": 30400,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ],
+ "left": {
+  "kind": "player",
+  "name": "BOWERS",
+  "img": "library/nfl/players/lv_brock-bowers.png",
+  "color": "#FFFFFF",
+  "win_text": "BOWERS WINS!",
+  "logo_bg": "library/nfl/logos/lv.png"
+ },
+ "right": {
+  "kind": "player",
+  "name": "KELCE",
+  "img": "library/nfl/players/kc_travis-kelce.png",
+  "color": "#FFFFFF",
+  "win_text": "KELCE WINS!",
+  "logo_bg": "library/nfl/logos/kc.png"
+ },
+ "song": "sfx_kalimba"
+}

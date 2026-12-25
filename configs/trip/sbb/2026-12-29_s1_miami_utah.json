@@ -1,0 +1,40 @@
+{
+ "format": "puck_goal",
+ "theme": "football",
+ "info": "MIAMI vs UTAH | FIESTA BOWL WED 7:30 ET",
+ "rule_line": "THROUGH THE GAP = TOUCHDOWN",
+ "end_line": "MIAMI OR UTAH? COMMENT IT",
+ "seed": 30000,
+ "period_sec": 14.5,
+ "goals": [
+  [
+   0
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   0
+  ],
+  [
+   1
+  ]
+ ],
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "MIAMI",
+   "img": "library/cfb/logos/mia.png",
+   "color": "#FFFFFF",
+   "win_text": "MIAMI WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "UTAH",
+   "img": "library/cfb/logos/utah.png",
+   "color": "#FFFFFF",
+   "win_text": "UTAH WINS!"
+  }
+ ]
+}

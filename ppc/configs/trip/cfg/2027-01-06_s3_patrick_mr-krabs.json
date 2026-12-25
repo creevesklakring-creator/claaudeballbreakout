@@ -1,0 +1,28 @@
+{
+ "title": "PATRICK vs MR. KRABS: WHO WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST AT 0:00 WINS",
+ "end_line": "PATRICK OR MR. KRABS? COMMENT IT",
+ "seed": 75700,
+ "tries": 300,
+ "song": "sfx_pop",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 92,
+ "speed": 9.5,
+ "winner": "any",
+ "bg": "plain",
+ "left": {
+  "kind": "face",
+  "img": "library/pop/patrick.png",
+  "name": "PATRICK",
+  "color": "#7CB342",
+  "win_text": "PATRICK WINS!"
+ },
+ "right": {
+  "kind": "face",
+  "img": "library/pop/mr-krabs.png",
+  "name": "MR. KRABS",
+  "color": "#1E88E5",
+  "win_text": "MR. KRABS WINS!"
+ }
+}

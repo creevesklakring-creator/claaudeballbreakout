@@ -1,0 +1,27 @@
+{
+ "format": "ring_break",
+ "duration": 80,
+ "title": "NETANYAHU vs VINI JR: WHO BREAKS OUT?",
+ "rules": "EVERY BOUNCE BREAKS THE RING | FIRST ONE OUT WINS",
+ "end_line": "NETANYAHU OR VINI JR? COMMENT IT",
+ "bg": "plain",
+ "seed": 78200,
+ "winner": "right",
+ "left": {
+  "kind": "face",
+  "img": "library/pop/netanyahu.png",
+  "name": "NETANYAHU",
+  "color": "#2F6FD6",
+  "win_text": "NETANYAHU WINS!",
+  "real": true
+ },
+ "right": {
+  "kind": "face",
+  "img": "library/pop/vinicius-jr.png",
+  "name": "VINI JR",
+  "color": "#FEBE10",
+  "win_text": "VINI JR WINS!",
+  "real": true
+ },
+ "subline": "EVERY BOUNCE BREAKS THE RING | FIRST ONE OUT WINS"
+}

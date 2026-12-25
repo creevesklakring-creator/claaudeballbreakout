@@ -1,0 +1,29 @@
+{
+ "title": "SAINTS @ FALCONS | SUN 1:00 ET",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "SAINTS OR FALCONS? COMMENT IT",
+ "winner": "left",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 32300,
+ "tries": 6000,
+ "song": "sfx_drop",
+ "left": {
+  "kind": "logo",
+  "name": "SAINTS",
+  "img": "library/nfl/logos/no.png",
+  "color": "#FFFFFF",
+  "win_text": "SAINTS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "FALCONS",
+  "img": "library/nfl/logos/atl.png",
+  "color": "#FFFFFF",
+  "win_text": "FALCONS WIN!"
+ },
+ "min_td": 3,
+ "choke": "right"
+}

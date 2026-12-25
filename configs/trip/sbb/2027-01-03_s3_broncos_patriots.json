@@ -1,0 +1,28 @@
+{
+ "title": "BRONCOS @ PATRIOTS | 8:20 ET TONIGHT",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "BRONCOS OR PATRIOTS? COMMENT IT",
+ "winner": "left",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 33700,
+ "tries": 1500,
+ "song": "sfx_tap",
+ "left": {
+  "kind": "logo",
+  "name": "BRONCOS",
+  "img": "library/nfl/logos/den.png",
+  "color": "#FFFFFF",
+  "win_text": "BRONCOS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "PATRIOTS",
+  "img": "library/nfl/logos/ne.png",
+  "color": "#FFFFFF",
+  "win_text": "PATRIOTS WIN!"
+ },
+ "min_td": 3
+}

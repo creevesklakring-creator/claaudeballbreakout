@@ -1,0 +1,28 @@
+{
+ "title": "DWIGHT vs MICHAEL: WHO WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST AT 0:00 WINS",
+ "end_line": "DWIGHT OR MICHAEL? COMMENT IT",
+ "seed": 70800,
+ "tries": 300,
+ "song": "sfx_chime",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 92,
+ "speed": 9.5,
+ "winner": "any",
+ "bg": "plain",
+ "left": {
+  "kind": "face",
+  "img": "library/pop/dwight.png",
+  "name": "DWIGHT",
+  "color": "#FFB300",
+  "win_text": "DWIGHT WINS!"
+ },
+ "right": {
+  "kind": "face",
+  "img": "library/pop/michael.png",
+  "name": "MICHAEL",
+  "color": "#1E88E5",
+  "win_text": "MICHAEL WINS!"
+ }
+}

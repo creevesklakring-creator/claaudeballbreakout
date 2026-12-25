@@ -1,0 +1,884 @@
+[
+ {
+  "day": "2026-12-29",
+  "slot": "10:00",
+  "kind": "goalgap",
+  "cfg": "configs/trip/sbb/2026-12-29_s1_miami_utah.json",
+  "caption": "Miami or Utah in the Fiesta Bowl? #cfb #collegefootball #cfp",
+  "winner": "MIAMI",
+  "file": "queue/trip/2026-12-29_s1_miami_utah.mp4"
+ },
+ {
+  "day": "2026-12-29",
+  "slot": "12:00",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2026-12-29_s2_luka_jokic.json",
+  "caption": "Luka or Jokic? Who's better? #nba #luka #jokic",
+  "winner": "LUKA",
+  "file": "queue/trip/2026-12-29_s2_luka_jokic.mp4"
+ },
+ {
+  "day": "2026-12-29",
+  "slot": "2:30",
+  "kind": "push",
+  "cfg": "configs/trip/sbb/2026-12-29_s3_ravens_bengals.json",
+  "caption": "Ravens @ Bengals on New Year's Eve. Who wins? #nfl #bengals #ravens",
+  "winner": "BENGALS",
+  "file": "queue/trip/2026-12-29_s3_ravens_bengals.mp4"
+ },
+ {
+  "day": "2026-12-29",
+  "slot": "4:30",
+  "kind": "hotpotato",
+  "cfg": "configs/trip/sbb/2026-12-29_s4_cfp-hot-potato.json",
+  "caption": "College Football Playoff hot potato \ud83d\udca3 Who survives? #cfb #cfp #collegefootball",
+  "winner": "fair run (not GEORGIA)",
+  "file": "queue/trip/2026-12-29_s4_cfp-hot-potato.mp4"
+ },
+ {
+  "day": "2026-12-29",
+  "slot": "6:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2026-12-29_s5_bowers_kelce.json",
+  "caption": "Bowers or Kelce? Who's the better TE? #nfl #raiders #chiefs",
+  "winner": "fair run",
+  "file": "queue/trip/2026-12-29_s5_bowers_kelce.mp4"
+ },
+ {
+  "day": "2026-12-29",
+  "slot": "8:30",
+  "kind": "exit",
+  "cfg": "configs/trip/sbb/2026-12-29_s6_which-qb-survives.json",
+  "caption": "Which QB survives? #nfl #quarterback #nflfootball",
+  "winner": "LAMAR (random pick)",
+  "file": "queue/trip/2026-12-29_s6_which-qb-survives.mp4"
+ },
+ {
+  "day": "2026-12-29",
+  "slot": "10:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2026-12-29_s7_shai_ant.json",
+  "caption": "Shai or Ant? Who's better? #nba #shai #anthonyedwards",
+  "winner": "fair run",
+  "file": "queue/trip/2026-12-29_s7_shai_ant.mp4"
+ },
+ {
+  "day": "2026-12-30",
+  "slot": "10:00",
+  "kind": "goalgap",
+  "cfg": "configs/trip/sbb/2026-12-30_s1_iowa_notre-dame.json",
+  "caption": "Iowa or Notre Dame in the Cotton Bowl? #cfb #notredame #iowa",
+  "winner": "NOTRE DAME",
+  "file": "queue/trip/2026-12-30_s1_iowa_notre-dame.mp4"
+ },
+ {
+  "day": "2026-12-30",
+  "slot": "12:00",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2026-12-30_s2_bijan_gibbs.json",
+  "caption": "Bijan or Gibbs? Who's the better RB? #nfl #falcons #lions",
+  "winner": "fair run",
+  "file": "queue/trip/2026-12-30_s2_bijan_gibbs.mp4"
+ },
+ {
+  "day": "2026-12-30",
+  "slot": "2:30",
+  "kind": "push",
+  "cfg": "configs/trip/sbb/2026-12-30_s3_commanders_jaguars.json",
+  "caption": "Commanders @ Jaguars Saturday. Who wins? #nfl #jaguars #commanders",
+  "winner": "JAGUARS",
+  "file": "queue/trip/2026-12-30_s3_commanders_jaguars.mp4"
+ },
+ {
+  "day": "2026-12-30",
+  "slot": "4:30",
+  "kind": "hotpotato",
+  "cfg": "configs/trip/sbb/2026-12-30_s4_nba-bigs-hot-potato.json",
+  "caption": "NBA bigs hot potato \ud83d\udca3 Who survives? #nba #jokic #wemby",
+  "winner": "fair run",
+  "file": "queue/trip/2026-12-30_s4_nba-bigs-hot-potato.mp4"
+ },
+ {
+  "day": "2026-12-30",
+  "slot": "6:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2026-12-30_s5_jefferson_amon-ra.json",
+  "caption": "Jefferson or Amon-Ra? Who's the better WR? #nfl #vikings #lions",
+  "winner": "fair run",
+  "file": "queue/trip/2026-12-30_s5_jefferson_amon-ra.mp4"
+ },
+ {
+  "day": "2026-12-30",
+  "slot": "8:30",
+  "kind": "sword",
+  "cfg": "configs/trip/sbb/2026-12-30_s6_parsons_garrett.json",
+  "caption": "Parsons or Garrett? Who's the better pass rusher? #nfl #packers #rams",
+  "winner": "fair run",
+  "file": "queue/trip/2026-12-30_s6_parsons_garrett.mp4"
+ },
+ {
+  "day": "2026-12-30",
+  "slot": "10:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2026-12-30_s7_giannis_embiid.json",
+  "caption": "Giannis or Embiid? Who's better? #nba #giannis #embiid",
+  "winner": "fair run",
+  "file": "queue/trip/2026-12-30_s7_giannis_embiid.mp4"
+ },
+ {
+  "day": "2026-12-31",
+  "slot": "10:00",
+  "kind": "goalgap",
+  "cfg": "configs/trip/sbb/2026-12-31_s1_byu_georgia.json",
+  "caption": "BYU or Georgia in the Peach Bowl? #cfb #georgia #byu",
+  "winner": "GEORGIA",
+  "file": "queue/trip/2026-12-31_s1_byu_georgia.mp4"
+ },
+ {
+  "day": "2026-12-31",
+  "slot": "12:00",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2026-12-31_s2_herbert_stroud.json",
+  "caption": "Herbert or Stroud? Who's the better QB? #nfl #chargers #texans",
+  "winner": "fair run",
+  "file": "queue/trip/2026-12-31_s2_herbert_stroud.mp4"
+ },
+ {
+  "day": "2026-12-31",
+  "slot": "2:30",
+  "kind": "push",
+  "cfg": "configs/trip/sbb/2026-12-31_s3_chiefs_chargers.json",
+  "caption": "Chiefs @ Chargers Saturday night. Who wins? #nfl #chiefs #chargers",
+  "winner": "CHIEFS",
+  "file": "queue/trip/2026-12-31_s3_chiefs_chargers.mp4"
+ },
+ {
+  "day": "2026-12-31",
+  "slot": "4:30",
+  "kind": "hotpotato",
+  "cfg": "configs/trip/sbb/2026-12-31_s4_wr-hot-potato.json",
+  "caption": "WR hot potato \ud83d\udca3 Which receiver survives? #nfl #wr #nflfootball",
+  "winner": "fair run",
+  "file": "queue/trip/2026-12-31_s4_wr-hot-potato.mp4"
+ },
+ {
+  "day": "2026-12-31",
+  "slot": "6:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2026-12-31_s5_curry_brunson.json",
+  "caption": "Curry or Brunson? Who's better? #nba #stephcurry #jalenbrunson",
+  "winner": "fair run",
+  "file": "queue/trip/2026-12-31_s5_curry_brunson.mp4"
+ },
+ {
+  "day": "2026-12-31",
+  "slot": "8:30",
+  "kind": "turf4",
+  "cfg": "configs/trip/sbb/2026-12-31_s6_nfc-north.json",
+  "caption": "NFC North 4-way. Who wins? #nfl #bears #packers",
+  "winner": "BEARS",
+  "file": "queue/trip/2026-12-31_s6_nfc-north.mp4"
+ },
+ {
+  "day": "2026-12-31",
+  "slot": "10:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2026-12-31_s7_tatum_jaylen-brown.json",
+  "caption": "Tatum or Jaylen Brown? Who's better? #nba #celtics #jaylenbrown",
+  "winner": "fair run",
+  "file": "queue/trip/2026-12-31_s7_tatum_jaylen-brown.mp4"
+ },
+ {
+  "day": "2027-01-01",
+  "slot": "10:00",
+  "kind": "goalgap",
+  "cfg": "configs/trip/sbb/2027-01-01_s1_texas_wake-forest.json",
+  "caption": "Texas or Wake Forest in the Rose Bowl? #cfb #texas #rosebowl",
+  "winner": "TEXAS",
+  "file": "queue/trip/2027-01-01_s1_texas_wake-forest.mp4"
+ },
+ {
+  "day": "2027-01-01",
+  "slot": "12:00",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-01_s2_henry_taylor.json",
+  "caption": "Henry or Jonathan Taylor? Who's the better RB? #nfl #ravens #colts",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-01_s2_henry_taylor.mp4"
+ },
+ {
+  "day": "2027-01-01",
+  "slot": "2:30",
+  "kind": "push",
+  "cfg": "configs/trip/sbb/2027-01-01_s3_saints_falcons.json",
+  "caption": "Saints @ Falcons Sunday. Who wins? #nfl #falcons #saints",
+  "winner": "SAINTS (CHOKE: FALCONS blow the lead)",
+  "file": "queue/trip/2027-01-01_s3_saints_falcons.mp4"
+ },
+ {
+  "day": "2027-01-01",
+  "slot": "4:30",
+  "kind": "hotpotato",
+  "cfg": "configs/trip/sbb/2027-01-01_s4_te-hot-potato.json",
+  "caption": "TE hot potato \ud83d\udca3 Which tight end survives? #nfl #tightend #nflfootball",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-01_s4_te-hot-potato.mp4"
+ },
+ {
+  "day": "2027-01-01",
+  "slot": "6:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-01_s5_wemby_chet.json",
+  "caption": "Wemby or Chet? Who's better? #nba #wembanyama #chetholmgren",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-01_s5_wemby_chet.mp4"
+ },
+ {
+  "day": "2027-01-01",
+  "slot": "8:30",
+  "kind": "sword",
+  "cfg": "configs/trip/sbb/2027-01-01_s6_steelers_titans.json",
+  "caption": "Steelers @ Titans Sunday. Who wins? #nfl #steelers #titans",
+  "winner": "STEELERS",
+  "file": "queue/trip/2027-01-01_s6_steelers_titans.mp4"
+ },
+ {
+  "day": "2027-01-01",
+  "slot": "10:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-01_s7_goff_love.json",
+  "caption": "Goff or Love? Who's the better QB? #nfl #lions #packers",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-01_s7_goff_love.mp4"
+ },
+ {
+  "day": "2027-01-02",
+  "slot": "10:00",
+  "kind": "goalgap",
+  "cfg": "configs/trip/sbb/2027-01-02_s1_giants_cowboys.json",
+  "caption": "Giants @ Cowboys Sunday. Who wins? #nfl #cowboys #giants",
+  "winner": "COWBOYS",
+  "file": "queue/trip/2027-01-02_s1_giants_cowboys.mp4"
+ },
+ {
+  "day": "2027-01-02",
+  "slot": "12:00",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-02_s2_nabers_mcconkey.json",
+  "caption": "Nabers or McConkey? Who's the better WR? #nfl #giants #chargers",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-02_s2_nabers_mcconkey.mp4"
+ },
+ {
+  "day": "2027-01-02",
+  "slot": "2:30",
+  "kind": "push",
+  "cfg": "configs/trip/sbb/2027-01-02_s3_colts_browns.json",
+  "caption": "Colts @ Browns Sunday. Who wins? #nfl #browns #colts",
+  "winner": "BROWNS",
+  "file": "queue/trip/2027-01-02_s3_colts_browns.mp4"
+ },
+ {
+  "day": "2027-01-02",
+  "slot": "4:30",
+  "kind": "hotpotato",
+  "cfg": "configs/trip/sbb/2027-01-02_s4_young-stars-hot-potato.json",
+  "caption": "NFL young stars hot potato \ud83d\udca3 Who survives? #nfl #rookies #nflfootball",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-02_s4_young-stars-hot-potato.mp4"
+ },
+ {
+  "day": "2027-01-02",
+  "slot": "6:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-02_s5_cade_paolo.json",
+  "caption": "Cade or Paolo? Who's better? #nba #pistons #magic",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-02_s5_cade_paolo.mp4"
+ },
+ {
+  "day": "2027-01-02",
+  "slot": "8:30",
+  "kind": "sword",
+  "cfg": "configs/trip/sbb/2027-01-02_s6_rams_buccaneers.json",
+  "caption": "Rams @ Bucs Sunday. Who wins? #nfl #rams #buccaneers",
+  "winner": "RAMS",
+  "file": "queue/trip/2027-01-02_s6_rams_buccaneers.mp4"
+ },
+ {
+  "day": "2027-01-02",
+  "slot": "10:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-02_s7_vikings_jets.json",
+  "caption": "Vikings @ Jets Sunday. Who wins? #nfl #vikings #jets",
+  "winner": "VIKINGS",
+  "file": "queue/trip/2027-01-02_s7_vikings_jets.mp4"
+ },
+ {
+  "day": "2027-01-03",
+  "slot": "10:00",
+  "kind": "goalgap",
+  "cfg": "configs/trip/sbb/2027-01-03_s1_bills_dolphins.json",
+  "caption": "Bills @ Dolphins today. Who wins? #nfl #bills #dolphins",
+  "winner": "BILLS",
+  "file": "queue/trip/2027-01-03_s1_bills_dolphins.mp4"
+ },
+ {
+  "day": "2027-01-03",
+  "slot": "12:00",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-03_s2_lions_bears.json",
+  "caption": "Lions @ Bears today. Who wins? #nfl #bears #lions",
+  "winner": "BEARS",
+  "file": "queue/trip/2027-01-03_s2_lions_bears.mp4"
+ },
+ {
+  "day": "2027-01-03",
+  "slot": "2:30",
+  "kind": "push",
+  "cfg": "configs/trip/sbb/2027-01-03_s3_broncos_patriots.json",
+  "caption": "Broncos @ Patriots tonight. Who wins? #nfl #broncos #patriots",
+  "winner": "BRONCOS",
+  "file": "queue/trip/2027-01-03_s3_broncos_patriots.mp4"
+ },
+ {
+  "day": "2027-01-03",
+  "slot": "4:30",
+  "kind": "hotpotato",
+  "cfg": "configs/trip/sbb/2027-01-03_s4_afc-hot-potato.json",
+  "caption": "AFC hot potato \ud83d\udca3 Which team survives? #nfl #afc #nflplayoffs",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-03_s4_afc-hot-potato.mp4"
+ },
+ {
+  "day": "2027-01-03",
+  "slot": "6:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-03_s5_lamar_burrow.json",
+  "caption": "Lamar or Burrow? Who's the better QB? #nfl #ravens #bengals",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-03_s5_lamar_burrow.mp4"
+ },
+ {
+  "day": "2027-01-03",
+  "slot": "8:30",
+  "kind": "sword",
+  "cfg": "configs/trip/sbb/2027-01-03_s6_texans_packers.json",
+  "caption": "Texans @ Packers Monday night. Who wins? #nfl #packers #texans",
+  "winner": "PACKERS",
+  "file": "queue/trip/2027-01-03_s6_texans_packers.mp4"
+ },
+ {
+  "day": "2027-01-03",
+  "slot": "10:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-03_s7_jokic_wemby.json",
+  "caption": "Jokic or Wemby? Who's better? #nba #jokic #wembanyama",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-03_s7_jokic_wemby.mp4"
+ },
+ {
+  "day": "2027-01-04",
+  "slot": "10:00",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-04_s1_luka_shai.json",
+  "caption": "Luka or Shai? Who's better? #nba #luka #shai",
+  "winner": "LUKA",
+  "file": "queue/trip/2027-01-04_s1_luka_shai.mp4"
+ },
+ {
+  "day": "2027-01-04",
+  "slot": "12:00",
+  "kind": "sword",
+  "cfg": "configs/trip/sbb/2027-01-04_s2_hurts_daniels.json",
+  "caption": "Hurts or Daniels? Who's the better QB? #nfl #eagles #commanders",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-04_s2_hurts_daniels.mp4"
+ },
+ {
+  "day": "2027-01-04",
+  "slot": "2:30",
+  "kind": "push",
+  "cfg": "configs/trip/sbb/2027-01-04_s3_cmc_walker.json",
+  "caption": "CMC or Kenneth Walker? Who's the better RB? #nfl #49ers #chiefs",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-04_s3_cmc_walker.mp4"
+ },
+ {
+  "day": "2027-01-04",
+  "slot": "4:30",
+  "kind": "hotpotato",
+  "cfg": "configs/trip/sbb/2027-01-04_s4_nba-guards-hot-potato.json",
+  "caption": "NBA guards hot potato \ud83d\udca3 Who survives? #nba #stephcurry #shai",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-04_s4_nba-guards-hot-potato.mp4"
+ },
+ {
+  "day": "2027-01-04",
+  "slot": "6:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-04_s5_kittle_laporta.json",
+  "caption": "Kittle or LaPorta? Who's the better TE? #nfl #49ers #lions",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-04_s5_kittle_laporta.mp4"
+ },
+ {
+  "day": "2027-01-04",
+  "slot": "8:30",
+  "kind": "exit",
+  "cfg": "configs/trip/sbb/2027-01-04_s6_nba-east:-only-one-survi.json",
+  "caption": "NBA East royale. Who survives? #nba #knicks #celtics",
+  "winner": "PISTONS (random pick)",
+  "file": "queue/trip/2027-01-04_s6_nba-east:-only-one-survi.mp4"
+ },
+ {
+  "day": "2027-01-04",
+  "slot": "10:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-04_s7_haaland_mbappe.json",
+  "caption": "Haaland or Mbappe? Who's better? #soccer #haaland #mbappe",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-04_s7_haaland_mbappe.mp4"
+ },
+ {
+  "day": "2027-01-05",
+  "slot": "10:00",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-05_s1_giannis_kd.json",
+  "caption": "Giannis or KD? Who's better? #nba #giannis #kevindurant",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-05_s1_giannis_kd.mp4"
+ },
+ {
+  "day": "2027-01-05",
+  "slot": "12:00",
+  "kind": "sword",
+  "cfg": "configs/trip/sbb/2027-01-05_s2_london_egbuka.json",
+  "caption": "Drake London or Egbuka? Who's the better WR? #nfl #falcons #buccaneers",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-05_s2_london_egbuka.mp4"
+ },
+ {
+  "day": "2027-01-05",
+  "slot": "2:30",
+  "kind": "push",
+  "cfg": "configs/trip/sbb/2027-01-05_s3_skattebo_bucky.json",
+  "caption": "Skattebo or Bucky Irving? Who's the better RB? #nfl #giants #buccaneers",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-05_s3_skattebo_bucky.mp4"
+ },
+ {
+  "day": "2027-01-05",
+  "slot": "4:30",
+  "kind": "hotpotato",
+  "cfg": "configs/trip/sbb/2027-01-05_s4_rb-hot-potato.json",
+  "caption": "RB hot potato \ud83d\udca3 Which running back survives? #nfl #rb #fantasyfootball",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-05_s4_rb-hot-potato.mp4"
+ },
+ {
+  "day": "2027-01-05",
+  "slot": "6:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-05_s5_mcbride_warren.json",
+  "caption": "McBride or Tyler Warren? Who's the better TE? #nfl #cardinals #colts",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-05_s5_mcbride_warren.mp4"
+ },
+ {
+  "day": "2027-01-05",
+  "slot": "8:30",
+  "kind": "turf4",
+  "cfg": "configs/trip/sbb/2027-01-05_s6_nfc-west.json",
+  "caption": "NFC West 4-way. Who wins? #nfl #seahawks #49ers",
+  "winner": "49ERS",
+  "file": "queue/trip/2027-01-05_s6_nfc-west.mp4"
+ },
+ {
+  "day": "2027-01-05",
+  "slot": "10:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-05_s7_kawhi_booker.json",
+  "caption": "Kawhi or Booker? Who's better? #nba #kawhi #devinbooker",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-05_s7_kawhi_booker.mp4"
+ },
+ {
+  "day": "2027-01-06",
+  "slot": "10:00",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-06_s1_embiid_kat.json",
+  "caption": "Embiid or KAT? Who's better? #nba #embiid #knicks",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-06_s1_embiid_kat.mp4"
+ },
+ {
+  "day": "2027-01-06",
+  "slot": "12:00",
+  "kind": "sword",
+  "cfg": "configs/trip/sbb/2027-01-06_s2_mahomes_burrow.json",
+  "caption": "Mahomes or Burrow? Who's the better QB? #nfl #chiefs #bengals",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-06_s2_mahomes_burrow.mp4"
+ },
+ {
+  "day": "2027-01-06",
+  "slot": "2:30",
+  "kind": "push",
+  "cfg": "configs/trip/sbb/2027-01-06_s3_pickens_higgins.json",
+  "caption": "Pickens or Tee Higgins? Who's the better WR? #nfl #cowboys #bengals",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-06_s3_pickens_higgins.mp4"
+ },
+ {
+  "day": "2027-01-06",
+  "slot": "4:30",
+  "kind": "hotpotato",
+  "cfg": "configs/trip/sbb/2027-01-06_s4_nba-forwards-hot-potato.json",
+  "caption": "NBA forwards hot potato \ud83d\udca3 Who survives? #nba #lebron #giannis",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-06_s4_nba-forwards-hot-potato.mp4"
+ },
+ {
+  "day": "2027-01-06",
+  "slot": "6:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-06_s5_pitts_kincaid.json",
+  "caption": "Pitts or Kincaid? Who's the better TE? #nfl #falcons #bills",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-06_s5_pitts_kincaid.mp4"
+ },
+ {
+  "day": "2027-01-06",
+  "slot": "8:30",
+  "kind": "exit",
+  "cfg": "configs/trip/sbb/2027-01-06_s6_nba-west:-only-one-survi.json",
+  "caption": "NBA West royale. Who survives? #nba #thunder #lakers",
+  "winner": "NUGGETS (random pick)",
+  "file": "queue/trip/2027-01-06_s6_nba-west:-only-one-survi.mp4"
+ },
+ {
+  "day": "2027-01-06",
+  "slot": "10:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-06_s7_yamal_dembele.json",
+  "caption": "Yamal or Dembele? Who's better? #soccer #yamal #dembele",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-06_s7_yamal_dembele.mp4"
+ },
+ {
+  "day": "2027-01-07",
+  "slot": "10:00",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-07_s1_ant_mitchell.json",
+  "caption": "Ant or Donovan Mitchell? Who's better? #nba #anthonyedwards #cavs",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-07_s1_ant_mitchell.mp4"
+ },
+ {
+  "day": "2027-01-07",
+  "slot": "12:00",
+  "kind": "sword",
+  "cfg": "configs/trip/sbb/2027-01-07_s2_odunze_golden.json",
+  "caption": "Odunze or Matthew Golden? Who's the better WR? #nfl #bears #packers",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-07_s2_odunze_golden.mp4"
+ },
+ {
+  "day": "2027-01-07",
+  "slot": "2:30",
+  "kind": "push",
+  "cfg": "configs/trip/sbb/2027-01-07_s3_lawrence_nix.json",
+  "caption": "Lawrence or Nix? Who's the better QB? #nfl #jaguars #broncos",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-07_s3_lawrence_nix.mp4"
+ },
+ {
+  "day": "2027-01-07",
+  "slot": "4:30",
+  "kind": "hotpotato",
+  "cfg": "configs/trip/sbb/2027-01-07_s4_qb-hot-potato.json",
+  "caption": "QB hot potato \ud83d\udca3 Which quarterback survives? #nfl #qb #nflfootball",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-07_s4_qb-hot-potato.mp4"
+ },
+ {
+  "day": "2027-01-07",
+  "slot": "6:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-07_s5_loveland_hockenson.json",
+  "caption": "Loveland or Hockenson? Who's the better TE? #nfl #bears #vikings",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-07_s5_loveland_hockenson.mp4"
+ },
+ {
+  "day": "2027-01-07",
+  "slot": "8:30",
+  "kind": "turf4",
+  "cfg": "configs/trip/sbb/2027-01-07_s6_afc-east.json",
+  "caption": "AFC East 4-way. Who wins? #nfl #bills #patriots",
+  "winner": "PATRIOTS",
+  "file": "queue/trip/2027-01-07_s6_afc-east.mp4"
+ },
+ {
+  "day": "2027-01-07",
+  "slot": "10:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-07_s7_cade_flagg.json",
+  "caption": "Cade or Cooper Flagg? Who's better? #nba #pistons #cooperflagg",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-07_s7_cade_flagg.mp4"
+ },
+ {
+  "day": "2027-01-08",
+  "slot": "10:00",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-08_s1_maxey_ja.json",
+  "caption": "Maxey or Ja? Who's better? #nba #maxey #jamorant",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-08_s1_maxey_ja.mp4"
+ },
+ {
+  "day": "2027-01-08",
+  "slot": "12:00",
+  "kind": "sword",
+  "cfg": "configs/trip/sbb/2027-01-08_s2_bijan_cmc.json",
+  "caption": "Bijan or CMC? Who's the better RB? #nfl #falcons #49ers",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-08_s2_bijan_cmc.mp4"
+ },
+ {
+  "day": "2027-01-08",
+  "slot": "2:30",
+  "kind": "push",
+  "cfg": "configs/trip/sbb/2027-01-08_s3_godwin_kupp.json",
+  "caption": "Godwin or Kupp? Who's the better WR? #nfl #buccaneers #seahawks",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-08_s3_godwin_kupp.mp4"
+ },
+ {
+  "day": "2027-01-08",
+  "slot": "4:30",
+  "kind": "hotpotato",
+  "cfg": "configs/trip/sbb/2027-01-08_s4_soccer-stars-hot-potato.json",
+  "caption": "Soccer stars hot potato \ud83d\udca3 Who survives? #soccer #messi #ronaldo",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-08_s4_soccer-stars-hot-potato.mp4"
+ },
+ {
+  "day": "2027-01-08",
+  "slot": "6:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-08_s5_allen_lamar.json",
+  "caption": "Allen or Lamar? Who's the better QB? #nfl #bills #ravens",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-08_s5_allen_lamar.mp4"
+ },
+ {
+  "day": "2027-01-08",
+  "slot": "8:30",
+  "kind": "exit",
+  "cfg": "configs/trip/sbb/2027-01-08_s6_which-wr-survives.json",
+  "caption": "Which WR survives? #nfl #wr #fantasyfootball",
+  "winner": "AMON-RA (random pick)",
+  "file": "queue/trip/2027-01-08_s6_which-wr-survives.mp4"
+ },
+ {
+  "day": "2027-01-08",
+  "slot": "10:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-08_s7_sengun_zion.json",
+  "caption": "Sengun or Zion? Who's better? #nba #sengun #zion",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-08_s7_sengun_zion.mp4"
+ },
+ {
+  "day": "2027-01-09",
+  "slot": "10:00",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-09_s1_shai_wemby.json",
+  "caption": "Shai or Wemby? Who's better? #nba #shai #wembanyama",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-09_s1_shai_wemby.mp4"
+ },
+ {
+  "day": "2027-01-09",
+  "slot": "12:00",
+  "kind": "sword",
+  "cfg": "configs/trip/sbb/2027-01-09_s2_herbert_mahomes.json",
+  "caption": "Herbert or Mahomes? Who's the better QB? #nfl #chargers #chiefs",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-09_s2_herbert_mahomes.mp4"
+ },
+ {
+  "day": "2027-01-09",
+  "slot": "2:30",
+  "kind": "push",
+  "cfg": "configs/trip/sbb/2027-01-09_s3_jeanty_gibbs.json",
+  "caption": "Jeanty or Gibbs? Who's the better RB? #nfl #raiders #lions",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-09_s3_jeanty_gibbs.mp4"
+ },
+ {
+  "day": "2027-01-09",
+  "slot": "4:30",
+  "kind": "hotpotato",
+  "cfg": "configs/trip/sbb/2027-01-09_s4_nfc-hot-potato.json",
+  "caption": "NFC hot potato \ud83d\udca3 Which team survives? #nfl #nfc #nflplayoffs",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-09_s4_nfc-hot-potato.mp4"
+ },
+ {
+  "day": "2027-01-09",
+  "slot": "6:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-09_s5_chase_nabers.json",
+  "caption": "Chase or Nabers? Who's the better WR? #nfl #bengals #giants",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-09_s5_chase_nabers.mp4"
+ },
+ {
+  "day": "2027-01-09",
+  "slot": "8:30",
+  "kind": "turf4",
+  "cfg": "configs/trip/sbb/2027-01-09_s6_afc-north.json",
+  "caption": "AFC North 4-way. Who wins? #nfl #ravens #steelers",
+  "winner": "BENGALS",
+  "file": "queue/trip/2027-01-09_s6_afc-north.mp4"
+ },
+ {
+  "day": "2027-01-09",
+  "slot": "10:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-09_s7_bellingham_rice.json",
+  "caption": "Bellingham or Declan Rice? Who's better? #soccer #bellingham #declanrice",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-09_s7_bellingham_rice.mp4"
+ },
+ {
+  "day": "2027-01-10",
+  "slot": "10:00",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-10_s1_jokic_embiid.json",
+  "caption": "Jokic or Embiid? Who's better? #nba #jokic #embiid",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-10_s1_jokic_embiid.mp4"
+ },
+ {
+  "day": "2027-01-10",
+  "slot": "12:00",
+  "kind": "sword",
+  "cfg": "configs/trip/sbb/2027-01-10_s2_stroud_ward.json",
+  "caption": "Stroud or Cam Ward? Who's the better QB? #nfl #texans #titans",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-10_s2_stroud_ward.mp4"
+ },
+ {
+  "day": "2027-01-10",
+  "slot": "2:30",
+  "kind": "push",
+  "cfg": "configs/trip/sbb/2027-01-10_s3_henry_bijan.json",
+  "caption": "Henry or Bijan? Who's the better RB? #nfl #ravens #falcons",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-10_s3_henry_bijan.mp4"
+ },
+ {
+  "day": "2027-01-10",
+  "slot": "4:30",
+  "kind": "hotpotato",
+  "cfg": "configs/trip/sbb/2027-01-10_s4_nba-bigs-hot-potato-2.json",
+  "caption": "NBA bigs hot potato \ud83d\udca3 Who survives? #nba #jokic #wemby",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-10_s4_nba-bigs-hot-potato-2.mp4"
+ },
+ {
+  "day": "2027-01-10",
+  "slot": "6:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-10_s5_lamb_jsn.json",
+  "caption": "Lamb or JSN? Who's the better WR? #nfl #cowboys #seahawks",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-10_s5_lamb_jsn.mp4"
+ },
+ {
+  "day": "2027-01-10",
+  "slot": "8:30",
+  "kind": "exit",
+  "cfg": "configs/trip/sbb/2027-01-10_s6_which-te-survives.json",
+  "caption": "Which TE survives? #nfl #tightend #fantasyfootball",
+  "winner": "KITTLE (random pick)",
+  "file": "queue/trip/2027-01-10_s6_which-te-survives.mp4"
+ },
+ {
+  "day": "2027-01-10",
+  "slot": "10:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-10_s7_edey_clingan.json",
+  "caption": "Edey or Clingan? Who's better? #nba #zachedey #clingan",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-10_s7_edey_clingan.mp4"
+ },
+ {
+  "day": "2027-01-11",
+  "slot": "10:00",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-11_s1_tatum_giannis.json",
+  "caption": "Tatum or Giannis? Who's better? #nba #tatum #giannis",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-11_s1_tatum_giannis.mp4"
+ },
+ {
+  "day": "2027-01-11",
+  "slot": "12:00",
+  "kind": "sword",
+  "cfg": "configs/trip/sbb/2027-01-11_s2_purdy_stafford.json",
+  "caption": "Purdy or Stafford? Who's the better QB? #nfl #49ers #rams",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-11_s2_purdy_stafford.mp4"
+ },
+ {
+  "day": "2027-01-11",
+  "slot": "2:30",
+  "kind": "push",
+  "cfg": "configs/trip/sbb/2027-01-11_s3_taylor_walker.json",
+  "caption": "Jonathan Taylor or Kenneth Walker? Who's the better RB? #nfl #colts #chiefs",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-11_s3_taylor_walker.mp4"
+ },
+ {
+  "day": "2027-01-11",
+  "slot": "4:30",
+  "kind": "hotpotato",
+  "cfg": "configs/trip/sbb/2027-01-11_s4_wr-hot-potato-2.json",
+  "caption": "WR hot potato \ud83d\udca3 Which receiver survives? #nfl #wr #nflfootball",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-11_s4_wr-hot-potato-2.mp4"
+ },
+ {
+  "day": "2027-01-11",
+  "slot": "6:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-11_s5_kelce_kittle.json",
+  "caption": "Kelce or Kittle? Who's the better TE? #nfl #chiefs #49ers",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-11_s5_kelce_kittle.mp4"
+ },
+ {
+  "day": "2027-01-11",
+  "slot": "8:30",
+  "kind": "exit",
+  "cfg": "configs/trip/sbb/2027-01-11_s6_which-rb-survives.json",
+  "caption": "Which RB survives? #nfl #rb #fantasyfootball",
+  "winner": "JEANTY (random pick)",
+  "file": "queue/trip/2027-01-11_s6_which-rb-survives.mp4"
+ },
+ {
+  "day": "2027-01-11",
+  "slot": "10:30",
+  "kind": "turf",
+  "cfg": "configs/trip/sbb/2027-01-11_s7_vini-jr_olise.json",
+  "caption": "Vini Jr or Olise? Who's better? #soccer #vinijr #olise",
+  "winner": "fair run",
+  "file": "queue/trip/2027-01-11_s7_vini-jr_olise.mp4"
+ }
+]

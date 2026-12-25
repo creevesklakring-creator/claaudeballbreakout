@@ -1,0 +1,66 @@
+{
+ "title": "NFC HOT POTATO: WHO SURVIVES?",
+ "seed": 38000,
+ "end_line": "WHO WINS THE NFC? COMMENT IT",
+ "style": "sbb",
+ "bg": "field",
+ "players": [
+  {
+   "kind": "logo",
+   "name": "SEAHAWKS",
+   "img": "library/nfl/logos/sea.png",
+   "color": "#FFFFFF",
+   "win_text": "SEAHAWKS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "RAMS",
+   "img": "library/nfl/logos/lar.png",
+   "color": "#FFFFFF",
+   "win_text": "RAMS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "49ERS",
+   "img": "library/nfl/logos/sf.png",
+   "color": "#FFFFFF",
+   "win_text": "49ERS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "LIONS",
+   "img": "library/nfl/logos/det.png",
+   "color": "#FFFFFF",
+   "win_text": "LIONS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "BEARS",
+   "img": "library/nfl/logos/chi.png",
+   "color": "#FFFFFF",
+   "win_text": "BEARS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "PACKERS",
+   "img": "library/nfl/logos/gb.png",
+   "color": "#FFFFFF",
+   "win_text": "PACKERS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "EAGLES",
+   "img": "library/nfl/logos/phi.png",
+   "color": "#FFFFFF",
+   "win_text": "EAGLES WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "BUCCANEERS",
+   "img": "library/nfl/logos/tb.png",
+   "color": "#FFFFFF",
+   "win_text": "BUCCANEERS WIN!"
+  }
+ ],
+ "tries": 600
+}

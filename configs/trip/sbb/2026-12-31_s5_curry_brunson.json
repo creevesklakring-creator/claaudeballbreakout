@@ -1,0 +1,34 @@
+{
+ "title": "WHO'S BETTER?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "CURRY OR BRUNSON? COMMENT IT",
+ "winner": "any",
+ "bg": "court",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "seed": 31800,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ],
+ "left": {
+  "kind": "player",
+  "name": "CURRY",
+  "img": "library/nba/players/gsw_stephen-curry.png",
+  "color": "#FFFFFF",
+  "win_text": "CURRY WINS!",
+  "logo_bg": "library/nba/logos/gsw.png"
+ },
+ "right": {
+  "kind": "player",
+  "name": "BRUNSON",
+  "img": "library/nba/players/nyk_jalen-brunson.png",
+  "color": "#FFFFFF",
+  "win_text": "BRUNSON WINS!",
+  "logo_bg": "library/nba/logos/nyk.png"
+ },
+ "song": "sfx_wood"
+}

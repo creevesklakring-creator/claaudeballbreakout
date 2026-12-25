@@ -1,0 +1,70 @@
+{
+ "format": "exit_royale",
+ "duration": 80,
+ "title": "WHICH CAR BRAND SURVIVES?",
+ "rules": "GO THROUGH THE EXIT AND YOU'RE OUT | LAST ONE INSIDE WINS",
+ "end_line": "WHAT'S YOUR DREAM CAR? COMMENT IT",
+ "bg": "plain",
+ "seed": 71100,
+ "tries": 800,
+ "ring_color": "#FF4FD8",
+ "teams": [
+  {
+   "kind": "brand",
+   "brand": "Tesla",
+   "name": "TESLA",
+   "color": "#E82127",
+   "win_text": "TESLA WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "BMW",
+   "name": "BMW",
+   "color": "#1C69D4",
+   "win_text": "BMW WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Ferrari",
+   "name": "FERRARI",
+   "color": "#FFEB3B",
+   "win_text": "FERRARI WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Porsche",
+   "name": "PORSCHE",
+   "color": "#B12B28",
+   "win_text": "PORSCHE WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Toyota",
+   "name": "TOYOTA",
+   "color": "#EB0A1E",
+   "win_text": "TOYOTA WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Ford",
+   "name": "FORD",
+   "color": "#1E88E5",
+   "win_text": "FORD WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Audi",
+   "name": "AUDI",
+   "color": "#BDBDBD",
+   "win_text": "AUDI WINS!",
+   "winner": true
+  },
+  {
+   "kind": "brand",
+   "brand": "Lamborghini",
+   "name": "LAMBORGHINI",
+   "color": "#DDB321",
+   "win_text": "LAMBORGHINI WINS!"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "title": "NBA BIGS HOT POTATO 2",
+ "seed": 38700,
+ "end_line": "WHO'S THE BEST BIG MAN? COMMENT IT",
+ "style": "sbb",
+ "bg": "court",
+ "players": [
+  {
+   "kind": "player",
+   "name": "JOKIC",
+   "img": "library/nba/players/den_nikola-jokic.png",
+   "color": "#FFFFFF",
+   "win_text": "JOKIC WINS!",
+   "logo_bg": "library/nba/logos/den.png"
+  },
+  {
+   "kind": "player",
+   "name": "WEMBY",
+   "img": "library/nba/players/sas_victor-wembanyama.png",
+   "color": "#FFFFFF",
+   "win_text": "WEMBY WINS!",
+   "logo_bg": "library/nba/logos/sas.png"
+  },
+  {
+   "kind": "player",
+   "name": "EMBIID",
+   "img": "library/nba/players/phi_joel-embiid.png",
+   "color": "#FFFFFF",
+   "win_text": "EMBIID WINS!",
+   "logo_bg": "library/nba/logos/phi.png"
+  },
+  {
+   "kind": "player",
+   "name": "KAT",
+   "img": "library/nba/players/nyk_karl-anthony-towns.png",
+   "color": "#FFFFFF",
+   "win_text": "KAT WINS!",
+   "logo_bg": "library/nba/logos/nyk.png"
+  },
+  {
+   "kind": "player",
+   "name": "BAM",
+   "img": "library/nba/players/mia_bam-adebayo.png",
+   "color": "#FFFFFF",
+   "win_text": "BAM WINS!",
+   "logo_bg": "library/nba/logos/mia.png"
+  },
+  {
+   "kind": "player",
+   "name": "SENGUN",
+   "img": "library/nba/players/hou_alperen-sengun.png",
+   "color": "#FFFFFF",
+   "win_text": "SENGUN WINS!",
+   "logo_bg": "library/nba/logos/hou.png"
+  },
+  {
+   "kind": "player",
+   "name": "EDEY",
+   "img": "library/nba/players/mem_zach-edey.png",
+   "color": "#FFFFFF",
+   "win_text": "EDEY WINS!",
+   "logo_bg": "library/nba/logos/mem.png"
+  },
+  {
+   "kind": "player",
+   "name": "CHET",
+   "img": "library/nba/players/okc_chet-holmgren.png",
+   "color": "#FFFFFF",
+   "win_text": "CHET WINS!",
+   "logo_bg": "library/nba/logos/okc.png"
+  }
+ ],
+ "tries": 600
+}

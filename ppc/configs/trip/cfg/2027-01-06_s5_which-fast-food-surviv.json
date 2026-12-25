@@ -1,0 +1,49 @@
+{
+ "format": "exit_royale",
+ "duration": 80,
+ "title": "WHICH FAST FOOD SURVIVES?",
+ "rules": "GO THROUGH THE EXIT AND YOU'RE OUT | LAST ONE INSIDE WINS",
+ "end_line": "WHAT'S YOUR GO-TO? COMMENT IT",
+ "bg": "plain",
+ "seed": 76000,
+ "tries": 800,
+ "ring_color": "#FF4FD8",
+ "teams": [
+  {
+   "kind": "brand",
+   "brand": "McDonald's",
+   "name": "MCDONALD'S",
+   "color": "#FFC72C",
+   "win_text": "MCDONALD'S WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Burger King",
+   "name": "BURGER KING",
+   "color": "#D62300",
+   "win_text": "BURGER KING WINS!",
+   "winner": true
+  },
+  {
+   "kind": "brand",
+   "brand": "Taco Bell",
+   "name": "TACO BELL",
+   "color": "#A77BCA",
+   "win_text": "TACO BELL WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "KFC",
+   "name": "KFC",
+   "color": "#FFFFFF",
+   "win_text": "KFC WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Starbucks",
+   "name": "STARBUCKS",
+   "color": "#00704A",
+   "win_text": "STARBUCKS WINS!"
+  }
+ ]
+}

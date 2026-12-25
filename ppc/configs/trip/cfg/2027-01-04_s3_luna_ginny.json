@@ -1,0 +1,28 @@
+{
+ "title": "LUNA vs GINNY: WHO WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST AT 0:00 WINS",
+ "end_line": "LUNA OR GINNY? COMMENT IT",
+ "seed": 74300,
+ "tries": 300,
+ "song": "sfx_tap",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 92,
+ "speed": 9.5,
+ "winner": "any",
+ "bg": "plain",
+ "left": {
+  "kind": "face",
+  "img": "library/pop/luna.png",
+  "name": "LUNA",
+  "color": "#7E57C2",
+  "win_text": "LUNA WINS!"
+ },
+ "right": {
+  "kind": "face",
+  "img": "library/pop/ginny.png",
+  "name": "GINNY",
+  "color": "#E53935",
+  "win_text": "GINNY WINS!"
+ }
+}

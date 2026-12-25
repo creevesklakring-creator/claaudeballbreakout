@@ -1,0 +1,28 @@
+{
+ "title": "COLTS @ BROWNS | SUN 1:00 ET",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "COLTS OR BROWNS? COMMENT IT",
+ "winner": "right",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 33000,
+ "tries": 1500,
+ "song": "sfx_wood",
+ "left": {
+  "kind": "logo",
+  "name": "COLTS",
+  "img": "library/nfl/logos/ind.png",
+  "color": "#FFFFFF",
+  "win_text": "COLTS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "BROWNS",
+  "img": "library/nfl/logos/cle.png",
+  "color": "#FFFFFF",
+  "win_text": "BROWNS WIN!"
+ },
+ "min_td": 3
+}

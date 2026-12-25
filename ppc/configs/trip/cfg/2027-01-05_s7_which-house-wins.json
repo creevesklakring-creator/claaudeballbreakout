@@ -1,0 +1,43 @@
+{
+ "title": "WHICH HOUSE WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHAT HOUSE ARE YOU IN? COMMENT IT",
+ "seed": 75500,
+ "tries": 300,
+ "song": "sfx_tap",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "teams": [
+  {
+   "kind": "logo",
+   "img": "library/pop/gryffindor.png",
+   "name": "GRYFFINDOR",
+   "color": "#E53935",
+   "win_text": "GRYFFINDOR WINS!"
+  },
+  {
+   "kind": "logo",
+   "img": "library/pop/slytherin.png",
+   "name": "SLYTHERIN",
+   "color": "#43A047",
+   "win_text": "SLYTHERIN WINS!"
+  },
+  {
+   "kind": "logo",
+   "img": "library/pop/ravenclaw.png",
+   "name": "RAVENCLAW",
+   "color": "#1E88E5",
+   "win_text": "RAVENCLAW WINS!"
+  },
+  {
+   "kind": "logo",
+   "img": "library/pop/hufflepuff.png",
+   "name": "HUFFLEPUFF",
+   "color": "#FFB300",
+   "win_text": "HUFFLEPUFF WINS!"
+  }
+ ],
+ "bg": "plain"
+}

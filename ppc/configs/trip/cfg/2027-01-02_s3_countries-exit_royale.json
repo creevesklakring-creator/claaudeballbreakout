@@ -1,0 +1,70 @@
+{
+ "format": "exit_royale",
+ "duration": 80,
+ "title": "WHICH COUNTRY SURVIVES?",
+ "rules": "GO THROUGH THE EXIT AND YOU'RE OUT | LAST ONE INSIDE WINS",
+ "end_line": "WHICH COUNTRY SHOULD BE NEXT? COMMENT IT",
+ "bg": "plain",
+ "seed": 73000,
+ "tries": 800,
+ "ring_color": "#FF4FD8",
+ "teams": [
+  {
+   "kind": "flag",
+   "code": "il",
+   "name": "ISRAEL",
+   "color": "#2F6FD6",
+   "win_text": "ISRAEL WINS!",
+   "winner": true
+  },
+  {
+   "kind": "flag",
+   "code": "nl",
+   "name": "NETHERLANDS",
+   "color": "#FF6F00",
+   "win_text": "NETHERLANDS WINS!"
+  },
+  {
+   "kind": "flag",
+   "code": "pt",
+   "name": "PORTUGAL",
+   "color": "#006600",
+   "win_text": "PORTUGAL WINS!"
+  },
+  {
+   "kind": "flag",
+   "code": "ie",
+   "name": "IRELAND",
+   "color": "#169B62",
+   "win_text": "IRELAND WINS!"
+  },
+  {
+   "kind": "flag",
+   "code": "se",
+   "name": "SWEDEN",
+   "color": "#FECC00",
+   "win_text": "SWEDEN WINS!"
+  },
+  {
+   "kind": "flag",
+   "code": "ch",
+   "name": "SWITZERLAND",
+   "color": "#D52B1E",
+   "win_text": "SWITZERLAND WINS!"
+  },
+  {
+   "kind": "flag",
+   "code": "gr",
+   "name": "GREECE",
+   "color": "#0D5EAF",
+   "win_text": "GREECE WINS!"
+  },
+  {
+   "kind": "flag",
+   "code": "no",
+   "name": "NORWAY",
+   "color": "#BA0C2F",
+   "win_text": "NORWAY WINS!"
+  }
+ ]
+}

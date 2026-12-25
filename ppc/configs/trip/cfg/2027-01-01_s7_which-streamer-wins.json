@@ -1,0 +1,39 @@
+{
+ "title": "WHICH STREAMER WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHO'S THE BEST STREAMER? COMMENT IT",
+ "seed": 72700,
+ "tries": 300,
+ "song": "sfx_pop",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "teams": [
+  {
+   "kind": "face",
+   "img": "library/pop/mrbeast.png",
+   "name": "MRBEAST",
+   "color": "#29B6F6",
+   "win_text": "MRBEAST WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/ishowspeed.png",
+   "name": "SPEED",
+   "color": "#E53935",
+   "win_text": "SPEED WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/kai-cenat.png",
+   "name": "KAI CENAT",
+   "color": "#7E57C2",
+   "win_text": "KAI CENAT WINS!",
+   "real": true
+  }
+ ],
+ "bg": "plain"
+}

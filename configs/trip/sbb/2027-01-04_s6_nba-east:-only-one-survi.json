@@ -1,0 +1,70 @@
+{
+ "format": "exit_royale",
+ "duration": 80,
+ "title": "NBA EAST: ONLY ONE SURVIVES",
+ "rules": "GO THROUGH THE EXIT AND YOU'RE OUT | LAST ONE INSIDE WINS",
+ "end_line": "WHO WINS THE EAST? COMMENT IT",
+ "bg": "court",
+ "seed": 34700,
+ "tries": 800,
+ "ring_color": "#E8A317",
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "CELTICS",
+   "img": "library/nba/logos/bos.png",
+   "color": "#FFFFFF",
+   "win_text": "CELTICS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "KNICKS",
+   "img": "library/nba/logos/nyk.png",
+   "color": "#FFFFFF",
+   "win_text": "KNICKS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "CAVALIERS",
+   "img": "library/nba/logos/cle.png",
+   "color": "#FFFFFF",
+   "win_text": "CAVALIERS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "76ERS",
+   "img": "library/nba/logos/phi.png",
+   "color": "#FFFFFF",
+   "win_text": "76ERS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "BUCKS",
+   "img": "library/nba/logos/mil.png",
+   "color": "#FFFFFF",
+   "win_text": "BUCKS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "MAGIC",
+   "img": "library/nba/logos/orl.png",
+   "color": "#FFFFFF",
+   "win_text": "MAGIC WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "PISTONS",
+   "img": "library/nba/logos/det.png",
+   "color": "#FFFFFF",
+   "win_text": "PISTONS WIN!",
+   "winner": true
+  },
+  {
+   "kind": "logo",
+   "name": "HEAT",
+   "img": "library/nba/logos/mia.png",
+   "color": "#FFFFFF",
+   "win_text": "HEAT WIN!"
+  }
+ ]
+}

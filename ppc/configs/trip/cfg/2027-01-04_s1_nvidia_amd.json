@@ -1,0 +1,28 @@
+{
+ "title": "NVIDIA vs AMD: WHO WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST AT 0:00 WINS",
+ "end_line": "NVIDIA OR AMD? COMMENT IT",
+ "seed": 74200,
+ "tries": 300,
+ "song": "sfx_wood",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 92,
+ "speed": 9.5,
+ "winner": "any",
+ "bg": "plain",
+ "left": {
+  "kind": "brand",
+  "brand": "Nvidia",
+  "name": "NVIDIA",
+  "color": "#76B900",
+  "win_text": "NVIDIA WINS!"
+ },
+ "right": {
+  "kind": "brand",
+  "brand": "AMD",
+  "name": "AMD",
+  "color": "#ED1C24",
+  "win_text": "AMD WINS!"
+ }
+}

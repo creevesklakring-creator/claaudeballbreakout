@@ -1,0 +1,25 @@
+{
+ "format": "ring_break",
+ "duration": 80,
+ "title": "NETFLIX vs YOUTUBE: WHO BREAKS OUT?",
+ "rules": "EVERY BOUNCE BREAKS THE RING | FIRST ONE OUT WINS",
+ "end_line": "NETFLIX OR YOUTUBE? COMMENT IT",
+ "bg": "plain",
+ "seed": 72100,
+ "winner": "right",
+ "left": {
+  "kind": "brand",
+  "brand": "Netflix",
+  "name": "NETFLIX",
+  "color": "#E50914",
+  "win_text": "NETFLIX WINS!"
+ },
+ "right": {
+  "kind": "brand",
+  "brand": "YouTube",
+  "name": "YOUTUBE",
+  "color": "#FFFFFF",
+  "win_text": "YOUTUBE WINS!"
+ },
+ "subline": "EVERY BOUNCE BREAKS THE RING | FIRST ONE OUT WINS"
+}

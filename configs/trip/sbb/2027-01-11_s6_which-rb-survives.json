@@ -1,0 +1,78 @@
+{
+ "format": "exit_royale",
+ "duration": 80,
+ "title": "WHICH RB SURVIVES?",
+ "rules": "GO THROUGH THE EXIT AND YOU'RE OUT | LAST ONE INSIDE WINS",
+ "end_line": "WHO'S THE BEST RB? COMMENT IT",
+ "bg": "field",
+ "seed": 39600,
+ "tries": 800,
+ "ring_color": "#E8A317",
+ "teams": [
+  {
+   "kind": "player",
+   "name": "BIJAN",
+   "img": "library/nfl/players/atl_bijan-robinson.png",
+   "color": "#FFFFFF",
+   "win_text": "BIJAN WINS!",
+   "logo_bg": "library/nfl/logos/atl.png"
+  },
+  {
+   "kind": "player",
+   "name": "GIBBS",
+   "img": "library/nfl/players/det_jahmyr-gibbs.png",
+   "color": "#FFFFFF",
+   "win_text": "GIBBS WINS!",
+   "logo_bg": "library/nfl/logos/det.png"
+  },
+  {
+   "kind": "player",
+   "name": "HENRY",
+   "img": "library/nfl/players/bal_derrick-henry.png",
+   "color": "#FFFFFF",
+   "win_text": "HENRY WINS!",
+   "logo_bg": "library/nfl/logos/bal.png"
+  },
+  {
+   "kind": "player",
+   "name": "TAYLOR",
+   "img": "library/nfl/players/ind_jonathan-taylor.png",
+   "color": "#FFFFFF",
+   "win_text": "TAYLOR WINS!",
+   "logo_bg": "library/nfl/logos/ind.png"
+  },
+  {
+   "kind": "player",
+   "name": "COOK",
+   "img": "library/nfl/players/buf_james-cook.png",
+   "color": "#FFFFFF",
+   "win_text": "COOK WINS!",
+   "logo_bg": "library/nfl/logos/buf.png"
+  },
+  {
+   "kind": "player",
+   "name": "JEANTY",
+   "img": "library/nfl/players/lv_ashton-jeanty.png",
+   "color": "#FFFFFF",
+   "win_text": "JEANTY WINS!",
+   "logo_bg": "library/nfl/logos/lv.png",
+   "winner": true
+  },
+  {
+   "kind": "player",
+   "name": "CMC",
+   "img": "library/nfl/players/sf_christian-mccaffrey.png",
+   "color": "#FFFFFF",
+   "win_text": "CMC WINS!",
+   "logo_bg": "library/nfl/logos/sf.png"
+  },
+  {
+   "kind": "player",
+   "name": "SKATTEBO",
+   "img": "library/nfl/players/nyg_cam-skattebo.png",
+   "color": "#FFFFFF",
+   "win_text": "SKATTEBO WINS!",
+   "logo_bg": "library/nfl/logos/nyg.png"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "title": "AVENGERS: WHO WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHO WINS? COMMENT IT",
+ "seed": 79000,
+ "tries": 300,
+ "song": "sfx_wood",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "teams": [
+  {
+   "kind": "face",
+   "img": "library/people/chris-evans.png",
+   "name": "CHRIS EVANS",
+   "color": "#1E88E5",
+   "win_text": "CHRIS EVANS WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/people/robert-downey-jr.png",
+   "name": "RDJ",
+   "color": "#E53935",
+   "win_text": "RDJ WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/people/doctor-doom.png",
+   "name": "DOCTOR DOOM",
+   "color": "#43A047",
+   "win_text": "DOCTOR DOOM WINS!"
+  }
+ ],
+ "bg": "plain"
+}

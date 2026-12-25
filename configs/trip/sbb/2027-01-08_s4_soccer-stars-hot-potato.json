@@ -1,0 +1,66 @@
+{
+ "title": "SOCCER STARS HOT POTATO",
+ "seed": 37300,
+ "end_line": "WHO'S THE BEST IN THE WORLD? COMMENT IT",
+ "style": "sbb",
+ "bg": "field",
+ "players": [
+  {
+   "kind": "player",
+   "name": "MESSI",
+   "img": "library/soccer/players/intermiami_lionel-messi.png",
+   "color": "#FFFFFF",
+   "win_text": "MESSI WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "RONALDO",
+   "img": "library/soccer/players/alnassr_cristiano-ronaldo.png",
+   "color": "#FFFFFF",
+   "win_text": "RONALDO WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "HAALAND",
+   "img": "library/soccer/players/mci_erling-haaland.png",
+   "color": "#FFFFFF",
+   "win_text": "HAALAND WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "MBAPPE",
+   "img": "library/soccer/players/rma_kylian-mbappe.png",
+   "color": "#FFFFFF",
+   "win_text": "MBAPPE WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "YAMAL",
+   "img": "library/soccer/players/bar_lamine-yamal.png",
+   "color": "#FFFFFF",
+   "win_text": "YAMAL WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "VINI JR",
+   "img": "library/soccer/players/rma_vinicius-jr.png",
+   "color": "#FFFFFF",
+   "win_text": "VINI JR WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "BELLINGHAM",
+   "img": "library/soccer/players/rma_jude-bellingham.png",
+   "color": "#FFFFFF",
+   "win_text": "BELLINGHAM WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "DEMBELE",
+   "img": "library/soccer/players/psg_ousmane-dembele.png",
+   "color": "#FFFFFF",
+   "win_text": "DEMBELE WINS!"
+  }
+ ],
+ "tries": 600
+}

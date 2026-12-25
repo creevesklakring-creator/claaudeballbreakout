@@ -1,0 +1,78 @@
+{
+ "title": "GAMING ROYALE: WHO SURVIVES?",
+ "rules": "SAME HP FOR ALL 6  |  SWORD HIT = -5  |  LAST ONE STANDING WINS",
+ "end_line": "WHAT DO YOU PLAY ON? COMMENT IT",
+ "players": [
+  {
+   "kind": "brand",
+   "brand": "PlayStation",
+   "name": "PLAYSTATION",
+   "color": "#0070D1",
+   "win_text": "PLAYSTATION WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "brand",
+   "brand": "Xbox",
+   "name": "XBOX",
+   "color": "#107C10",
+   "win_text": "XBOX WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "brand",
+   "brand": "Steam",
+   "name": "STEAM",
+   "color": "#66C0F4",
+   "win_text": "STEAM WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "brand",
+   "brand": "Epic Games",
+   "name": "EPIC GAMES",
+   "color": "#BDBDBD",
+   "win_text": "EPIC GAMES WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "brand",
+   "brand": "Roblox",
+   "name": "ROBLOX",
+   "color": "#E2231A",
+   "win_text": "ROBLOX WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "brand",
+   "brand": "Minecraft",
+   "name": "MINECRAFT",
+   "color": "#62B47A",
+   "win_text": "MINECRAFT WINS!",
+   "hp": 100
+  }
+ ],
+ "arena": [
+  60,
+  640,
+  1020,
+  1720
+ ],
+ "ball_r": 46,
+ "sword": 58,
+ "spin": 0.06,
+ "speed": 6.0,
+ "dmg": 5,
+ "seek": 0.02,
+ "max_sec": 110,
+ "finish_sec": [
+  68,
+  86
+ ],
+ "first_out": 10,
+ "max_gap": 9,
+ "song": "sfx_tap",
+ "seed": 72500,
+ "tries": 6000,
+ "bg": "plain"
+}

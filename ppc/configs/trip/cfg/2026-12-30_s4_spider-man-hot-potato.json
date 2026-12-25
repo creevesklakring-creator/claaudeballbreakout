@@ -1,0 +1,32 @@
+{
+ "title": "SPIDER-MAN HOT POTATO",
+ "seed": 71000,
+ "end_line": "WHO'S THE BEST SPIDER-MAN? COMMENT IT",
+ "players": [
+  {
+   "kind": "face",
+   "img": "library/pop/tobey-maguire.png",
+   "name": "TOBEY",
+   "color": "#E53935",
+   "win_text": "TOBEY WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/andrew-garfield.png",
+   "name": "ANDREW",
+   "color": "#1E88E5",
+   "win_text": "ANDREW WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/tom-holland.png",
+   "name": "TOM HOLLAND",
+   "color": "#FFB300",
+   "win_text": "TOM HOLLAND WINS!",
+   "real": true
+  }
+ ],
+ "bg": "plain"
+}

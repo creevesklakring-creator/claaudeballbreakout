@@ -1,0 +1,43 @@
+{
+ "title": "WHICH MESSAGING APP WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHAT DO YOU TEXT ON? COMMENT IT",
+ "seed": 76700,
+ "tries": 300,
+ "song": "sfx_tap",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "teams": [
+  {
+   "kind": "brand",
+   "brand": "WhatsApp",
+   "name": "WHATSAPP",
+   "color": "#25D366",
+   "win_text": "WHATSAPP WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Telegram",
+   "name": "TELEGRAM",
+   "color": "#26A5E4",
+   "win_text": "TELEGRAM WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Discord",
+   "name": "DISCORD",
+   "color": "#5865F2",
+   "win_text": "DISCORD WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Snapchat",
+   "name": "SNAPCHAT",
+   "color": "#FFFC00",
+   "win_text": "SNAPCHAT WINS!"
+  }
+ ],
+ "bg": "plain"
+}

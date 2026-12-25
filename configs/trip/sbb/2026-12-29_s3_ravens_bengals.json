@@ -1,0 +1,28 @@
+{
+ "title": "RAVENS @ BENGALS | THU 8:15 ET",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "RAVENS OR BENGALS? COMMENT IT",
+ "winner": "right",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 30200,
+ "tries": 1500,
+ "song": "sfx_chime",
+ "left": {
+  "kind": "logo",
+  "name": "RAVENS",
+  "img": "library/nfl/logos/bal.png",
+  "color": "#FFFFFF",
+  "win_text": "RAVENS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "BENGALS",
+  "img": "library/nfl/logos/cin.png",
+  "color": "#FFFFFF",
+  "win_text": "BENGALS WIN!"
+ },
+ "min_td": 3
+}

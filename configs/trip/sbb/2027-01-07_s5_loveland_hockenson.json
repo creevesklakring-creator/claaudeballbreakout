@@ -1,0 +1,34 @@
+{
+ "title": "WHO'S THE BETTER TE?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "LOVELAND OR HOCKENSON? COMMENT IT",
+ "winner": "any",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "seed": 36700,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ],
+ "left": {
+  "kind": "player",
+  "name": "LOVELAND",
+  "img": "library/nfl/players/chi_colston-loveland.png",
+  "color": "#FFFFFF",
+  "win_text": "LOVELAND WINS!",
+  "logo_bg": "library/nfl/logos/chi.png"
+ },
+ "right": {
+  "kind": "player",
+  "name": "HOCKENSON",
+  "img": "library/nfl/players/min_tj-hockenson.png",
+  "color": "#FFFFFF",
+  "win_text": "HOCKENSON WINS!",
+  "logo_bg": "library/nfl/logos/min.png"
+ },
+ "song": "sfx_tap"
+}

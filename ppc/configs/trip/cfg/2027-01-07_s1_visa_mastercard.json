@@ -1,0 +1,27 @@
+{
+ "format": "paint_war",
+ "title": "VISA vs MASTERCARD: WHO WINS?",
+ "rules": "WHATEVER YOU ROLL OVER IS YOURS | MOST PAINT AT 0:00 WINS",
+ "end_line": "VISA OR MASTERCARD? COMMENT IT",
+ "bg": "plain",
+ "seed": 76300,
+ "winner": "right",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "left": {
+  "kind": "brand",
+  "brand": "Visa",
+  "name": "VISA",
+  "color": "#1A1F71",
+  "win_text": "VISA WINS!"
+ },
+ "right": {
+  "kind": "brand",
+  "brand": "Mastercard",
+  "name": "MASTERCARD",
+  "color": "#FF5F00",
+  "win_text": "MASTERCARD WINS!"
+ },
+ "subline": "WHATEVER YOU ROLL OVER IS YOURS | MOST PAINT AT 0:00 WINS",
+ "tries": 400
+}

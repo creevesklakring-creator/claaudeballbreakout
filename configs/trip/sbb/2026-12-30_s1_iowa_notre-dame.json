@@ -1,0 +1,40 @@
+{
+ "format": "puck_goal",
+ "theme": "football",
+ "info": "IOWA vs NOTRE DAME | COTTON BOWL JAN 1 12 ET",
+ "rule_line": "THROUGH THE GAP = TOUCHDOWN",
+ "end_line": "IOWA OR NOTRE DAME? COMMENT IT",
+ "seed": 30700,
+ "period_sec": 14.5,
+ "goals": [
+  [
+   1,
+   0
+  ],
+  [
+   1
+  ],
+  [
+   0
+  ],
+  [
+   1
+  ]
+ ],
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "IOWA",
+   "img": "library/cfb/logos/iowa.png",
+   "color": "#FFFFFF",
+   "win_text": "IOWA WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "NOTRE DAME",
+   "img": "library/cfb/logos/nd.png",
+   "color": "#FFFFFF",
+   "win_text": "NOTRE DAME WINS!"
+  }
+ ]
+}

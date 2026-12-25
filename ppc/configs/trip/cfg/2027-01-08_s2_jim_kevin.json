@@ -1,0 +1,29 @@
+{
+ "title": "JIM vs KEVIN: WHO WINS?",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "JIM OR KEVIN? COMMENT IT",
+ "winner": "any",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 77100,
+ "tries": 1500,
+ "song": "sfx_drop",
+ "left": {
+  "kind": "face",
+  "img": "library/pop/jim.png",
+  "name": "JIM",
+  "color": "#43A047",
+  "win_text": "JIM WINS!"
+ },
+ "right": {
+  "kind": "face",
+  "img": "library/pop/kevin.png",
+  "name": "KEVIN",
+  "color": "#FF7043",
+  "win_text": "KEVIN WINS!"
+ },
+ "min_td": 3,
+ "bg": "plain"
+}

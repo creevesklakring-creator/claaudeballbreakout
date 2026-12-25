@@ -1,0 +1,27 @@
+{
+ "format": "ring_break",
+ "duration": 80,
+ "title": "NETANYAHU vs RONALDO: WHO BREAKS OUT?",
+ "rules": "EVERY BOUNCE BREAKS THE RING | FIRST ONE OUT WINS",
+ "end_line": "NETANYAHU OR RONALDO? COMMENT IT",
+ "bg": "plain",
+ "seed": 75400,
+ "winner": "right",
+ "left": {
+  "kind": "face",
+  "img": "library/pop/netanyahu.png",
+  "name": "NETANYAHU",
+  "color": "#2F6FD6",
+  "win_text": "NETANYAHU WINS!",
+  "real": true
+ },
+ "right": {
+  "kind": "face",
+  "img": "library/pop/cristiano-ronaldo.png",
+  "name": "RONALDO",
+  "color": "#E8112D",
+  "win_text": "RONALDO WINS!",
+  "real": true
+ },
+ "subline": "EVERY BOUNCE BREAKS THE RING | FIRST ONE OUT WINS"
+}

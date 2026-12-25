@@ -1,0 +1,64 @@
+{
+ "title": "FRUIT HOT POTATO",
+ "seed": 72400,
+ "end_line": "WHAT'S THE BEST FRUIT? COMMENT IT",
+ "players": [
+  {
+   "kind": "face",
+   "img": "library/pop/fruit-apple.png",
+   "name": "APPLE",
+   "color": "#43A047",
+   "win_text": "APPLE WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/fruit-banana.png",
+   "name": "BANANA",
+   "color": "#7E57C2",
+   "win_text": "BANANA WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/fruit-strawberry.png",
+   "name": "STRAWBERRY",
+   "color": "#29B6F6",
+   "win_text": "STRAWBERRY WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/fruit-orange.png",
+   "name": "ORANGE",
+   "color": "#1E88E5",
+   "win_text": "ORANGE WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/fruit-grape.png",
+   "name": "GRAPE",
+   "color": "#FFB300",
+   "win_text": "GRAPE WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/fruit-watermelon.png",
+   "name": "WATERMELON",
+   "color": "#EC407A",
+   "win_text": "WATERMELON WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/fruit-pineapple.png",
+   "name": "PINEAPPLE",
+   "color": "#E53935",
+   "win_text": "PINEAPPLE WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/fruit-cherry.png",
+   "name": "CHERRY",
+   "color": "#43A047",
+   "win_text": "CHERRY WINS!"
+  }
+ ],
+ "bg": "plain"
+}

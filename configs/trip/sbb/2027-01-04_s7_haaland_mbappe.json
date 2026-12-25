@@ -1,0 +1,32 @@
+{
+ "title": "WHO'S BETTER?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "HAALAND OR MBAPPE? COMMENT IT",
+ "winner": "any",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "seed": 34800,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ],
+ "left": {
+  "kind": "player",
+  "name": "HAALAND",
+  "img": "library/soccer/players/mci_erling-haaland.png",
+  "color": "#FFFFFF",
+  "win_text": "HAALAND WINS!"
+ },
+ "right": {
+  "kind": "player",
+  "name": "MBAPPE",
+  "img": "library/soccer/players/rma_kylian-mbappe.png",
+  "color": "#FFFFFF",
+  "win_text": "MBAPPE WINS!"
+ },
+ "song": "sfx_wood"
+}

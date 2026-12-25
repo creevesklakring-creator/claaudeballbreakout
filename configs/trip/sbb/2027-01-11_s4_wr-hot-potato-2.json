@@ -1,0 +1,74 @@
+{
+ "title": "WR HOT POTATO 2",
+ "seed": 39400,
+ "end_line": "WHO'S THE BEST WR? COMMENT IT",
+ "style": "sbb",
+ "bg": "field",
+ "players": [
+  {
+   "kind": "player",
+   "name": "CHASE",
+   "img": "library/nfl/players/cin_jamarr-chase.png",
+   "color": "#FFFFFF",
+   "win_text": "CHASE WINS!",
+   "logo_bg": "library/nfl/logos/cin.png"
+  },
+  {
+   "kind": "player",
+   "name": "JEFFERSON",
+   "img": "library/nfl/players/min_justin-jefferson.png",
+   "color": "#FFFFFF",
+   "win_text": "JEFFERSON WINS!",
+   "logo_bg": "library/nfl/logos/min.png"
+  },
+  {
+   "kind": "player",
+   "name": "LAMB",
+   "img": "library/nfl/players/dal_ceedee-lamb.png",
+   "color": "#FFFFFF",
+   "win_text": "LAMB WINS!",
+   "logo_bg": "library/nfl/logos/dal.png"
+  },
+  {
+   "kind": "player",
+   "name": "JSN",
+   "img": "library/nfl/players/sea_jaxon-smith-njigba.png",
+   "color": "#FFFFFF",
+   "win_text": "JSN WINS!",
+   "logo_bg": "library/nfl/logos/sea.png"
+  },
+  {
+   "kind": "player",
+   "name": "NABERS",
+   "img": "library/nfl/players/nyg_malik-nabers.png",
+   "color": "#FFFFFF",
+   "win_text": "NABERS WINS!",
+   "logo_bg": "library/nfl/logos/nyg.png"
+  },
+  {
+   "kind": "player",
+   "name": "AMON-RA",
+   "img": "library/nfl/players/det_amon-ra-st-brown.png",
+   "color": "#FFFFFF",
+   "win_text": "AMON-RA WINS!",
+   "logo_bg": "library/nfl/logos/det.png"
+  },
+  {
+   "kind": "player",
+   "name": "PICKENS",
+   "img": "library/nfl/players/dal_george-pickens.png",
+   "color": "#FFFFFF",
+   "win_text": "PICKENS WINS!",
+   "logo_bg": "library/nfl/logos/dal.png"
+  },
+  {
+   "kind": "player",
+   "name": "ODUNZE",
+   "img": "library/nfl/players/chi_rome-odunze.png",
+   "color": "#FFFFFF",
+   "win_text": "ODUNZE WINS!",
+   "logo_bg": "library/nfl/logos/chi.png"
+  }
+ ],
+ "tries": 600
+}

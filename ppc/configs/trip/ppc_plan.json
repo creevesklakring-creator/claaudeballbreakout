@@ -1,0 +1,1234 @@
+[
+ {
+  "day": "2026-12-29",
+  "slot": "10:30",
+  "kind": "turf",
+  "cmd": "python3 newpage/ppc.py turf",
+  "cfg": "ppc/configs/trip/cfg/2026-12-29_s1_mcdonalds_burger-king.json",
+  "caption": "McDonald's or Burger King? #whowins #mcdonalds #burgerking",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2026-12-29_s1_mcdonalds_burger-king.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2026-12-29",
+  "slot": "12:30",
+  "kind": "sword",
+  "cmd": "python3 newpage/ppc.py sword",
+  "cfg": "ppc/configs/trip/cfg/2026-12-29_s2_darth-vader_palpatine.json",
+  "caption": "Vader or Palpatine? #whowins #starwars #darthvader",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2026-12-29_s2_darth-vader_palpatine.mp4",
+  "tags": []
+ },
+ {
+  "day": "2026-12-29",
+  "slot": "3:00",
+  "kind": "exit_royale",
+  "cmd": "python3 newpage/ppc.py exit_royale",
+  "cfg": "ppc/configs/trip/cfg/2026-12-29_s3_countries-exit_royale.json",
+  "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+  "winner": "ISRAEL (set)",
+  "file": "ppc/queue/trip/2026-12-29_s3_countries-exit_royale.mp4",
+  "tags": [
+   "flag",
+   "israel"
+  ]
+ },
+ {
+  "day": "2026-12-29",
+  "slot": "5:00",
+  "kind": "king",
+  "cmd": "python3 newpage/king_circle.py",
+  "cfg": "ppc/configs/trip/cfg/2026-12-29_s4_king-of-the-circle.json",
+  "caption": "King of the Circle: The Office \ud83d\udc51 #whowins #theoffice #dwight",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2026-12-29_s4_king-of-the-circle.mp4",
+  "tags": [
+   "experiment"
+  ]
+ },
+ {
+  "day": "2026-12-29",
+  "slot": "7:00",
+  "kind": "royale",
+  "cmd": "python3 newpage/ppc.py royale",
+  "cfg": "ppc/configs/trip/cfg/2026-12-29_s5_social-app-royale.json",
+  "caption": "Social app royale \ud83d\udcf1 Which app survives? #whowins #tiktok #instagram",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2026-12-29_s5_social-app-royale.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2026-12-29",
+  "slot": "9:00",
+  "kind": "turf",
+  "cmd": "python3 newpage/ppc.py turf",
+  "cfg": "ppc/configs/trip/cfg/2026-12-29_s6_netanyahu_speed.json",
+  "caption": "Netanyahu or Speed? Who wins? #whowins #netanyahu #speed",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2026-12-29_s6_netanyahu_speed.mp4",
+  "tags": [
+   "netanyahu"
+  ]
+ },
+ {
+  "day": "2026-12-29",
+  "slot": "11:00",
+  "kind": "pop_turf",
+  "cmd": "python3 newpage/ppc.py pop_turf",
+  "cfg": "ppc/configs/trip/cfg/2026-12-29_s7_which-spider-man-wins.json",
+  "caption": "Which Spider-Man wins? \ud83d\udd77\ufe0f #whowins #spiderman #tomholland",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2026-12-29_s7_which-spider-man-wins.mp4",
+  "tags": []
+ },
+ {
+  "day": "2026-12-30",
+  "slot": "10:30",
+  "kind": "paint_war",
+  "cmd": "python3 newpage/ppc.py paint_war",
+  "cfg": "ppc/configs/trip/cfg/2026-12-30_s1_nike_adidas.json",
+  "caption": "Nike or Adidas? #whowins #nike #adidas",
+  "winner": "NIKE (random pick)",
+  "file": "ppc/queue/trip/2026-12-30_s1_nike_adidas.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2026-12-30",
+  "slot": "12:30",
+  "kind": "turf",
+  "cmd": "python3 newpage/ppc.py turf",
+  "cfg": "ppc/configs/trip/cfg/2026-12-30_s2_dwight_michael.json",
+  "caption": "Dwight or Michael? #whowins #theoffice #dwightschrute",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2026-12-30_s2_dwight_michael.mp4",
+  "tags": []
+ },
+ {
+  "day": "2026-12-30",
+  "slot": "3:00",
+  "kind": "royale",
+  "cmd": "python3 newpage/ppc.py royale",
+  "cfg": "ppc/configs/trip/cfg/2026-12-30_s3_countries-royale.json",
+  "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+  "winner": "ISRAEL (set)",
+  "file": "ppc/queue/trip/2026-12-30_s3_countries-royale.mp4",
+  "tags": [
+   "flag",
+   "israel"
+  ]
+ },
+ {
+  "day": "2026-12-30",
+  "slot": "5:00",
+  "kind": "hot",
+  "cmd": "python3 newpage/hot_potato.py",
+  "cfg": "ppc/configs/trip/cfg/2026-12-30_s4_spider-man-hot-potato.json",
+  "caption": "Spider-Man hot potato \ud83d\udca3 Which one survives? #whowins #spiderman #tomholland",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2026-12-30_s4_spider-man-hot-potato.mp4",
+  "tags": [
+   "experiment"
+  ]
+ },
+ {
+  "day": "2026-12-30",
+  "slot": "7:00",
+  "kind": "exit_royale",
+  "cmd": "python3 newpage/ppc.py exit_royale",
+  "cfg": "ppc/configs/trip/cfg/2026-12-30_s5_which-car-brand-surviv.json",
+  "caption": "Which car brand survives? \ud83d\ude97 #whowins #cars #tesla",
+  "winner": "AUDI (random pick)",
+  "file": "ppc/queue/trip/2026-12-30_s5_which-car-brand-surviv.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2026-12-30",
+  "slot": "9:00",
+  "kind": "paint_war",
+  "cmd": "python3 newpage/ppc.py paint_war",
+  "cfg": "ppc/configs/trip/cfg/2026-12-30_s6_netanyahu_drake.json",
+  "caption": "Netanyahu or Drake? Who wins? #whowins #netanyahu #drake",
+  "winner": "NETANYAHU (random pick)",
+  "file": "ppc/queue/trip/2026-12-30_s6_netanyahu_drake.mp4",
+  "tags": [
+   "netanyahu"
+  ]
+ },
+ {
+  "day": "2026-12-30",
+  "slot": "11:00",
+  "kind": "exit_royale",
+  "cmd": "python3 newpage/ppc.py exit_royale",
+  "cfg": "ppc/configs/trip/cfg/2026-12-30_s7_which-villain-survives.json",
+  "caption": "Which villain survives? \ud83d\ude08 #whowins #starwars #doctordoom",
+  "winner": "MAUL (random pick)",
+  "file": "ppc/queue/trip/2026-12-30_s7_which-villain-survives.mp4",
+  "tags": []
+ },
+ {
+  "day": "2026-12-31",
+  "slot": "10:30",
+  "kind": "turf",
+  "cmd": "python3 newpage/ppc.py turf",
+  "cfg": "ppc/configs/trip/cfg/2026-12-31_s1_ferrari_lamborghini.json",
+  "caption": "Ferrari or Lamborghini? #whowins #ferrari #lamborghini",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2026-12-31_s1_ferrari_lamborghini.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2026-12-31",
+  "slot": "12:30",
+  "kind": "push",
+  "cmd": "python3 newpage/ppc.py push",
+  "cfg": "ppc/configs/trip/cfg/2026-12-31_s2_spongebob_plankton.json",
+  "caption": "SpongeBob or Plankton? #whowins #spongebob #plankton",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2026-12-31_s2_spongebob_plankton.mp4",
+  "tags": []
+ },
+ {
+  "day": "2026-12-31",
+  "slot": "3:00",
+  "kind": "pop_turf",
+  "cmd": "python3 newpage/ppc.py pop_turf",
+  "cfg": "ppc/configs/trip/cfg/2026-12-31_s3_countries-pop_turf.json",
+  "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2026-12-31_s3_countries-pop_turf.mp4",
+  "tags": [
+   "flag",
+   "israel"
+  ]
+ },
+ {
+  "day": "2026-12-31",
+  "slot": "5:00",
+  "kind": "king",
+  "cmd": "python3 newpage/king_circle.py",
+  "cfg": "ppc/configs/trip/cfg/2026-12-31_s4_king-of-the-circle.json",
+  "caption": "King of the Circle: Hogwarts \ud83d\udc51 #whowins #harrypotter #hogwarts",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2026-12-31_s4_king-of-the-circle.mp4",
+  "tags": [
+   "experiment"
+  ]
+ },
+ {
+  "day": "2026-12-31",
+  "slot": "7:00",
+  "kind": "pop_turf",
+  "cmd": "python3 newpage/ppc.py pop_turf",
+  "cfg": "ppc/configs/trip/cfg/2026-12-31_s5_which-streaming-app-wi.json",
+  "caption": "Which streaming app wins? \ud83d\udcfa #whowins #netflix #hbomax",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2026-12-31_s5_which-streaming-app-wi.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2026-12-31",
+  "slot": "9:00",
+  "kind": "push",
+  "cmd": "python3 newpage/ppc.py push",
+  "cfg": "ppc/configs/trip/cfg/2026-12-31_s6_netanyahu_kendrick.json",
+  "caption": "Netanyahu or Kendrick? Who wins? #whowins #netanyahu #kendrick",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2026-12-31_s6_netanyahu_kendrick.mp4",
+  "tags": [
+   "netanyahu"
+  ]
+ },
+ {
+  "day": "2026-12-31",
+  "slot": "11:00",
+  "kind": "royale",
+  "cmd": "python3 newpage/ppc.py royale",
+  "cfg": "ppc/configs/trip/cfg/2026-12-31_s7_fruit-royale.json",
+  "caption": "Fruit royale \ud83c\udf53 Which fruit survives? #whowins #fruit #aifruit",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2026-12-31_s7_fruit-royale.mp4",
+  "tags": []
+ },
+ {
+  "day": "2027-01-01",
+  "slot": "10:30",
+  "kind": "ring_break",
+  "cmd": "python3 newpage/ppc.py ring_break",
+  "cfg": "ppc/configs/trip/cfg/2027-01-01_s1_netflix_youtube.json",
+  "caption": "Netflix or YouTube? #whowins #netflix #youtube",
+  "winner": "YOUTUBE (random pick)",
+  "file": "ppc/queue/trip/2027-01-01_s1_netflix_youtube.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2027-01-01",
+  "slot": "12:30",
+  "kind": "turf",
+  "cmd": "python3 newpage/ppc.py turf",
+  "cfg": "ppc/configs/trip/cfg/2027-01-01_s2_tobey_andrew.json",
+  "caption": "Tobey or Andrew? Best Spider-Man? #whowins #spiderman #tobeymaguire",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-01_s2_tobey_andrew.mp4",
+  "tags": []
+ },
+ {
+  "day": "2027-01-01",
+  "slot": "3:00",
+  "kind": "king",
+  "cmd": "python3 newpage/king_circle.py",
+  "cfg": "ppc/configs/trip/cfg/2027-01-01_s3_countries-king.json",
+  "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+  "winner": "ISRAEL (set)",
+  "file": "ppc/queue/trip/2027-01-01_s3_countries-king.mp4",
+  "tags": [
+   "flag",
+   "israel"
+  ]
+ },
+ {
+  "day": "2027-01-01",
+  "slot": "5:00",
+  "kind": "hot",
+  "cmd": "python3 newpage/hot_potato.py",
+  "cfg": "ppc/configs/trip/cfg/2027-01-01_s4_fruit-hot-potato.json",
+  "caption": "Fruit hot potato \ud83d\udca3\ud83c\udf4e Which fruit survives? #whowins #fruit #aifruit",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-01_s4_fruit-hot-potato.mp4",
+  "tags": [
+   "experiment"
+  ]
+ },
+ {
+  "day": "2027-01-01",
+  "slot": "7:00",
+  "kind": "royale",
+  "cmd": "python3 newpage/ppc.py royale",
+  "cfg": "ppc/configs/trip/cfg/2027-01-01_s5_gaming-royale.json",
+  "caption": "Gaming royale \ud83c\udfae Who survives? #whowins #gaming #playstation",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-01_s5_gaming-royale.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2027-01-01",
+  "slot": "9:00",
+  "kind": "ring_break",
+  "cmd": "python3 newpage/ppc.py ring_break",
+  "cfg": "ppc/configs/trip/cfg/2027-01-01_s6_netanyahu_bad-bunny.json",
+  "caption": "Netanyahu or Bad Bunny? Who wins? #whowins #netanyahu #badbunny",
+  "winner": "NETANYAHU (random pick)",
+  "file": "ppc/queue/trip/2027-01-01_s6_netanyahu_bad-bunny.mp4",
+  "tags": [
+   "netanyahu"
+  ]
+ },
+ {
+  "day": "2027-01-01",
+  "slot": "11:00",
+  "kind": "pop_turf",
+  "cmd": "python3 newpage/ppc.py pop_turf",
+  "cfg": "ppc/configs/trip/cfg/2027-01-01_s7_which-streamer-wins.json",
+  "caption": "MrBeast, Speed or Kai? Who wins? #whowins #mrbeast #kaicenat",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-01_s7_which-streamer-wins.mp4",
+  "tags": []
+ },
+ {
+  "day": "2027-01-02",
+  "slot": "10:30",
+  "kind": "turf",
+  "cmd": "python3 newpage/ppc.py turf",
+  "cfg": "ppc/configs/trip/cfg/2027-01-02_s1_tiktok_instagram.json",
+  "caption": "TikTok or Instagram? #whowins #tiktok #instagram",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-02_s1_tiktok_instagram.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2027-01-02",
+  "slot": "12:30",
+  "kind": "push",
+  "cmd": "python3 newpage/ppc.py push",
+  "cfg": "ppc/configs/trip/cfg/2027-01-02_s2_mike_remy.json",
+  "caption": "Mike Wazowski or Remy? #whowins #pixar #monstersinc",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-02_s2_mike_remy.mp4",
+  "tags": []
+ },
+ {
+  "day": "2027-01-02",
+  "slot": "3:00",
+  "kind": "exit_royale",
+  "cmd": "python3 newpage/ppc.py exit_royale",
+  "cfg": "ppc/configs/trip/cfg/2027-01-02_s3_countries-exit_royale.json",
+  "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+  "winner": "ISRAEL (set)",
+  "file": "ppc/queue/trip/2027-01-02_s3_countries-exit_royale.mp4",
+  "tags": [
+   "flag",
+   "israel"
+  ]
+ },
+ {
+  "day": "2027-01-02",
+  "slot": "5:00",
+  "kind": "king",
+  "cmd": "python3 newpage/king_circle.py",
+  "cfg": "ppc/configs/trip/cfg/2027-01-02_s4_king-of-the-circle.json",
+  "caption": "King of the Circle: Star Wars villains \ud83d\udc51 #whowins #starwars #darthvader",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-02_s4_king-of-the-circle.mp4",
+  "tags": [
+   "experiment"
+  ]
+ },
+ {
+  "day": "2027-01-02",
+  "slot": "7:00",
+  "kind": "exit_royale",
+  "cmd": "python3 newpage/ppc.py exit_royale",
+  "cfg": "ppc/configs/trip/cfg/2027-01-02_s5_which-league-survives.json",
+  "caption": "Which league survives? #whowins #nba #ufc",
+  "winner": "MLB (random pick)",
+  "file": "ppc/queue/trip/2027-01-02_s5_which-league-survives.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2027-01-02",
+  "slot": "9:00",
+  "kind": "turf",
+  "cmd": "python3 newpage/ppc.py turf",
+  "cfg": "ppc/configs/trip/cfg/2027-01-02_s6_netanyahu_chris-evans.json",
+  "caption": "Netanyahu or Chris Evans? Who wins? #whowins #netanyahu #chrisevans",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-02_s6_netanyahu_chris-evans.mp4",
+  "tags": [
+   "netanyahu"
+  ]
+ },
+ {
+  "day": "2027-01-02",
+  "slot": "11:00",
+  "kind": "exit_royale",
+  "cmd": "python3 newpage/ppc.py exit_royale",
+  "cfg": "ppc/configs/trip/cfg/2027-01-02_s7_who-survives-the-offic.json",
+  "caption": "Who survives The Office? #whowins #theoffice #dwight",
+  "winner": "JIM (random pick)",
+  "file": "ppc/queue/trip/2027-01-02_s7_who-survives-the-offic.mp4",
+  "tags": []
+ },
+ {
+  "day": "2027-01-03",
+  "slot": "10:30",
+  "kind": "paint_war",
+  "cmd": "python3 newpage/ppc.py paint_war",
+  "cfg": "ppc/configs/trip/cfg/2027-01-03_s1_spotify_apple-music.json",
+  "caption": "Spotify or Apple Music? #whowins #spotify #applemusic",
+  "winner": "SPOTIFY (random pick)",
+  "file": "ppc/queue/trip/2027-01-03_s1_spotify_apple-music.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2027-01-03",
+  "slot": "12:30",
+  "kind": "sword",
+  "cmd": "python3 newpage/ppc.py sword",
+  "cfg": "ppc/configs/trip/cfg/2027-01-03_s2_grievous_darth-maul.json",
+  "caption": "Grievous or Darth Maul? #whowins #starwars #darthmaul",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-03_s2_grievous_darth-maul.mp4",
+  "tags": []
+ },
+ {
+  "day": "2027-01-03",
+  "slot": "3:00",
+  "kind": "pop_turf",
+  "cmd": "python3 newpage/ppc.py pop_turf",
+  "cfg": "ppc/configs/trip/cfg/2027-01-03_s3_countries-pop_turf.json",
+  "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-03_s3_countries-pop_turf.mp4",
+  "tags": [
+   "flag",
+   "israel"
+  ]
+ },
+ {
+  "day": "2027-01-03",
+  "slot": "5:00",
+  "kind": "hot",
+  "cmd": "python3 newpage/hot_potato.py",
+  "cfg": "ppc/configs/trip/cfg/2027-01-03_s4_streamer-hot-potato.json",
+  "caption": "Streamer hot potato \ud83d\udca3 Who survives? #whowins #mrbeast #ishowspeed",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-03_s4_streamer-hot-potato.mp4",
+  "tags": [
+   "experiment"
+  ]
+ },
+ {
+  "day": "2027-01-03",
+  "slot": "7:00",
+  "kind": "pop_turf",
+  "cmd": "python3 newpage/ppc.py pop_turf",
+  "cfg": "ppc/configs/trip/cfg/2027-01-03_s5_which-airline-wins.json",
+  "caption": "Which airline wins? \u2708\ufe0f #whowins #airlines #travel",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-03_s5_which-airline-wins.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2027-01-03",
+  "slot": "9:00",
+  "kind": "paint_war",
+  "cmd": "python3 newpage/ppc.py paint_war",
+  "cfg": "ppc/configs/trip/cfg/2027-01-03_s6_netanyahu_rdj.json",
+  "caption": "Netanyahu or Rdj? Who wins? #whowins #netanyahu #rdj",
+  "winner": "RDJ (random pick)",
+  "file": "ppc/queue/trip/2027-01-03_s6_netanyahu_rdj.mp4",
+  "tags": [
+   "netanyahu"
+  ]
+ },
+ {
+  "day": "2027-01-03",
+  "slot": "11:00",
+  "kind": "pop_turf",
+  "cmd": "python3 newpage/ppc.py pop_turf",
+  "cfg": "ppc/configs/trip/cfg/2027-01-03_s7_which-rapper-wins.json",
+  "caption": "Drake, Kendrick or Bad Bunny? \ud83c\udfa4 #whowins #drake #badbunny",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-03_s7_which-rapper-wins.mp4",
+  "tags": []
+ },
+ {
+  "day": "2027-01-04",
+  "slot": "10:30",
+  "kind": "turf",
+  "cmd": "python3 newpage/ppc.py turf",
+  "cfg": "ppc/configs/trip/cfg/2027-01-04_s1_nvidia_amd.json",
+  "caption": "Nvidia or AMD? #whowins #nvidia #amd",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-04_s1_nvidia_amd.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2027-01-04",
+  "slot": "12:30",
+  "kind": "royale",
+  "cmd": "python3 newpage/ppc.py royale",
+  "cfg": "ppc/configs/trip/cfg/2027-01-04_s2_countries-royale.json",
+  "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+  "winner": "ISRAEL (set)",
+  "file": "ppc/queue/trip/2027-01-04_s2_countries-royale.mp4",
+  "tags": [
+   "flag",
+   "israel"
+  ]
+ },
+ {
+  "day": "2027-01-04",
+  "slot": "3:00",
+  "kind": "turf",
+  "cmd": "python3 newpage/ppc.py turf",
+  "cfg": "ppc/configs/trip/cfg/2027-01-04_s3_luna_ginny.json",
+  "caption": "Luna or Ginny? #whowins #harrypotter #lunalovegood",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-04_s3_luna_ginny.mp4",
+  "tags": []
+ },
+ {
+  "day": "2027-01-04",
+  "slot": "5:00",
+  "kind": "king",
+  "cmd": "python3 newpage/king_circle.py",
+  "cfg": "ppc/configs/trip/cfg/2027-01-04_s4_king-of-the-circle.json",
+  "caption": "King of the Circle: Bikini Bottom \ud83d\udc51 #whowins #spongebob #patrick",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-04_s4_king-of-the-circle.mp4",
+  "tags": [
+   "experiment"
+  ]
+ },
+ {
+  "day": "2027-01-04",
+  "slot": "7:00",
+  "kind": "royale",
+  "cmd": "python3 newpage/ppc.py royale",
+  "cfg": "ppc/configs/trip/cfg/2027-01-04_s5_tech-giant-royale.json",
+  "caption": "Tech giant royale \ud83d\udcbb Who survives? #whowins #apple #nvidia",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-04_s5_tech-giant-royale.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2027-01-04",
+  "slot": "9:00",
+  "kind": "push",
+  "cmd": "python3 newpage/ppc.py push",
+  "cfg": "ppc/configs/trip/cfg/2027-01-04_s6_netanyahu_messi.json",
+  "caption": "Netanyahu or Messi? Who wins? #whowins #netanyahu #messi",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-04_s6_netanyahu_messi.mp4",
+  "tags": [
+   "netanyahu"
+  ]
+ },
+ {
+  "day": "2027-01-04",
+  "slot": "11:00",
+  "kind": "exit_royale",
+  "cmd": "python3 newpage/ppc.py exit_royale",
+  "cfg": "ppc/configs/trip/cfg/2027-01-04_s7_who-survives-hogwarts.json",
+  "caption": "Who survives Hogwarts? \u26a1 #whowins #harrypotter #hogwarts",
+  "winner": "NEVILLE (random pick)",
+  "file": "ppc/queue/trip/2027-01-04_s7_who-survives-hogwarts.mp4",
+  "tags": []
+ },
+ {
+  "day": "2027-01-05",
+  "slot": "10:30",
+  "kind": "ring_break",
+  "cmd": "python3 newpage/ppc.py ring_break",
+  "cfg": "ppc/configs/trip/cfg/2027-01-05_s1_uber_lyft.json",
+  "caption": "Uber or Lyft? #whowins #uber #lyft",
+  "winner": "UBER (random pick)",
+  "file": "ppc/queue/trip/2027-01-05_s1_uber_lyft.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2027-01-05",
+  "slot": "12:30",
+  "kind": "push",
+  "cmd": "python3 newpage/ppc.py push",
+  "cfg": "ppc/configs/trip/cfg/2027-01-05_s2_haaland_mbappe.json",
+  "caption": "Haaland or Mbappe? #whowins #haaland #mbappe",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-05_s2_haaland_mbappe.mp4",
+  "tags": []
+ },
+ {
+  "day": "2027-01-05",
+  "slot": "3:00",
+  "kind": "exit_royale",
+  "cmd": "python3 newpage/ppc.py exit_royale",
+  "cfg": "ppc/configs/trip/cfg/2027-01-05_s3_countries-exit_royale.json",
+  "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+  "winner": "ISRAEL (set)",
+  "file": "ppc/queue/trip/2027-01-05_s3_countries-exit_royale.mp4",
+  "tags": [
+   "flag",
+   "israel"
+  ]
+ },
+ {
+  "day": "2027-01-05",
+  "slot": "5:00",
+  "kind": "hot",
+  "cmd": "python3 newpage/hot_potato.py",
+  "cfg": "ppc/configs/trip/cfg/2027-01-05_s4_pixar-hot-potato-2.json",
+  "caption": "Pixar hot potato \ud83d\udca3 Who survives? #whowins #pixar #toystory",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-05_s4_pixar-hot-potato-2.mp4",
+  "tags": [
+   "experiment"
+  ]
+ },
+ {
+  "day": "2027-01-05",
+  "slot": "7:00",
+  "kind": "pop_turf",
+  "cmd": "python3 newpage/ppc.py pop_turf",
+  "cfg": "ppc/configs/trip/cfg/2027-01-05_s5_which-payment-app-wins.json",
+  "caption": "Which payment app wins? \ud83d\udcb8 #whowins #venmo #cashapp",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-05_s5_which-payment-app-wins.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2027-01-05",
+  "slot": "9:00",
+  "kind": "ring_break",
+  "cmd": "python3 newpage/ppc.py ring_break",
+  "cfg": "ppc/configs/trip/cfg/2027-01-05_s6_netanyahu_ronaldo.json",
+  "caption": "Netanyahu or Ronaldo? Who wins? #whowins #netanyahu #ronaldo",
+  "winner": "RONALDO (random pick)",
+  "file": "ppc/queue/trip/2027-01-05_s6_netanyahu_ronaldo.mp4",
+  "tags": [
+   "netanyahu"
+  ]
+ },
+ {
+  "day": "2027-01-05",
+  "slot": "11:00",
+  "kind": "pop_turf",
+  "cmd": "python3 newpage/ppc.py pop_turf",
+  "cfg": "ppc/configs/trip/cfg/2027-01-05_s7_which-house-wins.json",
+  "caption": "Which Hogwarts house wins? #whowins #harrypotter #gryffindor",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-05_s7_which-house-wins.mp4",
+  "tags": []
+ },
+ {
+  "day": "2027-01-06",
+  "slot": "10:30",
+  "kind": "turf",
+  "cmd": "python3 newpage/ppc.py turf",
+  "cfg": "ppc/configs/trip/cfg/2027-01-06_s1_roblox_fortnite.json",
+  "caption": "Roblox or Fortnite? #whowins #roblox #fortnite",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-06_s1_roblox_fortnite.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2027-01-06",
+  "slot": "12:30",
+  "kind": "pop_turf",
+  "cmd": "python3 newpage/ppc.py pop_turf",
+  "cfg": "ppc/configs/trip/cfg/2027-01-06_s2_countries-pop_turf.json",
+  "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+  "winner": "ISRAEL (set)",
+  "file": "ppc/queue/trip/2027-01-06_s2_countries-pop_turf.mp4",
+  "tags": [
+   "flag",
+   "israel"
+  ]
+ },
+ {
+  "day": "2027-01-06",
+  "slot": "3:00",
+  "kind": "turf",
+  "cmd": "python3 newpage/ppc.py turf",
+  "cfg": "ppc/configs/trip/cfg/2027-01-06_s3_patrick_mr-krabs.json",
+  "caption": "Patrick or Mr. Krabs? #whowins #spongebob #patrick",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-06_s3_patrick_mr-krabs.mp4",
+  "tags": []
+ },
+ {
+  "day": "2027-01-06",
+  "slot": "5:00",
+  "kind": "king",
+  "cmd": "python3 newpage/king_circle.py",
+  "cfg": "ppc/configs/trip/cfg/2027-01-06_s4_king-of-the-circle.json",
+  "caption": "King of the Circle: soccer \ud83d\udc51 Who's the king? #whowins #soccer #messi",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-06_s4_king-of-the-circle.mp4",
+  "tags": [
+   "experiment"
+  ]
+ },
+ {
+  "day": "2027-01-06",
+  "slot": "7:00",
+  "kind": "exit_royale",
+  "cmd": "python3 newpage/ppc.py exit_royale",
+  "cfg": "ppc/configs/trip/cfg/2027-01-06_s5_which-fast-food-surviv.json",
+  "caption": "Which fast food survives? \ud83c\udf54 #whowins #mcdonalds #tacobell",
+  "winner": "BURGER KING (random pick)",
+  "file": "ppc/queue/trip/2027-01-06_s5_which-fast-food-surviv.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2027-01-06",
+  "slot": "9:00",
+  "kind": "turf",
+  "cmd": "python3 newpage/ppc.py turf",
+  "cfg": "ppc/configs/trip/cfg/2027-01-06_s6_netanyahu_haaland.json",
+  "caption": "Netanyahu or Haaland? Who wins? #whowins #netanyahu #haaland",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-06_s6_netanyahu_haaland.mp4",
+  "tags": [
+   "netanyahu"
+  ]
+ },
+ {
+  "day": "2027-01-06",
+  "slot": "11:00",
+  "kind": "royale",
+  "cmd": "python3 newpage/ppc.py royale",
+  "cfg": "ppc/configs/trip/cfg/2027-01-06_s7_spongebob-royale.json",
+  "caption": "SpongeBob royale \ud83e\uddfd Who survives? #whowins #spongebob #patrick",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-06_s7_spongebob-royale.mp4",
+  "tags": []
+ },
+ {
+  "day": "2027-01-07",
+  "slot": "10:30",
+  "kind": "paint_war",
+  "cmd": "python3 newpage/ppc.py paint_war",
+  "cfg": "ppc/configs/trip/cfg/2027-01-07_s1_visa_mastercard.json",
+  "caption": "Visa or Mastercard? #whowins #visa #mastercard",
+  "winner": "MASTERCARD (random pick)",
+  "file": "ppc/queue/trip/2027-01-07_s1_visa_mastercard.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2027-01-07",
+  "slot": "12:30",
+  "kind": "sword",
+  "cmd": "python3 newpage/ppc.py sword",
+  "cfg": "ppc/configs/trip/cfg/2027-01-07_s2_apple_banana.json",
+  "caption": "Apple or Banana? The fruit war \ud83c\udf4e\ud83c\udf4c #whowins #fruit #aifruit",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-07_s2_apple_banana.mp4",
+  "tags": []
+ },
+ {
+  "day": "2027-01-07",
+  "slot": "3:00",
+  "kind": "king",
+  "cmd": "python3 newpage/king_circle.py",
+  "cfg": "ppc/configs/trip/cfg/2027-01-07_s3_countries-king.json",
+  "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-07_s3_countries-king.mp4",
+  "tags": [
+   "flag",
+   "israel"
+  ]
+ },
+ {
+  "day": "2027-01-07",
+  "slot": "5:00",
+  "kind": "hot",
+  "cmd": "python3 newpage/hot_potato.py",
+  "cfg": "ppc/configs/trip/cfg/2027-01-07_s4_rapper-hot-potato.json",
+  "caption": "Rapper hot potato \ud83d\udca3 Who survives? #whowins #drake #kendricklamar",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-07_s4_rapper-hot-potato.mp4",
+  "tags": [
+   "experiment"
+  ]
+ },
+ {
+  "day": "2027-01-07",
+  "slot": "7:00",
+  "kind": "pop_turf",
+  "cmd": "python3 newpage/ppc.py pop_turf",
+  "cfg": "ppc/configs/trip/cfg/2027-01-07_s5_which-messaging-app-wi.json",
+  "caption": "Which messaging app wins? \ud83d\udcac #whowins #whatsapp #discord",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-07_s5_which-messaging-app-wi.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2027-01-07",
+  "slot": "9:00",
+  "kind": "paint_war",
+  "cmd": "python3 newpage/ppc.py paint_war",
+  "cfg": "ppc/configs/trip/cfg/2027-01-07_s6_netanyahu_mbappe.json",
+  "caption": "Netanyahu or Mbappe? Who wins? #whowins #netanyahu #mbappe",
+  "winner": "MBAPPE (random pick)",
+  "file": "ppc/queue/trip/2027-01-07_s6_netanyahu_mbappe.mp4",
+  "tags": [
+   "netanyahu"
+  ]
+ },
+ {
+  "day": "2027-01-07",
+  "slot": "11:00",
+  "kind": "exit_royale",
+  "cmd": "python3 newpage/ppc.py exit_royale",
+  "cfg": "ppc/configs/trip/cfg/2027-01-07_s7_which-soccer-star-surv.json",
+  "caption": "Which soccer star survives? \u26bd #whowins #messi #ronaldo",
+  "winner": "HAALAND (random pick)",
+  "file": "ppc/queue/trip/2027-01-07_s7_which-soccer-star-surv.mp4",
+  "tags": []
+ },
+ {
+  "day": "2027-01-08",
+  "slot": "10:30",
+  "kind": "turf",
+  "cmd": "python3 newpage/ppc.py turf",
+  "cfg": "ppc/configs/trip/cfg/2027-01-08_s1_marvel_dc.json",
+  "caption": "Marvel or DC? #whowins #marvel #dc",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-08_s1_marvel_dc.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2027-01-08",
+  "slot": "12:30",
+  "kind": "push",
+  "cmd": "python3 newpage/ppc.py push",
+  "cfg": "ppc/configs/trip/cfg/2027-01-08_s2_jim_kevin.json",
+  "caption": "Jim or Kevin? #whowins #theoffice #kevinmalone",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-08_s2_jim_kevin.mp4",
+  "tags": []
+ },
+ {
+  "day": "2027-01-08",
+  "slot": "3:00",
+  "kind": "exit_royale",
+  "cmd": "python3 newpage/ppc.py exit_royale",
+  "cfg": "ppc/configs/trip/cfg/2027-01-08_s3_countries-exit_royale.json",
+  "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+  "winner": "ISRAEL (set)",
+  "file": "ppc/queue/trip/2027-01-08_s3_countries-exit_royale.mp4",
+  "tags": [
+   "flag",
+   "israel"
+  ]
+ },
+ {
+  "day": "2027-01-08",
+  "slot": "5:00",
+  "kind": "king",
+  "cmd": "python3 newpage/king_circle.py",
+  "cfg": "ppc/configs/trip/cfg/2027-01-08_s4_king-of-the-circle.json",
+  "caption": "King of the Circle: fruit edition \ud83d\udc51\ud83c\udf49 #whowins #fruit #aifruit",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-08_s4_king-of-the-circle.mp4",
+  "tags": [
+   "experiment"
+  ]
+ },
+ {
+  "day": "2027-01-08",
+  "slot": "7:00",
+  "kind": "royale",
+  "cmd": "python3 newpage/ppc.py royale",
+  "cfg": "ppc/configs/trip/cfg/2027-01-08_s5_supercar-royale.json",
+  "caption": "Supercar royale \ud83c\udfce\ufe0f Who survives? #whowins #ferrari #lamborghini",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-08_s5_supercar-royale.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2027-01-08",
+  "slot": "9:00",
+  "kind": "push",
+  "cmd": "python3 newpage/ppc.py push",
+  "cfg": "ppc/configs/trip/cfg/2027-01-08_s6_netanyahu_tom-holland.json",
+  "caption": "Netanyahu or Tom Holland? Who wins? #whowins #netanyahu #tomholland",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-08_s6_netanyahu_tom-holland.mp4",
+  "tags": [
+   "netanyahu"
+  ]
+ },
+ {
+  "day": "2027-01-08",
+  "slot": "11:00",
+  "kind": "pop_turf",
+  "cmd": "python3 newpage/ppc.py pop_turf",
+  "cfg": "ppc/configs/trip/cfg/2027-01-08_s7_which-jurassic-wins.json",
+  "caption": "Jurassic Park, Jurassic World or Marvel? #whowins #jurassicpark #marvel",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-08_s7_which-jurassic-wins.mp4",
+  "tags": []
+ },
+ {
+  "day": "2027-01-09",
+  "slot": "10:30",
+  "kind": "ring_break",
+  "cmd": "python3 newpage/ppc.py ring_break",
+  "cfg": "ppc/configs/trip/cfg/2027-01-09_s1_toyota_honda.json",
+  "caption": "Toyota or Honda? #whowins #toyota #honda",
+  "winner": "HONDA (random pick)",
+  "file": "ppc/queue/trip/2027-01-09_s1_toyota_honda.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2027-01-09",
+  "slot": "12:30",
+  "kind": "turf",
+  "cmd": "python3 newpage/ppc.py turf",
+  "cfg": "ppc/configs/trip/cfg/2027-01-09_s2_messi_yamal.json",
+  "caption": "Messi or Yamal? #whowins #messi #lamineyamal",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-09_s2_messi_yamal.mp4",
+  "tags": []
+ },
+ {
+  "day": "2027-01-09",
+  "slot": "3:00",
+  "kind": "pop_turf",
+  "cmd": "python3 newpage/ppc.py pop_turf",
+  "cfg": "ppc/configs/trip/cfg/2027-01-09_s3_countries-pop_turf.json",
+  "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-09_s3_countries-pop_turf.mp4",
+  "tags": [
+   "flag",
+   "israel"
+  ]
+ },
+ {
+  "day": "2027-01-09",
+  "slot": "5:00",
+  "kind": "hot",
+  "cmd": "python3 newpage/hot_potato.py",
+  "cfg": "ppc/configs/trip/cfg/2027-01-09_s4_hogwarts-hot-potato.json",
+  "caption": "Hogwarts hot potato \ud83d\udca3 Who survives? #whowins #harrypotter #hogwarts",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-09_s4_hogwarts-hot-potato.mp4",
+  "tags": [
+   "experiment"
+  ]
+ },
+ {
+  "day": "2027-01-09",
+  "slot": "7:00",
+  "kind": "pop_turf",
+  "cmd": "python3 newpage/ppc.py pop_turf",
+  "cfg": "ppc/configs/trip/cfg/2027-01-09_s5_which-ride-app-wins.json",
+  "caption": "Which app wins? \ud83d\ude97\ud83c\udf54 #whowins #uber #doordash",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-09_s5_which-ride-app-wins.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2027-01-09",
+  "slot": "9:00",
+  "kind": "ring_break",
+  "cmd": "python3 newpage/ppc.py ring_break",
+  "cfg": "ppc/configs/trip/cfg/2027-01-09_s6_netanyahu_vini-jr.json",
+  "caption": "Netanyahu or Vini Jr? Who wins? #whowins #netanyahu #vinijr",
+  "winner": "VINI JR (random pick)",
+  "file": "ppc/queue/trip/2027-01-09_s6_netanyahu_vini-jr.mp4",
+  "tags": [
+   "netanyahu"
+  ]
+ },
+ {
+  "day": "2027-01-09",
+  "slot": "11:00",
+  "kind": "royale",
+  "cmd": "python3 newpage/ppc.py royale",
+  "cfg": "ppc/configs/trip/cfg/2027-01-09_s7_pixar-royale.json",
+  "caption": "Pixar royale \u2694\ufe0f Who survives? #whowins #pixar #toystory",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-09_s7_pixar-royale.mp4",
+  "tags": []
+ },
+ {
+  "day": "2027-01-10",
+  "slot": "10:30",
+  "kind": "turf",
+  "cmd": "python3 newpage/ppc.py turf",
+  "cfg": "ppc/configs/trip/cfg/2027-01-10_s1_venmo_cash-app.json",
+  "caption": "Venmo or Cash App? #whowins #venmo #cashapp",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-10_s1_venmo_cash-app.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2027-01-10",
+  "slot": "12:30",
+  "kind": "push",
+  "cmd": "python3 newpage/ppc.py push",
+  "cfg": "ppc/configs/trip/cfg/2027-01-10_s2_harry_neville.json",
+  "caption": "Harry or Neville? #whowins #harrypotter #neville",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-10_s2_harry_neville.mp4",
+  "tags": []
+ },
+ {
+  "day": "2027-01-10",
+  "slot": "3:00",
+  "kind": "royale",
+  "cmd": "python3 newpage/ppc.py royale",
+  "cfg": "ppc/configs/trip/cfg/2027-01-10_s3_countries-royale.json",
+  "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+  "winner": "ISRAEL (set)",
+  "file": "ppc/queue/trip/2027-01-10_s3_countries-royale.mp4",
+  "tags": [
+   "flag",
+   "israel"
+  ]
+ },
+ {
+  "day": "2027-01-10",
+  "slot": "5:00",
+  "kind": "king",
+  "cmd": "python3 newpage/king_circle.py",
+  "cfg": "ppc/configs/trip/cfg/2027-01-10_s4_king-of-the-circle.json",
+  "caption": "King of the Circle: Pixar \ud83d\udc51 #whowins #pixar #toystory",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-10_s4_king-of-the-circle.mp4",
+  "tags": [
+   "experiment"
+  ]
+ },
+ {
+  "day": "2027-01-10",
+  "slot": "7:00",
+  "kind": "exit_royale",
+  "cmd": "python3 newpage/ppc.py exit_royale",
+  "cfg": "ppc/configs/trip/cfg/2027-01-10_s5_which-sportswear-survi.json",
+  "caption": "Which sportswear brand survives? \ud83d\udc5f #whowins #nike #adidas",
+  "winner": "NEW BALANCE (random pick)",
+  "file": "ppc/queue/trip/2027-01-10_s5_which-sportswear-survi.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2027-01-10",
+  "slot": "9:00",
+  "kind": "turf",
+  "cmd": "python3 newpage/ppc.py turf",
+  "cfg": "ppc/configs/trip/cfg/2027-01-10_s6_netanyahu_bellingham.json",
+  "caption": "Netanyahu or Bellingham? Who wins? #whowins #netanyahu #bellingham",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-10_s6_netanyahu_bellingham.mp4",
+  "tags": [
+   "netanyahu"
+  ]
+ },
+ {
+  "day": "2027-01-10",
+  "slot": "11:00",
+  "kind": "pop_turf",
+  "cmd": "python3 newpage/ppc.py pop_turf",
+  "cfg": "ppc/configs/trip/cfg/2027-01-10_s7_avengers.json",
+  "caption": "Chris Evans, RDJ or Doctor Doom? #whowins #avengers #doctordoom",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-10_s7_avengers.mp4",
+  "tags": []
+ },
+ {
+  "day": "2027-01-11",
+  "slot": "10:30",
+  "kind": "paint_war",
+  "cmd": "python3 newpage/ppc.py paint_war",
+  "cfg": "ppc/configs/trip/cfg/2027-01-11_s1_real-madrid_barcelona.json",
+  "caption": "Real Madrid or Barcelona? #whowins #realmadrid #barcelona",
+  "winner": "BARCELONA (random pick)",
+  "file": "ppc/queue/trip/2027-01-11_s1_real-madrid_barcelona.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2027-01-11",
+  "slot": "12:30",
+  "kind": "sword",
+  "cmd": "python3 newpage/ppc.py sword",
+  "cfg": "ppc/configs/trip/cfg/2027-01-11_s2_buzz_nemo.json",
+  "caption": "Buzz or Nemo? #whowins #pixar #toystory",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-11_s2_buzz_nemo.mp4",
+  "tags": []
+ },
+ {
+  "day": "2027-01-11",
+  "slot": "3:00",
+  "kind": "exit_royale",
+  "cmd": "python3 newpage/ppc.py exit_royale",
+  "cfg": "ppc/configs/trip/cfg/2027-01-11_s3_countries-exit_royale.json",
+  "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+  "winner": "SPAIN (set)",
+  "file": "ppc/queue/trip/2027-01-11_s3_countries-exit_royale.mp4",
+  "tags": [
+   "flag",
+   "israel"
+  ]
+ },
+ {
+  "day": "2027-01-11",
+  "slot": "5:00",
+  "kind": "hot",
+  "cmd": "python3 newpage/hot_potato.py",
+  "cfg": "ppc/configs/trip/cfg/2027-01-11_s4_office-hot-potato.json",
+  "caption": "Office hot potato \ud83d\udca3 Who survives? #whowins #theoffice #michaelscott",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-11_s4_office-hot-potato.mp4",
+  "tags": [
+   "experiment"
+  ]
+ },
+ {
+  "day": "2027-01-11",
+  "slot": "7:00",
+  "kind": "pop_turf",
+  "cmd": "python3 newpage/ppc.py pop_turf",
+  "cfg": "ppc/configs/trip/cfg/2027-01-11_s5_which-streaming-site-w.json",
+  "caption": "Twitch, Kick or YouTube? \ud83c\udfa5 #whowins #twitch #kick",
+  "winner": "fair run",
+  "file": "ppc/queue/trip/2027-01-11_s5_which-streaming-site-w.mp4",
+  "tags": [
+   "logo"
+  ]
+ },
+ {
+  "day": "2027-01-11",
+  "slot": "9:00",
+  "kind": "paint_war",
+  "cmd": "python3 newpage/ppc.py paint_war",
+  "cfg": "ppc/configs/trip/cfg/2027-01-11_s6_netanyahu_andrew-garfield.json",
+  "caption": "Netanyahu or Andrew Garfield? Who wins? #whowins #netanyahu #andrewgarfield",
+  "winner": "NETANYAHU (random pick)",
+  "file": "ppc/queue/trip/2027-01-11_s6_netanyahu_andrew-garfield.mp4",
+  "tags": [
+   "netanyahu"
+  ]
+ },
+ {
+  "day": "2027-01-11",
+  "slot": "11:00",
+  "kind": "exit_royale",
+  "cmd": "python3 newpage/ppc.py exit_royale",
+  "cfg": "ppc/configs/trip/cfg/2027-01-11_s7_which-fruit-survives.json",
+  "caption": "Which fruit survives? \ud83c\udf52 #whowins #fruit #aifruit",
+  "winner": "BANANA (random pick)",
+  "file": "ppc/queue/trip/2027-01-11_s7_which-fruit-survives.mp4",
+  "tags": []
+ }
+]

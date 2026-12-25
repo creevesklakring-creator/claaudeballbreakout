@@ -1,0 +1,30 @@
+{
+ "title": "WHO'S THE BETTER RB?",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "JEANTY OR GIBBS? COMMENT IT",
+ "winner": "any",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 37900,
+ "tries": 1500,
+ "song": "sfx_tap",
+ "left": {
+  "kind": "player",
+  "name": "JEANTY",
+  "img": "library/nfl/players/lv_ashton-jeanty.png",
+  "color": "#FFFFFF",
+  "win_text": "JEANTY WINS!",
+  "logo_bg": "library/nfl/logos/lv.png"
+ },
+ "right": {
+  "kind": "player",
+  "name": "GIBBS",
+  "img": "library/nfl/players/det_jahmyr-gibbs.png",
+  "color": "#FFFFFF",
+  "win_text": "GIBBS WINS!",
+  "logo_bg": "library/nfl/logos/det.png"
+ },
+ "min_td": 3
+}

@@ -1,0 +1,31 @@
+{
+ "title": "HAALAND vs MBAPPE: WHO WINS?",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "HAALAND OR MBAPPE? COMMENT IT",
+ "winner": "any",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 75000,
+ "tries": 1500,
+ "song": "sfx_chime",
+ "left": {
+  "kind": "face",
+  "img": "library/pop/erling-haaland.png",
+  "name": "HAALAND",
+  "color": "#6CABDD",
+  "win_text": "HAALAND WINS!",
+  "real": true
+ },
+ "right": {
+  "kind": "face",
+  "img": "library/pop/kylian-mbappe.png",
+  "name": "MBAPPE",
+  "color": "#FEBE10",
+  "win_text": "MBAPPE WINS!",
+  "real": true
+ },
+ "min_td": 3,
+ "bg": "plain"
+}

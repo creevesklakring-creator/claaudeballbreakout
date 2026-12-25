@@ -1,0 +1,30 @@
+{
+ "title": "MESSI vs YAMAL: WHO WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST AT 0:00 WINS",
+ "end_line": "MESSI OR YAMAL? COMMENT IT",
+ "seed": 77800,
+ "tries": 300,
+ "song": "sfx_wood",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 92,
+ "speed": 9.5,
+ "winner": "any",
+ "bg": "plain",
+ "left": {
+  "kind": "face",
+  "img": "library/pop/lionel-messi.png",
+  "name": "MESSI",
+  "color": "#75AADB",
+  "win_text": "MESSI WINS!",
+  "real": true
+ },
+ "right": {
+  "kind": "face",
+  "img": "library/pop/lamine-yamal.png",
+  "name": "YAMAL",
+  "color": "#A50044",
+  "win_text": "YAMAL WINS!",
+  "real": true
+ }
+}

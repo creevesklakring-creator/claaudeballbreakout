@@ -1,0 +1,28 @@
+{
+ "title": "ROBLOX vs FORTNITE: WHO WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST AT 0:00 WINS",
+ "end_line": "ROBLOX OR FORTNITE? COMMENT IT",
+ "seed": 75600,
+ "tries": 300,
+ "song": "sfx_chime",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 92,
+ "speed": 9.5,
+ "winner": "any",
+ "bg": "plain",
+ "left": {
+  "kind": "brand",
+  "brand": "Roblox",
+  "name": "ROBLOX",
+  "color": "#E2231A",
+  "win_text": "ROBLOX WINS!"
+ },
+ "right": {
+  "kind": "brand",
+  "brand": "Fortnite",
+  "name": "FORTNITE",
+  "color": "#9D4DBB",
+  "win_text": "FORTNITE WINS!"
+ }
+}

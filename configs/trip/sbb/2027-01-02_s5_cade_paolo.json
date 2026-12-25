@@ -1,0 +1,34 @@
+{
+ "title": "WHO'S BETTER?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "CADE OR PAOLO? COMMENT IT",
+ "winner": "any",
+ "bg": "court",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "seed": 33200,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ],
+ "left": {
+  "kind": "player",
+  "name": "CADE",
+  "img": "library/nba/players/det_cade-cunningham.png",
+  "color": "#FFFFFF",
+  "win_text": "CADE WINS!",
+  "logo_bg": "library/nba/logos/det.png"
+ },
+ "right": {
+  "kind": "player",
+  "name": "PAOLO",
+  "img": "library/nba/players/orl_paolo-banchero.png",
+  "color": "#FFFFFF",
+  "win_text": "PAOLO WINS!",
+  "logo_bg": "library/nba/logos/orl.png"
+ },
+ "song": "sfx_chime"
+}

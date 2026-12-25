@@ -1,0 +1,58 @@
+{
+ "title": "KING OF THE CIRCLE: SOCCER 2",
+ "end_line": "WHO'S THE KING OF SOCCER? COMMENT IT",
+ "seed": 75900,
+ "tries": 400,
+ "play_sec": 76,
+ "players": [
+  {
+   "kind": "face",
+   "img": "library/pop/lionel-messi.png",
+   "name": "MESSI",
+   "color": "#75AADB",
+   "win_text": "MESSI WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/cristiano-ronaldo.png",
+   "name": "RONALDO",
+   "color": "#E8112D",
+   "win_text": "RONALDO WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/lamine-yamal.png",
+   "name": "YAMAL",
+   "color": "#A50044",
+   "win_text": "YAMAL WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/ousmane-dembele.png",
+   "name": "DEMBELE",
+   "color": "#004170",
+   "win_text": "DEMBELE WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/jude-bellingham.png",
+   "name": "BELLINGHAM",
+   "color": "#FFFFFF",
+   "win_text": "BELLINGHAM WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/michael-olise.png",
+   "name": "OLISE",
+   "color": "#DC052D",
+   "win_text": "OLISE WINS!",
+   "real": true
+  }
+ ],
+ "bg": "plain"
+}

@@ -1,0 +1,27 @@
+{
+ "format": "ring_break",
+ "duration": 80,
+ "title": "NETANYAHU vs BAD BUNNY: WHO BREAKS OUT?",
+ "rules": "EVERY BOUNCE BREAKS THE RING | FIRST ONE OUT WINS",
+ "end_line": "NETANYAHU OR BAD BUNNY? COMMENT IT",
+ "bg": "plain",
+ "seed": 72600,
+ "winner": "left",
+ "left": {
+  "kind": "face",
+  "img": "library/pop/netanyahu.png",
+  "name": "NETANYAHU",
+  "color": "#2F6FD6",
+  "win_text": "NETANYAHU WINS!",
+  "real": true
+ },
+ "right": {
+  "kind": "face",
+  "img": "library/people/badbunny.png",
+  "name": "BAD BUNNY",
+  "color": "#FF4081",
+  "win_text": "BAD BUNNY WINS!",
+  "real": true
+ },
+ "subline": "EVERY BOUNCE BREAKS THE RING | FIRST ONE OUT WINS"
+}

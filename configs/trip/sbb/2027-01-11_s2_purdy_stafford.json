@@ -1,0 +1,46 @@
+{
+ "title": "WHO'S THE BETTER QB?",
+ "rules": "SWORD HITS = -9 HP | EVERY HIT MAKES YOUR SWORD LONGER",
+ "end_line": "PURDY OR STAFFORD? COMMENT IT",
+ "players": [
+  {
+   "kind": "player",
+   "name": "PURDY",
+   "img": "library/nfl/players/sf_brock-purdy.png",
+   "color": "#FFFFFF",
+   "win_text": "PURDY WINS!",
+   "logo_bg": "library/nfl/logos/sf.png"
+  },
+  {
+   "kind": "player",
+   "name": "STAFFORD",
+   "img": "library/nfl/players/lar_matthew-stafford.png",
+   "color": "#FFFFFF",
+   "win_text": "STAFFORD WINS!",
+   "logo_bg": "library/nfl/logos/lar.png"
+  }
+ ],
+ "bg": "field",
+ "arena": [
+  60,
+  620,
+  1020,
+  1700
+ ],
+ "ball_r": 85,
+ "sword": 55,
+ "grow": 7,
+ "spin": 0.055,
+ "speed": 6.0,
+ "dmg": 9,
+ "max_sec": 120,
+ "finish_sec": [
+  66,
+  82
+ ],
+ "max_gap": 12.5,
+ "seed": 39200,
+ "tries": 600,
+ "seek": 0,
+ "song": "sfx_chime"
+}

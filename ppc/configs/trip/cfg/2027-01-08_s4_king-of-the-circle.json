@@ -1,0 +1,52 @@
+{
+ "title": "KING OF THE CIRCLE: FRUIT",
+ "end_line": "WHAT'S THE BEST FRUIT? COMMENT IT",
+ "seed": 77300,
+ "tries": 400,
+ "play_sec": 76,
+ "players": [
+  {
+   "kind": "face",
+   "img": "library/pop/fruit-apple.png",
+   "name": "APPLE",
+   "color": "#43A047",
+   "win_text": "APPLE WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/fruit-banana.png",
+   "name": "BANANA",
+   "color": "#7E57C2",
+   "win_text": "BANANA WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/fruit-strawberry.png",
+   "name": "STRAWBERRY",
+   "color": "#29B6F6",
+   "win_text": "STRAWBERRY WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/fruit-watermelon.png",
+   "name": "WATERMELON",
+   "color": "#EC407A",
+   "win_text": "WATERMELON WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/fruit-pineapple.png",
+   "name": "PINEAPPLE",
+   "color": "#E53935",
+   "win_text": "PINEAPPLE WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/fruit-grape.png",
+   "name": "GRAPE",
+   "color": "#FFB300",
+   "win_text": "GRAPE WINS!"
+  }
+ ],
+ "bg": "plain"
+}

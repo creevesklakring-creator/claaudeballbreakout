@@ -1,0 +1,30 @@
+{
+ "title": "WHO'S THE BETTER RB?",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "SKATTEBO OR BUCKY? COMMENT IT",
+ "winner": "any",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 35100,
+ "tries": 1500,
+ "song": "sfx_pop",
+ "left": {
+  "kind": "player",
+  "name": "SKATTEBO",
+  "img": "library/nfl/players/nyg_cam-skattebo.png",
+  "color": "#FFFFFF",
+  "win_text": "SKATTEBO WINS!",
+  "logo_bg": "library/nfl/logos/nyg.png"
+ },
+ "right": {
+  "kind": "player",
+  "name": "BUCKY",
+  "img": "library/nfl/players/tb_bucky-irving.png",
+  "color": "#FFFFFF",
+  "win_text": "BUCKY WINS!",
+  "logo_bg": "library/nfl/logos/tb.png"
+ },
+ "min_td": 3
+}

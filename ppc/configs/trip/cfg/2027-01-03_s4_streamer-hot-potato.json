@@ -1,0 +1,32 @@
+{
+ "title": "STREAMER HOT POTATO",
+ "seed": 73800,
+ "end_line": "WHO'S THE BEST STREAMER? COMMENT IT",
+ "players": [
+  {
+   "kind": "face",
+   "img": "library/pop/mrbeast.png",
+   "name": "MRBEAST",
+   "color": "#29B6F6",
+   "win_text": "MRBEAST WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/ishowspeed.png",
+   "name": "SPEED",
+   "color": "#E53935",
+   "win_text": "SPEED WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/kai-cenat.png",
+   "name": "KAI CENAT",
+   "color": "#7E57C2",
+   "win_text": "KAI CENAT WINS!",
+   "real": true
+  }
+ ],
+ "bg": "plain"
+}

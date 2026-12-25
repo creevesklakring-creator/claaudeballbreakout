@@ -1,0 +1,32 @@
+{
+ "title": "VIKINGS @ JETS | SUN 1:00 ET",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "VIKINGS OR JETS? COMMENT IT",
+ "winner": "left",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "seed": 33400,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ],
+ "left": {
+  "kind": "logo",
+  "name": "VIKINGS",
+  "img": "library/nfl/logos/min.png",
+  "color": "#FFFFFF",
+  "win_text": "VIKINGS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "JETS",
+  "img": "library/nfl/logos/nyj.png",
+  "color": "#FFFFFF",
+  "win_text": "JETS WIN!"
+ },
+ "song": "sfx_kalimba"
+}

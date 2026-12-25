@@ -1,0 +1,30 @@
+{
+ "title": "WHO'S THE BETTER RB?",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "TAYLOR OR WALKER? COMMENT IT",
+ "winner": "any",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 39300,
+ "tries": 1500,
+ "song": "sfx_pop",
+ "left": {
+  "kind": "player",
+  "name": "TAYLOR",
+  "img": "library/nfl/players/ind_jonathan-taylor.png",
+  "color": "#FFFFFF",
+  "win_text": "TAYLOR WINS!",
+  "logo_bg": "library/nfl/logos/ind.png"
+ },
+ "right": {
+  "kind": "player",
+  "name": "WALKER",
+  "img": "library/nfl/players/kc_kenneth-walker.png",
+  "color": "#FFFFFF",
+  "win_text": "WALKER WINS!",
+  "logo_bg": "library/nfl/logos/kc.png"
+ },
+ "min_td": 3
+}

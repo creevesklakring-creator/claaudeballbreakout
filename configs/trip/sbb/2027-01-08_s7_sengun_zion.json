@@ -1,0 +1,34 @@
+{
+ "title": "WHO'S BETTER?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "SENGUN OR ZION? COMMENT IT",
+ "winner": "any",
+ "bg": "court",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "seed": 37600,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ],
+ "left": {
+  "kind": "player",
+  "name": "SENGUN",
+  "img": "library/nba/players/hou_alperen-sengun.png",
+  "color": "#FFFFFF",
+  "win_text": "SENGUN WINS!",
+  "logo_bg": "library/nba/logos/hou.png"
+ },
+ "right": {
+  "kind": "player",
+  "name": "ZION",
+  "img": "library/nba/players/nop_zion-williamson.png",
+  "color": "#FFFFFF",
+  "win_text": "ZION WINS!",
+  "logo_bg": "library/nba/logos/nop.png"
+ },
+ "song": "sfx_kalimba"
+}

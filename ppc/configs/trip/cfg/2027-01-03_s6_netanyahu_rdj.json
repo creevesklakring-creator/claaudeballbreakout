@@ -1,0 +1,29 @@
+{
+ "format": "paint_war",
+ "title": "NETANYAHU vs RDJ: WHO WINS?",
+ "rules": "WHATEVER YOU ROLL OVER IS YOURS | MOST PAINT AT 0:00 WINS",
+ "end_line": "NETANYAHU OR RDJ? COMMENT IT",
+ "bg": "plain",
+ "seed": 74000,
+ "winner": "right",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "left": {
+  "kind": "face",
+  "img": "library/pop/netanyahu.png",
+  "name": "NETANYAHU",
+  "color": "#2F6FD6",
+  "win_text": "NETANYAHU WINS!",
+  "real": true
+ },
+ "right": {
+  "kind": "face",
+  "img": "library/people/robert-downey-jr.png",
+  "name": "RDJ",
+  "color": "#B71C1C",
+  "win_text": "RDJ WINS!",
+  "real": true
+ },
+ "subline": "WHATEVER YOU ROLL OVER IS YOURS | MOST PAINT AT 0:00 WINS",
+ "tries": 400
+}

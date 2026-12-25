@@ -1,0 +1,27 @@
+{
+ "format": "paint_war",
+ "title": "NIKE vs ADIDAS: WHO WINS?",
+ "rules": "WHATEVER YOU ROLL OVER IS YOURS | MOST PAINT AT 0:00 WINS",
+ "end_line": "NIKE OR ADIDAS? COMMENT IT",
+ "bg": "plain",
+ "seed": 70700,
+ "winner": "left",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "left": {
+  "kind": "brand",
+  "brand": "Nike",
+  "name": "NIKE",
+  "color": "#FF6F00",
+  "win_text": "NIKE WINS!"
+ },
+ "right": {
+  "kind": "brand",
+  "brand": "Adidas",
+  "name": "ADIDAS",
+  "color": "#1E88E5",
+  "win_text": "ADIDAS WINS!"
+ },
+ "subline": "WHATEVER YOU ROLL OVER IS YOURS | MOST PAINT AT 0:00 WINS",
+ "tries": 400
+}

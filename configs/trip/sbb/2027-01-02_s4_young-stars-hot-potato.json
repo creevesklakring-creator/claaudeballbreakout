@@ -1,0 +1,74 @@
+{
+ "title": "YOUNG STARS HOT POTATO",
+ "seed": 33100,
+ "end_line": "WHO'S THE NEXT SUPERSTAR? COMMENT IT",
+ "style": "sbb",
+ "bg": "field",
+ "players": [
+  {
+   "kind": "player",
+   "name": "JEANTY",
+   "img": "library/nfl/players/lv_ashton-jeanty.png",
+   "color": "#FFFFFF",
+   "win_text": "JEANTY WINS!",
+   "logo_bg": "library/nfl/logos/lv.png"
+  },
+  {
+   "kind": "player",
+   "name": "WARD",
+   "img": "library/nfl/players/ten_cam-ward.png",
+   "color": "#FFFFFF",
+   "win_text": "WARD WINS!",
+   "logo_bg": "library/nfl/logos/ten.png"
+  },
+  {
+   "kind": "player",
+   "name": "WARREN",
+   "img": "library/nfl/players/ind_tyler-warren.png",
+   "color": "#FFFFFF",
+   "win_text": "WARREN WINS!",
+   "logo_bg": "library/nfl/logos/ind.png"
+  },
+  {
+   "kind": "player",
+   "name": "LOVELAND",
+   "img": "library/nfl/players/chi_colston-loveland.png",
+   "color": "#FFFFFF",
+   "win_text": "LOVELAND WINS!",
+   "logo_bg": "library/nfl/logos/chi.png"
+  },
+  {
+   "kind": "player",
+   "name": "SKATTEBO",
+   "img": "library/nfl/players/nyg_cam-skattebo.png",
+   "color": "#FFFFFF",
+   "win_text": "SKATTEBO WINS!",
+   "logo_bg": "library/nfl/logos/nyg.png"
+  },
+  {
+   "kind": "player",
+   "name": "DART",
+   "img": "library/nfl/players/nyg_jaxson-dart.png",
+   "color": "#FFFFFF",
+   "win_text": "DART WINS!",
+   "logo_bg": "library/nfl/logos/nyg.png"
+  },
+  {
+   "kind": "player",
+   "name": "BURDEN",
+   "img": "library/nfl/players/chi_luther-burden.png",
+   "color": "#FFFFFF",
+   "win_text": "BURDEN WINS!",
+   "logo_bg": "library/nfl/logos/chi.png"
+  },
+  {
+   "kind": "player",
+   "name": "EGBUKA",
+   "img": "library/nfl/players/tb_emeka-egbuka.png",
+   "color": "#FFFFFF",
+   "win_text": "EGBUKA WINS!",
+   "logo_bg": "library/nfl/logos/tb.png"
+  }
+ ],
+ "tries": 600
+}

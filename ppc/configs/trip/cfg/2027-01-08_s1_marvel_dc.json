@@ -1,0 +1,28 @@
+{
+ "title": "MARVEL vs DC: WHO WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST AT 0:00 WINS",
+ "end_line": "MARVEL OR DC? COMMENT IT",
+ "seed": 77000,
+ "tries": 300,
+ "song": "sfx_kalimba",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 92,
+ "speed": 9.5,
+ "winner": "any",
+ "bg": "plain",
+ "left": {
+  "kind": "logo",
+  "img": "library/pop/marvel.png",
+  "name": "MARVEL",
+  "color": "#EC1D24",
+  "win_text": "MARVEL WINS!"
+ },
+ "right": {
+  "kind": "logo",
+  "img": "library/pop/dc.png",
+  "name": "DC",
+  "color": "#0476F2",
+  "win_text": "DC WINS!"
+ }
+}

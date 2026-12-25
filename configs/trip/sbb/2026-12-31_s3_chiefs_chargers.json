@@ -1,0 +1,28 @@
+{
+ "title": "CHIEFS @ CHARGERS | SAT 8:00 ET",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "CHIEFS OR CHARGERS? COMMENT IT",
+ "winner": "left",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 31600,
+ "tries": 1500,
+ "song": "sfx_kalimba",
+ "left": {
+  "kind": "logo",
+  "name": "CHIEFS",
+  "img": "library/nfl/logos/kc.png",
+  "color": "#FFFFFF",
+  "win_text": "CHIEFS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "CHARGERS",
+  "img": "library/nfl/logos/lac.png",
+  "color": "#FFFFFF",
+  "win_text": "CHARGERS WIN!"
+ },
+ "min_td": 3
+}

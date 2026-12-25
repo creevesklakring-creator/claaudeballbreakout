@@ -1,0 +1,30 @@
+{
+ "title": "NETANYAHU vs CHRIS EVANS: WHO WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST AT 0:00 WINS",
+ "end_line": "NETANYAHU OR CHRIS EVANS? COMMENT IT",
+ "seed": 73300,
+ "tries": 300,
+ "song": "sfx_pop",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 92,
+ "speed": 9.5,
+ "winner": "any",
+ "bg": "plain",
+ "left": {
+  "kind": "face",
+  "img": "library/pop/netanyahu.png",
+  "name": "NETANYAHU",
+  "color": "#2F6FD6",
+  "win_text": "NETANYAHU WINS!",
+  "real": true
+ },
+ "right": {
+  "kind": "face",
+  "img": "library/people/chris-evans.png",
+  "name": "CHRIS EVANS",
+  "color": "#E53935",
+  "win_text": "CHRIS EVANS WINS!",
+  "real": true
+ }
+}

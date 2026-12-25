@@ -1,0 +1,28 @@
+{
+ "title": "MCDONALD'S vs BURGER KING: WHO WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST AT 0:00 WINS",
+ "end_line": "MCDONALD'S OR BURGER KING? COMMENT IT",
+ "seed": 70000,
+ "tries": 300,
+ "song": "sfx_wood",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 92,
+ "speed": 9.5,
+ "winner": "any",
+ "bg": "plain",
+ "left": {
+  "kind": "brand",
+  "brand": "McDonald's",
+  "name": "MCDONALD'S",
+  "color": "#FFC72C",
+  "win_text": "MCDONALD'S WINS!"
+ },
+ "right": {
+  "kind": "brand",
+  "brand": "Burger King",
+  "name": "BURGER KING",
+  "color": "#D62300",
+  "win_text": "BURGER KING WINS!"
+ }
+}

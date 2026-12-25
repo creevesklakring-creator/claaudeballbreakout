@@ -1,0 +1,40 @@
+{
+ "format": "puck_goal",
+ "theme": "football",
+ "info": "BYU vs GEORGIA | PEACH BOWL JAN 1 4 ET",
+ "rule_line": "THROUGH THE GAP = TOUCHDOWN",
+ "end_line": "BYU OR GEORGIA? COMMENT IT",
+ "seed": 31400,
+ "period_sec": 14.5,
+ "goals": [
+  [
+   1
+  ],
+  [
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   1
+  ]
+ ],
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "BYU",
+   "img": "library/cfb/logos/byu.png",
+   "color": "#FFFFFF",
+   "win_text": "BYU WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "GEORGIA",
+   "img": "library/cfb/logos/uga.png",
+   "color": "#FFFFFF",
+   "win_text": "GEORGIA WINS!"
+  }
+ ]
+}

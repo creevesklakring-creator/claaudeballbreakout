@@ -1,0 +1,34 @@
+{
+ "title": "WHO'S THE BETTER RB?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "HENRY OR TAYLOR? COMMENT IT",
+ "winner": "any",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "seed": 32200,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ],
+ "left": {
+  "kind": "player",
+  "name": "HENRY",
+  "img": "library/nfl/players/bal_derrick-henry.png",
+  "color": "#FFFFFF",
+  "win_text": "HENRY WINS!",
+  "logo_bg": "library/nfl/logos/bal.png"
+ },
+ "right": {
+  "kind": "player",
+  "name": "TAYLOR",
+  "img": "library/nfl/players/ind_jonathan-taylor.png",
+  "color": "#FFFFFF",
+  "win_text": "TAYLOR WINS!",
+  "logo_bg": "library/nfl/logos/ind.png"
+ },
+ "song": "sfx_kalimba"
+}

@@ -1,0 +1,34 @@
+{
+ "title": "WHO'S THE BETTER WR?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "CHASE OR NABERS? COMMENT IT",
+ "winner": "any",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "seed": 38100,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ],
+ "left": {
+  "kind": "player",
+  "name": "CHASE",
+  "img": "library/nfl/players/cin_jamarr-chase.png",
+  "color": "#FFFFFF",
+  "win_text": "CHASE WINS!",
+  "logo_bg": "library/nfl/logos/cin.png"
+ },
+ "right": {
+  "kind": "player",
+  "name": "NABERS",
+  "img": "library/nfl/players/nyg_malik-nabers.png",
+  "color": "#FFFFFF",
+  "win_text": "NABERS WINS!",
+  "logo_bg": "library/nfl/logos/nyg.png"
+ },
+ "song": "sfx_pop"
+}

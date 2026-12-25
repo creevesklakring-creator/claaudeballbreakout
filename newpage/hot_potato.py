@@ -77,9 +77,12 @@ def sim(cfg, seed):
         F.append((p.copy(), al.copy(), hold, t / FPS, bp.copy(), R)); f += 1
     return F, ev, int(np.where(al)[0][0]), fuse / FPS
 def main(cfg, out):
-    for s in range(cfg.get("seed", 1), cfg.get("seed", 1) + 400):
+    for s in range(cfg.get("seed", 1), cfg.get("seed", 1) + cfg.get("tries", 400)):
         F, ev, win, FU = sim(cfg, s)
         passes = sum(1 for e in ev if e[1] == "pass"); n = len(cfg["players"])
+        nm = cfg["players"][win]["name"]
+        if cfg.get("want_winner") and nm != cfg["want_winner"]: continue   # Carter's pick: only seed choice, physics unchanged
+        if nm in cfg.get("not_winner", []): continue
         if 68 <= len(F) / FPS <= 84 and passes >= 5 * n: break
     PB = int(cfg.get("passback_sec", 0) * FPS); lastpass = {}
     for e in ev:

@@ -1,0 +1,45 @@
+{
+ "title": "KING OF THE CIRCLE: OFFICE",
+ "end_line": "WHO'S THE REAL BOSS? COMMENT IT",
+ "seed": 70300,
+ "tries": 400,
+ "play_sec": 76,
+ "players": [
+  {
+   "kind": "face",
+   "img": "library/pop/michael.png",
+   "name": "MICHAEL",
+   "color": "#1E88E5",
+   "win_text": "MICHAEL WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/dwight.png",
+   "name": "DWIGHT",
+   "color": "#FFB300",
+   "win_text": "DWIGHT WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/jim.png",
+   "name": "JIM",
+   "color": "#43A047",
+   "win_text": "JIM WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/pam.png",
+   "name": "PAM",
+   "color": "#EC407A",
+   "win_text": "PAM WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/kevin.png",
+   "name": "KEVIN",
+   "color": "#FF7043",
+   "win_text": "KEVIN WINS!"
+  }
+ ],
+ "bg": "plain"
+}

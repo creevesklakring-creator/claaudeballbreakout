@@ -1,0 +1,40 @@
+{
+ "format": "puck_goal",
+ "theme": "football",
+ "info": "TEXAS vs WAKE FOREST | ROSE BOWL 8 ET",
+ "rule_line": "THROUGH THE GAP = TOUCHDOWN",
+ "end_line": "TEXAS OR WAKE FOREST? COMMENT IT",
+ "seed": 32100,
+ "period_sec": 14.5,
+ "goals": [
+  [
+   1
+  ],
+  [
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0
+  ]
+ ],
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "TEXAS",
+   "img": "library/cfb/logos/tex.png",
+   "color": "#FFFFFF",
+   "win_text": "TEXAS WINS!"
+  },
+  {
+   "kind": "logo",
+   "name": "WAKE FOREST",
+   "img": "library/cfb/logos/wake.png",
+   "color": "#FFFFFF",
+   "win_text": "WAKE FOREST WINS!"
+  }
+ ]
+}

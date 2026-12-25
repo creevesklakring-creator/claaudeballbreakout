@@ -1,0 +1,34 @@
+{
+ "title": "WHO'S BETTER?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "GIANNIS OR KD? COMMENT IT",
+ "winner": "any",
+ "bg": "court",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "seed": 34900,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ],
+ "left": {
+  "kind": "player",
+  "name": "GIANNIS",
+  "img": "library/nba/players/mia_giannis-antetokounmpo.png",
+  "color": "#FFFFFF",
+  "win_text": "GIANNIS WINS!",
+  "logo_bg": "library/nba/logos/mia.png"
+ },
+ "right": {
+  "kind": "player",
+  "name": "KD",
+  "img": "library/nba/players/hou_kevin-durant.png",
+  "color": "#FFFFFF",
+  "win_text": "KD WINS!",
+  "logo_bg": "library/nba/logos/hou.png"
+ },
+ "song": "sfx_tap"
+}

@@ -1,0 +1,63 @@
+{
+ "format": "exit_royale",
+ "duration": 80,
+ "title": "WHICH VILLAIN SURVIVES?",
+ "rules": "GO THROUGH THE EXIT AND YOU'RE OUT | LAST ONE INSIDE WINS",
+ "end_line": "WHO'S THE BEST VILLAIN? COMMENT IT",
+ "bg": "plain",
+ "seed": 71300,
+ "tries": 800,
+ "ring_color": "#FF4FD8",
+ "teams": [
+  {
+   "kind": "face",
+   "img": "library/pop/darth-vader.png",
+   "name": "VADER",
+   "color": "#E53935",
+   "win_text": "VADER WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/palpatine.png",
+   "name": "PALPATINE",
+   "color": "#7E57C2",
+   "win_text": "PALPATINE WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/darth-maul.png",
+   "name": "MAUL",
+   "color": "#FFC107",
+   "win_text": "MAUL WINS!",
+   "winner": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/count-dooku.png",
+   "name": "DOOKU",
+   "color": "#29B6F6",
+   "win_text": "DOOKU WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/general-grievous.png",
+   "name": "GRIEVOUS",
+   "color": "#43A047",
+   "win_text": "GRIEVOUS WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/people/doctor-doom.png",
+   "name": "DOOM",
+   "color": "#9E9E9E",
+   "win_text": "DOOM WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/plankton.png",
+   "name": "PLANKTON",
+   "color": "#FF7043",
+   "win_text": "PLANKTON WINS!"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "title": "NETANYAHU vs TOM HOLLAND: WHO WINS?",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "NETANYAHU OR TOM HOLLAND? COMMENT IT",
+ "winner": "any",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 77500,
+ "tries": 1500,
+ "song": "sfx_pop",
+ "left": {
+  "kind": "face",
+  "img": "library/pop/netanyahu.png",
+  "name": "NETANYAHU",
+  "color": "#2F6FD6",
+  "win_text": "NETANYAHU WINS!",
+  "real": true
+ },
+ "right": {
+  "kind": "face",
+  "img": "library/pop/tom-holland.png",
+  "name": "TOM HOLLAND",
+  "color": "#E53935",
+  "win_text": "TOM HOLLAND WINS!",
+  "real": true
+ },
+ "min_td": 3,
+ "bg": "plain"
+}

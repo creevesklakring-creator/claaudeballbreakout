@@ -1,0 +1,32 @@
+{
+ "title": "LIONS @ BEARS | 4:25 ET TODAY",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "LIONS OR BEARS? COMMENT IT",
+ "winner": "right",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "seed": 33600,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ],
+ "left": {
+  "kind": "logo",
+  "name": "LIONS",
+  "img": "library/nfl/logos/det.png",
+  "color": "#FFFFFF",
+  "win_text": "LIONS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "BEARS",
+  "img": "library/nfl/logos/chi.png",
+  "color": "#FFFFFF",
+  "win_text": "BEARS WIN!"
+ },
+ "song": "sfx_wood"
+}

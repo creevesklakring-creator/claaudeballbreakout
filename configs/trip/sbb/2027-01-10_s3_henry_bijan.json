@@ -1,0 +1,30 @@
+{
+ "title": "WHO'S THE BETTER RB?",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "HENRY OR BIJAN? COMMENT IT",
+ "winner": "any",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 38600,
+ "tries": 1500,
+ "song": "sfx_chime",
+ "left": {
+  "kind": "player",
+  "name": "HENRY",
+  "img": "library/nfl/players/bal_derrick-henry.png",
+  "color": "#FFFFFF",
+  "win_text": "HENRY WINS!",
+  "logo_bg": "library/nfl/logos/bal.png"
+ },
+ "right": {
+  "kind": "player",
+  "name": "BIJAN",
+  "img": "library/nfl/players/atl_bijan-robinson.png",
+  "color": "#FFFFFF",
+  "win_text": "BIJAN WINS!",
+  "logo_bg": "library/nfl/logos/atl.png"
+ },
+ "min_td": 3
+}

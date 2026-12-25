@@ -1,0 +1,39 @@
+{
+ "title": "WHICH RAPPER WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHO'S THE BEST? COMMENT IT",
+ "seed": 74100,
+ "tries": 300,
+ "song": "sfx_drop",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "teams": [
+  {
+   "kind": "face",
+   "img": "library/pop/drake.png",
+   "name": "DRAKE",
+   "color": "#FFB300",
+   "win_text": "DRAKE WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/kendrick-lamar.png",
+   "name": "KENDRICK",
+   "color": "#E53935",
+   "win_text": "KENDRICK WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/people/badbunny.png",
+   "name": "BAD BUNNY",
+   "color": "#EC407A",
+   "win_text": "BAD BUNNY WINS!",
+   "real": true
+  }
+ ],
+ "bg": "plain"
+}

@@ -1,0 +1,34 @@
+{
+ "title": "WHO'S THE BETTER TE?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "KITTLE OR LAPORTA? COMMENT IT",
+ "winner": "any",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "seed": 34600,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ],
+ "left": {
+  "kind": "player",
+  "name": "KITTLE",
+  "img": "library/nfl/players/sf_george-kittle.png",
+  "color": "#FFFFFF",
+  "win_text": "KITTLE WINS!",
+  "logo_bg": "library/nfl/logos/sf.png"
+ },
+ "right": {
+  "kind": "player",
+  "name": "LAPORTA",
+  "img": "library/nfl/players/det_sam-laporta.png",
+  "color": "#FFFFFF",
+  "win_text": "LAPORTA WINS!",
+  "logo_bg": "library/nfl/logos/det.png"
+ },
+ "song": "sfx_kalimba"
+}

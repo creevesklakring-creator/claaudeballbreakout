@@ -1,0 +1,36 @@
+{
+ "title": "WHICH JURASSIC WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHAT'S THE BEST FRANCHISE? COMMENT IT",
+ "seed": 77600,
+ "tries": 300,
+ "song": "sfx_kalimba",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "teams": [
+  {
+   "kind": "logo",
+   "img": "library/pop/jurassic-park.png",
+   "name": "JURASSIC PARK",
+   "color": "#E53935",
+   "win_text": "JURASSIC PARK WINS!"
+  },
+  {
+   "kind": "logo",
+   "img": "library/pop/jurassic-world.png",
+   "name": "JURASSIC WORLD",
+   "color": "#1E88E5",
+   "win_text": "JURASSIC WORLD WINS!"
+  },
+  {
+   "kind": "logo",
+   "img": "library/pop/marvel.png",
+   "name": "MARVEL",
+   "color": "#FFB300",
+   "win_text": "MARVEL WINS!"
+  }
+ ],
+ "bg": "plain"
+}

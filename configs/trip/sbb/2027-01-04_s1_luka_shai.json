@@ -1,0 +1,34 @@
+{
+ "title": "WHO'S BETTER?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "LUKA OR SHAI? COMMENT IT",
+ "winner": "left",
+ "bg": "court",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "seed": 34200,
+ "tries": 400,
+ "win_share": [
+  0.52,
+  0.6
+ ],
+ "left": {
+  "kind": "player",
+  "name": "LUKA",
+  "img": "library/nba/players/lal_luka-doncic.png",
+  "color": "#FFFFFF",
+  "win_text": "LUKA WINS!",
+  "logo_bg": "library/nba/logos/lal.png"
+ },
+ "right": {
+  "kind": "player",
+  "name": "SHAI",
+  "img": "library/nba/players/okc_shai-gilgeous-alexander.png",
+  "color": "#FFFFFF",
+  "win_text": "SHAI WINS!",
+  "logo_bg": "library/nba/logos/okc.png"
+ },
+ "song": "sfx_wood"
+}

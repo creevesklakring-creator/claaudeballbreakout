@@ -1,0 +1,70 @@
+{
+ "title": "PIXAR ROYALE",
+ "rules": "SAME HP FOR ALL 5  |  SWORD HIT = -5  |  LAST ONE STANDING WINS",
+ "end_line": "WHO'S THE BEST PIXAR CHARACTER? COMMENT IT",
+ "players": [
+  {
+   "kind": "face",
+   "img": "library/pop/woody.png",
+   "name": "WOODY",
+   "color": "#E8B923",
+   "win_text": "WOODY WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/buzz-lightyear.png",
+   "name": "BUZZ",
+   "color": "#9B5CFF",
+   "win_text": "BUZZ WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/mike-wazowski.png",
+   "name": "MIKE",
+   "color": "#29B6F6",
+   "win_text": "MIKE WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/remy.png",
+   "name": "REMY",
+   "color": "#FF7043",
+   "win_text": "REMY WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/nemo.png",
+   "name": "NEMO",
+   "color": "#1E88E5",
+   "win_text": "NEMO WINS!",
+   "hp": 100
+  }
+ ],
+ "arena": [
+  60,
+  640,
+  1020,
+  1720
+ ],
+ "ball_r": 46,
+ "sword": 58,
+ "spin": 0.06,
+ "speed": 6.0,
+ "dmg": 5,
+ "seek": 0.02,
+ "max_sec": 110,
+ "finish_sec": [
+  68,
+  86
+ ],
+ "first_out": 10,
+ "max_gap": 9,
+ "song": "sfx_drop",
+ "seed": 78300,
+ "tries": 6000,
+ "bg": "plain"
+}
