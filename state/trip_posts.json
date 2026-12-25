@@ -254,6 +254,57 @@
     "winner": "VIKINGS",
     "buffer_id": "6b2ea30d20526577bb6c3d41"
    }
+  ],
+  "2027-01-03": [
+   {
+    "slot": "10:00",
+    "file": "queue/trip/2027-01-03_s1_bills_dolphins.mp4",
+    "caption": "Bills @ Dolphins today. Who wins? #nfl #bills #dolphins",
+    "winner": "BILLS",
+    "buffer_id": "6b2ea5ac73b72b98a4c22fd7"
+   },
+   {
+    "slot": "12:00",
+    "file": "queue/trip/2027-01-03_s2_lions_bears.mp4",
+    "caption": "Lions @ Bears today. Who wins? #nfl #bears #lions",
+    "winner": "BEARS",
+    "buffer_id": "6b2ea5ac1190b2fe84ac20ea"
+   },
+   {
+    "slot": "2:30",
+    "file": "queue/trip/2027-01-03_s3_broncos_patriots.mp4",
+    "caption": "Broncos @ Patriots tonight. Who wins? #nfl #broncos #patriots",
+    "winner": "BRONCOS",
+    "buffer_id": "6b2ea5ad9150bd720a544191"
+   },
+   {
+    "slot": "4:30",
+    "file": "queue/trip/2027-01-03_s4_afc-hot-potato.mp4",
+    "caption": "AFC hot potato \ud83d\udca3 Which team survives? #nfl #afc #nflplayoffs",
+    "winner": "fair run",
+    "buffer_id": "6b2ea5ad3b7750b7eaa2d50a"
+   },
+   {
+    "slot": "6:30",
+    "file": "queue/trip/2027-01-03_s5_lamar_burrow.mp4",
+    "caption": "Lamar or Burrow? Who's the better QB? #nfl #ravens #bengals",
+    "winner": "fair run",
+    "buffer_id": "6b2ea5ae6a8dfd2bf7dc63d6"
+   },
+   {
+    "slot": "8:30",
+    "file": "queue/trip/2027-01-03_s6_texans_packers.mp4",
+    "caption": "Texans @ Packers Monday night. Who wins? #nfl #packers #texans",
+    "winner": "PACKERS",
+    "buffer_id": "6b2ea5ae73b72b98a4c22fe0"
+   },
+   {
+    "slot": "10:30",
+    "file": "queue/trip/2027-01-03_s7_jokic_wemby.mp4",
+    "caption": "Jokic or Wemby? Who's better? #nba #jokic #wembanyama",
+    "winner": "fair run",
+    "buffer_id": "6b2ea5aeb153ef714d3fda92"
+   }
   ]
  }
 }
