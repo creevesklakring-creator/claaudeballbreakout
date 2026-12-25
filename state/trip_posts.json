@@ -509,6 +509,57 @@
     "winner": "fair run",
     "buffer_id": "6b2eb309b153ef714d44d484"
    }
+  ],
+  "2027-01-08": [
+   {
+    "slot": "10:00",
+    "file": "queue/trip/2027-01-08_s1_maxey_ja.mp4",
+    "caption": "Maxey or Ja? Who's better? #nba #maxey #jamorant",
+    "winner": "fair run",
+    "buffer_id": "6b2eb56073b72b98a4c7d32b"
+   },
+   {
+    "slot": "12:00",
+    "file": "queue/trip/2027-01-08_s2_bijan_cmc.mp4",
+    "caption": "Bijan or CMC? Who's the better RB? #nfl #falcons #49ers",
+    "winner": "fair run",
+    "buffer_id": "6b2eb56020526577bb730501"
+   },
+   {
+    "slot": "2:30",
+    "file": "queue/trip/2027-01-08_s3_godwin_kupp.mp4",
+    "caption": "Godwin or Kupp? Who's the better WR? #nfl #buccaneers #seahawks",
+    "winner": "fair run",
+    "buffer_id": "6b2eb5616a8dfd2bf7e23611"
+   },
+   {
+    "slot": "4:30",
+    "file": "queue/trip/2027-01-08_s4_soccer-stars-hot-potato.mp4",
+    "caption": "Soccer stars hot potato \ud83d\udca3 Who survives? #soccer #messi #ronaldo",
+    "winner": "fair run",
+    "buffer_id": "6b2eb56120526577bb730503"
+   },
+   {
+    "slot": "6:30",
+    "file": "queue/trip/2027-01-08_s5_allen_lamar.mp4",
+    "caption": "Allen or Lamar? Who's the better QB? #nfl #bills #ravens",
+    "winner": "fair run",
+    "buffer_id": "6b2eb56120526577bb730504"
+   },
+   {
+    "slot": "8:30",
+    "file": "queue/trip/2027-01-08_s6_which-wr-survives.mp4",
+    "caption": "Which WR survives? #nfl #wr #fantasyfootball",
+    "winner": "AMON-RA (random pick)",
+    "buffer_id": "6b2eb5626a8dfd2bf7e23613"
+   },
+   {
+    "slot": "10:30",
+    "file": "queue/trip/2027-01-08_s7_sengun_zion.mp4",
+    "caption": "Sengun or Zion? Who's better? #nba #sengun #zion",
+    "winner": "fair run",
+    "buffer_id": "6b2eb562b153ef714d45e958"
+   }
   ]
  }
 }
