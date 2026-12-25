@@ -14,8 +14,9 @@
    "kind": "logo",
    "name": "RAVENS",
    "img": "library/nfl/logos/bal.png",
-   "color": "#FFFFFF",
-   "win_text": "RAVENS WIN!"
+   "color": "#4B2E9E",
+   "win_text": "RAVENS WIN!",
+   "keep_color": true
   },
   {
    "kind": "logo",
@@ -29,8 +30,9 @@
    "kind": "logo",
    "name": "BROWNS",
    "img": "library/nfl/logos/cle.png",
-   "color": "#FFFFFF",
-   "win_text": "BROWNS WIN!"
+   "color": "#6B4423",
+   "win_text": "BROWNS WIN!",
+   "keep_color": true
   },
   {
    "kind": "logo",
