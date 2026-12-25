@@ -560,6 +560,57 @@
     "winner": "fair run",
     "buffer_id": "6b2eb562b153ef714d45e958"
    }
+  ],
+  "2027-01-09": [
+   {
+    "slot": "10:00",
+    "file": "queue/trip/2027-01-09_s1_shai_wemby.mp4",
+    "caption": "Shai or Wemby? Who's better? #nba #shai #wembanyama",
+    "winner": "fair run",
+    "buffer_id": "6b2eb82820526577bb7407fd"
+   },
+   {
+    "slot": "12:00",
+    "file": "queue/trip/2027-01-09_s2_herbert_mahomes.mp4",
+    "caption": "Herbert or Mahomes? Who's the better QB? #nfl #chargers #chiefs",
+    "winner": "fair run",
+    "buffer_id": "6b2eb8293b7750b7eaa92e7f"
+   },
+   {
+    "slot": "2:30",
+    "file": "queue/trip/2027-01-09_s3_jeanty_gibbs.mp4",
+    "caption": "Jeanty or Gibbs? Who's the better RB? #nfl #raiders #lions",
+    "winner": "fair run",
+    "buffer_id": "6b2eb8292b0a871074eca010"
+   },
+   {
+    "slot": "4:30",
+    "file": "queue/trip/2027-01-09_s4_nfc-hot-potato.mp4",
+    "caption": "NFC hot potato \ud83d\udca3 Which team survives? #nfl #nfc #nflplayoffs",
+    "winner": "fair run",
+    "buffer_id": "6b2eb8296a8dfd2bf7e33f89"
+   },
+   {
+    "slot": "6:30",
+    "file": "queue/trip/2027-01-09_s5_chase_nabers.mp4",
+    "caption": "Chase or Nabers? Who's the better WR? #nfl #bengals #giants",
+    "winner": "fair run",
+    "buffer_id": "6b2eb82a9150bd720a5aade6"
+   },
+   {
+    "slot": "8:30",
+    "file": "queue/trip/2027-01-09_s6_afc-north.mp4",
+    "caption": "AFC North 4-way. Who wins? #nfl #ravens #steelers",
+    "winner": "BENGALS",
+    "buffer_id": "6b2eb82a1190b2fe84b2ff02"
+   },
+   {
+    "slot": "10:30",
+    "file": "queue/trip/2027-01-09_s7_bellingham_rice.mp4",
+    "caption": "Bellingham or Declan Rice? Who's better? #soccer #bellingham #declanrice",
+    "winner": "fair run",
+    "buffer_id": "6b2eb82b20526577bb740a65"
+   }
   ]
  }
 }
