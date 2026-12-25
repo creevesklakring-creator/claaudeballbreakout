@@ -1,0 +1,55 @@
+{
+ "sbb": {
+  "2026-12-29": [
+   {
+    "slot": "10:00",
+    "file": "queue/trip/2026-12-29_s1_miami_utah.mp4",
+    "caption": "Miami or Utah in the Fiesta Bowl? #cfb #collegefootball #cfp",
+    "winner": "MIAMI",
+    "buffer_id": "6b2e9a91b153ef714d3bf55c"
+   },
+   {
+    "slot": "12:00",
+    "file": "queue/trip/2026-12-29_s2_luka_jokic.mp4",
+    "caption": "Luka or Jokic? Who's better? #nba #luka #jokic",
+    "winner": "LUKA",
+    "buffer_id": "6b2e9a9120526577bb698e45"
+   },
+   {
+    "slot": "2:30",
+    "file": "queue/trip/2026-12-29_s3_ravens_bengals.mp4",
+    "caption": "Ravens @ Bengals on New Year's Eve. Who wins? #nfl #bengals #ravens",
+    "winner": "BENGALS",
+    "buffer_id": "6b2e9a9173b72b98a4be6c3f"
+   },
+   {
+    "slot": "4:30",
+    "file": "queue/trip/2026-12-29_s4_cfp-hot-potato.mp4",
+    "caption": "College Football Playoff hot potato \ud83d\udca3 Who survives? #cfb #cfp #collegefootball",
+    "winner": "fair run (not GEORGIA)",
+    "buffer_id": "6b2e9a921190b2fe84a84766"
+   },
+   {
+    "slot": "6:30",
+    "file": "queue/trip/2026-12-29_s5_bowers_kelce.mp4",
+    "caption": "Bowers or Kelce? Who's the better TE? #nfl #raiders #chiefs",
+    "winner": "fair run",
+    "buffer_id": "6b2e9a929150bd720a5091b7"
+   },
+   {
+    "slot": "8:30",
+    "file": "queue/trip/2026-12-29_s6_which-qb-survives.mp4",
+    "caption": "Which QB survives? #nfl #quarterback #nflfootball",
+    "winner": "LAMAR (random pick)",
+    "buffer_id": "6b2e9a93b153ef714d3bf609"
+   },
+   {
+    "slot": "10:30",
+    "file": "queue/trip/2026-12-29_s7_shai_ant.mp4",
+    "caption": "Shai or Ant? Who's better? #nba #shai #anthonyedwards",
+    "winner": "fair run",
+    "buffer_id": "6b2e9a931190b2fe84a84768"
+   }
+  ]
+ }
+}
