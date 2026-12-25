@@ -611,6 +611,57 @@
     "winner": "fair run",
     "buffer_id": "6b2eb82b20526577bb740a65"
    }
+  ],
+  "2027-01-10": [
+   {
+    "slot": "10:00",
+    "file": "queue/trip/2027-01-10_s1_jokic_embiid.mp4",
+    "caption": "Jokic or Embiid? Who's better? #nba #jokic #embiid",
+    "winner": "fair run",
+    "buffer_id": "6b2eba332b0a871074ed4376"
+   },
+   {
+    "slot": "12:00",
+    "file": "queue/trip/2027-01-10_s2_stroud_ward.mp4",
+    "caption": "Stroud or Cam Ward? Who's the better QB? #nfl #texans #titans",
+    "winner": "fair run",
+    "buffer_id": "6b2eba333b7750b7eaa9f458"
+   },
+   {
+    "slot": "2:30",
+    "file": "queue/trip/2027-01-10_s3_henry_bijan.mp4",
+    "caption": "Henry or Bijan? Who's the better RB? #nfl #ravens #falcons",
+    "winner": "fair run",
+    "buffer_id": "6b2eba346a8dfd2bf7e3ee13"
+   },
+   {
+    "slot": "4:30",
+    "file": "queue/trip/2027-01-10_s4_nba-bigs-hot-potato-2.mp4",
+    "caption": "NBA bigs hot potato \ud83d\udca3 Who survives? #nba #jokic #wemby",
+    "winner": "fair run",
+    "buffer_id": "6b2eba342b0a871074ed4378"
+   },
+   {
+    "slot": "6:30",
+    "file": "queue/trip/2027-01-10_s5_lamb_jsn.mp4",
+    "caption": "Lamb or JSN? Who's the better WR? #nfl #cowboys #seahawks",
+    "winner": "fair run",
+    "buffer_id": "6b2eba343b7750b7eaa9f459"
+   },
+   {
+    "slot": "8:30",
+    "file": "queue/trip/2027-01-10_s6_which-te-survives.mp4",
+    "caption": "Which TE survives? #nfl #tightend #fantasyfootball",
+    "winner": "KITTLE (random pick)",
+    "buffer_id": "6b2eba356a8dfd2bf7e3eee8"
+   },
+   {
+    "slot": "10:30",
+    "file": "queue/trip/2027-01-10_s7_edey_clingan.mp4",
+    "caption": "Edey or Clingan? Who's better? #nba #zachedey #clingan",
+    "winner": "fair run",
+    "buffer_id": "6b2eba353b7750b7eaa9f462"
+   }
   ]
  }
 }
