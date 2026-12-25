@@ -2415,7 +2415,7 @@
      "buffer_id": "6b2e89ac9150bd720a4a817f"
     },
     {
-     "slot": "11:30",
+     "slot": "posted now ~10:45 (Carter: Knicks first)",
      "matchup": "sas_nyk",
      "format": "sword",
      "winner": "KNICKS -1.5",
@@ -2432,7 +2432,7 @@
      "slot": "2:30",
      "matchup": "jsn_nabers",
      "format": "turf",
-     "winner": "NABERS fair",
+     "winner": "JSN (Carter's pick)",
      "buffer_id": "6b2e87cf1190b2fe84a18daa"
     },
     {
@@ -2446,7 +2446,7 @@
      "slot": "5:30",
      "matchup": "ten_lv",
      "format": "push",
-     "winner": "RAIDERS -2.5",
+     "winner": "TITANS (Carter's pick, against Vegas -2.5)",
      "buffer_id": "6b2e89ab1190b2fe84a21947"
     },
     {
@@ -2460,7 +2460,7 @@
      "slot": "8:15",
      "matchup": "rb_exit",
      "format": "exit",
-     "winner": "JEANTY random",
+     "winner": "BIJAN (Carter: better RB than Jeanty)",
      "buffer_id": "6b2e89acb153ef714d359f52"
     },
     {
@@ -2745,7 +2745,8 @@
    "Sports Ball Breakout (Carter, Dec 23): CHOKE GAMES start now, about once every 2 days (RUNBOOK section 1). Dec 24 is a good first one if a choke team (Falcons, Cowboys/Dak) has a close-spread game this week.",
    "DONE (second session, 11:02 AM): Carter replaced Mbappe with MATT LAFLEUR, LaFleur blows a lead vs Netanyahu. Choke turf, configs/d1224_t6_lafleur_netanyahu.json, face library/nfl/players/gb_matt-lafleur.png (Packers.com photo), scheduled 6:15 PM on SBB, Buffer 6b2d42269b795f9a8dacc085. Do not make Mbappe vs Netanyahu unless Carter asks again. HF MP3s for #220 Baker and #221 Brunson are in Downloads (ElevenLabs 15_47_48 and 15_50_40).",
    "Netanyahu daily PPC opponent Dec 24: Gordon Ramsay (Carter's photo, library/people/gordon-ramsay.png). Next opponent needed (unused Downloads photo: elon.jpg, skipped as a political figure; ask Carter)."
-  ]
+  ],
+  "2026-12-25": "Knicks video posted first (right away); JSN wins; Titans win; a better RB than Jeanty wins the RB royale (picked Bijan). Edited the 3 Buffer posts in place, no doubles."
  },
  "ppc_posts": [
   {
