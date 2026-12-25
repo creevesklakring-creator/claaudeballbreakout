@@ -26,9 +26,10 @@
   "kind": "player",
   "name": "BOOKER",
   "img": "library/nba/players/phx_devin-booker.png",
-  "color": "#FFFFFF",
+  "color": "#1D1160",
   "win_text": "BOOKER WINS!",
-  "logo_bg": "library/nba/logos/phx.png"
+  "logo_bg": "library/nba/logos/phx.png",
+  "keep_color": true
  },
  "song": "sfx_tap"
 }

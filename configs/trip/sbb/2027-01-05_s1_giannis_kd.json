@@ -26,9 +26,10 @@
   "kind": "player",
   "name": "KD",
   "img": "library/nba/players/hou_kevin-durant.png",
-  "color": "#FFFFFF",
+  "color": "#C4CED4",
   "win_text": "KD WINS!",
-  "logo_bg": "library/nba/logos/hou.png"
+  "logo_bg": "library/nba/logos/hou.png",
+  "keep_color": true
  },
  "song": "sfx_tap"
 }

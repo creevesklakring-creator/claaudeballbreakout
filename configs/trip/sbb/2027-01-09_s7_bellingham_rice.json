@@ -18,15 +18,17 @@
   "kind": "player",
   "name": "BELLINGHAM",
   "img": "library/soccer/players/rma_jude-bellingham.png",
-  "color": "#FFFFFF",
-  "win_text": "BELLINGHAM WINS!"
+  "color": "#FEBE10",
+  "win_text": "BELLINGHAM WINS!",
+  "keep_color": true
  },
  "right": {
   "kind": "player",
   "name": "RICE",
   "img": "library/soccer/players/ars_declan-rice.png",
-  "color": "#FFFFFF",
-  "win_text": "RICE WINS!"
+  "color": "#EF0107",
+  "win_text": "RICE WINS!",
+  "keep_color": true
  },
  "song": "sfx_drop"
 }

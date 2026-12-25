@@ -18,15 +18,17 @@
   "kind": "player",
   "name": "HAALAND",
   "img": "library/soccer/players/mci_erling-haaland.png",
-  "color": "#FFFFFF",
-  "win_text": "HAALAND WINS!"
+  "color": "#6CABDD",
+  "win_text": "HAALAND WINS!",
+  "keep_color": true
  },
  "right": {
   "kind": "player",
   "name": "MBAPPE",
   "img": "library/soccer/players/rma_kylian-mbappe.png",
-  "color": "#FFFFFF",
-  "win_text": "MBAPPE WINS!"
+  "color": "#FEBE10",
+  "win_text": "MBAPPE WINS!",
+  "keep_color": true
  },
  "song": "sfx_wood"
 }

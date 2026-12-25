@@ -18,9 +18,10 @@
   "kind": "player",
   "name": "KELCE",
   "img": "library/nfl/players/kc_travis-kelce.png",
-  "color": "#FFFFFF",
+  "color": "#FFB81C",
   "win_text": "KELCE WINS!",
-  "logo_bg": "library/nfl/logos/kc.png"
+  "logo_bg": "library/nfl/logos/kc.png",
+  "keep_color": true
  },
  "right": {
   "kind": "player",

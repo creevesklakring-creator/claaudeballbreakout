@@ -26,9 +26,10 @@
   "kind": "player",
   "name": "NABERS",
   "img": "library/nfl/players/nyg_malik-nabers.png",
-  "color": "#FFFFFF",
+  "color": "#0B2265",
   "win_text": "NABERS WINS!",
-  "logo_bg": "library/nfl/logos/nyg.png"
+  "logo_bg": "library/nfl/logos/nyg.png",
+  "keep_color": true
  },
  "song": "sfx_pop"
 }

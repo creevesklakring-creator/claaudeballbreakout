@@ -26,9 +26,10 @@
   "kind": "player",
   "name": "ZION",
   "img": "library/nba/players/nop_zion-williamson.png",
-  "color": "#FFFFFF",
+  "color": "#85714D",
   "win_text": "ZION WINS!",
-  "logo_bg": "library/nba/logos/nop.png"
+  "logo_bg": "library/nba/logos/nop.png",
+  "keep_color": true
  },
  "song": "sfx_kalimba"
 }

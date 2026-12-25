@@ -18,15 +18,17 @@
   "kind": "player",
   "name": "YAMAL",
   "img": "library/soccer/players/bar_lamine-yamal.png",
-  "color": "#FFFFFF",
-  "win_text": "YAMAL WINS!"
+  "color": "#A50044",
+  "win_text": "YAMAL WINS!",
+  "keep_color": true
  },
  "right": {
   "kind": "player",
   "name": "DEMBELE",
   "img": "library/soccer/players/psg_ousmane-dembele.png",
-  "color": "#FFFFFF",
-  "win_text": "DEMBELE WINS!"
+  "color": "#004170",
+  "win_text": "DEMBELE WINS!",
+  "keep_color": true
  },
  "song": "sfx_chime"
 }

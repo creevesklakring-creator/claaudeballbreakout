@@ -18,15 +18,17 @@
   "kind": "player",
   "name": "VINI JR",
   "img": "library/soccer/players/rma_vinicius-jr.png",
-  "color": "#FFFFFF",
-  "win_text": "VINI JR WINS!"
+  "color": "#FEBE10",
+  "win_text": "VINI JR WINS!",
+  "keep_color": true
  },
  "right": {
   "kind": "player",
   "name": "OLISE",
   "img": "library/soccer/players/bay_michael-olise.png",
-  "color": "#FFFFFF",
-  "win_text": "OLISE WINS!"
+  "color": "#DC052D",
+  "win_text": "OLISE WINS!",
+  "keep_color": true
  },
  "song": "sfx_tap"
 }
