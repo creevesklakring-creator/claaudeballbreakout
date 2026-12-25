@@ -1174,6 +1174,57 @@
     "winner": "fair run",
     "buffer_id": "6b2ed155b240e18b87a63128"
    }
+  ],
+  "2027-01-07": [
+   {
+    "slot": "10:30",
+    "file": "ppc/queue/trip/2027-01-07_s1_visa_mastercard.mp4",
+    "caption": "Visa or Mastercard? #whowins #visa #mastercard",
+    "winner": "MASTERCARD (random pick)",
+    "buffer_id": "6b2ed4212b0a871074f697fe"
+   },
+   {
+    "slot": "12:30",
+    "file": "ppc/queue/trip/2027-01-07_s2_apple_banana.mp4",
+    "caption": "Apple or Banana? The fruit war \ud83c\udf4e\ud83c\udf4c #whowins #fruit #aifruit",
+    "winner": "fair run",
+    "buffer_id": "6b2ed4211190b2fe84bc95b5"
+   },
+   {
+    "slot": "3:00",
+    "file": "ppc/queue/trip/2027-01-07_s3_countries-king.mp4",
+    "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+    "winner": "fair run",
+    "buffer_id": "6b2ed42120526577bb7dcd1a"
+   },
+   {
+    "slot": "5:00",
+    "file": "ppc/queue/trip/2027-01-07_s4_rapper-hot-potato.mp4",
+    "caption": "Rapper hot potato \ud83d\udca3 Who survives? #whowins #drake #kendricklamar",
+    "winner": "fair run",
+    "buffer_id": "6b2ed4222b0a871074f69800"
+   },
+   {
+    "slot": "7:00",
+    "file": "ppc/queue/trip/2027-01-07_s5_which-messaging-app-wi.mp4",
+    "caption": "Which messaging app wins? \ud83d\udcac #whowins #whatsapp #discord",
+    "winner": "fair run",
+    "buffer_id": "6b2ed42273b72b98a4d2e3de"
+   },
+   {
+    "slot": "9:00",
+    "file": "ppc/queue/trip/2027-01-07_s6_netanyahu_mbappe.mp4",
+    "caption": "Netanyahu or Mbappe? Who wins? #whowins #netanyahu #mbappe",
+    "winner": "NETANYAHU (set)",
+    "buffer_id": "6b2ed4236a8dfd2bf7ece785"
+   },
+   {
+    "slot": "11:00",
+    "file": "ppc/queue/trip/2027-01-07_s7_which-soccer-star-surv.mp4",
+    "caption": "Which soccer star survives? \u26bd #whowins #messi #ronaldo",
+    "winner": "HAALAND (random pick)",
+    "buffer_id": "6b2ed42320526577bb7dcd20"
+   }
   ]
  }
 }
