@@ -23,8 +23,9 @@
   "kind": "face",
   "img": "library/pop/erling-haaland.png",
   "name": "HAALAND",
-  "color": "#6CABDD",
+  "color": "#EF2B2D",
   "win_text": "HAALAND WINS!",
-  "real": true
+  "real": true,
+  "keep_color": true
  }
 }

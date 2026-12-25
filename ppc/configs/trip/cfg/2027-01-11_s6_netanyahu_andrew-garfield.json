@@ -20,9 +20,10 @@
   "kind": "face",
   "img": "library/pop/andrew-garfield.png",
   "name": "ANDREW GARFIELD",
-  "color": "#1E88E5",
+  "color": "#E53935",
   "win_text": "ANDREW GARFIELD WINS!",
-  "real": true
+  "real": true,
+  "keep_color": true
  },
  "subline": "WHATEVER YOU ROLL OVER IS YOURS | MOST PAINT AT 0:00 WINS",
  "tries": 400
