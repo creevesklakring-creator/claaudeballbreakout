@@ -1,0 +1,10 @@
+{
+ "title": "RICHEST IN MINING",
+ "subtitle": "SINCE 2020",
+ "note": "NET WORTH, FORBES METALS AND MINING ONLY",
+ "end_line": "WHO DIGS UP THE MOST?",
+ "source": "Forbes real-time billionaires via komed3/rtb-api, Jan 2020 to Dec 25 2026 (industry: metals and mining)",
+ "prefix": "$",
+ "suffix": "B",
+ "csv": "stats/data/richest_mining.csv"
+}

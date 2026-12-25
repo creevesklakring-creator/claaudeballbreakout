@@ -1,0 +1,179 @@
+{
+ "title": "MOST CO2 PER PERSON",
+ "subtitle": "BY COUNTRY SINCE 1960",
+ "note": "TONNES A YEAR PER PERSON, COUNTRIES WITH 1 MILLION PEOPLE OR MORE",
+ "end_line": "IS YOUR COUNTRY ON IT?",
+ "decimals": 1,
+ "source": "Our World in Data CO2 dataset (Global Carbon Project), 1960 to 2025",
+ "csv": "stats/data/co2_per_person.csv",
+ "looks": {
+  "Qatar": [
+   [
+    1960.0,
+    "7C858C",
+    "library/flags_png/qa.png"
+   ]
+  ],
+  "Saudi Arabia": [
+   [
+    1960.0,
+    "1E6A42",
+    "library/flags_png/sa.png"
+   ]
+  ],
+  "Denmark": [
+   [
+    1960.0,
+    "7C858C",
+    "library/flags_png/dk.png"
+   ]
+  ],
+  "Venezuela": [
+   [
+    1960.0,
+    "7C858C",
+    "library/flags_png/ve.png"
+   ]
+  ],
+  "Bahrain": [
+   [
+    1960.0,
+    "7C858C",
+    "library/flags_png/bh.png"
+   ]
+  ],
+  "United States": [
+   [
+    1960.0,
+    "2648B0",
+    "library/flags_png/us.png"
+   ]
+  ],
+  "Belgium": [
+   [
+    1960.0,
+    "7C858C",
+    "library/flags_png/be.png"
+   ]
+  ],
+  "Trinidad and Tobago": [
+   [
+    1960.0,
+    "7C858C",
+    "library/flags_png/tt.png"
+   ]
+  ],
+  "United Arab Emirates": [
+   [
+    1960.0,
+    "7C858C",
+    "library/flags_png/ae.png"
+   ]
+  ],
+  "Germany": [
+   [
+    1960.0,
+    "8A6A10",
+    "library/flags_png/de.png"
+   ]
+  ],
+  "United Kingdom": [
+   [
+    1960.0,
+    "5F35A0",
+    "library/flags_png/gb.png"
+   ]
+  ],
+  "Slovakia": [
+   [
+    1960.0,
+    "7C858C",
+    "library/flags_png/sk.png"
+   ]
+  ],
+  "Canada": [
+   [
+    1960.0,
+    "D01C33",
+    "library/flags_png/ca.png"
+   ]
+  ],
+  "Singapore": [
+   [
+    1960.0,
+    "7C858C",
+    "library/flags_png/sg.png"
+   ]
+  ],
+  "Oman": [
+   [
+    1960.0,
+    "7C858C",
+    "library/flags_png/om.png"
+   ]
+  ],
+  "Estonia": [
+   [
+    1960.0,
+    "7C858C",
+    "library/flags_png/ee.png"
+   ]
+  ],
+  "Russia": [
+   [
+    1960.0,
+    "4B62B0",
+    "library/flags_png/ru.png"
+   ]
+  ],
+  "Kuwait": [
+   [
+    1960.0,
+    "7C858C",
+    "library/flags_png/kw.png"
+   ]
+  ],
+  "Kazakhstan": [
+   [
+    1960.0,
+    "7C858C",
+    "library/flags_png/kz.png"
+   ]
+  ],
+  "Finland": [
+   [
+    1960.0,
+    "7C858C",
+    "library/flags_png/fi.png"
+   ]
+  ],
+  "Czechia": [
+   [
+    1960.0,
+    "7C858C",
+    "library/flags_png/cz.png"
+   ]
+  ],
+  "Ireland": [
+   [
+    1960.0,
+    "7C858C",
+    "library/flags_png/ie.png"
+   ]
+  ],
+  "Australia": [
+   [
+    1960.0,
+    "1F3F8F",
+    "library/flags_png/au.png"
+   ]
+  ],
+  "Libya": [
+   [
+    1960.0,
+    "7C858C",
+    "library/flags_png/ly.png"
+   ]
+  ]
+ }
+}

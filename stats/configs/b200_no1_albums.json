@@ -1,0 +1,9 @@
+{
+ "title": "MOST NO. 1 ALBUMS",
+ "subtitle": "BILLBOARD 200 SINCE 2000",
+ "note": "ALBUMS THAT REACHED NO. 1, JOINT ALBUMS COUNT FOR BOTH, THROUGH DEC 26, 2026",
+ "end_line": "CAN ANYONE CATCH TAYLOR?",
+ "source": "Billboard 200 weekly charts via utdata/rwd-billboard-data, Jan 2000 to chart dated Dec 26 2026; lead artist only; albums that reached No. 1 since Jan 2000; soundtracks and various artists left out",
+ "label_mode": "cumulative",
+ "csv": "stats/data/b200_no1_albums.csv"
+}

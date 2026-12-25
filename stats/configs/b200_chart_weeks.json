@@ -1,0 +1,9 @@
+{
+ "title": "MOST ALBUM CHART WEEKS",
+ "subtitle": "BILLBOARD 200 SINCE 2000",
+ "note": "ALBUM WEEKS ON THE BILLBOARD 200, JOINT ALBUMS COUNT FOR BOTH, THROUGH DEC 26, 2026",
+ "end_line": "WHO NEVER LEAVES THE CHART?",
+ "source": "Billboard 200 weekly charts via utdata/rwd-billboard-data, Jan 2000 to chart dated Dec 26 2026; lead artist only; every week each album spent on the chart; soundtracks and various artists left out",
+ "label_mode": "cumulative",
+ "csv": "stats/data/b200_chart_weeks.csv"
+}

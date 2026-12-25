@@ -1,0 +1,115 @@
+{
+ "title": "MOST OIL PRODUCED",
+ "subtitle": "BY COUNTRY SINCE 1985",
+ "note": "TERAWATT HOURS OF OIL A YEAR",
+ "end_line": "CAN ANYONE CATCH THE USA?",
+ "source": "Our World in Data energy dataset (Energy Institute Statistical Review), 1985 to 2024",
+ "csv": "stats/data/oil_production.csv",
+ "looks": {
+  "Nigeria": [
+   [
+    1985.0,
+    "7C858C",
+    "library/flags_png/ng.png"
+   ]
+  ],
+  "Saudi Arabia": [
+   [
+    1985.0,
+    "1E6A42",
+    "library/flags_png/sa.png"
+   ]
+  ],
+  "Norway": [
+   [
+    1985.0,
+    "7C858C",
+    "library/flags_png/no.png"
+   ]
+  ],
+  "Iraq": [
+   [
+    1985.0,
+    "7C858C",
+    "library/flags_png/iq.png"
+   ]
+  ],
+  "Iran": [
+   [
+    1985.0,
+    "1E8A52",
+    "library/flags_png/ir.png"
+   ]
+  ],
+  "Venezuela": [
+   [
+    1985.0,
+    "7C858C",
+    "library/flags_png/ve.png"
+   ]
+  ],
+  "United States": [
+   [
+    1985.0,
+    "2648B0",
+    "library/flags_png/us.png"
+   ]
+  ],
+  "United Kingdom": [
+   [
+    1985.0,
+    "5F35A0",
+    "library/flags_png/gb.png"
+   ]
+  ],
+  "China": [
+   [
+    1985.0,
+    "C8102E",
+    "library/flags_png/cn.png"
+   ]
+  ],
+  "Canada": [
+   [
+    1985.0,
+    "D01C33",
+    "library/flags_png/ca.png"
+   ]
+  ],
+  "Russia": [
+   [
+    1985.0,
+    "4B62B0",
+    "library/flags_png/ru.png"
+   ]
+  ],
+  "Mexico": [
+   [
+    1985.0,
+    "007C58",
+    "library/flags_png/mx.png"
+   ]
+  ],
+  "Kuwait": [
+   [
+    1985.0,
+    "7C858C",
+    "library/flags_png/kw.png"
+   ]
+  ],
+  "United Arab Emirates": [
+   [
+    1985.0,
+    "7C858C",
+    "library/flags_png/ae.png"
+   ]
+  ],
+  "Brazil": [
+   [
+    1985.0,
+    "2F8F3A",
+    "library/flags_png/br.png"
+   ]
+  ]
+ }
+}

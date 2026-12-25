@@ -1,0 +1,116 @@
+{
+ "title": "MOST CO2 EVER",
+ "subtitle": "ALL TIME, BY COUNTRY",
+ "note": "BILLION TONNES OF CO2 EMITTED IN TOTAL SINCE 1750",
+ "end_line": "WHO IS MOST TO BLAME?",
+ "decimals": 0,
+ "source": "Our World in Data CO2 dataset (Global Carbon Project), running total since 1750, shown from, 1900 to 2025",
+ "csv": "stats/data/co2_all_time.csv",
+ "looks": {
+  "Poland": [
+   [
+    1900.0,
+    "7C858C",
+    "library/flags_png/pl.png"
+   ]
+  ],
+  "Netherlands": [
+   [
+    1900.0,
+    "7C858C",
+    "library/flags_png/nl.png"
+   ]
+  ],
+  "Ukraine": [
+   [
+    1900.0,
+    "7C858C",
+    "library/flags_png/ua.png"
+   ]
+  ],
+  "United States": [
+   [
+    1900.0,
+    "2648B0",
+    "library/flags_png/us.png"
+   ]
+  ],
+  "France": [
+   [
+    1900.0,
+    "2F5FC0",
+    "library/flags_png/fr.png"
+   ]
+  ],
+  "Belgium": [
+   [
+    1900.0,
+    "7C858C",
+    "library/flags_png/be.png"
+   ]
+  ],
+  "Austria": [
+   [
+    1900.0,
+    "7C858C",
+    "library/flags_png/at.png"
+   ]
+  ],
+  "Germany": [
+   [
+    1900.0,
+    "8A6A10",
+    "library/flags_png/de.png"
+   ]
+  ],
+  "United Kingdom": [
+   [
+    1900.0,
+    "5F35A0",
+    "library/flags_png/gb.png"
+   ]
+  ],
+  "China": [
+   [
+    1900.0,
+    "C8102E",
+    "library/flags_png/cn.png"
+   ]
+  ],
+  "Canada": [
+   [
+    1900.0,
+    "D01C33",
+    "library/flags_png/ca.png"
+   ]
+  ],
+  "Japan": [
+   [
+    1900.0,
+    "B0203F",
+    "library/flags_png/jp.png"
+   ]
+  ],
+  "Russia": [
+   [
+    1900.0,
+    "4B62B0",
+    "library/flags_png/ru.png"
+   ]
+  ],
+  "India": [
+   [
+    1900.0,
+    "E0700F",
+    "library/flags_png/in.png"
+   ]
+  ],
+  "Czechia": [
+   [
+    1900.0,
+    "7C858C",
+    "library/flags_png/cz.png"
+   ]
+  ]
+ }
+}

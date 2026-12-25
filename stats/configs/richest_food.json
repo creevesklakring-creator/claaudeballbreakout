@@ -1,0 +1,10 @@
+{
+ "title": "RICHEST IN FOOD",
+ "subtitle": "SINCE 2020",
+ "note": "NET WORTH, FORBES FOOD AND DRINK ONLY",
+ "end_line": "WHO PASSES ZHONG SHANSHAN?",
+ "source": "Forbes real-time billionaires via komed3/rtb-api, Jan 2020 to Dec 25 2026 (industry: food and beverage)",
+ "prefix": "$",
+ "suffix": "B",
+ "csv": "stats/data/richest_food.csv"
+}

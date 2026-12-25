@@ -1,0 +1,109 @@
+{
+ "title": "MOST SHUTOUT WINS",
+ "subtitle": "BY TEAM SINCE 2000",
+ "note": "REGULAR SEASON WINS ALLOWING 0 POINTS, THROUGH WEEK 15",
+ "end_line": "WHO HAS THE BEST DEFENSE?",
+ "source": "nflverse game results, 2000 to 2026 Week 15",
+ "label_mode": "cumulative",
+ "csv": "stats/data/nfl_shutouts.csv",
+ "looks": {
+  "Packers": [
+   [
+    2004.0,
+    "2F7050",
+    "library/nfl/logos/gb.png"
+   ]
+  ],
+  "Patriots": [
+   [
+    2004.0,
+    "34589C",
+    "library/nfl/logos/ne.png"
+   ]
+  ],
+  "Rams": [
+   [
+    2004.0,
+    "2456C4",
+    "library/nfl/logos/lar.png"
+   ]
+  ],
+  "Bears": [
+   [
+    2004.0,
+    "C8541A",
+    "library/nfl/logos/chi.png"
+   ]
+  ],
+  "Bills": [
+   [
+    2004.0,
+    "1C55C0",
+    "library/nfl/logos/buf.png"
+   ]
+  ],
+  "Jets": [
+   [
+    2004.0,
+    "1E7A52",
+    "library/nfl/logos/nyj.png"
+   ]
+  ],
+  "Ravens": [
+   [
+    2004.0,
+    "4B35A8",
+    "library/nfl/logos/bal.png"
+   ]
+  ],
+  "Steelers": [
+   [
+    2004.0,
+    "B88A10",
+    "library/nfl/logos/pit.png"
+   ]
+  ],
+  "Jaguars": [
+   [
+    2004.0,
+    "007C88",
+    "library/nfl/logos/jax.png"
+   ]
+  ],
+  "Falcons": [
+   [
+    2004.0,
+    "C8102E",
+    "library/nfl/logos/atl.png"
+   ]
+  ],
+  "Seahawks": [
+   [
+    2004.0,
+    "3F8F2A",
+    "library/nfl/logos/sea.png"
+   ]
+  ],
+  "Browns": [
+   [
+    2004.0,
+    "8A4B1F",
+    "library/nfl/logos/cle.png"
+   ]
+  ],
+  "Buccaneers": [
+   [
+    2004.0,
+    "C41230",
+    "library/nfl/logos/tb.png"
+   ]
+  ],
+  "49ers": [
+   [
+    2004.0,
+    "B01010",
+    "library/nfl/logos/sf.png"
+   ]
+  ]
+ }
+}

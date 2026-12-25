@@ -1,0 +1,129 @@
+{
+ "title": "MOST FOSSIL POWER",
+ "subtitle": "BY COUNTRY SINCE 1985",
+ "note": "TERAWATT HOURS A YEAR FROM COAL, GAS AND OIL",
+ "end_line": "WHO BURNS THE MOST?",
+ "source": "Our World in Data energy dataset (Ember and Energy Institute), 1985 to 2024",
+ "csv": "stats/data/fossil_power.csv",
+ "looks": {
+  "Saudi Arabia": [
+   [
+    1985.0,
+    "1E6A42",
+    "library/flags_png/sa.png"
+   ]
+  ],
+  "Iran": [
+   [
+    1985.0,
+    "1E8A52",
+    "library/flags_png/ir.png"
+   ]
+  ],
+  "Poland": [
+   [
+    1985.0,
+    "7C858C",
+    "library/flags_png/pl.png"
+   ]
+  ],
+  "Ukraine": [
+   [
+    1985.0,
+    "7C858C",
+    "library/flags_png/ua.png"
+   ]
+  ],
+  "Italy": [
+   [
+    1985.0,
+    "2F7050",
+    "library/flags_png/it.png"
+   ]
+  ],
+  "United States": [
+   [
+    1985.0,
+    "2648B0",
+    "library/flags_png/us.png"
+   ]
+  ],
+  "South Korea": [
+   [
+    1985.0,
+    "3F6FC0",
+    "library/flags_png/kr.png"
+   ]
+  ],
+  "Indonesia": [
+   [
+    1985.0,
+    "B01010",
+    "library/flags_png/id.png"
+   ]
+  ],
+  "Germany": [
+   [
+    1985.0,
+    "8A6A10",
+    "library/flags_png/de.png"
+   ]
+  ],
+  "United Kingdom": [
+   [
+    1985.0,
+    "5F35A0",
+    "library/flags_png/gb.png"
+   ]
+  ],
+  "China": [
+   [
+    1985.0,
+    "C8102E",
+    "library/flags_png/cn.png"
+   ]
+  ],
+  "South Africa": [
+   [
+    1985.0,
+    "7C858C",
+    "library/flags_png/za.png"
+   ]
+  ],
+  "Japan": [
+   [
+    1985.0,
+    "B0203F",
+    "library/flags_png/jp.png"
+   ]
+  ],
+  "Russia": [
+   [
+    1985.0,
+    "4B62B0",
+    "library/flags_png/ru.png"
+   ]
+  ],
+  "Mexico": [
+   [
+    1985.0,
+    "007C58",
+    "library/flags_png/mx.png"
+   ]
+  ],
+  "India": [
+   [
+    1985.0,
+    "E0700F",
+    "library/flags_png/in.png"
+   ]
+  ],
+  "Australia": [
+   [
+    1985.0,
+    "1F3F8F",
+    "library/flags_png/au.png"
+   ]
+  ]
+ }
+}

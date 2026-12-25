@@ -1,0 +1,9 @@
+{
+ "title": "MOST WEEKS AT NO. 1",
+ "subtitle": "BILLBOARD 200 ALBUMS SINCE 2000",
+ "note": "WEEKS AT NO. 1 ON THE BILLBOARD 200, JOINT ALBUMS COUNT FOR BOTH, THROUGH DEC 26, 2026",
+ "end_line": "WHO HAS THE BIGGEST ALBUMS?",
+ "source": "Billboard 200 weekly charts via utdata/rwd-billboard-data, Jan 2000 to chart dated Dec 26 2026; lead artist only; joint albums credited to every billed artist (not features); soundtracks and various artists left out",
+ "label_mode": "cumulative",
+ "csv": "stats/data/b200_no1_weeks.csv"
+}

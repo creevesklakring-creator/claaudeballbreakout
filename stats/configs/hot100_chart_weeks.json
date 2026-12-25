@@ -1,0 +1,9 @@
+{
+ "title": "MOST WEEKS ON THE HOT 100",
+ "subtitle": "AS LEAD ARTIST SINCE 2000",
+ "note": "SONG WEEKS ON THE BILLBOARD HOT 100 AS LEAD ARTIST, THROUGH DEC 26, 2026",
+ "end_line": "WHO RULES THE CHART?",
+ "source": "Billboard Hot 100 weekly charts via utdata/rwd-billboard-data, Jan 2000 to chart dated Dec 26 2026; lead artist only; every week each song spent on the chart",
+ "label_mode": "cumulative",
+ "csv": "stats/data/hot100_chart_weeks.csv"
+}

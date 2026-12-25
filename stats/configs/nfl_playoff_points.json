@@ -1,0 +1,144 @@
+{
+ "title": "MOST PLAYOFF POINTS",
+ "subtitle": "BY TEAM SINCE 2000",
+ "note": "POINTS SCORED IN PLAYOFF GAMES, 2000 TO 2025 SEASONS",
+ "end_line": "WHO CATCHES THE PATRIOTS?",
+ "source": "nflverse game results, playoffs of the 2000 to 2025 seasons",
+ "label_mode": "cumulative",
+ "csv": "stats/data/nfl_playoff_points.csv",
+ "looks": {
+  "Vikings": [
+   [
+    2001.05,
+    "5F35A0",
+    "library/nfl/logos/min.png"
+   ]
+  ],
+  "Packers": [
+   [
+    2001.05,
+    "2F7050",
+    "library/nfl/logos/gb.png"
+   ]
+  ],
+  "Dolphins": [
+   [
+    2001.05,
+    "008E97",
+    "library/nfl/logos/mia.png"
+   ]
+  ],
+  "Titans": [
+   [
+    2001.05,
+    "4B92DB",
+    "library/nfl/logos/ten.png"
+   ]
+  ],
+  "Raiders": [
+   [
+    2001.05,
+    "7C858C",
+    "library/nfl/logos/lv.png"
+   ]
+  ],
+  "Chiefs": [
+   [
+    2001.05,
+    "D01C33",
+    "library/nfl/logos/kc.png"
+   ]
+  ],
+  "Rams": [
+   [
+    2001.05,
+    "2456C4",
+    "library/nfl/logos/lar.png"
+   ]
+  ],
+  "Patriots": [
+   [
+    2001.05,
+    "34589C",
+    "library/nfl/logos/ne.png"
+   ]
+  ],
+  "Panthers": [
+   [
+    2001.05,
+    "0085CA",
+    "library/nfl/logos/car.png"
+   ]
+  ],
+  "Ravens": [
+   [
+    2001.05,
+    "4B35A8",
+    "library/nfl/logos/bal.png"
+   ]
+  ],
+  "Giants": [
+   [
+    2001.05,
+    "2648B0",
+    "library/nfl/logos/nyg.png"
+   ]
+  ],
+  "Saints": [
+   [
+    2001.05,
+    "A88F55",
+    "library/nfl/logos/no.png"
+   ]
+  ],
+  "Steelers": [
+   [
+    2001.05,
+    "B88A10",
+    "library/nfl/logos/pit.png"
+   ]
+  ],
+  "Colts": [
+   [
+    2001.05,
+    "1F5CB0",
+    "library/nfl/logos/ind.png"
+   ]
+  ],
+  "Jets": [
+   [
+    2001.05,
+    "1E7A52",
+    "library/nfl/logos/nyj.png"
+   ]
+  ],
+  "Seahawks": [
+   [
+    2001.05,
+    "3F8F2A",
+    "library/nfl/logos/sea.png"
+   ]
+  ],
+  "Eagles": [
+   [
+    2001.05,
+    "0A6570",
+    "library/nfl/logos/phi.png"
+   ]
+  ],
+  "Buccaneers": [
+   [
+    2001.05,
+    "C41230",
+    "library/nfl/logos/tb.png"
+   ]
+  ],
+  "49ers": [
+   [
+    2001.05,
+    "B01010",
+    "library/nfl/logos/sf.png"
+   ]
+  ]
+ }
+}

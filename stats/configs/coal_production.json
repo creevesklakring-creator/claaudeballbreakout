@@ -1,0 +1,115 @@
+{
+ "title": "MOST COAL MINED",
+ "subtitle": "BY COUNTRY SINCE 1985",
+ "note": "TERAWATT HOURS OF COAL A YEAR",
+ "end_line": "WILL INDIA CATCH CHINA?",
+ "source": "Our World in Data energy dataset (Energy Institute Statistical Review), 1985 to 2024",
+ "csv": "stats/data/coal_production.csv",
+ "looks": {
+  "Poland": [
+   [
+    1985.0,
+    "7C858C",
+    "library/flags_png/pl.png"
+   ]
+  ],
+  "Ukraine": [
+   [
+    1985.0,
+    "7C858C",
+    "library/flags_png/ua.png"
+   ]
+  ],
+  "United States": [
+   [
+    1985.0,
+    "2648B0",
+    "library/flags_png/us.png"
+   ]
+  ],
+  "Indonesia": [
+   [
+    1985.0,
+    "B01010",
+    "library/flags_png/id.png"
+   ]
+  ],
+  "Germany": [
+   [
+    1985.0,
+    "8A6A10",
+    "library/flags_png/de.png"
+   ]
+  ],
+  "United Kingdom": [
+   [
+    1985.0,
+    "5F35A0",
+    "library/flags_png/gb.png"
+   ]
+  ],
+  "China": [
+   [
+    1985.0,
+    "C8102E",
+    "library/flags_png/cn.png"
+   ]
+  ],
+  "South Africa": [
+   [
+    1985.0,
+    "7C858C",
+    "library/flags_png/za.png"
+   ]
+  ],
+  "Canada": [
+   [
+    1985.0,
+    "D01C33",
+    "library/flags_png/ca.png"
+   ]
+  ],
+  "Mongolia": [
+   [
+    1985.0,
+    "7C858C",
+    "library/flags_png/mn.png"
+   ]
+  ],
+  "Russia": [
+   [
+    1985.0,
+    "4B62B0",
+    "library/flags_png/ru.png"
+   ]
+  ],
+  "Kazakhstan": [
+   [
+    1985.0,
+    "7C858C",
+    "library/flags_png/kz.png"
+   ]
+  ],
+  "India": [
+   [
+    1985.0,
+    "E0700F",
+    "library/flags_png/in.png"
+   ]
+  ],
+  "Colombia": [
+   [
+    1985.0,
+    "7C858C",
+    "library/flags_png/co.png"
+   ]
+  ],
+  "Australia": [
+   [
+    1985.0,
+    "1F3F8F",
+    "library/flags_png/au.png"
+   ]
+  ]
+ }
+}

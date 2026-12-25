@@ -1,0 +1,144 @@
+{
+ "title": "MOST THURSDAY WINS",
+ "subtitle": "BY TEAM SINCE 2000",
+ "note": "REGULAR SEASON GAMES PLAYED ON A THURSDAY, THROUGH WEEK 15",
+ "end_line": "WHO SHOWS UP ON THURSDAY?",
+ "source": "nflverse game results, 2000 to 2026 Week 15 (game weekday)",
+ "label_mode": "cumulative",
+ "csv": "stats/data/nfl_thursday_wins.csv",
+ "looks": {
+  "Packers": [
+   [
+    2008.0588,
+    "2F7050",
+    "library/nfl/logos/gb.png"
+   ]
+  ],
+  "Vikings": [
+   [
+    2008.0588,
+    "5F35A0",
+    "library/nfl/logos/min.png"
+   ]
+  ],
+  "Dolphins": [
+   [
+    2008.0588,
+    "008E97",
+    "library/nfl/logos/mia.png"
+   ]
+  ],
+  "Chiefs": [
+   [
+    2008.0588,
+    "D01C33",
+    "library/nfl/logos/kc.png"
+   ]
+  ],
+  "Broncos": [
+   [
+    2008.0588,
+    "E0500F",
+    "library/nfl/logos/den.png"
+   ]
+  ],
+  "Patriots": [
+   [
+    2008.0588,
+    "34589C",
+    "library/nfl/logos/ne.png"
+   ]
+  ],
+  "Bears": [
+   [
+    2008.0588,
+    "C8541A",
+    "library/nfl/logos/chi.png"
+   ]
+  ],
+  "Bills": [
+   [
+    2008.0588,
+    "1C55C0",
+    "library/nfl/logos/buf.png"
+   ]
+  ],
+  "Steelers": [
+   [
+    2008.0588,
+    "B88A10",
+    "library/nfl/logos/pit.png"
+   ]
+  ],
+  "Jets": [
+   [
+    2008.0588,
+    "1E7A52",
+    "library/nfl/logos/nyj.png"
+   ]
+  ],
+  "Ravens": [
+   [
+    2008.0588,
+    "4B35A8",
+    "library/nfl/logos/bal.png"
+   ]
+  ],
+  "Colts": [
+   [
+    2008.0588,
+    "1F5CB0",
+    "library/nfl/logos/ind.png"
+   ]
+  ],
+  "Cowboys": [
+   [
+    2008.0588,
+    "2F5FA8",
+    "library/nfl/logos/dal.png"
+   ]
+  ],
+  "Falcons": [
+   [
+    2008.0588,
+    "C8102E",
+    "library/nfl/logos/atl.png"
+   ]
+  ],
+  "Lions": [
+   [
+    2008.0588,
+    "0076B6",
+    "library/nfl/logos/det.png"
+   ]
+  ],
+  "Eagles": [
+   [
+    2008.0588,
+    "0A6570",
+    "library/nfl/logos/phi.png"
+   ]
+  ],
+  "Seahawks": [
+   [
+    2008.0588,
+    "3F8F2A",
+    "library/nfl/logos/sea.png"
+   ]
+  ],
+  "49ers": [
+   [
+    2008.0588,
+    "B01010",
+    "library/nfl/logos/sf.png"
+   ]
+  ],
+  "Chargers": [
+   [
+    2008.0588,
+    "0080C6",
+    "library/nfl/logos/lac.png"
+   ]
+  ]
+ }
+}

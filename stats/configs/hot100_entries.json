@@ -1,0 +1,9 @@
+{
+ "title": "MOST HOT 100 SONGS",
+ "subtitle": "AS LEAD ARTIST SINCE 2000",
+ "note": "SONGS THAT MADE THE BILLBOARD HOT 100 AS LEAD ARTIST, THROUGH DEC 26, 2026",
+ "end_line": "CAN ANYONE CATCH DRAKE?",
+ "source": "Billboard Hot 100 weekly charts via utdata/rwd-billboard-data, Jan 2000 to chart dated Dec 26 2026; lead artist only; songs that first charted since Jan 2000",
+ "label_mode": "cumulative",
+ "csv": "stats/data/hot100_entries.csv"
+}

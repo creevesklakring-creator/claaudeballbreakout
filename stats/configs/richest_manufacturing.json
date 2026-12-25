@@ -1,0 +1,10 @@
+{
+ "title": "RICHEST IN MANUFACTURING",
+ "subtitle": "SINCE 2020",
+ "note": "NET WORTH, FORBES MANUFACTURING ONLY",
+ "end_line": "WHO IS NEXT?",
+ "source": "Forbes real-time billionaires via komed3/rtb-api, Jan 2020 to Dec 25 2026 (industry: manufacturing)",
+ "prefix": "$",
+ "suffix": "B",
+ "csv": "stats/data/richest_manufacturing.csv"
+}

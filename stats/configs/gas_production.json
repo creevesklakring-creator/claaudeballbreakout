@@ -1,0 +1,129 @@
+{
+ "title": "MOST GAS PRODUCED",
+ "subtitle": "BY COUNTRY SINCE 1985",
+ "note": "TERAWATT HOURS OF NATURAL GAS A YEAR",
+ "end_line": "USA OR RUSSIA?",
+ "source": "Our World in Data energy dataset (Energy Institute Statistical Review), 1985 to 2024",
+ "csv": "stats/data/gas_production.csv",
+ "looks": {
+  "Qatar": [
+   [
+    1985.0,
+    "7C858C",
+    "library/flags_png/qa.png"
+   ]
+  ],
+  "Uzbekistan": [
+   [
+    1985.0,
+    "7C858C",
+    "library/flags_png/uz.png"
+   ]
+  ],
+  "Saudi Arabia": [
+   [
+    1985.0,
+    "1E6A42",
+    "library/flags_png/sa.png"
+   ]
+  ],
+  "Norway": [
+   [
+    1985.0,
+    "7C858C",
+    "library/flags_png/no.png"
+   ]
+  ],
+  "Malaysia": [
+   [
+    1985.0,
+    "7C858C",
+    "library/flags_png/my.png"
+   ]
+  ],
+  "Iran": [
+   [
+    1985.0,
+    "1E8A52",
+    "library/flags_png/ir.png"
+   ]
+  ],
+  "Netherlands": [
+   [
+    1985.0,
+    "7C858C",
+    "library/flags_png/nl.png"
+   ]
+  ],
+  "Algeria": [
+   [
+    1985.0,
+    "7C858C",
+    "library/flags_png/dz.png"
+   ]
+  ],
+  "Ukraine": [
+   [
+    1985.0,
+    "7C858C",
+    "library/flags_png/ua.png"
+   ]
+  ],
+  "United States": [
+   [
+    1985.0,
+    "2648B0",
+    "library/flags_png/us.png"
+   ]
+  ],
+  "Indonesia": [
+   [
+    1985.0,
+    "B01010",
+    "library/flags_png/id.png"
+   ]
+  ],
+  "Turkmenistan": [
+   [
+    1985.0,
+    "7C858C",
+    "library/flags_png/tm.png"
+   ]
+  ],
+  "United Kingdom": [
+   [
+    1985.0,
+    "5F35A0",
+    "library/flags_png/gb.png"
+   ]
+  ],
+  "China": [
+   [
+    1985.0,
+    "C8102E",
+    "library/flags_png/cn.png"
+   ]
+  ],
+  "Canada": [
+   [
+    1985.0,
+    "D01C33",
+    "library/flags_png/ca.png"
+   ]
+  ],
+  "Russia": [
+   [
+    1985.0,
+    "4B62B0",
+    "library/flags_png/ru.png"
+   ]
+  ],
+  "Australia": [
+   [
+    1985.0,
+    "1F3F8F",
+    "library/flags_png/au.png"
+   ]
+  ]
+ }
+}
