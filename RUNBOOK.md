@@ -85,14 +85,13 @@ VARIETY RULE (Carter, Dec 9, he was frustrated: "all I've seen is 2 different fo
 ## 4. Self-check (before upload)
 Pull 5 frames (start, 25%, 50%, 75%, end) and look at them. Ask: is the goal obvious in 2 seconds? Text cut off or overlapping? Faces correct and big? Winner banner correct? Length 70 to 90s? Fix and re-render if anything fails.
 
-## 5. Encode for upload (browser upload limit ~3.8MB)
+## 5. Encode for upload (CHANGED Dec 25, Carter: "the court is glitching colors")
+The old 3.75MB cap (about 400 kbps) was for the retired browser upload. At that bitrate the dark, flat arenas (sword duel, exit royale, hot potato, royales) left stale dark rectangles where the balls had passed, and TikTok's re-compression made them flicker as blocky color patches (Spurs @ Knicks sword duel, Dec 25). Buffer pulls the file from the raw GitHub link, and 8 to 12MB files work fine (the stats videos are about 11MB). So encode at high quality, H.264:
 ```
-D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 out/X.mp4)
-VB=$(python3 -c "print(int(3.55e6*8/$D/1000) - 40)")k
-ffmpeg -y -i out/X.mp4 -vf fps=30 -c:v libx265 -preset slow -b:v $VB -x265-params pass=1:log-level=error -an -f mp4 /dev/null
-ffmpeg -y -i out/X.mp4 -vf fps=30 -c:v libx265 -preset slow -b:v $VB -x265-params pass=2:log-level=error -tag:v hvc1 -c:a aac -b:a 40k -movflags +faststart queue/YYYY-MM-DD_slotN_name.mp4
+ffmpeg -y -i out/X.mp4 -vf fps=30 -c:v libx264 -preset medium -crf 18 -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart queue/YYYY-MM-DD_slotN_name.mp4
 ```
-Must be under 3.75MB. Copy the file into the session's starting folder (home directory) before uploading, since the browser upload only accepts files from there.
+About 8 to 12MB, about 30 seconds per video. Keep it under 50MB. Never go back to the low-bitrate 2-pass HEVC encode.
+Self-check for this bug: pull 3 frames from the ENCODED file, brighten them (ffmpeg -vf "format=rgb24,lutrgb=r='clip((val-5)*8,0,255)':g='clip((val-5)*8,0,255)':b='clip((val-5)*8,0,255)'") and look for dark or light rectangles in the arena that are not part of the drawing.
 
 ## 6. Upload and schedule (Buffer, since Dec 7)
 Chrome/TikTok Studio is NOT used. The run is cloud-only and cannot reach Carter's laptop. Buffer posts to TikTok for us.

@@ -66,7 +66,7 @@ Copy a config from configs/ or newpage/configs/ as the template.
 ## Hard rules (same as Sports Ball Breakout)
 - 1:10 to 1:30 long. Same speed for every ball, one-line rule on screen, everything that touches does something, nothing bounces off empty space, a sound on every contact. Bounce sounds, not melodies (sfx_marble banned).
 - NEVER: gods, idols, mythology or anything religious (Carter's faith, Dec 21). No politicians or political figures UNLESS Carter asks for that person by name and sends their picture (Dec 21: Netanyahu). Then keep it a plain battle: no political text, slogans or captions taking sides. Nothing sexual. No jokes on race or religion. No real minors.
-- Self-check 5 frames each (motion check too). Encode like RUNBOOK.md section 5 into ppc/queue/YYYY-MM-DD_slotN_name.mp4, under 3.75MB, push, confirm the raw link returns 200.
+- Self-check 5 frames each (motion check too). Encode like RUNBOOK.md section 5 (H.264 CRF 18, NOT the old 3.75MB cap; Dec 25 fix for blocky flickering arenas) into ppc/queue/YYYY-MM-DD_slotN_name.mp4, push, confirm the raw link returns 200.
 - Buffer: upload_asset with the raw link, create_post on channel 6b29af6901be4a856ca5085f, schedulingType automatic, mode customScheduled, dueAt with the Eastern offset. Confirm scheduled. Bad Gateway: check list_posts before retrying.
 - Caption: short question that starts an argument + 3 hashtags (#whowins plus 2 for the subject).
 
