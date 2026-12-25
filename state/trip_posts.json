@@ -1225,6 +1225,57 @@
     "winner": "HAALAND (random pick)",
     "buffer_id": "6b2ed42320526577bb7dcd20"
    }
+  ],
+  "2027-01-08": [
+   {
+    "slot": "10:30",
+    "file": "ppc/queue/trip/2027-01-08_s1_marvel_dc.mp4",
+    "caption": "Marvel or DC? #whowins #marvel #dc",
+    "winner": "fair run",
+    "buffer_id": "6b2ed64b3b7750b7eab340fd"
+   },
+   {
+    "slot": "12:30",
+    "file": "ppc/queue/trip/2027-01-08_s2_jim_kevin.mp4",
+    "caption": "Jim or Kevin? #whowins #theoffice #kevinmalone",
+    "winner": "fair run",
+    "buffer_id": "6b2ed64b9150bd720a65382e"
+   },
+   {
+    "slot": "3:00",
+    "file": "ppc/queue/trip/2027-01-08_s3_countries-exit_royale.mp4",
+    "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+    "winner": "ISRAEL (set)",
+    "buffer_id": "6b2ed64d3b7750b7eab34135"
+   },
+   {
+    "slot": "5:00",
+    "file": "ppc/queue/trip/2027-01-08_s4_king-of-the-circle.mp4",
+    "caption": "King of the Circle: fruit edition \ud83d\udc51\ud83c\udf49 #whowins #fruit #aifruit",
+    "winner": "fair run",
+    "buffer_id": "6b2ed64e2b0a871074f7575e"
+   },
+   {
+    "slot": "7:00",
+    "file": "ppc/queue/trip/2027-01-08_s5_supercar-royale.mp4",
+    "caption": "Supercar royale \ud83c\udfce\ufe0f Who survives? #whowins #ferrari #lamborghini",
+    "winner": "fair run",
+    "buffer_id": "6b2ed64f1190b2fe84bd30cc"
+   },
+   {
+    "slot": "9:00",
+    "file": "ppc/queue/trip/2027-01-08_s6_netanyahu_tom-holland.mp4",
+    "caption": "Netanyahu or Tom Holland? Who wins? #whowins #netanyahu #tomholland",
+    "winner": "fair run",
+    "buffer_id": "6b2ed65073b72b98a4d3a741"
+   },
+   {
+    "slot": "11:00",
+    "file": "ppc/queue/trip/2027-01-08_s7_which-jurassic-wins.mp4",
+    "caption": "Jurassic Park, Jurassic World or Marvel? #whowins #jurassicpark #marvel",
+    "winner": "fair run",
+    "buffer_id": "6b2ed6501190b2fe84bd30d0"
+   }
   ]
  }
 }
