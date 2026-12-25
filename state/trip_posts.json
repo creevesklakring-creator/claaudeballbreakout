@@ -714,5 +714,58 @@
     "buffer_id": "6b2ebcd12b0a871074ee253f"
    }
   ]
+ },
+ "ppc": {
+  "2026-12-29": [
+   {
+    "slot": "10:30",
+    "file": "ppc/queue/trip/2026-12-29_s1_mcdonalds_burger-king.mp4",
+    "caption": "McDonald's or Burger King? #whowins #mcdonalds #burgerking",
+    "winner": "fair run",
+    "buffer_id": "6b2ebe9873b72b98a4cb3ef2"
+   },
+   {
+    "slot": "12:30",
+    "file": "ppc/queue/trip/2026-12-29_s2_darth-vader_palpatine.mp4",
+    "caption": "Vader or Palpatine? #whowins #starwars #darthvader",
+    "winner": "fair run",
+    "buffer_id": "6b2ebe9a2b0a871074ef10e4"
+   },
+   {
+    "slot": "3:00",
+    "file": "ppc/queue/trip/2026-12-29_s3_countries-exit_royale.mp4",
+    "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+    "winner": "ISRAEL (set)",
+    "buffer_id": "6b2ebe9b2b0a871074ef1128"
+   },
+   {
+    "slot": "5:00",
+    "file": "ppc/queue/trip/2026-12-29_s4_king-of-the-circle.mp4",
+    "caption": "King of the Circle: The Office \ud83d\udc51 #whowins #theoffice #dwight",
+    "winner": "fair run",
+    "buffer_id": "6b2ebe9b20526577bb76597e"
+   },
+   {
+    "slot": "7:00",
+    "file": "ppc/queue/trip/2026-12-29_s5_social-app-royale.mp4",
+    "caption": "Social app royale \ud83d\udcf1 Which app survives? #whowins #tiktok #instagram",
+    "winner": "fair run",
+    "buffer_id": "6b2ebe9c20526577bb765980"
+   },
+   {
+    "slot": "9:00",
+    "file": "ppc/queue/trip/2026-12-29_s6_netanyahu_speed.mp4",
+    "caption": "Netanyahu or Speed? Who wins? #whowins #netanyahu #speed",
+    "winner": "fair run",
+    "buffer_id": "6b2ebe9c73b72b98a4cb3fee"
+   },
+   {
+    "slot": "11:00",
+    "file": "ppc/queue/trip/2026-12-29_s7_which-spider-man-wins.mp4",
+    "caption": "Which Spider-Man wins? \ud83d\udd77\ufe0f #whowins #spiderman #tomholland",
+    "winner": "fair run",
+    "buffer_id": "6b2ebe9d6a8dfd2bf7e594f8"
+   }
+  ]
  }
 }
