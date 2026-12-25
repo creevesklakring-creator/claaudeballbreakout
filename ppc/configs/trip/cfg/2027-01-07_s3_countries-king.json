@@ -16,35 +16,35 @@
    "kind": "flag",
    "code": "za",
    "name": "SOUTH AFRICA",
-   "color": "#007749",
+   "color": "#C8102E",
    "win_text": "SOUTH AFRICA WINS!"
   },
   {
    "kind": "flag",
    "code": "ng",
    "name": "NIGERIA",
-   "color": "#008751",
+   "color": "#FFFFFF",
    "win_text": "NIGERIA WINS!"
   },
   {
    "kind": "flag",
    "code": "gr",
    "name": "GREECE",
-   "color": "#0D5EAF",
+   "color": "#FFD54F",
    "win_text": "GREECE WINS!"
   },
   {
    "kind": "flag",
    "code": "pt",
    "name": "PORTUGAL",
-   "color": "#006600",
+   "color": "#43A047",
    "win_text": "PORTUGAL WINS!"
   },
   {
    "kind": "flag",
    "code": "nl",
    "name": "NETHERLANDS",
-   "color": "#FF6F00",
+   "color": "#FF7043",
    "win_text": "NETHERLANDS WINS!"
   }
  ],

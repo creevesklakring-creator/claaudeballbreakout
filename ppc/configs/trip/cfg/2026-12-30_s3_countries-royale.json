@@ -16,7 +16,7 @@
    "kind": "flag",
    "code": "gb",
    "name": "UK",
-   "color": "#012169",
+   "color": "#C8102E",
    "win_text": "UK WINS!",
    "hp": 100
   },
@@ -24,7 +24,7 @@
    "kind": "flag",
    "code": "it",
    "name": "ITALY",
-   "color": "#008C45",
+   "color": "#FFFFFF",
    "win_text": "ITALY WINS!",
    "hp": 100
   },
@@ -32,7 +32,7 @@
    "kind": "flag",
    "code": "es",
    "name": "SPAIN",
-   "color": "#AA151B",
+   "color": "#FFD54F",
    "win_text": "SPAIN WINS!",
    "hp": 100
   },
@@ -40,7 +40,7 @@
    "kind": "flag",
    "code": "ar",
    "name": "ARGENTINA",
-   "color": "#75AADB",
+   "color": "#43A047",
    "win_text": "ARGENTINA WINS!",
    "hp": 100
   },
@@ -48,7 +48,7 @@
    "kind": "flag",
    "code": "kr",
    "name": "SOUTH KOREA",
-   "color": "#FFFFFF",
+   "color": "#FF7043",
    "win_text": "SOUTH KOREA WINS!",
    "hp": 100
   }

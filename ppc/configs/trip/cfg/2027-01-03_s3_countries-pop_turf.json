@@ -21,21 +21,21 @@
    "kind": "flag",
    "code": "mx",
    "name": "MEXICO",
-   "color": "#006847",
+   "color": "#C8102E",
    "win_text": "MEXICO WINS!"
   },
   {
    "kind": "flag",
    "code": "ar",
    "name": "ARGENTINA",
-   "color": "#75AADB",
+   "color": "#FFFFFF",
    "win_text": "ARGENTINA WINS!"
   },
   {
    "kind": "flag",
    "code": "br",
    "name": "BRAZIL",
-   "color": "#2FA84F",
+   "color": "#FFD54F",
    "win_text": "BRAZIL WINS!"
   }
  ],

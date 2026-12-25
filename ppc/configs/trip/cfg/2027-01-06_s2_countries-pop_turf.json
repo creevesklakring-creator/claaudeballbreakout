@@ -22,21 +22,21 @@
    "kind": "flag",
    "code": "de",
    "name": "GERMANY",
-   "color": "#FFCE00",
+   "color": "#C8102E",
    "win_text": "GERMANY WINS!"
   },
   {
    "kind": "flag",
    "code": "it",
    "name": "ITALY",
-   "color": "#008C45",
+   "color": "#FFFFFF",
    "win_text": "ITALY WINS!"
   },
   {
    "kind": "flag",
    "code": "es",
    "name": "SPAIN",
-   "color": "#AA151B",
+   "color": "#FFD54F",
    "win_text": "SPAIN WINS!"
   }
  ],

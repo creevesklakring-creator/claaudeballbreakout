@@ -28,42 +28,42 @@
    "kind": "flag",
    "code": "br",
    "name": "BRAZIL",
-   "color": "#2FA84F",
+   "color": "#FFFFFF",
    "win_text": "BRAZIL WINS!"
   },
   {
    "kind": "flag",
    "code": "fr",
    "name": "FRANCE",
-   "color": "#1E3FAF",
+   "color": "#FFD54F",
    "win_text": "FRANCE WINS!"
   },
   {
    "kind": "flag",
    "code": "de",
    "name": "GERMANY",
-   "color": "#FFCE00",
+   "color": "#43A047",
    "win_text": "GERMANY WINS!"
   },
   {
    "kind": "flag",
    "code": "jp",
    "name": "JAPAN",
-   "color": "#FFFFFF",
+   "color": "#FF7043",
    "win_text": "JAPAN WINS!"
   },
   {
    "kind": "flag",
    "code": "mx",
    "name": "MEXICO",
-   "color": "#006847",
+   "color": "#AB47BC",
    "win_text": "MEXICO WINS!"
   },
   {
    "kind": "flag",
    "code": "ca",
    "name": "CANADA",
-   "color": "#E8112D",
+   "color": "#8D6E63",
    "win_text": "CANADA WINS!"
   }
  ]

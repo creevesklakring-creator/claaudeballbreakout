@@ -16,7 +16,7 @@
    "kind": "flag",
    "code": "se",
    "name": "SWEDEN",
-   "color": "#FECC00",
+   "color": "#C8102E",
    "win_text": "SWEDEN WINS!",
    "hp": 100
   },
@@ -24,7 +24,7 @@
    "kind": "flag",
    "code": "no",
    "name": "NORWAY",
-   "color": "#BA0C2F",
+   "color": "#FFFFFF",
    "win_text": "NORWAY WINS!",
    "hp": 100
   },
@@ -32,7 +32,7 @@
    "kind": "flag",
    "code": "ie",
    "name": "IRELAND",
-   "color": "#169B62",
+   "color": "#FFD54F",
    "win_text": "IRELAND WINS!",
    "hp": 100
   },
@@ -40,7 +40,7 @@
    "kind": "flag",
    "code": "nl",
    "name": "NETHERLANDS",
-   "color": "#FF6F00",
+   "color": "#43A047",
    "win_text": "NETHERLANDS WINS!",
    "hp": 100
   },
@@ -48,7 +48,7 @@
    "kind": "flag",
    "code": "de",
    "name": "GERMANY",
-   "color": "#FFCE00",
+   "color": "#FF7043",
    "win_text": "GERMANY WINS!",
    "hp": 100
   }

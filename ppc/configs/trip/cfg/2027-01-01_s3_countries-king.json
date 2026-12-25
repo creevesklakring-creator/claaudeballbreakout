@@ -17,7 +17,7 @@
    "kind": "flag",
    "code": "br",
    "name": "BRAZIL",
-   "color": "#2FA84F",
+   "color": "#C8102E",
    "win_text": "BRAZIL WINS!"
   },
   {
@@ -31,21 +31,21 @@
    "kind": "flag",
    "code": "au",
    "name": "AUSTRALIA",
-   "color": "#00843D",
+   "color": "#FFD54F",
    "win_text": "AUSTRALIA WINS!"
   },
   {
    "kind": "flag",
    "code": "ca",
    "name": "CANADA",
-   "color": "#E8112D",
+   "color": "#43A047",
    "win_text": "CANADA WINS!"
   },
   {
    "kind": "flag",
    "code": "de",
    "name": "GERMANY",
-   "color": "#FFCE00",
+   "color": "#FF7043",
    "win_text": "GERMANY WINS!"
   }
  ],

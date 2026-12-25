@@ -28,14 +28,14 @@
    "kind": "flag",
    "code": "gb",
    "name": "UK",
-   "color": "#012169",
+   "color": "#FFFFFF",
    "win_text": "UK WINS!"
   },
   {
    "kind": "flag",
    "code": "fr",
    "name": "FRANCE",
-   "color": "#1E3FAF",
+   "color": "#FFD54F",
    "win_text": "FRANCE WINS!"
   }
  ],

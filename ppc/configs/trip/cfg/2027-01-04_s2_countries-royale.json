@@ -16,7 +16,7 @@
    "kind": "flag",
    "code": "in",
    "name": "INDIA",
-   "color": "#FF9933",
+   "color": "#C8102E",
    "win_text": "INDIA WINS!",
    "hp": 100
   },
@@ -32,7 +32,7 @@
    "kind": "flag",
    "code": "jp",
    "name": "JAPAN",
-   "color": "#FFFFFF",
+   "color": "#FFD54F",
    "win_text": "JAPAN WINS!",
    "hp": 100
   },
@@ -40,7 +40,7 @@
    "kind": "flag",
    "code": "au",
    "name": "AUSTRALIA",
-   "color": "#00843D",
+   "color": "#43A047",
    "win_text": "AUSTRALIA WINS!",
    "hp": 100
   },
@@ -48,7 +48,7 @@
    "kind": "flag",
    "code": "ng",
    "name": "NIGERIA",
-   "color": "#008751",
+   "color": "#FF7043",
    "win_text": "NIGERIA WINS!",
    "hp": 100
   }
