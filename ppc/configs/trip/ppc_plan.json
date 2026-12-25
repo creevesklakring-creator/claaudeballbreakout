@@ -862,7 +862,7 @@
   "cmd": "python3 newpage/ppc.py paint_war",
   "cfg": "ppc/configs/trip/cfg/2027-01-07_s6_netanyahu_mbappe.json",
   "caption": "Netanyahu or Mbappe? Who wins? #whowins #netanyahu #mbappe",
-  "winner": "MBAPPE (random pick)",
+  "winner": "NETANYAHU (set)",
   "file": "ppc/queue/trip/2027-01-07_s6_netanyahu_mbappe.mp4",
   "tags": [
    "netanyahu"
@@ -1038,7 +1038,7 @@
   "cmd": "python3 newpage/ppc.py ring_break",
   "cfg": "ppc/configs/trip/cfg/2027-01-09_s6_netanyahu_vini-jr.json",
   "caption": "Netanyahu or Vini Jr? Who wins? #whowins #netanyahu #vinijr",
-  "winner": "VINI JR (random pick)",
+  "winner": "NETANYAHU (set)",
   "file": "ppc/queue/trip/2027-01-09_s6_netanyahu_vini-jr.mp4",
   "tags": [
    "netanyahu"

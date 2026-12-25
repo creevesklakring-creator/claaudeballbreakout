@@ -6,7 +6,7 @@
  "end_line": "NETANYAHU OR VINI JR? COMMENT IT",
  "bg": "plain",
  "seed": 78200,
- "winner": "right",
+ "winner": "left",
  "left": {
   "kind": "face",
   "img": "library/pop/netanyahu.png",
