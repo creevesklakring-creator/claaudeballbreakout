@@ -1378,6 +1378,57 @@
     "winner": "fair run",
     "buffer_id": "6b2edb063b7750b7eab52a36"
    }
+  ],
+  "2027-01-11": [
+   {
+    "slot": "10:30",
+    "file": "ppc/queue/trip/2027-01-11_s1_real-madrid_barcelona.mp4",
+    "caption": "Real Madrid or Barcelona? #whowins #realmadrid #barcelona",
+    "winner": "BARCELONA (random pick)",
+    "buffer_id": "6b2edc8673b72b98a4d5f2bf"
+   },
+   {
+    "slot": "12:30",
+    "file": "ppc/queue/trip/2027-01-11_s2_buzz_nemo.mp4",
+    "caption": "Buzz or Nemo? #whowins #pixar #toystory",
+    "winner": "fair run",
+    "buffer_id": "6b2edc8720526577bb80a40f"
+   },
+   {
+    "slot": "3:00",
+    "file": "ppc/queue/trip/2027-01-11_s3_countries-exit_royale.mp4",
+    "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+    "winner": "SPAIN (set)",
+    "buffer_id": "6b2edc8720526577bb80a410"
+   },
+   {
+    "slot": "5:00",
+    "file": "ppc/queue/trip/2027-01-11_s4_office-hot-potato.mp4",
+    "caption": "Office hot potato \ud83d\udca3 Who survives? #whowins #theoffice #michaelscott",
+    "winner": "fair run",
+    "buffer_id": "6b2edc886a8dfd2bf7efbab2"
+   },
+   {
+    "slot": "7:00",
+    "file": "ppc/queue/trip/2027-01-11_s5_which-streaming-site-w.mp4",
+    "caption": "Twitch, Kick or YouTube? \ud83c\udfa5 #whowins #twitch #kick",
+    "winner": "fair run",
+    "buffer_id": "6b2edc881190b2fe84bf7e85"
+   },
+   {
+    "slot": "9:00",
+    "file": "ppc/queue/trip/2027-01-11_s6_netanyahu_andrew-garfield.mp4",
+    "caption": "Netanyahu or Andrew Garfield? Who wins? #whowins #netanyahu #andrewgarfield",
+    "winner": "NETANYAHU (random pick)",
+    "buffer_id": "6b2edc886a8dfd2bf7efbab4"
+   },
+   {
+    "slot": "11:00",
+    "file": "ppc/queue/trip/2027-01-11_s7_which-fruit-survives.mp4",
+    "caption": "Which fruit survives? \ud83c\udf52 #whowins #fruit #aifruit",
+    "winner": "BANANA (random pick)",
+    "buffer_id": "6b2edc892b0a871074f9b941"
+   }
   ]
  }
 }
