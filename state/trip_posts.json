@@ -766,6 +766,57 @@
     "winner": "fair run",
     "buffer_id": "6b2ebe9d6a8dfd2bf7e594f8"
    }
+  ],
+  "2026-12-30": [
+   {
+    "slot": "10:30",
+    "file": "ppc/queue/trip/2026-12-30_s1_nike_adidas.mp4",
+    "caption": "Nike or Adidas? #whowins #nike #adidas",
+    "winner": "NIKE (random pick)",
+    "buffer_id": "6b2ec0a66a8dfd2bf7e64475"
+   },
+   {
+    "slot": "12:30",
+    "file": "ppc/queue/trip/2026-12-30_s2_dwight_michael.mp4",
+    "caption": "Dwight or Michael? #whowins #theoffice #dwightschrute",
+    "winner": "fair run",
+    "buffer_id": "6b2ec0a91190b2fe84b6238e"
+   },
+   {
+    "slot": "3:00",
+    "file": "ppc/queue/trip/2026-12-30_s3_countries-royale.mp4",
+    "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+    "winner": "ISRAEL (set)",
+    "buffer_id": "6b2ec0a9b153ef714d49dbd4"
+   },
+   {
+    "slot": "5:00",
+    "file": "ppc/queue/trip/2026-12-30_s4_spider-man-hot-potato.mp4",
+    "caption": "Spider-Man hot potato \ud83d\udca3 Which one survives? #whowins #spiderman #tomholland",
+    "winner": "fair run",
+    "buffer_id": "6b2ec0aa3b7750b7eaac2d18"
+   },
+   {
+    "slot": "7:00",
+    "file": "ppc/queue/trip/2026-12-30_s5_which-car-brand-surviv.mp4",
+    "caption": "Which car brand survives? \ud83d\ude97 #whowins #cars #tesla",
+    "winner": "AUDI (random pick)",
+    "buffer_id": "6b2ec0ad6a8dfd2bf7e644ae"
+   },
+   {
+    "slot": "9:00",
+    "file": "ppc/queue/trip/2026-12-30_s6_netanyahu_drake.mp4",
+    "caption": "Netanyahu or Drake? Who wins? #whowins #netanyahu #drake",
+    "winner": "NETANYAHU (random pick)",
+    "buffer_id": "6b2ec0ae9150bd720a5dac2e"
+   },
+   {
+    "slot": "11:00",
+    "file": "ppc/queue/trip/2026-12-30_s7_which-villain-survives.mp4",
+    "caption": "Which villain survives? \ud83d\ude08 #whowins #starwars #doctordoom",
+    "winner": "MAUL (random pick)",
+    "buffer_id": "6b2ec0af6a8dfd2bf7e648d2"
+   }
   ]
  }
 }
