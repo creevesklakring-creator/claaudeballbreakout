@@ -58,5 +58,5 @@ def mix(ev,dur,out):
     for t,k,v in ev:
         x=S[k];i=int(t*SR);b[i:i+len(x)]+=x[:max(0,len(b)-i)]*v
     b=b[:int(dur*SR)];b=np.tanh(b*.8);b*=.85/max(.01,np.abs(b).max())
-    b[-int(.3*SR):]*=np.linspace(1,0,int(.3*SR))
+    n=min(len(b),int(.3*SR)); b[len(b)-n:]*=np.linspace(1,0,n)
     w=wave.open(out,'wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((b*32767).astype(np.int16).tobytes());w.close()
