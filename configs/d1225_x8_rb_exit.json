@@ -5,7 +5,7 @@
  "rules": "GO THROUGH THE EXIT AND YOU'RE OUT | LAST ONE INSIDE WINS",
  "end_line": "WHO'S THE BEST RB? COMMENT IT",
  "bg": "field",
- "seed": 25800,
+ "seed": 26300,
  "tries": 800,
  "ring_color": "#E8A317",
  "teams": [
@@ -39,8 +39,7 @@
    "img": "library/nfl/players/lv_ashton-jeanty.png",
    "color": "#FFFFFF",
    "logo_bg": "library/nfl/logos/lv.png",
-   "win_text": "JEANTY WINS!",
-   "winner": true
+   "win_text": "JEANTY WINS!"
   },
   {
    "kind": "player",
@@ -56,7 +55,8 @@
    "img": "library/nfl/players/atl_bijan-robinson.png",
    "color": "#FFFFFF",
    "logo_bg": "library/nfl/logos/atl.png",
-   "win_text": "BIJAN WINS!"
+   "win_text": "BIJAN WINS!",
+   "winner": true
   }
  ]
 }
