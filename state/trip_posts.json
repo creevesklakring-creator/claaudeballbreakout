@@ -152,6 +152,57 @@
     "winner": "fair run",
     "buffer_id": "6b2e9dfa1190b2fe84a95e90"
    }
+  ],
+  "2027-01-01": [
+   {
+    "slot": "10:00",
+    "file": "queue/trip/2027-01-01_s1_texas_wake-forest.mp4",
+    "caption": "Texas or Wake Forest in the Rose Bowl? #cfb #texas #rosebowl",
+    "winner": "TEXAS",
+    "buffer_id": "6b2ea0789150bd720a523369"
+   },
+   {
+    "slot": "12:00",
+    "file": "queue/trip/2027-01-01_s2_henry_taylor.mp4",
+    "caption": "Henry or Jonathan Taylor? Who's the better RB? #nfl #ravens #colts",
+    "winner": "fair run",
+    "buffer_id": "6b2ea07920526577bb6b24b6"
+   },
+   {
+    "slot": "2:30",
+    "file": "queue/trip/2027-01-01_s3_saints_falcons.mp4",
+    "caption": "Saints @ Falcons Sunday. Who wins? #nfl #falcons #saints",
+    "winner": "SAINTS (CHOKE: FALCONS blow the lead)",
+    "buffer_id": "6b2ea079b153ef714d3dcb74"
+   },
+   {
+    "slot": "4:30",
+    "file": "queue/trip/2027-01-01_s4_te-hot-potato.mp4",
+    "caption": "TE hot potato \ud83d\udca3 Which tight end survives? #nfl #tightend #nflfootball",
+    "winner": "fair run",
+    "buffer_id": "6b2ea07a1190b2fe84aa2bca"
+   },
+   {
+    "slot": "6:30",
+    "file": "queue/trip/2027-01-01_s5_wemby_chet.mp4",
+    "caption": "Wemby or Chet? Who's better? #nba #wembanyama #chetholmgren",
+    "winner": "fair run",
+    "buffer_id": "6b2ea07a3b7750b7eaa0d84f"
+   },
+   {
+    "slot": "8:30",
+    "file": "queue/trip/2027-01-01_s6_steelers_titans.mp4",
+    "caption": "Steelers @ Titans Sunday. Who wins? #nfl #steelers #titans",
+    "winner": "STEELERS",
+    "buffer_id": "6b2ea07a6a8dfd2bf7da305f"
+   },
+   {
+    "slot": "10:30",
+    "file": "queue/trip/2027-01-01_s7_goff_love.mp4",
+    "caption": "Goff or Love? Who's the better QB? #nfl #lions #packers",
+    "winner": "fair run",
+    "buffer_id": "6b2ea07bb153ef714d3dcb77"
+   }
   ]
  }
 }
