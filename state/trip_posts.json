@@ -1430,5 +1430,135 @@
     "buffer_id": "6b2edc892b0a871074f9b941"
    }
   ]
+ },
+ "stats": {
+  "2026-12-29": [
+   {
+    "slot": "12:00",
+    "topic": "nfl_shutouts",
+    "id": "6b2ee3079150bd720a69d389"
+   },
+   {
+    "slot": "7:30",
+    "topic": "richest_food",
+    "id": "6b2ee3079150bd720a69d38a"
+   }
+  ],
+  "2026-12-30": [
+   {
+    "slot": "12:00",
+    "topic": "hot100_no1_songs",
+    "id": "6b2ee30820526577bb82e822"
+   },
+   {
+    "slot": "7:30",
+    "topic": "oil_production",
+    "id": "6b2ee308b240e18b87ac1643"
+   }
+  ],
+  "2026-12-31": [
+   {
+    "slot": "12:00",
+    "topic": "nfl_40_point_games",
+    "id": "6b2ee3099150bd720a69d3f7"
+   },
+   {
+    "slot": "7:30",
+    "topic": "richest_energy",
+    "id": "6b2ee3093b7750b7eab79ea4"
+   }
+  ],
+  "2027-01-01": [
+   {
+    "slot": "12:00",
+    "topic": "b200_no1_weeks",
+    "id": "6b2ee30a73b72b98a4d84f09"
+   },
+   {
+    "slot": "7:30",
+    "topic": "gas_production",
+    "id": "6b2ee30a2b0a871074fc21d3"
+   }
+  ],
+  "2027-01-02": [
+   {
+    "slot": "12:00",
+    "topic": "nfl_playoff_points",
+    "id": "6b2ee30a73b72b98a4d84f0a"
+   },
+   {
+    "slot": "7:30",
+    "topic": "richest_sports",
+    "id": "6b2ee30b2b0a871074fc21f2"
+   }
+  ],
+  "2027-01-03": [
+   {
+    "slot": "12:00",
+    "topic": "b200_no1_albums",
+    "id": "6b2ee31f20526577bb82f468"
+   },
+   {
+    "slot": "7:30",
+    "topic": "coal_production",
+    "id": "6b2ee31f3b7750b7eab7a918"
+   }
+  ],
+  "2027-01-04": [
+   {
+    "slot": "7:30",
+    "topic": "nfl_monday_wins",
+    "id": "6b2ee31fb240e18b87ac1fc2"
+   }
+  ],
+  "2027-01-05": [
+   {
+    "slot": "7:30",
+    "topic": "richest_mining",
+    "id": "6b2ee3209150bd720a69dd5a"
+   }
+  ],
+  "2027-01-06": [
+   {
+    "slot": "7:30",
+    "topic": "fossil_power",
+    "id": "6b2ee320b240e18b87ac1fc4"
+   }
+  ],
+  "2027-01-07": [
+   {
+    "slot": "7:30",
+    "topic": "nfl_thursday_wins",
+    "id": "6b2ee321b240e18b87ac1fc5"
+   }
+  ],
+  "2027-01-08": [
+   {
+    "slot": "7:30",
+    "topic": "richest_diversified",
+    "id": "6b2ee321b240e18b87ac1fc7"
+   }
+  ],
+  "2027-01-09": [
+   {
+    "slot": "7:30",
+    "topic": "co2_all_time",
+    "id": "6b2ee3212b0a871074fc28cb"
+   }
+  ],
+  "2027-01-10": [
+   {
+    "slot": "7:30",
+    "topic": "richest_healthcare",
+    "id": "6b2ee3229150bd720a69df19"
+   }
+  ],
+  "2027-01-11": [
+   {
+    "slot": "7:30",
+    "topic": "richest_manufacturing",
+    "id": "6b2ee3226a8dfd2bf7f1f28b"
+   }
+  ]
  }
 }
