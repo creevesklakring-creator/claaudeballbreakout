@@ -817,6 +817,57 @@
     "winner": "MAUL (random pick)",
     "buffer_id": "6b2ec0af6a8dfd2bf7e648d2"
    }
+  ],
+  "2026-12-31": [
+   {
+    "slot": "10:30",
+    "file": "ppc/queue/trip/2026-12-31_s1_ferrari_lamborghini.mp4",
+    "caption": "Ferrari or Lamborghini? #whowins #ferrari #lamborghini",
+    "winner": "fair run",
+    "buffer_id": "6b2ec56d73b72b98a4cdc7cf"
+   },
+   {
+    "slot": "12:30",
+    "file": "ppc/queue/trip/2026-12-31_s2_spongebob_plankton.mp4",
+    "caption": "SpongeBob or Plankton? #whowins #spongebob #plankton",
+    "winner": "fair run",
+    "buffer_id": "6b2ec56d9150bd720a5f6013"
+   },
+   {
+    "slot": "3:00",
+    "file": "ppc/queue/trip/2026-12-31_s3_countries-pop_turf.mp4",
+    "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+    "winner": "fair run",
+    "buffer_id": "6b2ec56e73b72b98a4cdc82a"
+   },
+   {
+    "slot": "5:00",
+    "file": "ppc/queue/trip/2026-12-31_s4_king-of-the-circle.mp4",
+    "caption": "King of the Circle: Hogwarts \ud83d\udc51 #whowins #harrypotter #hogwarts",
+    "winner": "fair run",
+    "buffer_id": "6b2ec56e73b72b98a4cdc85c"
+   },
+   {
+    "slot": "7:00",
+    "file": "ppc/queue/trip/2026-12-31_s5_which-streaming-app-wi.mp4",
+    "caption": "Which streaming app wins? \ud83d\udcfa #whowins #netflix #hbomax",
+    "winner": "fair run",
+    "buffer_id": "6b2ec56f6a8dfd2bf7e7d546"
+   },
+   {
+    "slot": "9:00",
+    "file": "ppc/queue/trip/2026-12-31_s6_netanyahu_kendrick.mp4",
+    "caption": "Netanyahu or Kendrick? Who wins? #whowins #netanyahu #kendrick",
+    "winner": "fair run",
+    "buffer_id": "6b2ec56f6a8dfd2bf7e7d547"
+   },
+   {
+    "slot": "11:00",
+    "file": "ppc/queue/trip/2026-12-31_s7_fruit-royale.mp4",
+    "caption": "Fruit royale \ud83c\udf53 Which fruit survives? #whowins #fruit #aifruit",
+    "winner": "fair run",
+    "buffer_id": "6b2ec56f1190b2fe84b7c965"
+   }
   ]
  }
 }
