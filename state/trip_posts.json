@@ -868,6 +868,57 @@
     "winner": "fair run",
     "buffer_id": "6b2ec56f1190b2fe84b7c965"
    }
+  ],
+  "2027-01-01": [
+   {
+    "slot": "10:30",
+    "file": "ppc/queue/trip/2027-01-01_s1_netflix_youtube.mp4",
+    "caption": "Netflix or YouTube? #whowins #netflix #youtube",
+    "winner": "YOUTUBE (random pick)",
+    "buffer_id": "6b2ec791b153ef714d4c45c8"
+   },
+   {
+    "slot": "12:30",
+    "file": "ppc/queue/trip/2027-01-01_s2_tobey_andrew.mp4",
+    "caption": "Tobey or Andrew? Best Spider-Man? #whowins #spiderman #tobeymaguire",
+    "winner": "fair run",
+    "buffer_id": "6b2ec79273b72b98a4ce8029"
+   },
+   {
+    "slot": "3:00",
+    "file": "ppc/queue/trip/2027-01-01_s3_countries-king.mp4",
+    "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+    "winner": "ISRAEL (set)",
+    "buffer_id": "6b2ec793b153ef714d4c4d4b"
+   },
+   {
+    "slot": "5:00",
+    "file": "ppc/queue/trip/2027-01-01_s4_fruit-hot-potato.mp4",
+    "caption": "Fruit hot potato \ud83d\udca3\ud83c\udf4e Which fruit survives? #whowins #fruit #aifruit",
+    "winner": "fair run",
+    "buffer_id": "6b2ec79373b72b98a4ce802a"
+   },
+   {
+    "slot": "7:00",
+    "file": "ppc/queue/trip/2027-01-01_s5_gaming-royale.mp4",
+    "caption": "Gaming royale \ud83c\udfae Who survives? #whowins #gaming #playstation",
+    "winner": "fair run",
+    "buffer_id": "6b2ec7941190b2fe84b85dd6"
+   },
+   {
+    "slot": "9:00",
+    "file": "ppc/queue/trip/2027-01-01_s6_netanyahu_bad-bunny.mp4",
+    "caption": "Netanyahu or Bad Bunny? Who wins? #whowins #netanyahu #badbunny",
+    "winner": "NETANYAHU (random pick)",
+    "buffer_id": "6b2ec794b153ef714d4c4d89"
+   },
+   {
+    "slot": "11:00",
+    "file": "ppc/queue/trip/2027-01-01_s7_which-streamer-wins.mp4",
+    "caption": "MrBeast, Speed or Kai? Who wins? #whowins #mrbeast #kaicenat",
+    "winner": "fair run",
+    "buffer_id": "6b2ec7953b7750b7eaae9f21"
+   }
   ]
  }
 }
