@@ -2396,6 +2396,154 @@
      "6b2d51779b795f9a8db20789"
     ]
    ]
+  },
+  "2026-12-25": {
+   "done_by": "main session from 9:51 AM ET (Carter: run it now, no Blender, no HF)",
+   "sbb": [
+    {
+     "slot": "10:30",
+     "matchup": "jokic_curry",
+     "format": "turf",
+     "winner": "JOKIC fair",
+     "buffer_id": "6b2e85da20526577bb621a40"
+    },
+    {
+     "slot": "10:45",
+     "matchup": "gibbs_taylor",
+     "format": "push",
+     "winner": "GIBBS fair",
+     "buffer_id": "6b2e89ac9150bd720a4a817f"
+    },
+    {
+     "slot": "11:30",
+     "matchup": "sas_nyk",
+     "format": "sword",
+     "winner": "KNICKS -1.5",
+     "buffer_id": "6b2e87cfb153ef714d350bed"
+    },
+    {
+     "slot": "1:00",
+     "matchup": "ari_no",
+     "format": "goalgap",
+     "winner": "SAINTS -6.5",
+     "buffer_id": "6b2e85da3b7750b7ea973b13"
+    },
+    {
+     "slot": "2:30",
+     "matchup": "jsn_nabers",
+     "format": "turf",
+     "winner": "NABERS fair",
+     "buffer_id": "6b2e87cf1190b2fe84a18daa"
+    },
+    {
+     "slot": "4:00",
+     "matchup": "nfl_xmas_hotpotato",
+     "format": "hotpotato",
+     "winner": "BEARS fair",
+     "buffer_id": "6b2e87d01190b2fe84a18dac"
+    },
+    {
+     "slot": "5:30",
+     "matchup": "ten_lv",
+     "format": "push",
+     "winner": "RAIDERS -2.5",
+     "buffer_id": "6b2e89ab1190b2fe84a21947"
+    },
+    {
+     "slot": "7:00",
+     "matchup": "stafford_darnold",
+     "format": "sword",
+     "winner": "DARNOLD Seahawks -3.5",
+     "buffer_id": "6b2e87d06a8dfd2bf7d19a42"
+    },
+    {
+     "slot": "8:15",
+     "matchup": "rb_exit",
+     "format": "exit",
+     "winner": "JEANTY random",
+     "buffer_id": "6b2e89acb153ef714d359f52"
+    },
+    {
+     "slot": "9:30",
+     "matchup": "lebron_kd",
+     "format": "turf",
+     "winner": "LEBRON fair",
+     "buffer_id": "6b2e87d13b7750b7ea97e858"
+    }
+   ],
+   "ppc": [
+    {
+     "slot": "10:45",
+     "matchup": "shopping",
+     "format": "turf4",
+     "winner": "EBAY fair",
+     "buffer_id": "6b2e89ad20526577bb636cc9"
+    },
+    {
+     "slot": "11:45",
+     "matchup": "speed_kai",
+     "format": "turf",
+     "winner": "KAI fair",
+     "buffer_id": "6b2e8bc573b72b98a4b8d720"
+    },
+    {
+     "slot": "1:15",
+     "matchup": "countries_exit",
+     "format": "exit",
+     "winner": "ISRAEL required",
+     "buffer_id": "6b2e8bc673b72b98a4b8d758"
+    },
+    {
+     "slot": "2:45",
+     "matchup": "maul_dooku",
+     "format": "sword",
+     "winner": "DOOKU fair",
+     "buffer_id": "6b2e8bc6b153ef714d3646a2"
+    },
+    {
+     "slot": "4:15",
+     "matchup": "soccer_king",
+     "format": "KOTC(new)",
+     "winner": "VINI fair",
+     "buffer_id": "6b2e89ad9150bd720a4a81b9"
+    },
+    {
+     "slot": "5:45",
+     "matchup": "sneaker_royale",
+     "format": "royale",
+     "winner": "PUMA fair",
+     "buffer_id": "6b2e8bc76a8dfd2bf7d2ddfc"
+    },
+    {
+     "slot": "7:15",
+     "matchup": "netanyahu_mrbeast",
+     "format": "paint",
+     "winner": "MRBEAST random",
+     "buffer_id": "6b2e8bc79150bd720a4b0eda"
+    },
+    {
+     "slot": "8:30",
+     "matchup": "ps_xbox",
+     "format": "turf",
+     "winner": "PLAYSTATION fair",
+     "buffer_id": "6b2e8ce32b0a871074dca8ce"
+    },
+    {
+     "slot": "9:45",
+     "matchup": "badbunny_kendrick",
+     "format": "push",
+     "winner": "KENDRICK fair",
+     "buffer_id": "6b2e8bc873b72b98a4b8d759"
+    },
+    {
+     "slot": "11:00",
+     "matchup": "pixar_turf4",
+     "format": "turf4",
+     "winner": "MIKE fair",
+     "buffer_id": "6b2e8ce43b7750b7ea9998ff"
+    }
+   ],
+   "notes": "10:00 SBB slot moved to 10:30, PPC 10:15 to 10:45 (run started late). Christmas NFL games all used Dec 23-24, so weekend games ARI@NO, TEN@LV plus player debates. No choke today (Dec 24 had one). Paint war hidden brush bias removed; PPC exit royale/paint war floor now violet."
   }
  },
  "queued_posts": [],
@@ -2848,6 +2996,96 @@
    "matchup": "Apple vs Samsung",
    "winner": "SAMSUNG, fair",
    "buffer_id": "6b2d51779b795f9a8db20789",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "10:45",
+   "format": "turf4",
+   "matchup": "shopping",
+   "winner": "EBAY fair",
+   "buffer_id": "6b2e89ad20526577bb636cc9",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "4:15",
+   "format": "KOTC(new)",
+   "matchup": "soccer_king",
+   "winner": "VINI fair",
+   "buffer_id": "6b2e89ad9150bd720a4a81b9",
+   "experiment": true
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "11:45",
+   "format": "turf",
+   "matchup": "speed_kai",
+   "winner": "KAI fair",
+   "buffer_id": "6b2e8bc573b72b98a4b8d720",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "1:15",
+   "format": "exit",
+   "matchup": "countries_exit",
+   "winner": "ISRAEL required",
+   "buffer_id": "6b2e8bc673b72b98a4b8d758",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "2:45",
+   "format": "sword",
+   "matchup": "maul_dooku",
+   "winner": "DOOKU fair",
+   "buffer_id": "6b2e8bc6b153ef714d3646a2",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "5:45",
+   "format": "royale",
+   "matchup": "sneaker_royale",
+   "winner": "PUMA fair",
+   "buffer_id": "6b2e8bc76a8dfd2bf7d2ddfc",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "7:15",
+   "format": "paint",
+   "matchup": "netanyahu_mrbeast",
+   "winner": "MRBEAST random",
+   "buffer_id": "6b2e8bc79150bd720a4b0eda",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "9:45",
+   "format": "push",
+   "matchup": "badbunny_kendrick",
+   "winner": "KENDRICK fair",
+   "buffer_id": "6b2e8bc873b72b98a4b8d759",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "8:30",
+   "format": "turf",
+   "matchup": "ps_xbox",
+   "winner": "PLAYSTATION fair",
+   "buffer_id": "6b2e8ce32b0a871074dca8ce",
+   "experiment": false
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "11:00",
+   "format": "turf4",
+   "matchup": "pixar_turf4",
+   "winner": "MIKE fair",
+   "buffer_id": "6b2e8ce43b7750b7ea9998ff",
    "experiment": false
   }
  ]

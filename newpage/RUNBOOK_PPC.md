@@ -55,6 +55,9 @@ turf (2 balls), turf4 / pop_turf (3 to 4 balls), strings (String Steal, newpage/
 Copy a config from configs/ or newpage/configs/ as the template.
 - `python3 newpage/hot_potato.py config.json out.mp4` (built Dec 21): HOT POTATO v2 (rebuilt after Carter said v1 was terrible): glowing holder with a burning fuse ring, the bomb visibly flies on each pass, explosion with flash, shake and debris, then a new bomb rolls in from the middle. 4 to 10 faces. Fuse auto-scales so it lasts about 75s. Example: ppc/configs/test_hotpotato_office.json.
 
+- `python3 newpage/king_circle.py config.json out.mp4` (NEW Dec 25, experiment): KING OF THE CIRCLE. Alone in the gold circle = your clock runs, two or more inside = CONTESTED, most time at 0:00 wins. 4 to 8 balls, 76s. Example ppc/configs/d1225_5_soccer_king.json. Judge it after 3 posts.
+- exit_royale and paint_war with "bg": "plain" now draw a dark violet floor (Dec 25), not grass.
+
 ## ONE new format a day, the rest proven (Carter, Dec 21: "just do one new format per day, the rest proven SBB stuff")
 - Exactly ONE of the 10 is a new format (the 4:15 PM slot): build it in newpage/NAME.py in the hot_potato.py style (same speed for all, one-line rule, everything that touches does something, visible timer, 70 to 90s), test it, look at 5 frames. Hot Potato counts as proven only after it beats the page median.
 - The other 9 use formats that already work on Sports Ball Breakout: turf, turf4 / pop_turf, sword duel and sword royale (no real people), circle royale, String Steal, exit royale, ring escape, paint war.
