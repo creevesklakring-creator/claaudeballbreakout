@@ -1276,6 +1276,57 @@
     "winner": "fair run",
     "buffer_id": "6b2ed6501190b2fe84bd30d0"
    }
+  ],
+  "2027-01-09": [
+   {
+    "slot": "10:30",
+    "file": "ppc/queue/trip/2027-01-09_s1_toyota_honda.mp4",
+    "caption": "Toyota or Honda? #whowins #toyota #honda",
+    "winner": "HONDA (random pick)",
+    "buffer_id": "6b2ed8cab240e18b87a86033"
+   },
+   {
+    "slot": "12:30",
+    "file": "ppc/queue/trip/2027-01-09_s2_messi_yamal.mp4",
+    "caption": "Messi or Yamal? #whowins #messi #lamineyamal",
+    "winner": "fair run",
+    "buffer_id": "6b2ed8ca20526577bb7f0b05"
+   },
+   {
+    "slot": "3:00",
+    "file": "ppc/queue/trip/2027-01-09_s3_countries-pop_turf.mp4",
+    "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+    "winner": "fair run",
+    "buffer_id": "6b2ed8ca73b72b98a4d477c1"
+   },
+   {
+    "slot": "5:00",
+    "file": "ppc/queue/trip/2027-01-09_s4_hogwarts-hot-potato.mp4",
+    "caption": "Hogwarts hot potato \ud83d\udca3 Who survives? #whowins #harrypotter #hogwarts",
+    "winner": "fair run",
+    "buffer_id": "6b2ed8cb73b72b98a4d477c2"
+   },
+   {
+    "slot": "7:00",
+    "file": "ppc/queue/trip/2027-01-09_s5_which-ride-app-wins.mp4",
+    "caption": "Which app wins? \ud83d\ude97\ud83c\udf54 #whowins #uber #doordash",
+    "winner": "fair run",
+    "buffer_id": "6b2ed8cb3b7750b7eab40f8e"
+   },
+   {
+    "slot": "9:00",
+    "file": "ppc/queue/trip/2027-01-09_s6_netanyahu_vini-jr.mp4",
+    "caption": "Netanyahu or Vini Jr? Who wins? #whowins #netanyahu #vinijr",
+    "winner": "NETANYAHU (set)",
+    "buffer_id": "6b2ed8cc20526577bb7f0b06"
+   },
+   {
+    "slot": "11:00",
+    "file": "ppc/queue/trip/2027-01-09_s7_pixar-royale.mp4",
+    "caption": "Pixar royale \u2694\ufe0f Who survives? #whowins #pixar #toystory",
+    "winner": "fair run",
+    "buffer_id": "6b2ed8cc3b7750b7eab41303"
+   }
   ]
  }
 }
