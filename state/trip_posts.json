@@ -356,6 +356,108 @@
     "winner": "fair run",
     "buffer_id": "6b2eaa1d9150bd720a55b3dc"
    }
+  ],
+  "2027-01-05": [
+   {
+    "slot": "10:00",
+    "file": "queue/trip/2027-01-05_s1_giannis_kd.mp4",
+    "caption": "Giannis or KD? Who's better? #nba #giannis #kevindurant",
+    "winner": "fair run",
+    "buffer_id": "6b2eae9e6a8dfd2bf7df28d3"
+   },
+   {
+    "slot": "12:00",
+    "file": "queue/trip/2027-01-05_s2_london_egbuka.mp4",
+    "caption": "Drake London or Egbuka? Who's the better WR? #nfl #falcons #buccaneers",
+    "winner": "fair run",
+    "buffer_id": "6b2eae9f20526577bb700bfb"
+   },
+   {
+    "slot": "2:30",
+    "file": "queue/trip/2027-01-05_s3_skattebo_bucky.mp4",
+    "caption": "Skattebo or Bucky Irving? Who's the better RB? #nfl #giants #buccaneers",
+    "winner": "fair run",
+    "buffer_id": "6b2eae9fb153ef714d42c8ff"
+   },
+   {
+    "slot": "4:30",
+    "file": "queue/trip/2027-01-05_s4_rb-hot-potato.mp4",
+    "caption": "RB hot potato \ud83d\udca3 Which running back survives? #nfl #rb #fantasyfootball",
+    "winner": "fair run",
+    "buffer_id": "6b2eae9f1190b2fe84af3346"
+   },
+   {
+    "slot": "6:30",
+    "file": "queue/trip/2027-01-05_s5_mcbride_warren.mp4",
+    "caption": "McBride or Tyler Warren? Who's the better TE? #nfl #cardinals #colts",
+    "winner": "fair run",
+    "buffer_id": "6b2eaea0b153ef714d42c901"
+   },
+   {
+    "slot": "8:30",
+    "file": "queue/trip/2027-01-05_s6_nfc-west.mp4",
+    "caption": "NFC West 4-way. Who wins? #nfl #seahawks #49ers",
+    "winner": "49ERS",
+    "buffer_id": "6b2eaea0b153ef714d42c902"
+   },
+   {
+    "slot": "10:30",
+    "file": "queue/trip/2027-01-05_s7_kawhi_booker.mp4",
+    "caption": "Kawhi or Booker? Who's better? #nba #kawhi #devinbooker",
+    "winner": "fair run",
+    "buffer_id": "6b2eaea02b0a871074e88953"
+   }
+  ],
+  "2027-01-06": [
+   {
+    "slot": "10:00",
+    "file": "queue/trip/2027-01-06_s1_embiid_kat.mp4",
+    "caption": "Embiid or KAT? Who's better? #nba #embiid #knicks",
+    "winner": "fair run",
+    "buffer_id": "6b2eaece2b0a871074e89297"
+   },
+   {
+    "slot": "12:00",
+    "file": "queue/trip/2027-01-06_s2_mahomes_burrow.mp4",
+    "caption": "Mahomes or Burrow? Who's the better QB? #nfl #chiefs #bengals",
+    "winner": "fair run",
+    "buffer_id": "6b2eaece20526577bb70182d"
+   },
+   {
+    "slot": "2:30",
+    "file": "queue/trip/2027-01-06_s3_pickens_higgins.mp4",
+    "caption": "Pickens or Tee Higgins? Who's the better WR? #nfl #cowboys #bengals",
+    "winner": "fair run",
+    "buffer_id": "6b2eaecf2b0a871074e89299"
+   },
+   {
+    "slot": "4:30",
+    "file": "queue/trip/2027-01-06_s4_nba-forwards-hot-potato.mp4",
+    "caption": "NBA forwards hot potato \ud83d\udca3 Who survives? #nba #lebron #giannis",
+    "winner": "fair run",
+    "buffer_id": "6b2eaecf9150bd720a57054a"
+   },
+   {
+    "slot": "6:30",
+    "file": "queue/trip/2027-01-06_s5_pitts_kincaid.mp4",
+    "caption": "Pitts or Kincaid? Who's the better TE? #nfl #falcons #bills",
+    "winner": "fair run",
+    "buffer_id": "6b2eaed06a8dfd2bf7df3afc"
+   },
+   {
+    "slot": "8:30",
+    "file": "queue/trip/2027-01-06_s6_nba-west:-only-one-survi.mp4",
+    "caption": "NBA West royale. Who survives? #nba #thunder #lakers",
+    "winner": "NUGGETS (random pick)",
+    "buffer_id": "6b2eaed073b72b98a4c4fd44"
+   },
+   {
+    "slot": "10:30",
+    "file": "queue/trip/2027-01-06_s7_yamal_dembele.mp4",
+    "caption": "Yamal or Dembele? Who's better? #soccer #yamal #dembele",
+    "winner": "fair run",
+    "buffer_id": "6b2eaed02b0a871074e8929a"
+   }
   ]
  }
 }
