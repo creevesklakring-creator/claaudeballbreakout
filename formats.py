@@ -288,8 +288,10 @@ def paint_war(cfg, out):
         return pos, hits, walls, hist
 
     best = None
-    for seed in range(cfg.get("seed", 1), cfg.get("seed", 1) + 60):
-        for bias in (1.0, 1.06, 1.12):
+    # Dec 25: bias is ALWAYS 1.0 now (same brush size for both). The old search could give the winner a 6-12% bigger brush, a hidden boost
+    # that breaks the equal-rules rule. The winner comes only from the seed.
+    for seed in range(cfg.get("seed", 1), cfg.get("seed", 1) + cfg.get("tries", 400)):
+        for bias in (1.0,):
             pos, hits, walls, hist = run(seed, bias)
             fw, fl = hist[-1][winner], hist[-1][1 - winner]
             led = any(hist[f][1 - winner] > hist[f][winner] + .03 for f in range(int(.25 * END), int(.75 * END)))
@@ -314,6 +316,8 @@ def paint_war(cfg, out):
         bg, d = field_bg(header_h=600)
         bg = ImageEnhance.Brightness(bg.convert("RGB")).enhance(.5).convert("RGBA"); d = ImageDraw.Draw(bg)
         d.rectangle((0, 0, W, 600), fill=(8, 10, 12, 255)); d.rectangle((0, 592, W, 600), fill=(200, 24, 36, 255))
+    elif bgk == "plain":   # PPC: ppc.py patches field_bg to its violet background; also make the unpainted floor dark violet, not grass
+        bg, d = field_bg(header_h=600 if v2 else 640); neutral = np.array([34, 18, 56], np.uint8)
     else:
         bg, d = field_bg(header_h=600 if v2 else 640)
     if v2:
@@ -1043,8 +1047,8 @@ def exit_royale(cfg, out):
     # arena: field clipped to a circle
     ar = Image.new("RGBA", (2 * AR_R, 2 * AR_R), (0, 0, 0, 0)); ad = ImageDraw.Draw(ar)
     for i_, y in enumerate(range(0, 2 * AR_R, 80)):
-        ad.rectangle((0, y, 2 * AR_R, y + 80), fill=((70, 44, 26, 255) if i_ % 2 else (80, 52, 30, 255)) if cfg.get("bg") == "court" else ((40, 122, 44, 255) if i_ % 2 else (46, 134, 50, 255)))
-        ad.line((0, y, 2 * AR_R, y), fill=(255, 255, 255, 110), width=3)
+        ad.rectangle((0, y, 2 * AR_R, y + 80), fill=((70, 44, 26, 255) if i_ % 2 else (80, 52, 30, 255)) if cfg.get("bg") == "court" else ((30, 16, 52, 255) if i_ % 2 else (38, 20, 64, 255)) if cfg.get("bg") == "plain" else ((40, 122, 44, 255) if i_ % 2 else (46, 134, 50, 255)))
+        ad.line((0, y, 2 * AR_R, y), fill=(190, 120, 255, 60) if cfg.get("bg") == "plain" else (255, 255, 255, 110), width=3)
     ad.ellipse((AR_R - 90, AR_R - 90, AR_R + 90, AR_R + 90), outline=(255, 255, 255, 130), width=5)
     m = Image.new("L", ar.size, 0); ImageDraw.Draw(m).ellipse((0, 0, 2 * AR_R - 1, 2 * AR_R - 1), fill=255)
     arena = Image.new("RGBA", ar.size, (0, 0, 0, 0)); arena.paste(ar, (0, 0), m)
