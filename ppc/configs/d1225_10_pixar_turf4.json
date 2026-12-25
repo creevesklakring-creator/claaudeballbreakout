@@ -1,0 +1,43 @@
+{
+ "title": "WHICH PIXAR LEGEND WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHO'S YOUR FAVORITE? COMMENT IT",
+ "seed": 66000,
+ "tries": 300,
+ "song": "sfx_tap",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "teams": [
+  {
+   "kind": "face",
+   "img": "library/pop/woody.png",
+   "name": "WOODY",
+   "color": "#E8B923",
+   "win_text": "WOODY WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/buzz-lightyear.png",
+   "name": "BUZZ",
+   "color": "#9B5CFF",
+   "win_text": "BUZZ WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/mike-wazowski.png",
+   "name": "MIKE",
+   "color": "#29B6F6",
+   "win_text": "MIKE WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/remy.png",
+   "name": "REMY",
+   "color": "#FF7043",
+   "win_text": "REMY WINS!"
+  }
+ ],
+ "bg": "plain"
+}

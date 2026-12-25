@@ -1,0 +1,65 @@
+{
+ "title": "NFL CHRISTMAS HOT POTATO: WHO SURVIVES?",
+ "seed": 25500,
+ "end_line": "WHO WINS ON CHRISTMAS? COMMENT IT",
+ "style": "sbb",
+ "bg": "field",
+ "players": [
+  {
+   "kind": "logo",
+   "name": "PACKERS",
+   "img": "library/nfl/logos/gb.png",
+   "color": "#FFFFFF",
+   "win_text": "PACKERS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "BEARS",
+   "img": "library/nfl/logos/chi.png",
+   "color": "#FFFFFF",
+   "win_text": "BEARS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "BILLS",
+   "img": "library/nfl/logos/buf.png",
+   "color": "#FFFFFF",
+   "win_text": "BILLS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "BRONCOS",
+   "img": "library/nfl/logos/den.png",
+   "color": "#FFFFFF",
+   "win_text": "BRONCOS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "RAMS",
+   "img": "library/nfl/logos/lar.png",
+   "color": "#FFFFFF",
+   "win_text": "RAMS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "SEAHAWKS",
+   "img": "library/nfl/logos/sea.png",
+   "color": "#FFFFFF",
+   "win_text": "SEAHAWKS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "TEXANS",
+   "img": "library/nfl/logos/hou.png",
+   "color": "#FFFFFF",
+   "win_text": "TEXANS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "EAGLES",
+   "img": "library/nfl/logos/phi.png",
+   "color": "#FFFFFF",
+   "win_text": "EAGLES WIN!"
+  }
+ ]
+}

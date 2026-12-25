@@ -1,0 +1,43 @@
+{
+ "title": "WHERE DO YOU SHOP FOR CHRISTMAS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHERE DID YOU SHOP THIS YEAR? COMMENT IT",
+ "seed": 65100,
+ "tries": 300,
+ "song": "sfx_wood",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "teams": [
+  {
+   "kind": "brand",
+   "brand": "Amazon",
+   "name": "AMAZON",
+   "color": "#FF9900",
+   "win_text": "AMAZON WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Walmart",
+   "name": "WALMART",
+   "color": "#0071CE",
+   "win_text": "WALMART WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Target",
+   "name": "TARGET",
+   "color": "#CC0000",
+   "win_text": "TARGET WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "eBay",
+   "name": "EBAY",
+   "color": "#86B817",
+   "win_text": "EBAY WINS!"
+  }
+ ],
+ "bg": "plain"
+}

@@ -1,0 +1,28 @@
+{
+ "title": "TITANS @ RAIDERS | SUNDAY",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "TITANS OR RAIDERS? COMMENT IT",
+ "winner": "right",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 25600,
+ "tries": 1500,
+ "song": "sfx_wood",
+ "left": {
+  "kind": "logo",
+  "name": "TITANS",
+  "img": "library/nfl/logos/ten.png",
+  "color": "#FFFFFF",
+  "win_text": "TITANS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "RAIDERS",
+  "img": "library/nfl/logos/lv.png",
+  "color": "#FFFFFF",
+  "win_text": "RAIDERS WIN!"
+ },
+ "min_td": 3
+}

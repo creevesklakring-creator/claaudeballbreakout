@@ -1,0 +1,28 @@
+{
+ "title": "PLAYSTATION vs XBOX: WHO WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST AT 0:00 WINS",
+ "end_line": "PLAYSTATION OR XBOX? COMMENT IT",
+ "seed": 65800,
+ "tries": 300,
+ "song": "sfx_chime",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 92,
+ "speed": 9.5,
+ "winner": "any",
+ "bg": "plain",
+ "left": {
+  "kind": "brand",
+  "brand": "PlayStation",
+  "name": "PLAYSTATION",
+  "color": "#0070D1",
+  "win_text": "PLAYSTATION WINS!"
+ },
+ "right": {
+  "kind": "brand",
+  "brand": "Xbox",
+  "name": "XBOX",
+  "color": "#107C10",
+  "win_text": "XBOX WINS!"
+ }
+}

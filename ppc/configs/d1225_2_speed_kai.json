@@ -1,0 +1,30 @@
+{
+ "title": "SPEED vs KAI CENAT: WHO WINS?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST AT 0:00 WINS",
+ "end_line": "SPEED OR KAI? COMMENT IT",
+ "seed": 65200,
+ "tries": 300,
+ "song": "sfx_pop",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 92,
+ "speed": 9.5,
+ "winner": "any",
+ "bg": "plain",
+ "left": {
+  "kind": "face",
+  "img": "library/pop/ishowspeed.png",
+  "name": "SPEED",
+  "color": "#E53935",
+  "win_text": "SPEED WINS!",
+  "real": true
+ },
+ "right": {
+  "kind": "face",
+  "img": "library/pop/kai-cenat.png",
+  "name": "KAI CENAT",
+  "color": "#7E57C2",
+  "win_text": "KAI CENAT WINS!",
+  "real": true
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "title": "WHO'S THE BETTER RB?",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "GIBBS OR TAYLOR? COMMENT IT",
+ "winner": "any",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 26000,
+ "tries": 1500,
+ "song": "sfx_chime",
+ "left": {
+  "kind": "player",
+  "name": "GIBBS",
+  "img": "library/nfl/players/det_jahmyr-gibbs.png",
+  "color": "#FFFFFF",
+  "logo_bg": "library/nfl/logos/det.png",
+  "win_text": "GIBBS WINS!"
+ },
+ "right": {
+  "kind": "player",
+  "name": "TAYLOR",
+  "img": "library/nfl/players/ind_jonathan-taylor.png",
+  "color": "#FFFFFF",
+  "logo_bg": "library/nfl/logos/ind.png",
+  "win_text": "TAYLOR WINS!"
+ },
+ "min_td": 3
+}

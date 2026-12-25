@@ -1,0 +1,41 @@
+{
+ "format": "puck_goal",
+ "theme": "football",
+ "info": "CARDINALS @ SAINTS | SUNDAY",
+ "rule_line": "THROUGH THE GAP = TOUCHDOWN",
+ "end_line": "CARDINALS OR SAINTS? COMMENT IT",
+ "seed": 25300,
+ "period_sec": 14.5,
+ "goals": [
+  [
+   1
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   1
+  ],
+  [
+   1,
+   0
+  ]
+ ],
+ "teams": [
+  {
+   "kind": "logo",
+   "name": "CARDINALS",
+   "img": "library/nfl/logos/ari.png",
+   "color": "#FFFFFF",
+   "win_text": "CARDINALS WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "SAINTS",
+   "img": "library/nfl/logos/no.png",
+   "color": "#FFFFFF",
+   "win_text": "SAINTS WIN!"
+  }
+ ]
+}

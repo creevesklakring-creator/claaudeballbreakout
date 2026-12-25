@@ -1,0 +1,44 @@
+{
+ "title": "DARTH MAUL vs COUNT DOOKU",
+ "rules": "SWORD HITS = -9 HP | EVERY HIT MAKES YOUR SWORD LONGER",
+ "end_line": "MAUL OR DOOKU? COMMENT IT",
+ "players": [
+  {
+   "kind": "face",
+   "img": "library/pop/darth-maul.png",
+   "name": "DARTH MAUL",
+   "color": "#FFC107",
+   "win_text": "DARTH MAUL WINS!"
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/count-dooku.png",
+   "name": "COUNT DOOKU",
+   "color": "#00B0FF",
+   "win_text": "COUNT DOOKU WINS!"
+  }
+ ],
+ "bg": "plain",
+ "arena": [
+  60,
+  620,
+  1020,
+  1700
+ ],
+ "ball_r": 85,
+ "sword": 55,
+ "grow": 7,
+ "spin": 0.055,
+ "speed": 6.0,
+ "dmg": 9,
+ "max_sec": 120,
+ "finish_sec": [
+  66,
+  82
+ ],
+ "max_gap": 12.5,
+ "seed": 65400,
+ "tries": 600,
+ "seek": 0,
+ "song": "sfx_tap"
+}

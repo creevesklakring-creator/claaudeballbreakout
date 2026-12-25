@@ -1,0 +1,30 @@
+{
+ "title": "BAD BUNNY vs KENDRICK: WHO WINS?",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT 10 YARDS",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "BAD BUNNY OR KENDRICK? COMMENT IT",
+ "winner": "any",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 9.5,
+ "seed": 65900,
+ "tries": 1500,
+ "song": "sfx_pop",
+ "left": {
+  "kind": "face",
+  "img": "library/people/badbunny.png",
+  "name": "BAD BUNNY",
+  "color": "#FF4081",
+  "win_text": "BAD BUNNY WINS!",
+  "real": true
+ },
+ "right": {
+  "kind": "face",
+  "img": "library/pop/kendrick-lamar.png",
+  "name": "KENDRICK",
+  "color": "#FFD54F",
+  "win_text": "KENDRICK WINS!",
+  "real": true
+ },
+ "min_td": 3
+}

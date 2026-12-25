@@ -1,0 +1,47 @@
+{
+ "title": "RAMS @ SEAHAWKS | CHRISTMAS NIGHT",
+ "rules": "SWORD HITS = -9 HP | EVERY HIT MAKES YOUR SWORD LONGER",
+ "end_line": "STAFFORD OR DARNOLD? COMMENT IT",
+ "players": [
+  {
+   "kind": "player",
+   "name": "STAFFORD",
+   "img": "library/nfl/players/lar_matthew-stafford.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nfl/logos/lar.png",
+   "win_text": "STAFFORD WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "DARNOLD",
+   "img": "library/nfl/players/sea_sam-darnold.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nfl/logos/sea.png",
+   "win_text": "DARNOLD WINS!",
+   "winner": true
+  }
+ ],
+ "bg": "field",
+ "arena": [
+  60,
+  620,
+  1020,
+  1700
+ ],
+ "ball_r": 85,
+ "sword": 55,
+ "grow": 7,
+ "spin": 0.055,
+ "speed": 6.0,
+ "dmg": 9,
+ "max_sec": 120,
+ "finish_sec": [
+  66,
+  82
+ ],
+ "max_gap": 12.5,
+ "seed": 25700,
+ "tries": 600,
+ "seek": 0,
+ "song": "sfx_pop"
+}
