@@ -919,6 +919,57 @@
     "winner": "fair run",
     "buffer_id": "6b2ec7953b7750b7eaae9f21"
    }
+  ],
+  "2027-01-02": [
+   {
+    "slot": "10:30",
+    "file": "ppc/queue/trip/2027-01-02_s1_tiktok_instagram.mp4",
+    "caption": "TikTok or Instagram? #whowins #tiktok #instagram",
+    "winner": "fair run",
+    "buffer_id": "6b2ec827b153ef714d4c8ddc"
+   },
+   {
+    "slot": "12:30",
+    "file": "ppc/queue/trip/2027-01-02_s2_mike_remy.mp4",
+    "caption": "Mike Wazowski or Remy? #whowins #pixar #monstersinc",
+    "winner": "fair run",
+    "buffer_id": "6b2ec8283b7750b7eaaecace"
+   },
+   {
+    "slot": "3:00",
+    "file": "ppc/queue/trip/2027-01-02_s3_countries-exit_royale.mp4",
+    "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+    "winner": "ISRAEL (set)",
+    "buffer_id": "6b2ec8286a8dfd2bf7e8d4f7"
+   },
+   {
+    "slot": "5:00",
+    "file": "ppc/queue/trip/2027-01-02_s4_king-of-the-circle.mp4",
+    "caption": "King of the Circle: Star Wars villains \ud83d\udc51 #whowins #starwars #darthvader",
+    "winner": "fair run",
+    "buffer_id": "6b2ec828b153ef714d4c8df9"
+   },
+   {
+    "slot": "7:00",
+    "file": "ppc/queue/trip/2027-01-02_s5_which-league-survives.mp4",
+    "caption": "Which league survives? #whowins #nba #ufc",
+    "winner": "MLB (random pick)",
+    "buffer_id": "6b2ec82920526577bb79842a"
+   },
+   {
+    "slot": "9:00",
+    "file": "ppc/queue/trip/2027-01-02_s6_netanyahu_chris-evans.mp4",
+    "caption": "Netanyahu or Chris Evans? Who wins? #whowins #netanyahu #chrisevans",
+    "winner": "fair run",
+    "buffer_id": "6b2ec8296a8dfd2bf7e8d4f9"
+   },
+   {
+    "slot": "11:00",
+    "file": "ppc/queue/trip/2027-01-02_s7_who-survives-the-offic.mp4",
+    "caption": "Who survives The Office? #whowins #theoffice #dwight",
+    "winner": "JIM (random pick)",
+    "buffer_id": "6b2ec82a3b7750b7eaaecad1"
+   }
   ]
  }
 }
