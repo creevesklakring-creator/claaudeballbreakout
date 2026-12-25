@@ -305,6 +305,57 @@
     "winner": "fair run",
     "buffer_id": "6b2ea5aeb153ef714d3fda92"
    }
+  ],
+  "2027-01-04": [
+   {
+    "slot": "10:00",
+    "file": "queue/trip/2027-01-04_s1_luka_shai.mp4",
+    "caption": "Luka or Shai? Who's better? #nba #luka #shai",
+    "winner": "LUKA",
+    "buffer_id": "6b2eaa1a6a8dfd2bf7ddc871"
+   },
+   {
+    "slot": "12:00",
+    "file": "queue/trip/2027-01-04_s2_hurts_daniels.mp4",
+    "caption": "Hurts or Daniels? Who's the better QB? #nfl #eagles #commanders",
+    "winner": "fair run",
+    "buffer_id": "6b2eaa1b1190b2fe84adbcdf"
+   },
+   {
+    "slot": "2:30",
+    "file": "queue/trip/2027-01-04_s3_cmc_walker.mp4",
+    "caption": "CMC or Kenneth Walker? Who's the better RB? #nfl #49ers #chiefs",
+    "winner": "fair run",
+    "buffer_id": "6b2eaa1b2b0a871074e71503"
+   },
+   {
+    "slot": "4:30",
+    "file": "queue/trip/2027-01-04_s4_nba-guards-hot-potato.mp4",
+    "caption": "NBA guards hot potato \ud83d\udca3 Who survives? #nba #stephcurry #shai",
+    "winner": "fair run",
+    "buffer_id": "6b2eaa1c73b72b98a4c38b68"
+   },
+   {
+    "slot": "6:30",
+    "file": "queue/trip/2027-01-04_s5_kittle_laporta.mp4",
+    "caption": "Kittle or LaPorta? Who's the better TE? #nfl #49ers #lions",
+    "winner": "fair run",
+    "buffer_id": "6b2eaa1c9150bd720a55b3cb"
+   },
+   {
+    "slot": "8:30",
+    "file": "queue/trip/2027-01-04_s6_nba-east:-only-one-survi.mp4",
+    "caption": "NBA East royale. Who survives? #nba #knicks #celtics",
+    "winner": "PISTONS (random pick)",
+    "buffer_id": "6b2eaa1d9150bd720a55b3cc"
+   },
+   {
+    "slot": "10:30",
+    "file": "queue/trip/2027-01-04_s7_haaland_mbappe.mp4",
+    "caption": "Haaland or Mbappe? Who's better? #soccer #haaland #mbappe",
+    "winner": "fair run",
+    "buffer_id": "6b2eaa1d9150bd720a55b3dc"
+   }
   ]
  }
 }
