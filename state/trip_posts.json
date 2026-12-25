@@ -1327,6 +1327,57 @@
     "winner": "fair run",
     "buffer_id": "6b2ed8cc3b7750b7eab41303"
    }
+  ],
+  "2027-01-10": [
+   {
+    "slot": "10:30",
+    "file": "ppc/queue/trip/2027-01-10_s1_venmo_cash-app.mp4",
+    "caption": "Venmo or Cash App? #whowins #venmo #cashapp",
+    "winner": "fair run",
+    "buffer_id": "6b2edb039150bd720a66f259"
+   },
+   {
+    "slot": "12:30",
+    "file": "ppc/queue/trip/2027-01-10_s2_harry_neville.mp4",
+    "caption": "Harry or Neville? #whowins #harrypotter #neville",
+    "winner": "fair run",
+    "buffer_id": "6b2edb031190b2fe84bee8da"
+   },
+   {
+    "slot": "3:00",
+    "file": "ppc/queue/trip/2027-01-10_s3_countries-royale.mp4",
+    "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+    "winner": "ISRAEL (set)",
+    "buffer_id": "6b2edb042b0a871074f9318f"
+   },
+   {
+    "slot": "5:00",
+    "file": "ppc/queue/trip/2027-01-10_s4_king-of-the-circle.mp4",
+    "caption": "King of the Circle: Pixar \ud83d\udc51 #whowins #pixar #toystory",
+    "winner": "fair run",
+    "buffer_id": "6b2edb049150bd720a66f25b"
+   },
+   {
+    "slot": "7:00",
+    "file": "ppc/queue/trip/2027-01-10_s5_which-sportswear-survi.mp4",
+    "caption": "Which sportswear brand survives? \ud83d\udc5f #whowins #nike #adidas",
+    "winner": "NEW BALANCE (random pick)",
+    "buffer_id": "6b2edb051190b2fe84bee976"
+   },
+   {
+    "slot": "9:00",
+    "file": "ppc/queue/trip/2027-01-10_s6_netanyahu_bellingham.mp4",
+    "caption": "Netanyahu or Bellingham? Who wins? #whowins #netanyahu #bellingham",
+    "winner": "fair run",
+    "buffer_id": "6b2edb0573b72b98a4d58358"
+   },
+   {
+    "slot": "11:00",
+    "file": "ppc/queue/trip/2027-01-10_s7_avengers.mp4",
+    "caption": "Chris Evans, RDJ or Doctor Doom? #whowins #avengers #doctordoom",
+    "winner": "fair run",
+    "buffer_id": "6b2edb063b7750b7eab52a36"
+   }
   ]
  }
 }
