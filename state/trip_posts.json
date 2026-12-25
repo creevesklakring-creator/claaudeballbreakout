@@ -50,6 +50,57 @@
     "winner": "fair run",
     "buffer_id": "6b2e9a931190b2fe84a84768"
    }
+  ],
+  "2026-12-30": [
+   {
+    "slot": "10:00",
+    "file": "queue/trip/2026-12-30_s1_iowa_notre-dame.mp4",
+    "caption": "Iowa or Notre Dame in the Cotton Bowl? #cfb #notredame #iowa",
+    "winner": "NOTRE DAME",
+    "buffer_id": "6b2e9ca673b72b98a4befcf6"
+   },
+   {
+    "slot": "12:00",
+    "file": "queue/trip/2026-12-30_s2_bijan_gibbs.mp4",
+    "caption": "Bijan or Gibbs? Who's the better RB? #nfl #falcons #lions",
+    "winner": "fair run",
+    "buffer_id": "6b2e9ca620526577bb6a1531"
+   },
+   {
+    "slot": "2:30",
+    "file": "queue/trip/2026-12-30_s3_commanders_jaguars.mp4",
+    "caption": "Commanders @ Jaguars Saturday. Who wins? #nfl #jaguars #commanders",
+    "winner": "JAGUARS",
+    "buffer_id": "6b2e9ca73b7750b7ea9f93c8"
+   },
+   {
+    "slot": "4:30",
+    "file": "queue/trip/2026-12-30_s4_nba-bigs-hot-potato.mp4",
+    "caption": "NBA bigs hot potato \ud83d\udca3 Who survives? #nba #jokic #wemby",
+    "winner": "fair run",
+    "buffer_id": "6b2e9ca720526577bb6a1535"
+   },
+   {
+    "slot": "6:30",
+    "file": "queue/trip/2026-12-30_s5_jefferson_amon-ra.mp4",
+    "caption": "Jefferson or Amon-Ra? Who's the better WR? #nfl #vikings #lions",
+    "winner": "fair run",
+    "buffer_id": "6b2e9ca81190b2fe84a8e97d"
+   },
+   {
+    "slot": "8:30",
+    "file": "queue/trip/2026-12-30_s6_parsons_garrett.mp4",
+    "caption": "Parsons or Garrett? Who's the better pass rusher? #nfl #packers #rams",
+    "winner": "fair run",
+    "buffer_id": "6b2e9ca82b0a871074e26c96"
+   },
+   {
+    "slot": "10:30",
+    "file": "queue/trip/2026-12-30_s7_giannis_embiid.mp4",
+    "caption": "Giannis or Embiid? Who's better? #nba #giannis #embiid",
+    "winner": "fair run",
+    "buffer_id": "6b2e9ca92b0a871074e26c98"
+   }
   ]
  }
 }
