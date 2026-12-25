@@ -28,8 +28,9 @@
    "kind": "brand",
    "brand": "Discord",
    "name": "DISCORD",
-   "color": "#5865F2",
-   "win_text": "DISCORD WINS!"
+   "color": "#FFFFFF",
+   "win_text": "DISCORD WINS!",
+   "keep_color": true
   },
   {
    "kind": "brand",
