@@ -662,6 +662,57 @@
     "winner": "fair run",
     "buffer_id": "6b2eba353b7750b7eaa9f462"
    }
+  ],
+  "2027-01-11": [
+   {
+    "slot": "10:00",
+    "file": "queue/trip/2027-01-11_s1_tatum_giannis.mp4",
+    "caption": "Tatum or Giannis? Who's better? #nba #tatum #giannis",
+    "winner": "fair run",
+    "buffer_id": "6b2ebcce20526577bb757f1e"
+   },
+   {
+    "slot": "12:00",
+    "file": "queue/trip/2027-01-11_s2_purdy_stafford.mp4",
+    "caption": "Purdy or Stafford? Who's the better QB? #nfl #49ers #rams",
+    "winner": "fair run",
+    "buffer_id": "6b2ebccf9150bd720a5c1971"
+   },
+   {
+    "slot": "2:30",
+    "file": "queue/trip/2027-01-11_s3_taylor_walker.mp4",
+    "caption": "Jonathan Taylor or Kenneth Walker? Who's the better RB? #nfl #colts #chiefs",
+    "winner": "fair run",
+    "buffer_id": "6b2ebccf1190b2fe84b46798"
+   },
+   {
+    "slot": "4:30",
+    "file": "queue/trip/2027-01-11_s4_wr-hot-potato-2.mp4",
+    "caption": "WR hot potato \ud83d\udca3 Which receiver survives? #nfl #wr #nflfootball",
+    "winner": "fair run",
+    "buffer_id": "6b2ebcd073b72b98a4ca62f4"
+   },
+   {
+    "slot": "6:30",
+    "file": "queue/trip/2027-01-11_s5_kelce_kittle.mp4",
+    "caption": "Kelce or Kittle? Who's the better TE? #nfl #chiefs #49ers",
+    "winner": "fair run",
+    "buffer_id": "6b2ebcd0b153ef714d4856ef"
+   },
+   {
+    "slot": "8:30",
+    "file": "queue/trip/2027-01-11_s6_which-rb-survives.mp4",
+    "caption": "Which RB survives? #nfl #rb #fantasyfootball",
+    "winner": "GIBBS (Carter: not Jeanty)",
+    "buffer_id": "6b2ebcd11190b2fe84b467eb"
+   },
+   {
+    "slot": "10:30",
+    "file": "queue/trip/2027-01-11_s7_vini-jr_olise.mp4",
+    "caption": "Vini Jr or Olise? Who's better? #soccer #vinijr #olise",
+    "winner": "fair run",
+    "buffer_id": "6b2ebcd12b0a871074ee253f"
+   }
   ]
  }
 }
