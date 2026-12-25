@@ -203,6 +203,57 @@
     "winner": "fair run",
     "buffer_id": "6b2ea07bb153ef714d3dcb77"
    }
+  ],
+  "2027-01-02": [
+   {
+    "slot": "10:00",
+    "file": "queue/trip/2027-01-02_s1_giants_cowboys.mp4",
+    "caption": "Giants @ Cowboys Sunday. Who wins? #nfl #cowboys #giants",
+    "winner": "COWBOYS",
+    "buffer_id": "6b2ea30a9150bd720a536683"
+   },
+   {
+    "slot": "12:00",
+    "file": "queue/trip/2027-01-02_s2_nabers_mcconkey.mp4",
+    "caption": "Nabers or McConkey? Who's the better WR? #nfl #giants #chargers",
+    "winner": "fair run",
+    "buffer_id": "6b2ea30ab153ef714d3ed0f5"
+   },
+   {
+    "slot": "2:30",
+    "file": "queue/trip/2027-01-02_s3_colts_browns.mp4",
+    "caption": "Colts @ Browns Sunday. Who wins? #nfl #browns #colts",
+    "winner": "BROWNS",
+    "buffer_id": "6b2ea30b3b7750b7eaa21aed"
+   },
+   {
+    "slot": "4:30",
+    "file": "queue/trip/2027-01-02_s4_young-stars-hot-potato.mp4",
+    "caption": "NFL young stars hot potato \ud83d\udca3 Who survives? #nfl #rookies #nflfootball",
+    "winner": "fair run",
+    "buffer_id": "6b2ea30b6a8dfd2bf7db6802"
+   },
+   {
+    "slot": "6:30",
+    "file": "queue/trip/2027-01-02_s5_cade_paolo.mp4",
+    "caption": "Cade or Paolo? Who's better? #nba #pistons #magic",
+    "winner": "fair run",
+    "buffer_id": "6b2ea30c6a8dfd2bf7db6803"
+   },
+   {
+    "slot": "8:30",
+    "file": "queue/trip/2027-01-02_s6_rams_buccaneers.mp4",
+    "caption": "Rams @ Bucs Sunday. Who wins? #nfl #rams #buccaneers",
+    "winner": "RAMS",
+    "buffer_id": "6b2ea30cb153ef714d3ed283"
+   },
+   {
+    "slot": "10:30",
+    "file": "queue/trip/2027-01-02_s7_vikings_jets.mp4",
+    "caption": "Vikings @ Jets Sunday. Who wins? #nfl #vikings #jets",
+    "winner": "VIKINGS",
+    "buffer_id": "6b2ea30d20526577bb6c3d41"
+   }
   ]
  }
 }
