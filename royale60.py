@@ -176,7 +176,7 @@ def main(cfg, out):
         bg = ImageEnhance.Brightness(bg.convert("RGB")).enhance(.45).convert("RGBA"); d = ImageDraw.Draw(bg)
         d.rectangle((0, 0, W, 600), fill=(8, 10, 12, 255)); d.rectangle((0, 592, W, 600), fill=(200, 24, 36, 255))
     CX, CY = (AR[0] + AR[2]) / 2, (AR[1] + AR[3]) / 2; RAD = min(AR[2] - AR[0], AR[3] - AR[1]) / 2
-    d.ellipse((CX - RAD, CY - RAD, CX + RAD, CY + RAD), fill=(14, 16, 22, 240)); d.ellipse((CX - RAD - 6, CY - RAD - 6, CX + RAD + 6, CY + RAD + 6), outline=(235, 235, 240, 255), width=6)
+    d.ellipse((CX - RAD, CY - RAD, CX + RAD, CY + RAD), fill=(34, 38, 48, 255)); d.ellipse((CX - RAD - 6, CY - RAD - 6, CX + RAD + 6, CY + RAD + 6), outline=(235, 235, 240, 255), width=6)
     text(d, (W // 2, 175), cfg["title"], fit_text(cfg["title"], 960, 72), hexc("#FFD43B"), stroke=8, sfill=(0, 0, 0, 255))
     if N == 2:
         faces = [make_ball(q, 58) for q in pl]

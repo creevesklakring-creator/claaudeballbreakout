@@ -86,12 +86,13 @@ VARIETY RULE (Carter, Dec 9, he was frustrated: "all I've seen is 2 different fo
 Pull 5 frames (start, 25%, 50%, 75%, end) and look at them. Ask: is the goal obvious in 2 seconds? Text cut off or overlapping? Faces correct and big? Winner banner correct? Length 70 to 90s? Fix and re-render if anything fails.
 
 ## 5. Encode for upload (CHANGED Dec 25, Carter: "the court is glitching colors")
-The old 3.75MB cap (about 400 kbps) was for the retired browser upload. At that bitrate the dark, flat arenas (sword duel, exit royale, hot potato, royales) left stale dark rectangles where the balls had passed, and TikTok's re-compression made them flicker as blocky color patches (Spurs @ Knicks sword duel, Dec 25). Buffer pulls the file from the raw GitHub link, and 8 to 12MB files work fine (the stats videos are about 11MB). So encode at high quality, H.264:
+The old 3.75MB cap (about 400 kbps) was for the retired browser upload. At that bitrate the dark, flat arenas (sword duel, exit royale, hot potato, royales) left stale dark rectangles where the balls had passed, and TikTok's re-compression made them flicker as blocky patches (Spurs @ Knicks sword duel, Dec 25). Buffer pulls the file from the raw GitHub link and takes up to 100MB, so encode at high quality:
 ```
-ffmpeg -y -i out/X.mp4 -vf fps=30 -c:v libx264 -preset medium -crf 18 -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart queue/YYYY-MM-DD_slotN_name.mp4
+tools/encode_upload.sh out/X.mp4 queue/YYYY-MM-DD_slotN_name.mp4
 ```
-About 8 to 12MB, about 30 seconds per video. Keep it under 50MB. Never go back to the low-bitrate 2-pass HEVC encode.
-Self-check for this bug: pull 3 frames from the ENCODED file, brighten them (ffmpeg -vf "format=rgb24,lutrgb=r='clip((val-5)*8,0,255)':g='clip((val-5)*8,0,255)':b='clip((val-5)*8,0,255)'") and look for dark or light rectangles in the arena that are not part of the drawing.
+(H.264 CRF 17, tune animation, 30 fps, AAC 128k, faststart; it checks the file decodes and stays under 90MB. Usually 8 to 25MB.) Never go back to the low-bitrate 2-pass HEVC encode or squeeze a file to hit a size. Sports Ball Breakout and Physics Pop Clash use this. Beastly Stats and HF already upload their full-quality renders.
+- Arena colors (also Dec 25): never fill a big play area with near-black (below about RGB 30); dark shades are where compression blocks show first. The sword arena (weapon60), circle royale (royale60), the formats.py arenas and the PPC violet background (newpage/ppc.py) were lifted to a dark slate / lighter violet. Keep new formats at least that light.
+- Self-check for this bug: pull 3 frames from the ENCODED file, brighten them (ffmpeg -vf "format=rgb24,lutrgb=r='clip((val-5)*8,0,255)':g='clip((val-5)*8,0,255)':b='clip((val-5)*8,0,255)'") and look for dark or light rectangles in the arena that are not part of the drawing.
 
 ## 6. Upload and schedule (Buffer, since Dec 7)
 Chrome/TikTok Studio is NOT used. The run is cloud-only and cannot reach Carter's laptop. Buffer posts to TikTok for us.

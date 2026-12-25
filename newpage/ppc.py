@@ -88,7 +88,7 @@ def ppc_bg(header_h=600):
     """deep violet night with a faint neon grid (replaces courts and fields on this page)"""
     W, H = 1080, 1920
     y = _np.linspace(0, 1, H)[:, None, None]
-    top, bot = _np.array([22, 10, 44]), _np.array([6, 4, 16])
+    top, bot = _np.array([46, 24, 80]), _np.array([30, 16, 54])  # Dec 25: lifted from near-black, it blocked up after TikTok re-encode
     a = (top * (1 - y) + bot * y) * _np.ones((1, W, 1))
     g = _np.zeros((H, W), bool); g[::60, :] = True; g[:, ::60] = True
     a[g] = a[g] * .6 + _np.array([80, 40, 140]) * .4

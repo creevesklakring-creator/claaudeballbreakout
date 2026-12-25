@@ -327,7 +327,7 @@ def paint_war(cfg, out):
         text(d, (W // 2, 372), cfg["rules"], fit_text(cfg["rules"], 880, 46), WHITE, stroke=6, sfill=(0, 0, 0, 255))
     else:
         versus_header(d, cfg)
-    d.rectangle((AR[0] - 12, AR[1] - 12, AR[2] + 12, AR[3] + 12), fill=(10, 12, 18, 255))
+    d.rectangle((AR[0] - 12, AR[1] - 12, AR[2] + 12, AR[3] + 12), fill=(34, 38, 48, 255))  # Dec 25: lighter slate (TikTok blocking)
     sounds = [(f, "hit", .8) for f, _ in hits if f < END] + [(w, "tick", .1) for w in walls if w < END]
     sounds += [(END, "boom", .7), (END + 10, "jingle", .6)]
     wr = Writer(out, sounds, dur=TOTAL / FPS)
@@ -2214,7 +2214,7 @@ def weapons_royale(cfg, out):
             dd.ellipse((C[0] - rr_ - 22, C[1] - rr_ - 22, C[0] + rr_ + 22, C[1] + rr_ + 22), fill=(0, 0, 0, 255))
             dd.ellipse((C[0] - rr_ - 14, C[1] - rr_ - 14, C[0] + rr_ + 14, C[1] + rr_ + 14), fill=(185, 20, 32, 255))
             dd.ellipse((C[0] - rr_ - 4, C[1] - rr_ - 4, C[0] + rr_ + 4, C[1] + rr_ + 4), fill=(70, 72, 78, 255))
-            dd.ellipse((C[0] - rr_, C[1] - rr_, C[0] + rr_, C[1] + rr_), fill=(17, 17, 20, 255))
+            dd.ellipse((C[0] - rr_, C[1] - rr_, C[0] + rr_, C[1] + rr_), fill=(36, 38, 46, 255))
             for k in range(12):
                 a = k * math.pi / 6 + f * .004
                 bx_, by_ = C[0] + math.cos(a) * (rr_ + 9), C[1] + math.sin(a) * (rr_ + 9)
@@ -2650,7 +2650,7 @@ def drop_race(cfg, out):
         rd.versus_line(d, 375, players[0]["name"], players[1]["name"], lighten(hexc(players[0]["color"]), .2), lighten(hexc(players[1]["color"]), .2),
                        maxw=980, faces=[make_ball(p_, 60) for p_ in players], canvas=bg)
     d.rectangle((X0 - 8, TOP - 8, X1 + 8, BOT + 8), outline=(200, 24, 36, 255), width=6)
-    d.rectangle((X0, TOP, X1, BOT), fill=(14, 14, 18, 215))
+    d.rectangle((X0, TOP, X1, BOT), fill=(34, 36, 44, 255))
     for x, y in pegs:
         d.ellipse((x - PR, y - PR, x + PR, y + PR), fill=(225, 228, 235, 255), outline=(0, 0, 0, 255), width=3)
     d.rectangle((X0, BOT - 10, X1, BOT), fill=(255, 212, 59, 255))
@@ -2778,7 +2778,7 @@ def brick_race(cfg, out):
                    faces=[make_ball(p_, 60) for p_ in players], canvas=bg)
     for s, (x0, x1) in enumerate(HALF):
         d.rectangle((x0 - 6, TOP - 6, x1 + 6, BOT + 6), outline=hexc(players[s]["color"]), width=6)
-        d.rectangle((x0, TOP, x1, BOT), fill=(12, 12, 16, 225))
+        d.rectangle((x0, TOP, x1, BOT), fill=(34, 36, 44, 255))
     sounds = []
     for s in range(2):
         last = -9
@@ -2919,7 +2919,7 @@ def plinko_elim(cfg, out):
     bg, d = (steel_bg(header_h=540) if cfg.get("bg") != "court" else court_bg(header_h=540))
     text(d, (W // 2, 205), cfg["title"], fit_text(cfg["title"], 980, 66), hexc("#FFD43B"), stroke=8, sfill=(0, 0, 0, 255))
     d.rectangle((X0 - 8, TOP - 8, X1 + 8, SLOT_Y + 150), outline=(200, 24, 36, 255), width=6)
-    d.rectangle((X0, TOP, X1, SLOT_Y + 142), fill=(12, 12, 16, 225))
+    d.rectangle((X0, TOP, X1, SLOT_Y + 142), fill=(34, 36, 44, 255))
     peg_lit = {}
     for s in range(NS):
         x0 = X0 + s * sw; ox = PATTERN[s] == "X"

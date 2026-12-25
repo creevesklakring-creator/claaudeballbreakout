@@ -177,7 +177,8 @@ def main(cfg, out):
         bg, d = F.field_bg(header_h=600)
         bg = ImageEnhance.Brightness(bg.convert("RGB")).enhance(.45).convert("RGBA"); d = ImageDraw.Draw(bg)
         d.rectangle((0, 0, W, 600), fill=(8, 10, 12, 255)); d.rectangle((0, 592, W, 600), fill=(200, 24, 36, 255))
-    d.rectangle(AR, fill=(14, 16, 22, 235)); d.rectangle((AR[0] - 6, AR[1] - 6, AR[2] + 6, AR[3] + 6), outline=(235, 235, 240, 255), width=6)
+    # Dec 25: lighter slate arena, near-black blocked up after TikTok re-encode
+    d.rectangle(AR, fill=(34, 38, 48, 255)); d.rectangle((AR[0] - 6, AR[1] - 6, AR[2] + 6, AR[3] + 6), outline=(235, 235, 240, 255), width=6)
     text(d, (W // 2, 222 if N == 2 else 212), cfg["title"], fit_text(cfg["title"], 840, 60 if N == 2 else 56), hexc("#FFD43B"), stroke=8, sfill=(0, 0, 0, 255))
     if N == 2:
         faces = [make_ball(q, 58) for q in pl]
