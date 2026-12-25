@@ -1123,6 +1123,57 @@
     "winner": "fair run",
     "buffer_id": "6b2eced92b0a871074f4ee0d"
    }
+  ],
+  "2027-01-06": [
+   {
+    "slot": "10:30",
+    "file": "ppc/queue/trip/2027-01-06_s1_roblox_fortnite.mp4",
+    "caption": "Roblox or Fortnite? #whowins #roblox #fortnite",
+    "winner": "fair run",
+    "buffer_id": "6b2ed15320526577bb7ceee2"
+   },
+   {
+    "slot": "12:30",
+    "file": "ppc/queue/trip/2027-01-06_s2_countries-pop_turf.mp4",
+    "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+    "winner": "ISRAEL (set)",
+    "buffer_id": "6b2ed15420526577bb7ceeea"
+   },
+   {
+    "slot": "3:00",
+    "file": "ppc/queue/trip/2027-01-06_s3_patrick_mr-krabs.mp4",
+    "caption": "Patrick or Mr. Krabs? #whowins #spongebob #patrick",
+    "winner": "fair run",
+    "buffer_id": "6b2ed1542b0a871074f5da54"
+   },
+   {
+    "slot": "5:00",
+    "file": "ppc/queue/trip/2027-01-06_s4_king-of-the-circle.mp4",
+    "caption": "King of the Circle: soccer \ud83d\udc51 Who's the king? #whowins #soccer #messi",
+    "winner": "fair run",
+    "buffer_id": "6b2ed15520526577bb7cef1e"
+   },
+   {
+    "slot": "7:00",
+    "file": "ppc/queue/trip/2027-01-06_s5_which-fast-food-surviv.mp4",
+    "caption": "Which fast food survives? \ud83c\udf54 #whowins #mcdonalds #tacobell",
+    "winner": "BURGER KING (random pick)",
+    "buffer_id": "6b2ed155b240e18b87a63127"
+   },
+   {
+    "slot": "9:00",
+    "file": "ppc/queue/trip/2027-01-06_s6_netanyahu_haaland.mp4",
+    "caption": "Netanyahu or Haaland? Who wins? #whowins #netanyahu #haaland",
+    "winner": "fair run",
+    "buffer_id": "6b2ed2412b0a871074f604e9"
+   },
+   {
+    "slot": "11:00",
+    "file": "ppc/queue/trip/2027-01-06_s7_spongebob-royale.mp4",
+    "caption": "SpongeBob royale \ud83e\uddfd Who survives? #whowins #spongebob #patrick",
+    "winner": "fair run",
+    "buffer_id": "6b2ed155b240e18b87a63128"
+   }
   ]
  }
 }
