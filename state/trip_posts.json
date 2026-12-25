@@ -101,6 +101,57 @@
     "winner": "fair run",
     "buffer_id": "6b2e9ca92b0a871074e26c98"
    }
+  ],
+  "2026-12-31": [
+   {
+    "slot": "10:00",
+    "file": "queue/trip/2026-12-31_s1_byu_georgia.mp4",
+    "caption": "BYU or Georgia in the Peach Bowl? #cfb #georgia #byu",
+    "winner": "GEORGIA",
+    "buffer_id": "6b2e9df89150bd720a517017"
+   },
+   {
+    "slot": "12:00",
+    "file": "queue/trip/2026-12-31_s2_herbert_stroud.mp4",
+    "caption": "Herbert or Stroud? Who's the better QB? #nfl #chargers #texans",
+    "winner": "fair run",
+    "buffer_id": "6b2e9df89150bd720a51703c"
+   },
+   {
+    "slot": "2:30",
+    "file": "queue/trip/2026-12-31_s3_chiefs_chargers.mp4",
+    "caption": "Chiefs @ Chargers Saturday night. Who wins? #nfl #chiefs #chargers",
+    "winner": "CHIEFS",
+    "buffer_id": "6b2e9df91190b2fe84a95e7e"
+   },
+   {
+    "slot": "4:30",
+    "file": "queue/trip/2026-12-31_s4_wr-hot-potato.mp4",
+    "caption": "WR hot potato \ud83d\udca3 Which receiver survives? #nfl #wr #nflfootball",
+    "winner": "fair run",
+    "buffer_id": "6b2e9df92b0a871074e2d522"
+   },
+   {
+    "slot": "6:30",
+    "file": "queue/trip/2026-12-31_s5_curry_brunson.mp4",
+    "caption": "Curry or Brunson? Who's better? #nba #stephcurry #jalenbrunson",
+    "winner": "fair run",
+    "buffer_id": "6b2e9dfa20526577bb6a77b5"
+   },
+   {
+    "slot": "8:30",
+    "file": "queue/trip/2026-12-31_s6_nfc-north.mp4",
+    "caption": "NFC North 4-way. Who wins? #nfl #bears #packers",
+    "winner": "BEARS",
+    "buffer_id": "6b2e9dfab153ef714d3cf086"
+   },
+   {
+    "slot": "10:30",
+    "file": "queue/trip/2026-12-31_s7_tatum_jaylen-brown.mp4",
+    "caption": "Tatum or Jaylen Brown? Who's better? #nba #celtics #jaylenbrown",
+    "winner": "fair run",
+    "buffer_id": "6b2e9dfa1190b2fe84a95e90"
+   }
   ]
  }
 }
