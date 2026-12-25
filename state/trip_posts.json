@@ -970,6 +970,57 @@
     "winner": "JIM (random pick)",
     "buffer_id": "6b2ec82a3b7750b7eaaecad1"
    }
+  ],
+  "2027-01-03": [
+   {
+    "slot": "10:30",
+    "file": "ppc/queue/trip/2027-01-03_s1_spotify_apple-music.mp4",
+    "caption": "Spotify or Apple Music? #whowins #spotify #applemusic",
+    "winner": "SPOTIFY (random pick)",
+    "buffer_id": "6b2ec987b240e18b87a35d82"
+   },
+   {
+    "slot": "12:30",
+    "file": "ppc/queue/trip/2027-01-03_s2_grievous_darth-maul.mp4",
+    "caption": "Grievous or Darth Maul? #whowins #starwars #darthmaul",
+    "winner": "fair run",
+    "buffer_id": "6b2ec9871190b2fe84b8e1de"
+   },
+   {
+    "slot": "3:00",
+    "file": "ppc/queue/trip/2027-01-03_s3_countries-pop_turf.mp4",
+    "caption": "Which country wins? \ud83c\udf0d #whowins #countries #flags",
+    "winner": "fair run",
+    "buffer_id": "6b2ec98873b72b98a4cf06a7"
+   },
+   {
+    "slot": "5:00",
+    "file": "ppc/queue/trip/2027-01-03_s4_streamer-hot-potato.mp4",
+    "caption": "Streamer hot potato \ud83d\udca3 Who survives? #whowins #mrbeast #ishowspeed",
+    "winner": "fair run",
+    "buffer_id": "6b2ec9883b7750b7eaaf2430"
+   },
+   {
+    "slot": "7:00",
+    "file": "ppc/queue/trip/2027-01-03_s5_which-airline-wins.mp4",
+    "caption": "Which airline wins? \u2708\ufe0f #whowins #airlines #travel",
+    "winner": "fair run",
+    "buffer_id": "6b2ec98920526577bb79e906"
+   },
+   {
+    "slot": "9:00",
+    "file": "ppc/queue/trip/2027-01-03_s6_netanyahu_rdj.mp4",
+    "caption": "Netanyahu or Rdj? Who wins? #whowins #netanyahu #rdj",
+    "winner": "RDJ (random pick)",
+    "buffer_id": "6b2ec98920526577bb79e907"
+   },
+   {
+    "slot": "11:00",
+    "file": "ppc/queue/trip/2027-01-03_s7_which-rapper-wins.mp4",
+    "caption": "Drake, Kendrick or Bad Bunny? \ud83c\udfa4 #whowins #drake #badbunny",
+    "winner": "fair run",
+    "buffer_id": "6b2eca7220526577bb7a2e5f"
+   }
   ]
  }
 }
