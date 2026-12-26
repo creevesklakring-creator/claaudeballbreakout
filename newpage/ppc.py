@@ -59,7 +59,9 @@ def make_ball(spec, r):
         d.text((B / 2, B / 2), t, font=f, anchor="mm", fill=rd.hexc(spec.get("text_color", "#FFFFFF")), stroke_width=max(2, size // 12), stroke_fill=(0, 0, 0, 255))
     elif k == "face":
         im = Image.open(spec["img"]).convert("RGBA")
-        if "/pop/" in spec["img"]: pass                 # already prepped by newpage/prep_png.py (transparent, zoomed on the face)
+        import facecrop; fsq = None if spec.get("no_facecrop") else facecrop.face_square(spec["img"])   # Dec 26: always center on the detected face
+        if fsq is not None: im = fsq
+        elif "/pop/" in spec["img"]: pass                 # already prepped by newpage/prep_png.py (transparent, zoomed on the face)
         elif im.getchannel("A").getextrema()[0] > 200:   # solid photo: center square crop, already framed on the face
             s_ = min(im.size); im = im.crop(((im.width - s_) // 2, (im.height - s_) // 2, (im.width + s_) // 2, (im.height + s_) // 2))
         else: im = rd.head_crop(spec["img"])          # cutout PNG

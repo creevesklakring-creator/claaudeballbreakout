@@ -1,0 +1,2804 @@
+{
+"library/people/netanyahu.png": {
+"mtime": 1798211009.0936792,
+"box": [
+198,
+151,
+544,
+544
+],
+"size": [
+979,
+1227
+]
+},
+"library/people/gordon-ramsay.png": {
+"mtime": 1798306024.1002188,
+"box": [
+112,
+161,
+377,
+377
+],
+"size": [
+600,
+600
+]
+},
+"library/people/badbunny.png": {
+"mtime": 1798211009.090261,
+"box": [
+330,
+227,
+371,
+371
+],
+"size": [
+1080,
+1080
+]
+},
+"library/people/doctor-doom.png": {
+"mtime": 1798211009.0936792,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/people/chris-evans.png": {
+"mtime": 1798211009.0936792,
+"box": [
+95,
+97,
+429,
+429
+],
+"size": [
+600,
+600
+]
+},
+"library/people/robert-downey-jr.png": {
+"mtime": 1798211009.0936792,
+"box": [
+109,
+134,
+356,
+356
+],
+"size": [
+600,
+600
+]
+},
+"../../../tmp/claude-0/in/gordon.png": {
+"mtime": 1798306015.9459774,
+"box": [
+214,
+288,
+677,
+677
+],
+"size": [
+1080,
+1080
+]
+},
+"library/nfl/players/ari_trey-mcbride.png": {
+"mtime": 1798211009.0575879,
+"box": [
+115,
+46,
+119,
+119
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/atl_bijan-robinson.png": {
+"mtime": 1798211009.062277,
+"box": [
+126,
+54,
+110,
+110
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/atl_drake-london.png": {
+"mtime": 1798211009.062277,
+"box": [
+208,
+86,
+192,
+192
+],
+"size": [
+600,
+436
+]
+},
+"library/nfl/players/atl_kyle-pitts.png": {
+"mtime": 1798211009.062277,
+"box": [
+118,
+47,
+113,
+113
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/bal_derrick-henry.png": {
+"mtime": 1798211009.062277,
+"box": [
+129,
+60,
+92,
+92
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/bal_lamar-jackson.png": {
+"mtime": 1798211009.062277,
+"box": [
+205,
+91,
+186,
+186
+],
+"size": [
+600,
+436
+]
+},
+"library/nfl/players/buf_dalton-kincaid.png": {
+"mtime": 1798211009.062277,
+"box": [
+114,
+43,
+123,
+123
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/buf_james-cook.png": {
+"mtime": 1798211009.062277,
+"box": [
+122,
+50,
+105,
+105
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/buf_josh-allen.png": {
+"mtime": 1798211009.062277,
+"box": [
+209,
+91,
+177,
+177
+],
+"size": [
+600,
+436
+]
+},
+"library/nfl/players/car_bryce-young.png": {
+"mtime": 1798211009.062277,
+"box": [
+106,
+44,
+134,
+134
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/car_chuba-hubbard.png": {
+"mtime": 1798211009.062277,
+"box": [
+117,
+49,
+118,
+118
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/car_darren-waller.png": {
+"mtime": 1798211009.062277,
+"box": [
+213,
+89,
+182,
+182
+],
+"size": [
+600,
+436
+]
+},
+"library/nfl/players/car_tommy-tremble.png": {
+"mtime": 1798211009.062277,
+"box": [
+185,
+72,
+218,
+218
+],
+"size": [
+600,
+436
+]
+},
+"library/nfl/players/chi_caleb-williams.png": {
+"mtime": 1798211009.062277,
+"box": [
+122,
+58,
+107,
+107
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/chi_colston-loveland.png": {
+"mtime": 1798211009.062277,
+"box": [
+118,
+50,
+115,
+115
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/chi_luther-burden.png": {
+"mtime": 1798211009.062277,
+"box": [
+127,
+58,
+95,
+95
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/chi_rome-odunze.png": {
+"mtime": 1798211009.062277,
+"box": [
+136,
+41,
+166,
+166
+],
+"size": [
+438,
+345
+]
+},
+"library/nfl/players/cin_jamarr-chase.png": {
+"mtime": 1798211009.062277,
+"box": [
+205,
+91,
+184,
+184
+],
+"size": [
+600,
+436
+]
+},
+"library/nfl/players/cin_joe-burrow.png": {
+"mtime": 1798211009.062277,
+"box": [
+200,
+78,
+217,
+217
+],
+"size": [
+600,
+436
+]
+},
+"library/nfl/players/cin_tee-higgins.png": {
+"mtime": 1798211009.065588,
+"box": [
+148,
+39,
+151,
+151
+],
+"size": [
+455,
+337
+]
+},
+"library/nfl/players/cle_deshaun-watson.png": {
+"mtime": 1798211009.065588,
+"box": [
+123,
+62,
+104,
+104
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/cle_shedeur-sanders.png": {
+"mtime": 1798211009.065588,
+"box": [
+121,
+50,
+107,
+107
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/dal_ceedee-lamb.png": {
+"mtime": 1798211009.065588,
+"box": [
+132,
+62,
+92,
+92
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/dal_dak-prescott.png": {
+"mtime": 1798211009.065588,
+"box": [
+126,
+55,
+98,
+98
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/dal_george-pickens.png": {
+"mtime": 1798211009.065588,
+"box": [
+209,
+89,
+182,
+182
+],
+"size": [
+600,
+436
+]
+},
+"library/nfl/players/den_bo-nix.png": {
+"mtime": 1798211009.065588,
+"box": [
+111,
+41,
+125,
+125
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/det_amon-ra-st-brown.png": {
+"mtime": 1798211009.065588,
+"box": [
+169,
+48,
+110,
+110
+],
+"size": [
+450,
+300
+]
+},
+"library/nfl/players/det_jahmyr-gibbs.png": {
+"mtime": 1798211009.065588,
+"box": [
+118,
+55,
+108,
+108
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/det_jared-goff.png": {
+"mtime": 1798211009.065588,
+"box": [
+205,
+102,
+179,
+179
+],
+"size": [
+600,
+436
+]
+},
+"library/nfl/players/det_sam-laporta.png": {
+"mtime": 1798211009.065588,
+"box": [
+120,
+57,
+108,
+108
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/gb_jordan-love.png": {
+"mtime": 1798211009.065588,
+"box": [
+207,
+88,
+187,
+187
+],
+"size": [
+600,
+436
+]
+},
+"library/nfl/players/gb_matt-lafleur.png": {
+"mtime": 1798211009.069588,
+"box": [
+126,
+106,
+356,
+356
+],
+"size": [
+600,
+600
+]
+},
+"library/nfl/players/gb_matthew-golden.png": {
+"mtime": 1798211009.069588,
+"box": [
+225,
+119,
+155,
+155
+],
+"size": [
+600,
+436
+]
+},
+"library/nfl/players/gb_micah-parsons.png": {
+"mtime": 1798211009.069588,
+"box": [
+180,
+51,
+152,
+152
+],
+"size": [
+516,
+347
+]
+},
+"library/nfl/players/hou_cj-stroud.png": {
+"mtime": 1798211009.069588,
+"box": [
+120,
+53,
+108,
+108
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/ind_jonathan-taylor.png": {
+"mtime": 1798211009.069588,
+"box": [
+125,
+57,
+98,
+98
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/ind_tyler-warren.png": {
+"mtime": 1798211009.069588,
+"box": [
+131,
+75,
+88,
+88
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/jax_trevor-lawrence.png": {
+"mtime": 1798211009.069588,
+"box": [
+123,
+57,
+99,
+99
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/kc_kenneth-walker.png": {
+"mtime": 1798211009.069588,
+"box": [
+131,
+68,
+85,
+85
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/kc_patrick-mahomes.png": {
+"mtime": 1798211009.073588,
+"box": [
+182,
+224,
+430,
+430
+],
+"size": [
+800,
+800
+]
+},
+"library/nfl/players/kc_travis-kelce.png": {
+"mtime": 1798211009.073588,
+"box": [
+122,
+47,
+106,
+106
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/lac_justin-herbert.png": {
+"mtime": 1798211009.073588,
+"box": [
+120,
+51,
+109,
+109
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/lac_ladd-mcconkey.png": {
+"mtime": 1798211009.073588,
+"box": [
+132,
+60,
+164,
+164
+],
+"size": [
+449,
+366
+]
+},
+"library/nfl/players/lar_matthew-stafford.png": {
+"mtime": 1798211009.073588,
+"box": [
+217,
+104,
+160,
+160
+],
+"size": [
+600,
+436
+]
+},
+"library/nfl/players/lar_myles-garrett.png": {
+"mtime": 1798211009.073588,
+"box": null,
+"size": [
+468,
+331
+]
+},
+"library/nfl/players/lar_puka-nacua.png": {
+"mtime": 1798211009.073588,
+"box": [
+213,
+106,
+174,
+174
+],
+"size": [
+600,
+436
+]
+},
+"library/nfl/players/lv_ashton-jeanty.png": {
+"mtime": 1798211009.073588,
+"box": [
+161,
+46,
+137,
+137
+],
+"size": [
+465,
+338
+]
+},
+"library/nfl/players/lv_brock-bowers.png": {
+"mtime": 1798211009.073588,
+"box": [
+150,
+28,
+159,
+159
+],
+"size": [
+451,
+327
+]
+},
+"library/nfl/players/lv_fernando-mendoza.png": {
+"mtime": 1798211009.073588,
+"box": [
+119,
+58,
+111,
+111
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/min_justin-jefferson.png": {
+"mtime": 1798211009.073588,
+"box": [
+203,
+88,
+191,
+191
+],
+"size": [
+600,
+436
+]
+},
+"library/nfl/players/min_kirk-cousins.png": {
+"mtime": 1798211009.073588,
+"box": [
+125,
+53,
+105,
+105
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/min_tj-hockenson.png": {
+"mtime": 1798211009.0775878,
+"box": [
+126,
+56,
+97,
+97
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/ne_drake-maye.png": {
+"mtime": 1798211009.0775878,
+"box": [
+111,
+48,
+130,
+130
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/nyg_cam-skattebo.png": {
+"mtime": 1798211009.0775878,
+"box": [
+154,
+48,
+147,
+147
+],
+"size": [
+445,
+343
+]
+},
+"library/nfl/players/nyg_isaiah-likely.png": {
+"mtime": 1798211009.0775878,
+"box": [
+128,
+61,
+91,
+91
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/nyg_jaxson-dart.png": {
+"mtime": 1798211009.0775878,
+"box": [
+131,
+53,
+138,
+138
+],
+"size": [
+391,
+343
+]
+},
+"library/nfl/players/nyg_malik-nabers.png": {
+"mtime": 1798211009.0775878,
+"box": [
+124,
+54,
+102,
+102
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/phi_jalen-hurts.png": {
+"mtime": 1798211009.0775878,
+"box": [
+205,
+83,
+184,
+184
+],
+"size": [
+600,
+436
+]
+},
+"library/nfl/players/phi_saquon-barkley.png": {
+"mtime": 1798211009.0775878,
+"box": [
+219,
+94,
+167,
+167
+],
+"size": [
+600,
+436
+]
+},
+"library/nfl/players/sea_cooper-kupp.png": {
+"mtime": 1798211009.0775878,
+"box": [
+129,
+57,
+93,
+93
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/sea_jaxon-smith-njigba.png": {
+"mtime": 1798211009.0775878,
+"box": [
+143,
+44,
+174,
+174
+],
+"size": [
+458,
+346
+]
+},
+"library/nfl/players/sea_sam-darnold.png": {
+"mtime": 1798211009.0775878,
+"box": [
+128,
+63,
+93,
+93
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/sf_brock-purdy.png": {
+"mtime": 1798211009.0775878,
+"box": [
+205,
+97,
+185,
+185
+],
+"size": [
+600,
+436
+]
+},
+"library/nfl/players/sf_christian-mccaffrey.png": {
+"mtime": 1798211009.0775878,
+"box": [
+125,
+54,
+97,
+97
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/sf_george-kittle.png": {
+"mtime": 1798211009.0775878,
+"box": [
+181,
+23,
+153,
+153
+],
+"size": [
+499,
+346
+]
+},
+"library/nfl/players/sf_mike-evans.png": {
+"mtime": 1798211009.081588,
+"box": [
+162,
+38,
+138,
+138
+],
+"size": [
+462,
+344
+]
+},
+"library/nfl/players/tb_baker-mayfield.png": {
+"mtime": 1798211009.081588,
+"box": [
+116,
+48,
+116,
+116
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/tb_bucky-irving.png": {
+"mtime": 1798211009.081588,
+"box": [
+116,
+51,
+113,
+113
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/tb_chris-godwin.png": {
+"mtime": 1798211009.081588,
+"box": [
+110,
+45,
+122,
+122
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/tb_emeka-egbuka.png": {
+"mtime": 1798211009.081588,
+"box": [
+118,
+49,
+114,
+114
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/tb_tez-johnson.png": {
+"mtime": 1798211009.081588,
+"box": [
+215,
+99,
+172,
+172
+],
+"size": [
+600,
+436
+]
+},
+"library/nfl/players/tb_todd-bowles.png": {
+"mtime": 1798211009.081588,
+"box": [
+469,
+115,
+292,
+292
+],
+"size": [
+1201,
+897
+]
+},
+"library/nfl/players/ten_cam-ward.png": {
+"mtime": 1798211009.081588,
+"box": [
+128,
+68,
+96,
+96
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/ten_carnell-tate.png": {
+"mtime": 1798211009.081588,
+"box": [
+130,
+55,
+153,
+153
+],
+"size": [
+440,
+334
+]
+},
+"library/nfl/players/was_jayden-daniels.png": {
+"mtime": 1798211009.081588,
+"box": [
+124,
+56,
+100,
+100
+],
+"size": [
+350,
+254
+]
+},
+"library/nfl/players/was_sam-hartman.png": {
+"mtime": 1798211009.085588,
+"box": [
+201,
+82,
+197,
+197
+],
+"size": [
+600,
+436
+]
+},
+"library/nba/players/atl_dyson-daniels.png": {
+"mtime": 1798211009.0333755,
+"box": [
+119,
+49,
+111,
+111
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/bos_jayson-tatum.png": {
+"mtime": 1798211009.034521,
+"box": [
+127,
+54,
+102,
+102
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/cle_donovan-mitchell.png": {
+"mtime": 1798211009.034521,
+"box": [
+147,
+45,
+163,
+163
+],
+"size": [
+443,
+347
+]
+},
+"library/nba/players/cle_evan-mobley.png": {
+"mtime": 1798211009.034521,
+"box": [
+127,
+48,
+146,
+146
+],
+"size": [
+418,
+342
+]
+},
+"library/nba/players/dal_cooper-flagg.png": {
+"mtime": 1798211009.034521,
+"box": [
+122,
+50,
+109,
+109
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/dal_kyrie-irving.png": {
+"mtime": 1798211009.034521,
+"box": [
+119,
+51,
+106,
+106
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/den_jamal-murray.png": {
+"mtime": 1798211009.034521,
+"box": [
+128,
+57,
+93,
+93
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/den_nikola-jokic.png": {
+"mtime": 1798211009.034521,
+"box": [
+125,
+53,
+101,
+101
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/det_cade-cunningham.png": {
+"mtime": 1798211009.034521,
+"box": [
+128,
+57,
+105,
+105
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/gsw_draymond-green.png": {
+"mtime": 1798211009.034521,
+"box": [
+210,
+94,
+159,
+159
+],
+"size": [
+600,
+436
+]
+},
+"library/nba/players/gsw_stephen-curry.png": {
+"mtime": 1798211009.034521,
+"box": [
+120,
+53,
+104,
+104
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/gsw_yaxel-lendeborg.png": {
+"mtime": 1798211009.034521,
+"box": [
+117,
+57,
+115,
+115
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/hou_alperen-sengun.png": {
+"mtime": 1798211009.034521,
+"box": [
+115,
+44,
+119,
+119
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/hou_amen-thompson.png": {
+"mtime": 1798211009.034521,
+"box": [
+111,
+47,
+125,
+125
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/hou_kevin-durant.png": {
+"mtime": 1798211009.034521,
+"box": [
+126,
+55,
+100,
+100
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/ind_pascal-siakam.png": {
+"mtime": 1798211009.034521,
+"box": [
+118,
+47,
+113,
+113
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/lac_darius-garland.png": {
+"mtime": 1798211009.034521,
+"box": [
+135,
+35,
+150,
+150
+],
+"size": [
+415,
+331
+]
+},
+"library/nba/players/lal_austin-reaves.png": {
+"mtime": 1798211009.034521,
+"box": [
+117,
+48,
+115,
+115
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/lal_luka-doncic.png": {
+"mtime": 1798211009.034521,
+"box": [
+338,
+102,
+340,
+340
+],
+"size": [
+1040,
+760
+]
+},
+"library/nba/players/mem_zach-edey.png": {
+"mtime": 1798211009.034521,
+"box": [
+115,
+51,
+108,
+108
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/mia_bam-adebayo.png": {
+"mtime": 1798211009.034521,
+"box": [
+124,
+55,
+97,
+97
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/mia_giannis-antetokounmpo.png": {
+"mtime": 1798211009.037588,
+"box": [
+123,
+52,
+103,
+103
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/mil_tyler-herro.png": {
+"mtime": 1798211009.037588,
+"box": [
+122,
+51,
+108,
+108
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/min_anthony-edwards.png": {
+"mtime": 1798211009.037588,
+"box": [
+150,
+27,
+150,
+150
+],
+"size": [
+428,
+325
+]
+},
+"library/nba/players/min_rudy-gobert.png": {
+"mtime": 1798211009.037588,
+"box": [
+122,
+52,
+108,
+108
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/nop_jeremiah-fears.png": {
+"mtime": 1798211009.037588,
+"box": [
+196,
+88,
+195,
+195
+],
+"size": [
+600,
+436
+]
+},
+"library/nba/players/nop_michael-porter-jr.png": {
+"mtime": 1798211009.037588,
+"box": [
+205,
+92,
+184,
+184
+],
+"size": [
+600,
+436
+]
+},
+"library/nba/players/nop_zion-williamson.png": {
+"mtime": 1798211009.037588,
+"box": [
+105,
+40,
+125,
+125
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/nyk_jalen-brunson.png": {
+"mtime": 1798211009.037588,
+"box": [
+112,
+30,
+144,
+144
+],
+"size": [
+382,
+326
+]
+},
+"library/nba/players/nyk_josh-hart.png": {
+"mtime": 1798211009.037588,
+"box": [
+118,
+36,
+159,
+159
+],
+"size": [
+419,
+335
+]
+},
+"library/nba/players/nyk_karl-anthony-towns.png": {
+"mtime": 1798211009.037588,
+"box": [
+120,
+51,
+107,
+107
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/nyk_mikal-bridges.png": {
+"mtime": 1798211009.037588,
+"box": [
+133,
+30,
+159,
+159
+],
+"size": [
+436,
+333
+]
+},
+"library/nba/players/nyk_og-anunoby.png": {
+"mtime": 1798211009.037588,
+"box": [
+125,
+63,
+166,
+166
+],
+"size": [
+431,
+369
+]
+},
+"library/nba/players/okc_chet-holmgren.png": {
+"mtime": 1798211009.037588,
+"box": [
+116,
+77,
+149,
+149
+],
+"size": [
+369,
+370
+]
+},
+"library/nba/players/okc_jalen-williams.png": {
+"mtime": 1798211009.037588,
+"box": [
+136,
+24,
+146,
+146
+],
+"size": [
+425,
+320
+]
+},
+"library/nba/players/okc_shai-gilgeous-alexander.png": {
+"mtime": 1798211009.0415878,
+"box": [
+281,
+147,
+292,
+292
+],
+"size": [
+900,
+822
+]
+},
+"library/nba/players/orl_franz-wagner.png": {
+"mtime": 1798211009.0415878,
+"box": [
+118,
+47,
+113,
+113
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/orl_paolo-banchero.png": {
+"mtime": 1798211009.0415878,
+"box": [
+121,
+66,
+182,
+182
+],
+"size": [
+429,
+365
+]
+},
+"library/nba/players/phi_jaylen-brown.png": {
+"mtime": 1798211009.0415878,
+"box": [
+131,
+41,
+156,
+156
+],
+"size": [
+436,
+341
+]
+},
+"library/nba/players/phi_joel-embiid.png": {
+"mtime": 1798211009.0415878,
+"box": [
+123,
+54,
+107,
+107
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/phi_lebron-james.png": {
+"mtime": 1798211009.0415878,
+"box": [
+122,
+49,
+108,
+108
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/phi_tyrese-maxey.png": {
+"mtime": 1798211009.0415878,
+"box": [
+150,
+20,
+163,
+163
+],
+"size": [
+467,
+324
+]
+},
+"library/nba/players/phx_devin-booker.png": {
+"mtime": 1798211009.0415878,
+"box": [
+117,
+50,
+106,
+106
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/por_donovan-clingan.png": {
+"mtime": 1798211009.0415878,
+"box": [
+139,
+48,
+176,
+176
+],
+"size": [
+470,
+356
+]
+},
+"library/nba/players/por_ja-morant.png": {
+"mtime": 1798211009.0415878,
+"box": [
+150,
+40,
+158,
+158
+],
+"size": [
+434,
+341
+]
+},
+"library/nba/players/sac_darius-acuff-jr.png": {
+"mtime": 1798211009.0415878,
+"box": [
+119,
+52,
+109,
+109
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/sac_domantas-sabonis.png": {
+"mtime": 1798211009.0415878,
+"box": [
+124,
+57,
+95,
+95
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/sas_victor-wembanyama.png": {
+"mtime": 1798211009.0415878,
+"box": [
+120,
+49,
+115,
+115
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/tor_kawhi-leonard.png": {
+"mtime": 1798211009.0415878,
+"box": [
+142,
+35,
+144,
+144
+],
+"size": [
+440,
+325
+]
+},
+"library/nba/players/was_anthony-davis.png": {
+"mtime": 1798211009.045588,
+"box": [
+122,
+52,
+104,
+104
+],
+"size": [
+350,
+254
+]
+},
+"library/nba/players/was_trae-young.png": {
+"mtime": 1798211009.045588,
+"box": [
+136,
+49,
+166,
+166
+],
+"size": [
+435,
+355
+]
+},
+"library/soccer/players/alnassr_cristiano-ronaldo.png": {
+"mtime": 1798211009.1266994,
+"box": null,
+"size": [
+599,
+1054
+]
+},
+"library/soccer/players/ars_declan-rice.png": {
+"mtime": 1798211009.1275268,
+"box": [
+84,
+51,
+160,
+160
+],
+"size": [
+324,
+313
+]
+},
+"library/soccer/players/bar_lamine-yamal.png": {
+"mtime": 1798211009.1275268,
+"box": [
+77,
+28,
+171,
+171
+],
+"size": [
+324,
+306
+]
+},
+"library/soccer/players/bay_michael-olise.png": {
+"mtime": 1798211009.1275268,
+"box": [
+59,
+71,
+386,
+386
+],
+"size": [
+860,
+796
+]
+},
+"library/soccer/players/intermiami_lionel-messi.png": {
+"mtime": 1798211009.1275268,
+"box": [
+139,
+201,
+593,
+593
+],
+"size": [
+871,
+995
+]
+},
+"library/soccer/players/mci_erling-haaland.png": {
+"mtime": 1798211009.1275268,
+"box": [
+78,
+84,
+252,
+252
+],
+"size": [
+354,
+459
+]
+},
+"library/soccer/players/nap_kevin-de-bruyne.png": {
+"mtime": 1798211009.1275268,
+"box": [
+85,
+97,
+271,
+271
+],
+"size": [
+433,
+477
+]
+},
+"library/soccer/players/psg_ousmane-dembele.png": {
+"mtime": 1798211009.1275268,
+"box": [
+68,
+49,
+280,
+280
+],
+"size": [
+366,
+454
+]
+},
+"library/soccer/players/rma_jude-bellingham.png": {
+"mtime": 1798211009.129588,
+"box": [
+187,
+108,
+402,
+402
+],
+"size": [
+736,
+931
+]
+},
+"library/soccer/players/rma_kylian-mbappe.png": {
+"mtime": 1798211009.1335878,
+"box": [
+226,
+105,
+593,
+593
+],
+"size": [
+1080,
+1136
+]
+},
+"library/soccer/players/rma_vinicius-jr.png": {
+"mtime": 1798211009.1335878,
+"box": null,
+"size": [
+500,
+500
+]
+},
+"library/pop/ishowspeed.png": {
+"mtime": 1798211009.101588,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/mrbeast.png": {
+"mtime": 1798211009.1135879,
+"box": [
+117,
+95,
+374,
+374
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/kai-cenat.png": {
+"mtime": 1798211009.105588,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/andrew-garfield.png": {
+"mtime": 1798211009.0974274,
+"box": [
+120,
+94,
+379,
+379
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/barcelona.png": {
+"mtime": 1798211009.0974274,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/buzz-lightyear.png": {
+"mtime": 1798211009.0974274,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/count-dooku.png": {
+"mtime": 1798211009.0974274,
+"box": [
+148,
+131,
+291,
+291
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/cristiano-ronaldo.png": {
+"mtime": 1798211009.0974274,
+"box": [
+108,
+76,
+414,
+414
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/darth-maul.png": {
+"mtime": 1798211009.0974274,
+"box": [
+99,
+80,
+412,
+412
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/darth-vader.png": {
+"mtime": 1798211009.0975878,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/dc.png": {
+"mtime": 1798211009.0975878,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/declan-rice.png": {
+"mtime": 1798211009.0975878,
+"box": [
+125,
+105,
+354,
+354
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/drake.png": {
+"mtime": 1798211009.0975878,
+"box": [
+109,
+88,
+387,
+387
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/dwight.png": {
+"mtime": 1798211009.0975878,
+"box": [
+125,
+103,
+362,
+362
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/erling-haaland.png": {
+"mtime": 1798211009.0975878,
+"box": [
+130,
+114,
+343,
+343
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/fruit-apple.png": {
+"mtime": 1798211009.0975878,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/fruit-banana.png": {
+"mtime": 1798211009.0975878,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/fruit-cherry.png": {
+"mtime": 1798211009.0975878,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/fruit-grape.png": {
+"mtime": 1798211009.101588,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/fruit-orange.png": {
+"mtime": 1798211009.101588,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/fruit-pineapple.png": {
+"mtime": 1798211009.101588,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/fruit-strawberry.png": {
+"mtime": 1798211009.101588,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/fruit-watermelon.png": {
+"mtime": 1798211009.101588,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/general-grievous.png": {
+"mtime": 1798211009.101588,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/ginny.png": {
+"mtime": 1798211009.101588,
+"box": [
+117,
+99,
+375,
+375
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/gryffindor.png": {
+"mtime": 1798211009.101588,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/harry.png": {
+"mtime": 1798211009.101588,
+"box": [
+127,
+112,
+358,
+358
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/hermione.png": {
+"mtime": 1798211009.101588,
+"box": [
+125,
+103,
+362,
+362
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/hufflepuff.png": {
+"mtime": 1798211009.101588,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/jim.png": {
+"mtime": 1798211009.101588,
+"box": [
+120,
+98,
+371,
+371
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/jude-bellingham.png": {
+"mtime": 1798211009.105588,
+"box": [
+126,
+107,
+349,
+349
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/jurassic-park.png": {
+"mtime": 1798211009.105588,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/jurassic-world.png": {
+"mtime": 1798211009.105588,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/kendrick-lamar.png": {
+"mtime": 1798211009.105588,
+"box": [
+108,
+95,
+378,
+378
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/kevin-de-bruyne.png": {
+"mtime": 1798211009.105588,
+"box": [
+93,
+94,
+386,
+386
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/kevin.png": {
+"mtime": 1798211009.105588,
+"box": [
+103,
+82,
+409,
+409
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/kylian-mbappe.png": {
+"mtime": 1798211009.105588,
+"box": [
+126,
+106,
+349,
+349
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/lamine-yamal.png": {
+"mtime": 1798211009.105588,
+"box": [
+146,
+126,
+298,
+298
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/lionel-messi.png": {
+"mtime": 1798211009.109588,
+"box": [
+122,
+102,
+359,
+359
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/luna.png": {
+"mtime": 1798211009.109588,
+"box": [
+126,
+114,
+343,
+343
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/marvel.png": {
+"mtime": 1798211009.109588,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/matt-lafleur.png": {
+"mtime": 1798211009.109588,
+"box": [
+126,
+106,
+356,
+356
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/michael-olise.png": {
+"mtime": 1798211009.109588,
+"box": [
+108,
+100,
+375,
+375
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/michael.png": {
+"mtime": 1798211009.109588,
+"box": [
+81,
+78,
+418,
+418
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/mike-wazowski.png": {
+"mtime": 1798211009.109588,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/mr-krabs.png": {
+"mtime": 1798211009.1135879,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/nemo.png": {
+"mtime": 1798211009.1135879,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/netanyahu.png": {
+"mtime": 1798211009.1135879,
+"box": [
+132,
+116,
+339,
+339
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/neville.png": {
+"mtime": 1798211009.1135879,
+"box": [
+105,
+86,
+403,
+403
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/ousmane-dembele.png": {
+"mtime": 1798211009.1135879,
+"box": [
+135,
+119,
+334,
+334
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/palpatine.png": {
+"mtime": 1798211009.1135879,
+"box": [
+121,
+97,
+364,
+364
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/pam.png": {
+"mtime": 1798211009.1135879,
+"box": [
+124,
+105,
+353,
+353
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/patrick.png": {
+"mtime": 1798211009.1135879,
+"box": [
+178,
+157,
+231,
+231
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/plankton.png": {
+"mtime": 1798211009.117588,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/ravenclaw.png": {
+"mtime": 1798211009.117588,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/real-madrid.png": {
+"mtime": 1798211009.117588,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/remy.png": {
+"mtime": 1798211009.117588,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/ron.png": {
+"mtime": 1798211009.117588,
+"box": [
+129,
+99,
+368,
+368
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/sandy.png": {
+"mtime": 1798211009.117588,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/slytherin.png": {
+"mtime": 1798211009.117588,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/spongebob.png": {
+"mtime": 1798211009.117588,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/steiney.png": {
+"mtime": 1798211009.117588,
+"box": [
+103,
+84,
+393,
+393
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/tobey-maguire.png": {
+"mtime": 1798211009.117588,
+"box": [
+113,
+95,
+373,
+373
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/tom-holland.png": {
+"mtime": 1798211009.121588,
+"box": [
+95,
+106,
+360,
+360
+],
+"size": [
+600,
+600
+]
+},
+"library/pop/vinicius-jr.png": {
+"mtime": 1798211009.121588,
+"box": null,
+"size": [
+600,
+600
+]
+},
+"library/pop/woody.png": {
+"mtime": 1798211009.121588,
+"box": [
+141,
+132,
+233,
+233
+],
+"size": [
+600,
+600
+]
+},
+"library/cfb/players/mia_malachi-toney.png": {
+"mtime": 1798211008.9380717,
+"box": [
+218,
+106,
+170,
+170
+],
+"size": [
+600,
+436
+]
+},
+"library/cfb/players/osu_jeremiah-smith.png": {
+"mtime": 1798211008.9412441,
+"box": [
+210,
+91,
+185,
+185
+],
+"size": [
+600,
+436
+]
+},
+"library/mlb/players/cin_elly-de-la-cruz.png": {
+"mtime": 1798211009.030925,
+"box": [
+126,
+55,
+138,
+138
+],
+"size": [
+407,
+337
+]
+},
+"library/mlb/players/kc_bobby-witt-jr.png": {
+"mtime": 1798211009.031231,
+"box": [
+133,
+61,
+139,
+139
+],
+"size": [
+435,
+351
+]
+},
+"library/mlb/players/lad_mookie-betts.png": {
+"mtime": 1798211009.031231,
+"box": [
+110,
+52,
+155,
+155
+],
+"size": [
+394,
+351
+]
+},
+"library/mlb/players/lad_shohei-ohtani.png": {
+"mtime": 1798211009.031231,
+"box": [
+135,
+59,
+145,
+145
+],
+"size": [
+438,
+346
+]
+},
+"library/mlb/players/nym_juan-soto.png": {
+"mtime": 1798211009.031231,
+"box": [
+140,
+60,
+142,
+142
+],
+"size": [
+425,
+345
+]
+},
+"library/mlb/players/nyy_aaron-judge.png": {
+"mtime": 1798211009.031231,
+"box": [
+135,
+50,
+141,
+141
+],
+"size": [
+422,
+337
+]
+},
+"library/mlb/players/pit_paul-skenes.png": {
+"mtime": 1798211009.031231,
+"box": [
+127,
+49,
+165,
+165
+],
+"size": [
+422,
+347
+]
+},
+"library/mlb/players/sea_cal-raleigh.png": {
+"mtime": 1798211009.031231,
+"box": [
+153,
+51,
+146,
+146
+],
+"size": [
+424,
+343
+]
+},
+"library/nhl/players/col_nathan-mackinnon.png": {
+"mtime": 1798211009.089699,
+"box": [
+144,
+46,
+159,
+159
+],
+"size": [
+440,
+344
+]
+},
+"library/nhl/players/edm_connor-mcdavid.png": {
+"mtime": 1798211009.090261,
+"box": [
+128,
+47,
+161,
+161
+],
+"size": [
+440,
+349
+]
+},
+"library/nhl/players/edm_leon-draisaitl.png": {
+"mtime": 1798211009.090261,
+"box": [
+163,
+51,
+159,
+159
+],
+"size": [
+454,
+347
+]
+},
+"library/nhl/players/pit_sidney-crosby.png": {
+"mtime": 1798211009.090261,
+"box": [
+148,
+58,
+146,
+146
+],
+"size": [
+428,
+351
+]
+},
+"library/nhl/players/sjs_macklin-celebrini.png": {
+"mtime": 1798211009.090261,
+"box": [
+125,
+54,
+179,
+179
+],
+"size": [
+434,
+362
+]
+},
+"library/nhl/players/tbl_nikita-kucherov.png": {
+"mtime": 1798211009.090261,
+"box": [
+134,
+32,
+152,
+152
+],
+"size": [
+434,
+345
+]
+},
+"library/nhl/players/tor_auston-matthews.png": {
+"mtime": 1798211009.090261,
+"box": [
+119,
+45,
+175,
+175
+],
+"size": [
+420,
+349
+]
+},
+"library/nhl/players/wsh_alex-ovechkin.png": {
+"mtime": 1798211009.090261,
+"box": [
+117,
+53,
+163,
+163
+],
+"size": [
+390,
+353
+]
+}
+}

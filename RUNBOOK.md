@@ -88,6 +88,15 @@ VARIETY RULE (Carter, Dec 9, he was frustrated: "all I've seen is 2 different fo
 ## 4. Self-check (before upload)
 Pull 5 frames (start, 25%, 50%, 75%, end) and look at them. Ask: is the goal obvious in 2 seconds? Text cut off or overlapping? Faces correct and big? Winner banner correct? Length 70 to 90s? Fix and re-render if anything fails.
 
+## 4a. COMMENT-PROOF CHECK before every upload (Carter, Dec 26: "you make so many mistakes like this... figure this out")
+Viewers screenshot and comment on anything off. Run ALL of these on every video, both pages, and fix before pushing:
+1. FACES: `python3 tools/check_faces.py <config.json>` must print 0 problems, then look at /tmp/claude-0/faces/check_sheet.png. Since Dec 26 every face ball (PPC kind face, SBB kind player) is cropped by newpage/facecrop.py around the detected face (face centered, face ~60% of the ball for PPC, ~50% with jersey for SBB). Any new photo from Carter: run the tool on it the day it arrives. If OpenCV finds no face (masks, cartoons) it falls back to the old crop: look at it yourself.
+2. RULE MATCHES WHAT HAPPENS: the on-screen rule (yards per hit, damage, points) must be exactly what the sim does every time. Watch at least 3 contacts in the encoded file and confirm each one does exactly what the rule says (push: one touch = one 20-yard push; never a 30 or 40 yard chain).
+3. NO PATTERN: scores and stories vary across the day (story.py, PUSH_SCORES). Before scheduling, list the day's final scores and who led first; no repeated final score on the same page in a day, and the early leader must not lose in most of them.
+4. NOTHING INVISIBLE: no bounce off empty space, no touch that does nothing (hard rules section 3).
+5. WINNER BANNER, names, team colors and text all correct and readable at phone size.
+Read the comments on yesterday's posts in the audit; every "I noticed..." comment becomes a fix in the code plus a line here, never a one-video patch.
+
 ## 5. Encode for upload (CHANGED Dec 25, Carter: "the court is glitching colors")
 The old 3.75MB cap (about 400 kbps) was for the retired browser upload. At that bitrate the dark, flat arenas (sword duel, exit royale, hot potato, royales) left stale dark rectangles where the balls had passed, and TikTok's re-compression made them flicker as blocky patches (Spurs @ Knicks sword duel, Dec 25). Buffer pulls the file from the raw GitHub link and takes up to 100MB, so encode at high quality:
 ```

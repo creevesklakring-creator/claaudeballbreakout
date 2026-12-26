@@ -69,6 +69,13 @@ def versus_line(d, y, ln, rn, lc, rc, maxw=800, faces=None, canvas=None):
 
 # ---------- ball art ----------
 def head_crop(path):
+    # Dec 26 (Carter: "look how terribly centered this face is"): find the actual face first and center on it.
+    # The silhouette guess below is only the fallback when OpenCV finds no face.
+    try:
+        import sys as _s, os as _o; _s.path.insert(0, _o.path.join(_o.path.dirname(_o.path.abspath(__file__)), "newpage")); import facecrop
+        sq = facecrop.face_square(path, zoom=.5, cy_at=.5)
+        if sq is not None: return sq
+    except Exception as e: print("facecrop failed", path, e)
     im = Image.open(path).convert("RGBA")
     a = np.array(im)[:, :, 3] > 40
     rows = np.where(a.any(1))[0]
@@ -82,7 +89,12 @@ def head_crop(path):
     hw = float(np.median(widths)); cx = float(np.median(mids))
     side = hw * 1.85                    # zoomed out: whole head + a bit of jersey, face centered
     cy = top + side * .48
-    return im.crop((int(cx - side / 2), int(cy - side / 2), int(cx + side / 2), int(cy + side / 2)))
+    crop = im.crop((int(cx - side / 2), int(cy - side / 2), int(cx + side / 2), int(cy + side / 2)))
+    try:   # the guess may still be off: if a face shows up in the guessed crop, re-center on it
+        sq = facecrop.face_square(crop, zoom=.5, cy_at=.5)
+        if sq is not None: return sq
+    except Exception: pass
+    return crop
 
 
 def make_ball(spec, r):
