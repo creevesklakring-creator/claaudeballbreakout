@@ -21,9 +21,10 @@
   "kind": "player",
   "name": "BURROW",
   "img": "library/nfl/players/cin_joe-burrow.png",
-  "color": "#FFFFFF",
+  "color": "#F2F2F2",
   "logo_bg": "library/nfl/logos/cin.png",
-  "win_text": "BURROW WINS!"
+  "win_text": "BURROW WINS!",
+  "keep_color": true
  },
  "song": "sfx_kalimba"
 }
