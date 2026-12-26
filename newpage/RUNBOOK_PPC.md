@@ -56,6 +56,7 @@ Copy a config from configs/ or newpage/configs/ as the template.
 - `python3 newpage/hot_potato.py config.json out.mp4` (built Dec 21): HOT POTATO v2 (rebuilt after Carter said v1 was terrible): glowing holder with a burning fuse ring, the bomb visibly flies on each pass, explosion with flash, shake and debris, then a new bomb rolls in from the middle. 4 to 10 faces. Fuse auto-scales so it lasts about 75s. Example: ppc/configs/test_hotpotato_office.json.
 
 - `python3 newpage/king_circle.py config.json out.mp4` (NEW Dec 25, experiment): KING OF THE CIRCLE. Alone in the gold circle = your clock runs, two or more inside = CONTESTED, most time at 0:00 wins. 4 to 8 balls, 76s. Example ppc/configs/d1225_5_soccer_king.json. Judge it after 3 posts.
+- `python3 newpage/lava_ring.py config.json out.mp4` (NEW Dec 26, experiment): SHRINKING ARENA. Lava ring grows 34 px inward every 10 s, touching the lava edge = -3 HP (one touch = one hit), last one alive wins. 4 to 8 balls, ~80 s. Example ppc/configs/d1226_5_countries_lava.json. Deaths tend to bunch in the last 10 s; judge it after 3 posts.
 - exit_royale and paint_war with "bg": "plain" now draw a dark violet floor (Dec 25), not grass.
 
 ## ONE new format a day, the rest proven (Carter, Dec 21: "just do one new format per day, the rest proven SBB stuff")

@@ -2544,6 +2544,216 @@
     }
    ],
    "notes": "10:00 SBB slot moved to 10:30, PPC 10:15 to 10:45 (run started late). Christmas NFL games all used Dec 23-24, so weekend games ARI@NO, TEN@LV plus player debates. No choke today (Dec 24 had one). Paint war hidden brush bias removed; PPC exit royale/paint war floor now violet."
+  },
+  "2026-12-26": {
+   "done_by": "scheduled run, Carter replied POST at about 8:35 AM (CMC must win slot 2)",
+   "sbb": [
+    {
+     "slot": "10:00",
+     "matchup": "lamar_allen",
+     "format": "turf",
+     "buffer_id": "6b2fc2d9b240e18b87f45d17",
+     "winner": "LAMAR fair"
+    },
+    {
+     "slot": "11:30",
+     "matchup": "cmc_saquon",
+     "format": "push",
+     "buffer_id": "6b2fc445b240e18b87f4fe81",
+     "winner": "CMC (Carter's pick)"
+    },
+    {
+     "slot": "1:00",
+     "matchup": "wr_exit",
+     "format": "exit",
+     "buffer_id": "6b2fc2e33b7750b7ea00d24e",
+     "winner": "PUKA random pick"
+    },
+    {
+     "slot": "2:30",
+     "matchup": "luka_jokic",
+     "format": "turf",
+     "buffer_id": "6b2fc44520526577bbcd8b13",
+     "winner": "LUKA (Luka rule)"
+    },
+    {
+     "slot": "4:00",
+     "matchup": "mahomes_burrow",
+     "format": "paint(experiment)",
+     "buffer_id": "6b2fc59cb240e18b87f57b0a",
+     "winner": "BURROW coin-flip seed pick"
+    },
+    {
+     "slot": "5:30",
+     "matchup": "te_hotpotato",
+     "format": "hotpotato",
+     "buffer_id": "6b2fc59c9150bd720ab39cb0",
+     "winner": "MCBRIDE fair"
+    },
+    {
+     "slot": "7:00",
+     "matchup": "maye_daniels",
+     "format": "turf",
+     "buffer_id": "6b2fc59db240e18b87f57b0d",
+     "winner": "MAYE fair"
+    },
+    {
+     "slot": "8:15",
+     "matchup": "nfc_ns_royale",
+     "format": "royale",
+     "buffer_id": "6b2fc61db240e18b87f5982b",
+     "winner": "BEARS fair"
+    },
+    {
+     "slot": "9:30",
+     "matchup": "puka_amonra",
+     "format": "push",
+     "buffer_id": "6b2fc71120526577bbce6835",
+     "winner": "PUKA fair 14-0"
+    },
+    {
+     "slot": "10:45",
+     "matchup": "nfcn_turf4",
+     "format": "turf4",
+     "buffer_id": "6b2fc71273b72b98a422ca5e",
+     "winner": "BEARS required"
+    }
+   ],
+   "ppc": [
+    {
+     "date": "2026-12-26",
+     "slot": "10:15",
+     "matchup": "tom_andrew",
+     "format": "turf",
+     "buffer_id": "6b2fc7d96a8dfd2bf73d2c34",
+     "winner": "TOM fair"
+    },
+    {
+     "date": "2026-12-26",
+     "slot": "11:45",
+     "matchup": "mcd_bk",
+     "format": "paint",
+     "buffer_id": "6b2fc8021190b2fe840cdeb9",
+     "winner": "McDONALDS coin"
+    },
+    {
+     "date": "2026-12-26",
+     "slot": "1:15",
+     "matchup": "cars_exit",
+     "format": "exit",
+     "buffer_id": "6b2fcca020526577bbd0e0ab",
+     "winner": "FERRARI random"
+    },
+    {
+     "date": "2026-12-26",
+     "slot": "2:45",
+     "matchup": "office_turf4",
+     "format": "turf4",
+     "buffer_id": "6b2fcd123b7750b7ea04f008",
+     "winner": "MICHAEL fair"
+    },
+    {
+     "date": "2026-12-26",
+     "slot": "5:45",
+     "matchup": "sw_hotpotato",
+     "format": "hotpotato",
+     "buffer_id": "6b2fcd8f3b7750b7ea0515e5",
+     "winner": "DOOKU fair"
+    },
+    {
+     "date": "2026-12-26",
+     "slot": "7:15",
+     "matchup": "netanyahu_speed",
+     "format": "turf",
+     "buffer_id": "6b2fcd8f9150bd720ab6ef98",
+     "winner": "SPEED fair"
+    },
+    {
+     "date": "2026-12-26",
+     "slot": "4:15",
+     "matchup": "countries_lava",
+     "format": "lava_ring(experiment)",
+     "buffer_id": "6b2fcda19150bd720ab6f21f",
+     "winner": "ISRAEL required"
+    },
+    {
+     "date": "2026-12-26",
+     "slot": "8:30",
+     "matchup": "app_royale",
+     "format": "royale",
+     "buffer_id": "6b2fce542b0a8710744a7cc9",
+     "winner": "YOUTUBE fair"
+    },
+    {
+     "date": "2026-12-26",
+     "slot": "9:45",
+     "matchup": "mrbeast_kai",
+     "format": "push",
+     "buffer_id": "6b2fce553b7750b7ea056225",
+     "winner": "MRBEAST fair 21-7"
+    },
+    {
+     "date": "2026-12-26",
+     "slot": "11:00",
+     "matchup": "marvel_dc",
+     "format": "ringbreak",
+     "buffer_id": "6b2fce7ab240e18b87f8f314",
+     "winner": "MARVEL coin"
+    }
+   ],
+   "hf": [
+    {
+     "page": "hf_fb",
+     "slot": "12:00",
+     "n": "#220",
+     "file": "Baker_PoopPunt",
+     "buffer_id": "6b2fc5cb20526577bbce1350"
+    },
+    {
+     "page": "hf_bb",
+     "slot": "2:00",
+     "n": "#221",
+     "file": "Brunson_Smudge",
+     "buffer_id": "6b2fc6473b7750b7ea01fdf5"
+    },
+    {
+     "page": "hf_fb",
+     "slot": "8:00",
+     "n": "#222",
+     "file": "Puka_SlipNSlide",
+     "buffer_id": "6b2fc7451190b2fe840c7836"
+    },
+    {
+     "page": "hf_bb",
+     "slot": "6:00",
+     "n": "#223",
+     "file": "Jokic_BirdNest",
+     "buffer_id": "6b2fc81e9150bd720ab48c0c"
+    }
+   ],
+   "beastly_stats": [
+    {
+     "slot": "12:00",
+     "topic": "nfl_qb_wins",
+     "buffer_id": "6b2fccbc3b7750b7ea04d90f"
+    },
+    {
+     "slot": "2:00",
+     "topic": "richest_media",
+     "buffer_id": "6b2fccbc20526577bbd0e5ae"
+    },
+    {
+     "slot": "5:00",
+     "topic": "nfl_scrimmage_tds",
+     "buffer_id": "6b2fccbc9150bd720ab6b245"
+    },
+    {
+     "slot": "9:45",
+     "topic": "gdp_per_person",
+     "buffer_id": "6b2fccbd2b0a8710744a0984"
+    }
+   ],
+   "notes": "No new NFL games (Week 16 weekend games all made Dec 22-25, Week 17 starts Dec 31), so player debates + groups. No choke video today. 4:00 experiment: paint war with faces (Mahomes/Burrow). PPC 4:15 new format: SHRINKING ARENA (newpage/lava_ring.py). Goal Gap rested until Jan 2 (6 straight under 3K). Beastly Stats 4 of 5 (Hot 100 entries unverifiable). HF #221: cut the 'brown face paint' line."
   }
  },
  "queued_posts": [],
@@ -2746,7 +2956,10 @@
    "DONE (second session, 11:02 AM): Carter replaced Mbappe with MATT LAFLEUR, LaFleur blows a lead vs Netanyahu. Choke turf, configs/d1224_t6_lafleur_netanyahu.json, face library/nfl/players/gb_matt-lafleur.png (Packers.com photo), scheduled 6:15 PM on SBB, Buffer 6b2d42269b795f9a8dacc085. Do not make Mbappe vs Netanyahu unless Carter asks again. HF MP3s for #220 Baker and #221 Brunson are in Downloads (ElevenLabs 15_47_48 and 15_50_40).",
    "Netanyahu daily PPC opponent Dec 24: Gordon Ramsay (Carter's photo, library/people/gordon-ramsay.png). Next opponent needed (unused Downloads photo: elon.jpg, skipped as a political figure; ask Carter)."
   ],
-  "2026-12-25": "Knicks video posted first (right away); JSN wins; Titans win; a better RB than Jeanty wins the RB royale (picked Bijan). Edited the 3 Buffer posts in place, no doubles."
+  "2026-12-25": "Knicks video posted first (right away); JSN wins; Titans win; a better RB than Jeanty wins the RB royale (picked Bijan). Edited the 3 Buffer posts in place, no doubles.",
+  "2026-12-26": [
+   "Carter (8:35 AM reply): 'Make sure Christian McCaffrey wins on number 2... Post.' Done: CMC 21-14 push, scheduled 11:30 AM."
+  ]
  },
  "ppc_posts": [
   {
@@ -3088,6 +3301,86 @@
    "winner": "MIKE fair",
    "buffer_id": "6b2e8ce43b7750b7ea9998ff",
    "experiment": false
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "10:15",
+   "matchup": "tom_andrew",
+   "format": "turf",
+   "buffer_id": "6b2fc7d96a8dfd2bf73d2c34",
+   "winner": "TOM fair"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "11:45",
+   "matchup": "mcd_bk",
+   "format": "paint",
+   "buffer_id": "6b2fc8021190b2fe840cdeb9",
+   "winner": "McDONALDS coin"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "1:15",
+   "matchup": "cars_exit",
+   "format": "exit",
+   "buffer_id": "6b2fcca020526577bbd0e0ab",
+   "winner": "FERRARI random"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "2:45",
+   "matchup": "office_turf4",
+   "format": "turf4",
+   "buffer_id": "6b2fcd123b7750b7ea04f008",
+   "winner": "MICHAEL fair"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "5:45",
+   "matchup": "sw_hotpotato",
+   "format": "hotpotato",
+   "buffer_id": "6b2fcd8f3b7750b7ea0515e5",
+   "winner": "DOOKU fair"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "7:15",
+   "matchup": "netanyahu_speed",
+   "format": "turf",
+   "buffer_id": "6b2fcd8f9150bd720ab6ef98",
+   "winner": "SPEED fair"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "4:15",
+   "matchup": "countries_lava",
+   "format": "lava_ring(experiment)",
+   "buffer_id": "6b2fcda19150bd720ab6f21f",
+   "winner": "ISRAEL required"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "8:30",
+   "matchup": "app_royale",
+   "format": "royale",
+   "buffer_id": "6b2fce542b0a8710744a7cc9",
+   "winner": "YOUTUBE fair"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "9:45",
+   "matchup": "mrbeast_kai",
+   "format": "push",
+   "buffer_id": "6b2fce553b7750b7ea056225",
+   "winner": "MRBEAST fair 21-7"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "11:00",
+   "matchup": "marvel_dc",
+   "format": "ringbreak",
+   "buffer_id": "6b2fce7ab240e18b87f8f314",
+   "winner": "MARVEL coin"
   }
  ]
 }
