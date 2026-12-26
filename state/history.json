@@ -2958,7 +2958,8 @@
   ],
   "2026-12-25": "Knicks video posted first (right away); JSN wins; Titans win; a better RB than Jeanty wins the RB royale (picked Bijan). Edited the 3 Buffer posts in place, no doubles.",
   "2026-12-26": [
-   "Carter (8:35 AM reply): 'Make sure Christian McCaffrey wins on number 2... Post.' Done: CMC 21-14 push, scheduled 11:30 AM."
+   "Carter (8:35 AM reply): 'Make sure Christian McCaffrey wins on number 2... Post.' Done: CMC 21-14 push, scheduled 11:30 AM.",
+   "Carter (afternoon): face crops off-center (Netanyahu vs Ramsay) -> newpage/facecrop.py + tools/check_faces.py. Saquon/CMC push: 'not every bounce worked and some were worth 20 yards; when I switch the winner it needs to still work' -> every touch now pushes exactly 20 yards, queued slides, tools/check_push.py. Re-rendered and swapped the 9:30 PM Puka/Amon-Ra (SBB 6b2fc71120526577bbce6835) and 9:45 PM MrBeast/Kai (PPC 6b2fce553b7750b7ea056225) videos in Buffer. CMC/Saquon remade as queue/2026-12-26_slot2c_cmc_saquon_push_v3.mp4 (not posted; the original already went out at 11:30)."
   ]
  },
  "ppc_posts": [
