@@ -1,0 +1,78 @@
+{
+ "format": "exit_royale",
+ "duration": 80,
+ "title": "WHICH WR SURVIVES?",
+ "rules": "GO THROUGH THE EXIT AND YOU'RE OUT | LAST ONE INSIDE WINS",
+ "end_line": "WHO'S THE BEST WR? COMMENT IT",
+ "bg": "field",
+ "seed": 27300,
+ "tries": 800,
+ "ring_color": "#E8A317",
+ "teams": [
+  {
+   "kind": "player",
+   "name": "CHASE",
+   "img": "library/nfl/players/cin_jamarr-chase.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nfl/logos/cin.png",
+   "win_text": "CHASE WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "JEFFERSON",
+   "img": "library/nfl/players/min_justin-jefferson.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nfl/logos/min.png",
+   "win_text": "JEFFERSON WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "LAMB",
+   "img": "library/nfl/players/dal_ceedee-lamb.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nfl/logos/dal.png",
+   "win_text": "LAMB WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "AMON-RA",
+   "img": "library/nfl/players/det_amon-ra-st-brown.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nfl/logos/det.png",
+   "win_text": "AMON-RA WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "PUKA",
+   "img": "library/nfl/players/lar_puka-nacua.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nfl/logos/lar.png",
+   "win_text": "PUKA WINS!",
+   "winner": true
+  },
+  {
+   "kind": "player",
+   "name": "JSN",
+   "img": "library/nfl/players/sea_jaxon-smith-njigba.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nfl/logos/sea.png",
+   "win_text": "JSN WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "NABERS",
+   "img": "library/nfl/players/nyg_malik-nabers.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nfl/logos/nyg.png",
+   "win_text": "NABERS WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "LONDON",
+   "img": "library/nfl/players/atl_drake-london.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nfl/logos/atl.png",
+   "win_text": "LONDON WINS!"
+  }
+ ]
+}

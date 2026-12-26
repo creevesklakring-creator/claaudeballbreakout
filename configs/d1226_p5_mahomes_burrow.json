@@ -1,0 +1,29 @@
+{
+ "format": "paint_war",
+ "title": "MAHOMES vs BURROW: WHO WINS?",
+ "rules": "WHATEVER YOU ROLL OVER IS YOURS | MOST PAINT AT 0:00 WINS",
+ "subline": "WHATEVER YOU ROLL OVER IS YOURS | MOST PAINT AT 0:00 WINS",
+ "end_line": "MAHOMES OR BURROW? COMMENT IT",
+ "bg": "field",
+ "seed": 27500,
+ "winner": "right",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "left": {
+  "kind": "player",
+  "name": "MAHOMES",
+  "img": "library/nfl/players/kc_patrick-mahomes.png",
+  "color": "#FFFFFF",
+  "logo_bg": "library/nfl/logos/kc.png",
+  "win_text": "MAHOMES WINS!"
+ },
+ "right": {
+  "kind": "player",
+  "name": "BURROW",
+  "img": "library/nfl/players/cin_joe-burrow.png",
+  "color": "#FFFFFF",
+  "logo_bg": "library/nfl/logos/cin.png",
+  "win_text": "BURROW WINS!"
+ },
+ "song": "sfx_kalimba"
+}

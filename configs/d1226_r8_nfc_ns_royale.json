@@ -1,0 +1,101 @@
+{
+ "title": "NFC NORTH vs SOUTH: WHO SURVIVES?",
+ "rules": "SAME HP FOR ALL 8  |  SWORD HIT = -5  |  LAST TEAM STANDING WINS",
+ "end_line": "WHICH NFC TEAM IS BEST? COMMENT IT",
+ "players": [
+  {
+   "kind": "logo",
+   "name": "BEARS",
+   "img": "library/nfl/logos/chi.png",
+   "color": "#FFFFFF",
+   "win_text": "BEARS WIN!",
+   "rank": 1,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "LIONS",
+   "img": "library/nfl/logos/det.png",
+   "color": "#FFFFFF",
+   "win_text": "LIONS WIN!",
+   "rank": 2,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "PACKERS",
+   "img": "library/nfl/logos/gb.png",
+   "color": "#FFFFFF",
+   "win_text": "PACKERS WIN!",
+   "rank": 3,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "VIKINGS",
+   "img": "library/nfl/logos/min.png",
+   "color": "#FFFFFF",
+   "win_text": "VIKINGS WIN!",
+   "rank": 4,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "BUCS",
+   "img": "library/nfl/logos/tb.png",
+   "color": "#FFFFFF",
+   "win_text": "BUCS WIN!",
+   "rank": 5,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "FALCONS",
+   "img": "library/nfl/logos/atl.png",
+   "color": "#FFFFFF",
+   "win_text": "FALCONS WIN!",
+   "rank": 6,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "PANTHERS",
+   "img": "library/nfl/logos/car.png",
+   "color": "#FFFFFF",
+   "win_text": "PANTHERS WIN!",
+   "rank": 7,
+   "hp": 100
+  },
+  {
+   "kind": "logo",
+   "name": "SAINTS",
+   "img": "library/nfl/logos/no.png",
+   "color": "#FFFFFF",
+   "win_text": "SAINTS WIN!",
+   "rank": 8,
+   "hp": 100
+  }
+ ],
+ "arena": [
+  60,
+  640,
+  1020,
+  1720
+ ],
+ "ball_r": 46,
+ "sword": 58,
+ "spin": 0.06,
+ "speed": 6.0,
+ "dmg": 5,
+ "seek": 0.005,
+ "max_sec": 110,
+ "finish_sec": [
+  68,
+  86
+ ],
+ "first_out": 10,
+ "max_gap": 9,
+ "song": "sfx_tap",
+ "seed": 27800,
+ "tries": 6000
+}

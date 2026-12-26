@@ -1,0 +1,30 @@
+{
+ "title": "WHO'S THE BETTER WR?",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "PUKA OR AMON-RA? COMMENT IT",
+ "winner": "any",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 11,
+ "seed": 27900,
+ "tries": 2000,
+ "song": "sfx_drop",
+ "left": {
+  "kind": "player",
+  "name": "PUKA",
+  "img": "library/nfl/players/lar_puka-nacua.png",
+  "color": "#FFFFFF",
+  "logo_bg": "library/nfl/logos/lar.png",
+  "win_text": "PUKA WINS!"
+ },
+ "right": {
+  "kind": "player",
+  "name": "AMON-RA",
+  "img": "library/nfl/players/det_amon-ra-st-brown.png",
+  "color": "#FFFFFF",
+  "logo_bg": "library/nfl/logos/det.png",
+  "win_text": "AMON-RA WINS!"
+ },
+ "min_td": 3
+}

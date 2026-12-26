@@ -1,0 +1,30 @@
+{
+ "title": "WHO'S THE BETTER RB?",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "SAQUON OR CMC? COMMENT IT",
+ "winner": "any",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 11,
+ "seed": 27200,
+ "tries": 2000,
+ "song": "sfx_chime",
+ "left": {
+  "kind": "player",
+  "name": "SAQUON",
+  "img": "library/nfl/players/phi_saquon-barkley.png",
+  "color": "#FFFFFF",
+  "logo_bg": "library/nfl/logos/phi.png",
+  "win_text": "SAQUON WINS!"
+ },
+ "right": {
+  "kind": "player",
+  "name": "CMC",
+  "img": "library/nfl/players/sf_christian-mccaffrey.png",
+  "color": "#FFFFFF",
+  "logo_bg": "library/nfl/logos/sf.png",
+  "win_text": "CMC WINS!"
+ },
+ "min_td": 3
+}
