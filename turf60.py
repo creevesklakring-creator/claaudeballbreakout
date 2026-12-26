@@ -81,6 +81,7 @@ def main(cfg, out):
     END = int(cfg["play_sec"] * FPS); TOT = END + int(cfg.get("outro_sec", 6) * FPS)
     lo, hi = cfg.get("win_share", (.52, .60))
     found = None
+    import story; mode = story.story_mode(cfg); print(dict(story=mode), flush=True)
     for seed in range(cfg.get("seed", 1), cfg.get("seed", 1) + cfg.get("tries", 3000 if cfg.get("choke") else 200)):
         hist, _, _ = sim(cfg, seed)
         win = 0 if hist[-1][0] > hist[-1][1] else 1
@@ -88,6 +89,11 @@ def main(cfg, out):
         fw, fl = hist[-1][win], hist[-1][1 - win]
         share = fw / max(fw + fl, 1e-9)
         led = any(hist[f][1 - win] > hist[f][win] + .04 for f in range(int(.3 * END), int(.8 * END)))
+        # Dec 26 (comment: "the team that scores first loses"): a comeback only about a third of the time, see story.py
+        if mode == "front":
+            led = sum(hist[f][win] > hist[f][1 - win] for f in range(int(.3 * END), int(.8 * END), 30)) >= .7 * len(range(int(.3 * END), int(.8 * END), 30))
+        elif mode == "free":
+            led = True
         if cfg.get("debug"):
             print(seed, round(share, 3), led, flush=True)
         if ch:

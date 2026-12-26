@@ -27,7 +27,7 @@ RIM = np.stack([FA * np.cos(_a), FB * np.sin(_a)], 1)
 def sim(cfg, seed, record=False):
     rng = np.random.default_rng(seed)
     R, SP, END = cfg["ball_r"], cfg["speed"], int(cfg["play_sec"] * FPS)
-    step = cfg.get("yards", 10) * YD; FV = cfg.get("football_speed", 7.0)
+    step = cfg.get("yards", 20) * YD; FV = cfg.get("football_speed", 10.0)   # Dec 26: 20 yards a push (one clean touch each), so scores vary
 
     def kickoff():
         p = np.array([[AR[0] + 200., AR[3] - 230.], [AR[2] - 200., AR[1] + 230.]]) + rng.uniform(-60, 60, (2, 2))
@@ -38,12 +38,13 @@ def sim(cfg, seed, record=False):
     p, v = kickoff(); fy = ty = MID
     score = [0, 0]; T = []; ev = []; tds = []; f = 0
     cel = 0; who = None
+    touching = [False, False]   # Dec 26: one push per touch (comment: 'moved the Titans 30 yards from one hit')
     while f < END:
         if cel:
             cel -= 1
             T.append((p.copy(), fy, tuple(score), f, who, CEL - cel))
             if cel == 0:
-                p, v = kickoff(); fy = ty = MID; who = None
+                p, v = kickoff(); fy = ty = MID; who = None; touching = [False, False]
             continue
         for _ in range(3):
             p += v / 3
@@ -65,9 +66,23 @@ def sim(cfg, seed, record=False):
                     p[i] = rim[k] + n * R
                     rel = (v[i] - (0, fvy)) @ n
                     if rel < 0:
+                        # the ball bounces every time (nothing passes through), but only a NEW touch by a ball that is
+                        # itself moving into the football pushes it. A sliding football running into a ball, or a ball
+                        # still in contact from its last push, used to chain 2 to 3 pushes into one visible hit.
+                        # Dec 26: it only counts when the ball is heading toward the RIVAL end zone as it hits (Titans up,
+                        # Raiders down). A ball hitting from the wrong side, or pinned between the football and the back
+                        # wall, just bounces off. The rule line on screen says exactly this.
+                        toward = v[i][1] < 0 if i == 0 else v[i][1] > 0
+                        new_touch = (not touching[i]) and (v[i] @ n < 0) and toward
                         nv = v[i] - 2 * rel * n; v[i] = nv / np.linalg.norm(nv) * SP
-                        ty += -step if i == 0 else step
-                        ev.append((len(T), "push", i))
+                        if new_touch:
+                            ty += -step if i == 0 else step
+                            ev.append((len(T), "push", i))
+                        else:
+                            ev.append((len(T), "clash", -1))
+                    touching[i] = True
+                elif dd[k] > R + 30:   # a scramble (knocked straight back in by the other ball, pinned) is one touch
+                    touching[i] = False
             dv = p[1] - p[0]; d = np.linalg.norm(dv)
             if d < 2 * R:
                 n = dv / d; ov = 2 * R - d
@@ -86,22 +101,33 @@ def sim(cfg, seed, record=False):
 
 
 def main(cfg, out):
+    if cfg.get("rule1", "").startswith(("TOUCH THE FOOTBALL", "HIT THE FOOTBALL")):   # Dec 26 rule (see sim): spell out the direction
+        cfg["rule1"] = f"HIT THE FOOTBALL TOWARD THEIR END ZONE = {cfg.get('yards', 20)} YARDS"
     S = [cfg["left"], cfg["right"]]; any_ = cfg["winner"] == "any"; win = 0 if cfg["winner"] == "left" else 1  # "any" = first fair seeded run decides
     # CHOKE (Carter, Dec 23): "choke": "left"/"right" = that side leads at the half and the 3/4 mark, then loses. Seed choice only. Rare (~1 in 200 seeds): tries 6000.
     ch = cfg.get("choke")
     if ch: any_ = False; win = 1 if ch == "left" else 0
     END = int(cfg["play_sec"] * FPS); best = None
-    for seed in range(cfg["seed"], cfg["seed"] + cfg.get("tries", 6000 if cfg.get("choke") else 400)):
+    import story
+    mode = story.story_mode(cfg); target = story.push_target(cfg)
+    print(dict(story=mode, target_tds=target), flush=True)
+    fallback = None
+    for seed in range(cfg["seed"], cfg["seed"] + cfg.get("tries", 6000 if cfg.get("choke") else 4000)):
         T, ev, tds, sc = sim(cfg, seed)
         dur = len(T) / FPS + 6
         if cfg.get("debug"):
             print(seed, sc, tds, len([e for e in ev if e[1] == "push"]), round(dur, 1), flush=True)
         if any_: win = 0 if sc[0] > sc[1] else 1
-        if not (0 < sc[win] - sc[1 - win] <= (14 if ch else 7)) or not cfg.get('min_td', 5) <= len(tds) <= 8 or not 72 <= dur <= 89: continue
+        if not 72 <= dur <= 89: continue
+        if ch:
+            if not (0 < sc[win] - sc[1 - win] <= 14) or not cfg.get('min_td', 5) <= len(tds) <= 8: continue
+        elif (sc[win] // 7, sc[1 - win] // 7) not in story.PUSH_SCORES or sc[win] <= sc[1 - win]: continue   # Dec 26: varied final scores
         if tds[0][0] > 16 * FPS or tds[-1][0] < END * .7: continue
         s = [0, 0]; trail = False
         for _, w_ in tds:
             s[w_] += 1; trail |= s[1 - win] > s[win]
+        if not ch:   # Dec 26: the team that scores first must not always lose (see story.py)
+            trail = {"comeback": trail, "front": tds[0][1] == win, "free": True}[mode]
         if ch:  # choke side ahead at the half-way and 3/4 marks of the clock, then loses
             def at(fr):
                 s_ = [0, 0]
@@ -110,8 +136,12 @@ def main(cfg, out):
                 return s_
             a, b = at(int(.5 * END)), at(int(.75 * END))
             trail = a[1 - win] > a[win] and b[1 - win] > b[win]
-        if trail: best = seed; break
+        if trail:
+            if ch or (sc[win] // 7, sc[1 - win] // 7) == target: best = seed; break
+            if fallback is None and (sc[win] // 7, sc[1 - win] // 7) != (2, 1): fallback = seed
+    best = best if best is not None else fallback
     if best is None: print("found None"); return
+    T, ev, tds, sc = sim(cfg, best)
     R = cfg["ball_r"]; N = len(T); OUT = 6 * FPS; TOT = N + OUT
     cols = [rd.lighten(hexc(s["color"]), .08) for s in S]; pc = [tuple(c / 255 for c in cc[:3]) for cc in cols]
     snd = []; nk = 0
@@ -189,7 +219,7 @@ def main(cfg, out):
         for i in range(2):
             cr.set_source_surface(balls[i][0], P[i][0] - R, P[i][1] - R); cr.paint_with_alpha(1 if not fin or i == win else max(0, 1 - (g - N) / 20))
         for o in pops:
-            o[2] += 1; put(f"{S[o[3]]['name']} +10", o[0], max(AR[1] + 40, o[1] - o[2]), 46, cols[o[3]], max(0, 1 - o[2] / 45))
+            o[2] += 1; put(f"{S[o[3]]['name']} +{cfg.get('yards', 20)}", o[0], max(AR[1] + 40, o[1] - o[2]), 46, cols[o[3]], max(0, 1 - o[2] / 45))
         pops = [o for o in pops if o[2] < 45]
         if not fin:
             put(str(sc[0]), 220, 510, 110, cols[0]); put(str(sc[1]), 860, 510, 110, cols[1])

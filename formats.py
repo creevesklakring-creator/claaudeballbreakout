@@ -1200,6 +1200,7 @@ def orb_race(cfg, out):
             hist.append((list(counts), [q.copy() for q in p]))
         return hist, owner, eat_f, bounces
 
+    import story; _story = story.story_mode(cfg); print(dict(story=_story), flush=True)
     best = None
     for seed in range(cfg.get("seed", 1), cfg.get("seed", 1) + cfg.get("tries", 160)):
         hist, owner, eat_f, bounces = sim(seed, 1.0)
@@ -1211,10 +1212,12 @@ def orb_race(cfg, out):
         margin = (fin[top[0]] - fin[top[1]]) / max(1, fin[top[0]])
         spread = fin[top[-1]] / max(1, fin[top[0]])
         mid_leader = max(range(N), key=lambda i: mid[i])
-        score = margin + (0 if mid_leader != top[0] else .5) + max(0, .35 - spread)
+        # Dec 26: the half-time leader must not always lose (story.py): comeback / front-runner / free
+        story_ok = {"comeback": mid_leader != top[0], "front": mid_leader == top[0], "free": True}[_story]
+        score = margin + (0 if story_ok else .5) + max(0, .35 - spread)
         if best is None or score < best[0]:
             best = (score, seed)
-        if 0 < margin <= .12 and mid_leader != top[0] and spread >= .35:
+        if 0 < margin <= .12 and story_ok and spread >= .35:
             break
     print("best", best, flush=True)
     seed = best[1]; bias = 1.0
