@@ -1,0 +1,51 @@
+{
+ "title": "SHRINKING ARENA: COUNTRIES",
+ "end_line": "WHICH COUNTRY SHOULD BE NEXT? COMMENT IT",
+ "seed": 70500,
+ "tries": 600,
+ "players": [
+  {
+   "kind": "flag",
+   "code": "il",
+   "name": "ISRAEL",
+   "color": "#2F6FD6",
+   "win_text": "ISRAEL WINS!",
+   "winner": true
+  },
+  {
+   "kind": "flag",
+   "code": "us",
+   "name": "USA",
+   "color": "#C8102E",
+   "win_text": "USA WINS!"
+  },
+  {
+   "kind": "flag",
+   "code": "br",
+   "name": "BRAZIL",
+   "color": "#2EAD4B",
+   "win_text": "BRAZIL WINS!"
+  },
+  {
+   "kind": "flag",
+   "code": "jp",
+   "name": "JAPAN",
+   "color": "#F5F5F5",
+   "win_text": "JAPAN WINS!"
+  },
+  {
+   "kind": "flag",
+   "code": "fr",
+   "name": "FRANCE",
+   "color": "#7E57C2",
+   "win_text": "FRANCE WINS!"
+  },
+  {
+   "kind": "flag",
+   "code": "ca",
+   "name": "CANADA",
+   "color": "#FF8A1F",
+   "win_text": "CANADA WINS!"
+  }
+ ]
+}
