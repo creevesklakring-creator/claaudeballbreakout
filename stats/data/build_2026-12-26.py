@@ -71,3 +71,20 @@ if part in('media','all'):
     save('richest_media',M.round(3),dict(title='RICHEST IN MEDIA',subtitle='MEDIA AND ENTERTAINMENT SINCE 2020',note='NET WORTH, FORBES MEDIA AND ENTERTAINMENT ONLY',end_line='WHO GOT RICHEST FROM ENTERTAINMENT?',prefix='$',suffix='B',source='Forbes real-time billionaires (industry: media and entertainment) via komed3/rtb-api, Jan 2020 to Dec 26 2026'))
     print(M.iloc[-1].sort_values().tail(12).round(1)); print(M.iloc[0].sort_values().tail(10).round(1))
     for y in (2021.0,2023.0,2025.0): print(y, M[M.index<=y+.1].iloc[-1].nlargest(6).round(1).to_dict())
+if part in('scrimmage','all'):
+    # scrimmage TDs = rushing TDs + receiving TDs, regular season, nflverse weekly player stats (stats_player_week_YYYY.csv), 2000 to 2026 Week 16 so far
+    src=open('stats/data/build_2026-12-20.py').read(); exec(src[src.index("LG=lambda"):src.index("TN=dict")])
+    A=pd.concat([pd.read_csv(f'/tmp/st/stats_player_week_{y}.csv',usecols=['player_id','player_display_name','season','week','season_type','team','rushing_tds','receiving_tds']) for y in range(2000,2027)])
+    A=A[A.season_type=='REG']; A=A[~((A.season<2021)&(A.week>17))]; A['td']=A.rushing_tds.fillna(0)+A.receiving_tds.fillna(0); A['p']=(A.season+A.week/np.where(A.season>=2021,18,17)).round(4)
+    W=A.pivot_table(index='p',columns='player_id',values='td',aggfunc='sum').fillna(0).cumsum(); W=W[W.index>=2002.0]; E=list(ever(W)); W=W[E].astype(int)
+    nm=A.drop_duplicates('player_id',keep='last').set_index('player_id').player_display_name; assert nm[E].is_unique
+    L={}
+    for q in E:
+        g=A[A.player_id==q].sort_values('p'); prev=None; o=[]
+        for t,v in zip(g.team,g.p):
+            if t!=prev: f=LG(t); assert os.path.exists(f),f; o.append([float(v),col.get(f,'7C858C'),f]); prev=t
+        L[nm[q]]=o
+    W.columns=[nm[c] for c in W]
+    save('nfl_scrimmage_tds',W,dict(title='MOST TOUCHDOWNS',subtitle='RUSHING + RECEIVING SINCE 2000',note='REGULAR SEASON SCRIMMAGE TDs, THROUGH DEC 25, 2026',end_line='WHO SCORED THE MOST THIS CENTURY?',label_mode='cumulative',source='nflverse weekly player stats (rushing + receiving TDs), 2000 through Dec 25 2026; checked against career totals (Tomlinson 162, Peterson 126, Alexander 112, Fitzgerald 121, Gates 116, Moss 156 minus 28 before 2000)'),L)
+    print(W.iloc[-1].sort_values().tail(12))
+    for y in (2006.,2012.,2019.): print(y, W[W.index<=y].iloc[-1].nlargest(5).to_dict())
