@@ -1,0 +1,152 @@
+{
+ "title": "RICHEST COUNTRIES",
+ "subtitle": "GDP PER PERSON SINCE 1990",
+ "note": "THOUSANDS OF U.S. DOLLARS PER PERSON, COUNTRIES ONLY (NO TERRITORIES)",
+ "end_line": "IS YOUR COUNTRY ON HERE?",
+ "prefix": "$",
+ "suffix": "K",
+ "source": "World Bank GDP (current US$) via datasets/gdp divided by World Bank population via datasets/population, 1990 to 2024; checked against IMF World Economic Outlook 2025 (Destatis table)",
+ "csv": "stats/data/gdp_per_person.csv",
+ "looks": {
+  "United Arab Emirates": [
+   [
+    1990.0,
+    "2F7050",
+    "library/flags_png/ae.png"
+   ]
+  ],
+  "Germany": [
+   [
+    1990.0,
+    "8A6A10",
+    "library/flags_png/de.png"
+   ]
+  ],
+  "Ireland": [
+   [
+    1990.0,
+    "1E8A52",
+    "library/flags_png/ie.png"
+   ]
+  ],
+  "San Marino": [
+   [
+    1990.0,
+    "5FA0D0",
+    "library/flags_png/sm.png"
+   ]
+  ],
+  "Norway": [
+   [
+    1990.0,
+    "A0202F",
+    "library/flags_png/no.png"
+   ]
+  ],
+  "Qatar": [
+   [
+    1990.0,
+    "8A1538",
+    "library/flags_png/qa.png"
+   ]
+  ],
+  "Netherlands": [
+   [
+    1990.0,
+    "E0700F",
+    "library/flags_png/nl.png"
+   ]
+  ],
+  "Switzerland": [
+   [
+    1990.0,
+    "C8102E",
+    "library/flags_png/ch.png"
+   ]
+  ],
+  "Australia": [
+   [
+    1990.0,
+    "1F3F8F",
+    "library/flags_png/au.png"
+   ]
+  ],
+  "Monaco": [
+   [
+    1990.0,
+    "C8102E",
+    "library/flags_png/mc.png"
+   ]
+  ],
+  "Denmark": [
+   [
+    1990.0,
+    "B0203F",
+    "library/flags_png/dk.png"
+   ]
+  ],
+  "United States": [
+   [
+    1990.0,
+    "2648B0",
+    "library/flags_png/us.png"
+   ]
+  ],
+  "Finland": [
+   [
+    1990.0,
+    "3F6FC0",
+    "library/flags_png/fi.png"
+   ]
+  ],
+  "Luxembourg": [
+   [
+    1990.0,
+    "2FA0D8",
+    "library/flags_png/lu.png"
+   ]
+  ],
+  "Japan": [
+   [
+    1990.0,
+    "B0203F",
+    "library/flags_png/jp.png"
+   ]
+  ],
+  "Liechtenstein": [
+   [
+    1990.0,
+    "2F4FA8",
+    "library/flags_png/li.png"
+   ]
+  ],
+  "Sweden": [
+   [
+    1990.0,
+    "1F6FB0",
+    "library/flags_png/se.png"
+   ]
+  ],
+  "Singapore": [
+   [
+    1990.0,
+    "D01C33",
+    "library/flags_png/sg.png"
+   ]
+  ],
+  "Austria": [
+   [
+    1990.0,
+    "C8541A",
+    "library/flags_png/at.png"
+   ]
+  ],
+  "Iceland": [
+   [
+    1990.0,
+    "2F5FC0",
+    "library/flags_png/is.png"
+   ]
+  ]
+ }
+}

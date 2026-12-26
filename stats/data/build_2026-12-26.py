@@ -88,3 +88,20 @@ if part in('scrimmage','all'):
     save('nfl_scrimmage_tds',W,dict(title='MOST TOUCHDOWNS',subtitle='RUSHING + RECEIVING SINCE 2000',note='REGULAR SEASON SCRIMMAGE TDs, THROUGH DEC 25, 2026',end_line='WHO SCORED THE MOST THIS CENTURY?',label_mode='cumulative',source='nflverse weekly player stats (rushing + receiving TDs), 2000 through Dec 25 2026; checked against career totals (Tomlinson 162, Peterson 126, Alexander 112, Fitzgerald 121, Gates 116, Moss 156 minus 28 before 2000)'),L)
     print(W.iloc[-1].sort_values().tail(12))
     for y in (2006.,2012.,2019.): print(y, W[W.index<=y].iloc[-1].nlargest(5).to_dict())
+if part in('gdppc','all'):
+    # GDP per person = World Bank GDP (current US$, datasets/gdp) / World Bank population (datasets/population), sovereign countries only, 1990 to 2024
+    # (ends 2024: Liechtenstein has no 2025 GDP yet). Territories (Bermuda, Cayman, Isle of Man, Macao, Hong Kong...) and regions left out.
+    g=pd.read_csv('/tmp/st/gdp.csv'); p=pd.read_csv('/tmp/st/pop.csv'); g.columns=p.columns=['c','k','y','v']
+    m=g.merge(p,on=['c','k','y'],suffixes=('g','p')); m['pc']=m.vg/m.vp/1000
+    NAMES=dict(MCO='Monaco',LIE='Liechtenstein',LUX='Luxembourg',IRL='Ireland',CHE='Switzerland',SGP='Singapore',NOR='Norway',USA='United States',ISL='Iceland',QAT='Qatar',DNK='Denmark',
+               NLD='Netherlands',AUS='Australia',AUT='Austria',SWE='Sweden',FIN='Finland',DEU='Germany',CAN='Canada',JPN='Japan',ARE='United Arab Emirates',BEL='Belgium',FRA='France',GBR='United Kingdom',SMR='San Marino',AND='Andorra',ISR='Israel',BRN='Brunei',KWT='Kuwait',NZL='New Zealand',ITA='Italy')
+    q=m[(m.y>=1990)&(m.y<=2024)&m.k.isin(NAMES)].pivot(index='y',columns='k',values='pc'); q.index=q.index.astype(float)
+    # check: no country outside NAMES (other than territories/regions) would ever make the top 12
+    TERR='BMU CYM CHI FRO IMN MAC HKG GRL PRI VIR ABW CUW SXM TCA GIB NCL PYF GUM MNP ASM VGB MAF NAC'.split()
+    a=m[(m.y>=1990)&(m.y<=2024)&~m.k.isin(TERR)].pivot(index='y',columns='k',values='pc'); print('outside list:',set(ever(a,12))-set(NAMES))
+    q=q[list(ever(q))]; print('gaps',q.isna().sum()[lambda s:s>0].to_dict())
+    q.columns=[NAMES[c] for c in q]
+    FC.update({'Monaco':'mc','Liechtenstein':'li','Luxembourg':'lu','Ireland':'ie','Iceland':'is','Qatar':'qa','Denmark':'dk','Norway':'no','Netherlands':'nl','Austria':'at','Finland':'fi','Belgium':'be','San Marino':'sm','Brunei':'bn','United Arab Emirates':'ae'})
+    HUE.update({'mc':'C8102E','li':'2F4FA8','lu':'2FA0D8','ie':'1E8A52','is':'2F5FC0','qa':'8A1538','dk':'B0203F','no':'A0202F','nl':'E0700F','at':'C8541A','fi':'3F6FC0','sg':'D01C33','se':'1F6FB0','ae':'2F7050','be':'B88A10','sm':'5FA0D0','bn':'B8A010'})
+    save('gdp_per_person',q.round(2),dict(title='RICHEST COUNTRIES',subtitle='GDP PER PERSON SINCE 1990',note='THOUSANDS OF U.S. DOLLARS PER PERSON, COUNTRIES ONLY (NO TERRITORIES)',end_line='IS YOUR COUNTRY ON HERE?',prefix='$',suffix='K',source='World Bank GDP (current US$) via datasets/gdp divided by World Bank population via datasets/population, 1990 to 2024; checked against IMF World Economic Outlook 2025 (Destatis table)'),look(q.columns,1990.))
+    print(q.iloc[-1].sort_values().tail(12).round(1)); print(q.loc[[1990.,2000.,2010.]].T.round(1).sort_values(2000.).tail(10))
