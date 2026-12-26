@@ -1,9 +1,8 @@
 {
  "insights": [
-  "Dec 17 audit: COLLEGE PLAYOFF STILL CARRIES THE PAGE. Texas/Boise St turf 94.0K, CFP exit royale 88.0K (84 comments), Vols/Iowa turf 59.1K, Miami/Texas Tech turf 30.4K in its first day. Keep one CFP turf and one CFP royale a day while the playoff runs.",
-  "FOOTBALL PUSH works: Broncos/Raiders 25.5K on its first try, and Henry/Saquon with faces had the longest watch time of Dec 16 (25.8 s) and 12 comments. GOAL GAP steady at 10K to 17K. Only-QBs exit royale climbed to 8.2K, still far below team logos.",
-  "SWORD DUELS keep dying: Garrett/Parsons 216 views, Jokic/Shai 2.9K. Rested for a week from Dec 17. NBA still lags. Dec 16 afternoon and evening posts (slots 3 to 10) were under 24 hours old when checked, judge them on Dec 18.",
-  "Dec 17 experiment: 4 TEAM TURF WAR (turf4.py, AFC West). Judge it Dec 18 or 19. First full 10 a day was Dec 16."
+  "Dec 26 audit (posts Dec 20-25, Buffer metrics): HOT POTATO is the new top format: QB hot potato 52.7K (140 comments), NBA stars hot potato 33.3K (Christmas one still under 24h). Keep one a day.",
+  "FOOTBALL PUSH and faces turf keep winning: Puka/Pickens push 50.7K, Love/Caleb turf 64.4K, 49ers/Chiefs push 22K, Dak/Lawrence push 10.9K. Netanyahu 1-on-1s are huge (Bowles turf 55K, LaFleur choke 22.4K). Circle royale NFC West 43.4K.",
+  "FLOPPING: GOAL GAP (Dec 21-25: 273 to 2.7K, 6 straight under 3K) is RESTED until Jan 2. Exit royales 600 to 900 every time and sword duels 300 to 1.6K: use rarely. NBA game picks lag (Knicks/Cavs 537, Spurs/Knicks 292)."
  ],
  "posts": [
   {
@@ -1206,5 +1205,6 @@
    }
   ],
   "dropped": {}
- }
+ },
+ "insights_updated": "2026-12-26"
 }

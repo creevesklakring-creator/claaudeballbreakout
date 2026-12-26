@@ -71,3 +71,7 @@
 - Luka Doncic (LAL #77): white; brown swoop hair; full brown beard (s215.py).
 - Bam Adebayo (MIA #13): Black, dark-brown skin; very short dark hair; full short beard; big build (used Dec 21, #219).
 - Kelsey Plum (PHX): white; long BLACK hair in a ponytail (Carter, Dec 21: not light brown).
+- Puka Nacua (LAR #12): Polynesian heritage, tan skin; thick black hair swept up; full black beard (headshot checked Dec 26, s222.py).
+- Matthew Stafford (LAR #9): white; curly medium brown hair; short brown beard (headshot checked Dec 26, s222.py MS()).
+- Nikola Jokic (DEN #15): white; very short light-brown hair; short light-brown beard (headshot checked Dec 26, s223.py).
+- Jamal Murray (DEN #27): light-brown skin; curly black hair; full black beard (headshot checked Dec 26).

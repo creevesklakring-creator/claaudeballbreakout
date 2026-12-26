@@ -59,5 +59,11 @@ NBA:
 - [WAITING on Carter, Dec 21: Kobe is deceased, asked if he still wants it. Not made.] What if Kobe Bryant got addicted to dropping his pants and pooping on the scoring table when he was assessed a foul? (Carter, Dec 21)
 
 ## Carter's hooks, Dec 21 (evening)
-- [SCRIPT WRITTEN Dec 23: #221, for 2:00 PM basketball, waiting on MP3 (ElevenLabs not reachable). Hart has recent injury news] What if Jalen Brunson smeared poop on Josh Hart's face when he missed a shot? (Carter, Dec 21. NBA. Knicks teammates; verify both are still on the Knicks. SCRIPT/RENDER RULE: cartoon gross-out only, never sexual, clothes on. Carter OK'd gross-out poop hooks on Dec 21 as long as nothing is sexual.)
-- [SCRIPT WRITTEN Dec 23: #220, for 12:00 PM football, waiting on MP3 (ElevenLabs not reachable)] What if Baker Mayfield got angry and started punting his poop into the stands? (Carter, Dec 21. NFL. Buccaneers QB; verify team and status before script. Same rule: cartoon gross-out, never sexual, pants on.)
+- [USED Dec 26: #221, 2:00 PM basketball, post 6b2fc6473b7750b7ea01fdf5. Line 'Kids showed up to games in brown face paint' was cut from the audio and script (race-sensitive)] What if Jalen Brunson smeared poop on Josh Hart's face when he missed a shot? (Carter, Dec 21. NBA. Knicks teammates; verify both are still on the Knicks. SCRIPT/RENDER RULE: cartoon gross-out only, never sexual, clothes on. Carter OK'd gross-out poop hooks on Dec 21 as long as nothing is sexual.)
+- [USED Dec 26: #220, 12:00 PM football, post 6b2fc5cb20526577bbce1350] What if Baker Mayfield got angry and started punting his poop into the stands? (Carter, Dec 21. NFL. Buccaneers QB; verify team and status before script. Same rule: cartoon gross-out, never sexual, pants on.)
+
+## Claude's hooks, Dec 26 (bank was empty)
+- [CLAUDE'S HOOK. USED Dec 26: #222, 8:00 PM football, post 6b2fc7451190b2fe840c7836] What if Puka Nacua's back sweat was so slippery that every tackler slid right off him?
+- [CLAUDE'S HOOK. USED Dec 26: #223, 6:00 PM basketball, post 6b2fc81e9150bd720ab48c0c] What if Nikola Jokic's beard got so thick that birds started nesting in it during games?
+
+UNUSED LEFT after Dec 26: NFL 0, NBA 0 (Kobe hook still waiting on Carter). Asked Carter for 6 NFL + 6 NBA.
