@@ -21,8 +21,10 @@ def story_mode(cfg):
 # Reachable with 20-yard pushes (Dec 26). 2-1 (14-7) is one option among many, never the default.
 PUSH_SCORES = [(3, 1), (2, 0), (3, 2), (4, 1), (3, 0), (4, 2), (2, 1), (5, 2)]
 
-def push_target(cfg):
-    """(winner_tds, loser_tds) for a football push video, unless the config sets "final_tds": [w, l]."""
+def push_target(cfg, mode=None):
+    """(winner_tds, loser_tds) for a football push video, unless the config sets "final_tds": [w, l].
+    A comeback needs the loser to score at least once (Dec 26: a 3-0 comeback is impossible and the seed search ran forever)."""
     if cfg.get("final_tds"): return tuple(cfg["final_tds"])
     key = f'{cfg.get("title", "")}|{cfg.get("seed", 0)}|score'
-    return random.Random(zlib.crc32(key.encode())).choice(PUSH_SCORES)
+    opts = [s for s in PUSH_SCORES if not (mode == "comeback" and s[1] == 0)]
+    return random.Random(zlib.crc32(key.encode())).choice(opts)

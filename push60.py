@@ -1,5 +1,5 @@
-"""FOOTBALL PUSH, 60fps cairo. A football sits on the 50. Every time a ball touches it, it moves 10 yards toward
-the OTHER team's end zone. Reach the end zone = touchdown (7), back to midfield. Most points at 0:00 wins.
+"""FOOTBALL PUSH, 60fps cairo. A football sits on the 50. Every time a ball touches it (any side, one touch = one push), it moves
+20 yards toward the toucher's rival end zone (Dec 26). Reach the end zone = touchdown (7), back to midfield. Most points at 0:00 wins.
 Rule is applied to every touch, same for both sides. Equal constant speed. Winner comes from picking a seed only.
 Usage: python3 push60.py config.json out.mp4
 """
@@ -27,7 +27,7 @@ RIM = np.stack([FA * np.cos(_a), FB * np.sin(_a)], 1)
 def sim(cfg, seed, record=False):
     rng = np.random.default_rng(seed)
     R, SP, END = cfg["ball_r"], cfg["speed"], int(cfg["play_sec"] * FPS)
-    step = cfg.get("yards", 20) * YD; FV = cfg.get("football_speed", 10.0)   # Dec 26: 20 yards a push (one clean touch each), so scores vary
+    step = cfg.get("yards", 20) * YD; FV = cfg.get("football_speed", 24.0)   # Dec 26: 20 yards a push (one clean touch each), so scores vary
 
     def kickoff():
         p = np.array([[AR[0] + 200., AR[3] - 230.], [AR[2] - 200., AR[1] + 230.]]) + rng.uniform(-60, 60, (2, 2))
@@ -38,17 +38,20 @@ def sim(cfg, seed, record=False):
     p, v = kickoff(); fy = ty = MID
     score = [0, 0]; T = []; ev = []; tds = []; f = 0
     cel = 0; who = None
+    queue = []; slides = []     # Dec 26 pm: pushes play one after another, each a full 20-yard slide (two hits at once no longer cancel or merge)
     touching = [False, False]   # Dec 26: one push per touch (comment: 'moved the Titans 30 yards from one hit')
     while f < END:
         if cel:
             cel -= 1
             T.append((p.copy(), fy, tuple(score), f, who, CEL - cel))
             if cel == 0:
-                p, v = kickoff(); fy = ty = MID; who = None; touching = [False, False]
+                p, v = kickoff(); fy = ty = MID; who = None; touching = [False, False]; queue = []
             continue
         for _ in range(3):
             p += v / 3
             fvy = 0.
+            if abs(ty - fy) <= 1e-6 and queue:
+                d_ = queue.pop(0); ty = fy + d_; slides.append([len(T), d_, fy])
             if abs(ty - fy) > 1e-6:
                 mv = np.clip(ty - fy, -FV / 3, FV / 3); fy += mv; fvy = mv * 3
             for i in range(2):
@@ -72,16 +75,20 @@ def sim(cfg, seed, record=False):
                         # Dec 26: it only counts when the ball is heading toward the RIVAL end zone as it hits (Titans up,
                         # Raiders down). A ball hitting from the wrong side, or pinned between the football and the back
                         # wall, just bounces off. The rule line on screen says exactly this.
-                        toward = v[i][1] < 0 if i == 0 else v[i][1] > 0
-                        new_touch = (not touching[i]) and (v[i] @ n < 0) and toward
+                        # Dec 26 (Carter, after Saquon vs CMC: "not every bounce worked"): EVERY new touch pushes, from any side,
+                        # always 10 yards toward the toucher's rival end zone. Only a ball still in contact from the same touch
+                        # (pinned, sliding along the football) does not push again: one touch = one push, never a chain.
+                        new_touch = not touching[i]
                         nv = v[i] - 2 * rel * n; v[i] = nv / np.linalg.norm(nv) * SP
                         if new_touch:
-                            ty += -step if i == 0 else step
+                            queue.append(-step if i == 0 else step)
                             ev.append((len(T), "push", i))
                         else:
                             ev.append((len(T), "clash", -1))
+                    elif not touching[i]:   # contact with no approach speed (the football slid into a resting contact): still a touch
+                        queue.append(-step if i == 0 else step); ev.append((len(T), "push", i))
                     touching[i] = True
-                elif dd[k] > R + 30:   # a scramble (knocked straight back in by the other ball, pinned) is one touch
+                elif dd[k] > R + 10:   # a scramble (knocked straight back in by the other ball, pinned) is one touch
                     touching[i] = False
             dv = p[1] - p[0]; d = np.linalg.norm(dv)
             if d < 2 * R:
@@ -97,19 +104,20 @@ def sim(cfg, seed, record=False):
             who = 0 if fy < MID else 1
             score[who] += 7; tds.append((f, who)); cel = CEL; ev.append((len(T), "td", who))
         T.append((p.copy(), fy, tuple(score), f, None, 0))
+    sim.slides = slides
     return T, ev, tds, score
 
 
 def main(cfg, out):
     if cfg.get("rule1", "").startswith(("TOUCH THE FOOTBALL", "HIT THE FOOTBALL")):   # Dec 26 rule (see sim): spell out the direction
-        cfg["rule1"] = f"HIT THE FOOTBALL TOWARD THEIR END ZONE = {cfg.get('yards', 20)} YARDS"
+        cfg["rule1"] = f"TOUCH THE FOOTBALL = PUSH IT {cfg.get("yards", 20)} YARDS TOWARD THEIR END ZONE"
     S = [cfg["left"], cfg["right"]]; any_ = cfg["winner"] == "any"; win = 0 if cfg["winner"] == "left" else 1  # "any" = first fair seeded run decides
     # CHOKE (Carter, Dec 23): "choke": "left"/"right" = that side leads at the half and the 3/4 mark, then loses. Seed choice only. Rare (~1 in 200 seeds): tries 6000.
     ch = cfg.get("choke")
     if ch: any_ = False; win = 1 if ch == "left" else 0
     END = int(cfg["play_sec"] * FPS); best = None
     import story
-    mode = story.story_mode(cfg); target = story.push_target(cfg)
+    mode = story.story_mode(cfg); target = story.push_target(cfg, mode)
     print(dict(story=mode, target_tds=target), flush=True)
     fallback = None
     for seed in range(cfg["seed"], cfg["seed"] + cfg.get("tries", 6000 if cfg.get("choke") else 4000)):
@@ -219,7 +227,7 @@ def main(cfg, out):
         for i in range(2):
             cr.set_source_surface(balls[i][0], P[i][0] - R, P[i][1] - R); cr.paint_with_alpha(1 if not fin or i == win else max(0, 1 - (g - N) / 20))
         for o in pops:
-            o[2] += 1; put(f"{S[o[3]]['name']} +{cfg.get('yards', 20)}", o[0], max(AR[1] + 40, o[1] - o[2]), 46, cols[o[3]], max(0, 1 - o[2] / 45))
+            o[2] += 1; put(f"{S[o[3]]['name']} +{cfg.get("yards", 20)}", o[0], max(AR[1] + 40, o[1] - o[2]), 46, cols[o[3]], max(0, 1 - o[2] / 45))
         pops = [o for o in pops if o[2] < 45]
         if not fin:
             put(str(sc[0]), 220, 510, 110, cols[0]); put(str(sc[1]), 860, 510, 110, cols[1])
