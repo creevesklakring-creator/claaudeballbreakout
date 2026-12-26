@@ -1,0 +1,30 @@
+{
+ "title": "MRBEAST vs KAI CENAT",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "MRBEAST OR KAI? COMMENT IT",
+ "winner": "any",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 11,
+ "seed": 71400,
+ "tries": 3000,
+ "song": "sfx_drop",
+ "left": {
+  "kind": "face",
+  "img": "library/pop/mrbeast.png",
+  "name": "MRBEAST",
+  "color": "#3DA9FF",
+  "win_text": "MRBEAST WINS!",
+  "real": true
+ },
+ "right": {
+  "kind": "face",
+  "img": "library/pop/kai-cenat.png",
+  "name": "KAI",
+  "color": "#E53935",
+  "win_text": "KAI WINS!",
+  "real": true
+ },
+ "min_td": 3
+}
