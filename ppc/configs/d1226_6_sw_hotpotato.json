@@ -1,0 +1,47 @@
+{
+ "title": "STAR WARS VILLAIN HOT POTATO",
+ "seed": 70600,
+ "end_line": "WHO'S THE BEST VILLAIN? COMMENT IT",
+ "players": [
+  {
+   "kind": "face",
+   "img": "library/pop/darth-vader.png",
+   "name": "VADER",
+   "color": "#E53935",
+   "win_text": "VADER WINS!",
+   "real": false
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/darth-maul.png",
+   "name": "MAUL",
+   "color": "#FDD835",
+   "win_text": "MAUL WINS!",
+   "real": false
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/count-dooku.png",
+   "name": "DOOKU",
+   "color": "#1E88E5",
+   "win_text": "DOOKU WINS!",
+   "real": false
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/palpatine.png",
+   "name": "PALPATINE",
+   "color": "#8E24AA",
+   "win_text": "PALPATINE WINS!",
+   "real": false
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/general-grievous.png",
+   "name": "GRIEVOUS",
+   "color": "#43A047",
+   "win_text": "GRIEVOUS WINS!",
+   "real": false
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "title": "APP ROYALE: WHICH APP SURVIVES?",
+ "rules": "SAME HP FOR ALL 8  |  SWORD HIT = -5  |  LAST ONE STANDING WINS",
+ "end_line": "WHICH APP DO YOU USE MOST? COMMENT IT",
+ "players": [
+  {
+   "kind": "brand",
+   "brand": "TikTok",
+   "name": "TIKTOK",
+   "color": "#00BCD4",
+   "win_text": "TIKTOK WINS!",
+   "hp": 100,
+   "rank": 1
+  },
+  {
+   "kind": "brand",
+   "brand": "Instagram",
+   "name": "INSTAGRAM",
+   "color": "#FF0069",
+   "win_text": "INSTAGRAM WINS!",
+   "hp": 100,
+   "rank": 2
+  },
+  {
+   "kind": "brand",
+   "brand": "YouTube",
+   "name": "YOUTUBE",
+   "color": "#FF0000",
+   "win_text": "YOUTUBE WINS!",
+   "hp": 100,
+   "rank": 3
+  },
+  {
+   "kind": "brand",
+   "brand": "Snapchat",
+   "name": "SNAPCHAT",
+   "color": "#FBC02D",
+   "win_text": "SNAPCHAT WINS!",
+   "hp": 100,
+   "rank": 4
+  },
+  {
+   "kind": "brand",
+   "brand": "Discord",
+   "name": "DISCORD",
+   "color": "#5865F2",
+   "win_text": "DISCORD WINS!",
+   "hp": 100,
+   "rank": 5
+  },
+  {
+   "kind": "brand",
+   "brand": "Reddit",
+   "name": "REDDIT",
+   "color": "#FF4500",
+   "win_text": "REDDIT WINS!",
+   "hp": 100,
+   "rank": 6
+  },
+  {
+   "kind": "brand",
+   "brand": "Twitch",
+   "name": "TWITCH",
+   "color": "#9146FF",
+   "win_text": "TWITCH WINS!",
+   "hp": 100,
+   "rank": 7
+  },
+  {
+   "kind": "brand",
+   "brand": "Spotify",
+   "name": "SPOTIFY",
+   "color": "#1ED760",
+   "win_text": "SPOTIFY WINS!",
+   "hp": 100,
+   "rank": 8
+  }
+ ],
+ "arena": [
+  60,
+  640,
+  1020,
+  1720
+ ],
+ "ball_r": 46,
+ "sword": 58,
+ "spin": 0.06,
+ "speed": 6.0,
+ "dmg": 5,
+ "seek": 0.005,
+ "max_sec": 110,
+ "finish_sec": [
+  68,
+  86
+ ],
+ "first_out": 10,
+ "max_gap": 9,
+ "song": "sfx_pop",
+ "seed": 70800,
+ "tries": 6000,
+ "bg": "plain"
+}

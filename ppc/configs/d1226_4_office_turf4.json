@@ -1,0 +1,47 @@
+{
+ "title": "WHO RUNS DUNDER MIFFLIN?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHO'S THE BEST CHARACTER? COMMENT IT",
+ "seed": 70400,
+ "tries": 300,
+ "song": "sfx_tap",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "bg": "plain",
+ "teams": [
+  {
+   "kind": "face",
+   "img": "library/pop/michael.png",
+   "name": "MICHAEL",
+   "color": "#E8B923",
+   "win_text": "MICHAEL WINS!",
+   "real": false
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/dwight.png",
+   "name": "DWIGHT",
+   "color": "#43A047",
+   "win_text": "DWIGHT WINS!",
+   "real": false
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/jim.png",
+   "name": "JIM",
+   "color": "#2F7BFF",
+   "win_text": "JIM WINS!",
+   "real": false
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/pam.png",
+   "name": "PAM",
+   "color": "#E91E63",
+   "win_text": "PAM WINS!",
+   "real": false
+  }
+ ]
+}

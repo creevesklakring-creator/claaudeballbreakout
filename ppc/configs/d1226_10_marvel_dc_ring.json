@@ -1,0 +1,25 @@
+{
+ "format": "ring_break",
+ "duration": 80,
+ "title": "MARVEL vs DC: WHO BREAKS OUT?",
+ "rules": "EVERY BOUNCE BREAKS THE RING | FIRST ONE OUT WINS",
+ "subline": "EVERY BOUNCE BREAKS THE RING | FIRST ONE OUT WINS",
+ "end_line": "MARVEL OR DC? COMMENT IT",
+ "bg": "plain",
+ "seed": 71000,
+ "winner": "left",
+ "left": {
+  "kind": "logo",
+  "img": "library/pop/marvel.png",
+  "name": "MARVEL",
+  "color": "#E53935",
+  "win_text": "MARVEL WINS!"
+ },
+ "right": {
+  "kind": "logo",
+  "img": "library/pop/dc.png",
+  "name": "DC",
+  "color": "#1E88E5",
+  "win_text": "DC WINS!"
+ }
+}

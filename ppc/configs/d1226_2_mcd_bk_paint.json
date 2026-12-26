@@ -1,0 +1,26 @@
+{
+ "format": "paint_war",
+ "title": "McDONALD'S vs BURGER KING",
+ "rules": "WHATEVER YOU ROLL OVER IS YOURS | MOST PAINT AT 0:00 WINS",
+ "subline": "WHATEVER YOU ROLL OVER IS YOURS | MOST PAINT AT 0:00 WINS",
+ "end_line": "McDONALD'S OR BURGER KING? COMMENT IT",
+ "bg": "plain",
+ "seed": 70200,
+ "winner": "left",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "left": {
+  "kind": "brand",
+  "brand": "McDonalds",
+  "name": "McDONALD'S",
+  "color": "#FBC817",
+  "win_text": "McDONALD'S WINS!"
+ },
+ "right": {
+  "kind": "brand",
+  "brand": "Burger King",
+  "name": "BURGER KING",
+  "color": "#1E88E5",
+  "win_text": "BURGER KING WINS!"
+ }
+}
