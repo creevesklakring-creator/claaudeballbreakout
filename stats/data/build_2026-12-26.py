@@ -40,3 +40,34 @@ if part in('qb','all'):
     print(Q.iloc[-1].sort_values().tail(14))
     for y in (2010.,2015.,2020.):
         r=Q[Q.index<=y+1].iloc[-1]; print(y,r.sort_values().tail(6).to_dict())
+if part in('media','all'):
+    # richest in media and entertainment: Forbes real-time (komed3/rtb-api), industry tag media-entertainment, net worth in $B, through Dec 26 2026
+    Rr='/tmp/st/rtb/api/profile/'; ids=json.load(open('/tmp/st/rtb/api/filter/industry/media-entertainment'))+['dmitry-bukhman-1']; D={}; N={}
+    for u in dict.fromkeys(ids):
+        try: N[u]=json.load(open(Rr+u+'/info')); D[u]=pd.Series({pd.Timestamp(l.split()[0]):float(l.split()[2])/1000 for l in open(Rr+u+'/history') if l.strip()})
+        except Exception as e: print('skip',u,e)
+    D=pd.DataFrame(D).sort_index()
+    D['dmitri-bukhman']=D['dmitri-bukhman'].fillna(D.pop('dmitry-bukhman-1'))   # Forbes moved Dmitri Bukhman (Playrix) to a new profile in Mar 2022: same person
+    # Forbes split "David Thomson & family" (Thomson Reuters) on Mar 7 2025 into six heirs' profiles (first values Apr 2 2025).
+    # Continue the same family fortune as the sum of those six (like the Aldi Nord split on Dec 24); the gap Mar 7 to Apr 1 is drawn as a straight line.
+    TH=['david-thomson','peter-thomson','taylor-thomson','sherry-brydson','gaye-farncombe','linda-campbell']
+    for u in TH[3:]:
+        if u not in D: N[u]=json.load(open(Rr+u+'/info')); D[u]=pd.Series({pd.Timestamp(l.split()[0]):float(l.split()[2])/1000 for l in open(Rr+u+'/history') if l.strip()})
+    D=D.sort_index(); fam=D['david-thomson'].where(D.index<'2025-03-07'); H=D[TH].ffill(limit=5); heirs=H[H.index>='2025-04-02'].sum(axis=1,min_count=6).reindex(D.index)
+    D['thomson-family']=fam.fillna(heirs).where(lambda x:(x.index<'2025-03-07')|(x.index>='2025-04-02')); D=D.drop(columns=TH); N['thomson-family']={'name':'Thomson Family'}
+    D=D[D.index>='2020-01-01']
+    end={u:D[u].last_valid_index() for u in D}
+    D=D.interpolate(limit_area='inside',limit=80)
+    M=D.groupby(D.index.to_period('M')).last(); M.index=[2020.0]+[p.year+(p.month-.5)/12 for p in M.index][1:-1]+[2026.97]
+    # deceased (Forbes marks them; their fortune leaves the list): bar goes to 0 the month after the last Forbes value, so no stale bar stays on the chart
+    for u in D:
+        if N[u].get('deceased') and end[u]<pd.Timestamp('2026-12-01'):
+            k=[i for i,p in zip(M.index,D.groupby(D.index.to_period('M')).last().index) if p.to_timestamp()>end[u]]
+            if k: M.loc[k[0],u]=0.0; M.loc[M.index>k[0],u]=np.nan; print('deceased',u,end[u].date())
+    M=M[list(ever(M))]
+    stale=[(u,end[u].date()) for u in M if end[u]<pd.Timestamp('2026-12-20') and not N[u].get('deceased')]; print('STALE',stale)
+    print({c:(N[c]['name'],D[c].first_valid_index().date(),end[c].date()) for c in M})
+    M.columns=[N[c]['name'].replace(' & family','') for c in M]
+    save('richest_media',M.round(3),dict(title='RICHEST IN MEDIA',subtitle='MEDIA AND ENTERTAINMENT SINCE 2020',note='NET WORTH, FORBES MEDIA AND ENTERTAINMENT ONLY',end_line='WHO GOT RICHEST FROM ENTERTAINMENT?',prefix='$',suffix='B',source='Forbes real-time billionaires (industry: media and entertainment) via komed3/rtb-api, Jan 2020 to Dec 26 2026'))
+    print(M.iloc[-1].sort_values().tail(12).round(1)); print(M.iloc[0].sort_values().tail(10).round(1))
+    for y in (2021.0,2023.0,2025.0): print(y, M[M.index<=y+.1].iloc[-1].nlargest(6).round(1).to_dict())

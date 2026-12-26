@@ -1,0 +1,10 @@
+{
+ "title": "RICHEST IN MEDIA",
+ "subtitle": "MEDIA AND ENTERTAINMENT SINCE 2020",
+ "note": "NET WORTH, FORBES MEDIA AND ENTERTAINMENT ONLY",
+ "end_line": "WHO GOT RICHEST FROM ENTERTAINMENT?",
+ "prefix": "$",
+ "suffix": "B",
+ "source": "Forbes real-time billionaires (industry: media and entertainment) via komed3/rtb-api, Jan 2020 to Dec 26 2026",
+ "csv": "stats/data/richest_media.csv"
+}
