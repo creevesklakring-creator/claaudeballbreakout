@@ -1,0 +1,55 @@
+{
+ "title": "HOGWARTS HOT POTATO",
+ "seed": 72600,
+ "end_line": "WHO'S YOUR FAVORITE? COMMENT IT",
+ "players": [
+  {
+   "kind": "face",
+   "img": "library/pop/harry.png",
+   "name": "HARRY",
+   "color": "#E53935",
+   "win_text": "HARRY WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/hermione.png",
+   "name": "HERMIONE",
+   "color": "#8E24AA",
+   "win_text": "HERMIONE WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/ron.png",
+   "name": "RON",
+   "color": "#FB8C00",
+   "win_text": "RON WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/neville.png",
+   "name": "NEVILLE",
+   "color": "#43A047",
+   "win_text": "NEVILLE WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/ginny.png",
+   "name": "GINNY",
+   "color": "#1E88E5",
+   "win_text": "GINNY WINS!",
+   "real": true
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/luna.png",
+   "name": "LUNA",
+   "color": "#FDD835",
+   "win_text": "LUNA WINS!",
+   "real": true
+  }
+ ]
+}

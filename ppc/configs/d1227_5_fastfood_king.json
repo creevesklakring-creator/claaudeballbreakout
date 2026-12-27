@@ -1,0 +1,44 @@
+{
+ "title": "KING OF THE CIRCLE: FAST FOOD",
+ "end_line": "WHICH FAST FOOD IS KING? COMMENT IT",
+ "seed": 72500,
+ "tries": 400,
+ "play_sec": 76,
+ "players": [
+  {
+   "kind": "brand",
+   "brand": "McDonalds",
+   "name": "McDONALD'S",
+   "color": "#FBC817",
+   "win_text": "McDONALD'S WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Burger King",
+   "name": "BURGER KING",
+   "color": "#1E88E5",
+   "win_text": "BURGER KING WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Taco Bell",
+   "name": "TACO BELL",
+   "color": "#8E24AA",
+   "win_text": "TACO BELL WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "KFC",
+   "name": "KFC",
+   "color": "#F40027",
+   "win_text": "KFC WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Starbucks",
+   "name": "STARBUCKS",
+   "color": "#00A862",
+   "win_text": "STARBUCKS WINS!"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "title": "WHO'S THE BETTER WR?",
+ "rules": "SWORD HITS = -9 HP | EVERY HIT MAKES YOUR SWORD LONGER",
+ "end_line": "CHASE OR AMON-RA? COMMENT IT",
+ "players": [
+  {
+   "kind": "player",
+   "name": "CHASE",
+   "img": "library/nfl/players/cin_jamarr-chase.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nfl/logos/cin.png",
+   "win_text": "CHASE WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "AMON-RA",
+   "img": "library/nfl/players/det_amon-ra-st-brown.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nfl/logos/det.png",
+   "win_text": "AMON-RA WINS!"
+  }
+ ],
+ "bg": "field",
+ "arena": [
+  60,
+  620,
+  1020,
+  1700
+ ],
+ "ball_r": 85,
+ "sword": 55,
+ "grow": 7,
+ "spin": 0.055,
+ "speed": 6.0,
+ "dmg": 9,
+ "max_sec": 120,
+ "finish_sec": [
+  66,
+  82
+ ],
+ "max_gap": 12.5,
+ "seed": 29300,
+ "tries": 600,
+ "seek": 0,
+ "song": "sfx_pop"
+}

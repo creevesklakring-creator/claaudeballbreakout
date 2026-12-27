@@ -36,7 +36,7 @@ def fix(o, seen=None):
                 m = PAT.search(src or "")
                 if m and m.group(2) in TABLE[m.group(1)]:
                     lg, tm = m.group(1), m.group(2); c = pick(lg, tm)
-                    if any(_dist(c, x) < 80 for x in seen):   # two teams too alike (Cowboys vs Giants): use the official secondary
+                    if any(_dist(c, x) < 120 for x in seen):   # two teams too alike (Cowboys vs Giants; 49ers vs Chiefs reds were 83 apart, Dec 27): use the official secondary
                         p, s2 = TABLE[lg][tm]; alt = s2 if c == p else p
                         if lum(alt) >= .03: c = alt
                     o["color"] = c; seen.append(c); break

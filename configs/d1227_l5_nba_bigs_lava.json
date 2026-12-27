@@ -1,0 +1,57 @@
+{
+ "title": "SHRINKING ARENA: NBA BIG MEN",
+ "end_line": "WHO'S THE BEST BIG MAN? COMMENT IT",
+ "seed": 29500,
+ "tries": 600,
+ "players": [
+  {
+   "kind": "player",
+   "name": "JOKIC",
+   "img": "library/nba/players/den_nikola-jokic.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nba/logos/den.png",
+   "win_text": "JOKIC WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "WEMBY",
+   "img": "library/nba/players/sas_victor-wembanyama.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nba/logos/sas.png",
+   "win_text": "WEMBY WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "GIANNIS",
+   "img": "library/nba/players/mia_giannis-antetokounmpo.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nba/logos/mia.png",
+   "win_text": "GIANNIS WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "EMBIID",
+   "img": "library/nba/players/phi_joel-embiid.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nba/logos/phi.png",
+   "win_text": "EMBIID WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "CHET",
+   "img": "library/nba/players/okc_chet-holmgren.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nba/logos/okc.png",
+   "win_text": "CHET WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "SENGUN",
+   "img": "library/nba/players/hou_alperen-sengun.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nba/logos/hou.png",
+   "win_text": "SENGUN WINS!"
+  }
+ ],
+ "style": "sbb"
+}

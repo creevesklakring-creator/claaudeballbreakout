@@ -1,0 +1,29 @@
+{
+ "format": "paint_war",
+ "title": "WHO'S THE BETTER PASS RUSHER?",
+ "rules": "WHATEVER YOU ROLL OVER IS YOURS | MOST PAINT AT 0:00 WINS",
+ "subline": "WHATEVER YOU ROLL OVER IS YOURS | MOST PAINT AT 0:00 WINS",
+ "end_line": "GARRETT OR PARSONS? COMMENT IT",
+ "bg": "field",
+ "seed": 29600,
+ "winner": "any",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "left": {
+  "kind": "player",
+  "name": "GARRETT",
+  "img": "library/nfl/players/lar_myles-garrett.png",
+  "color": "#FFFFFF",
+  "logo_bg": "library/nfl/logos/lar.png",
+  "win_text": "GARRETT WINS!"
+ },
+ "right": {
+  "kind": "player",
+  "name": "PARSONS",
+  "img": "library/nfl/players/gb_micah-parsons.png",
+  "color": "#FFFFFF",
+  "logo_bg": "library/nfl/logos/gb.png",
+  "win_text": "PARSONS WINS!"
+ },
+ "song": "sfx_chime"
+}

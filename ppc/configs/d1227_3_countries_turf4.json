@@ -1,0 +1,44 @@
+{
+ "title": "WHICH COUNTRY TAKES THE MOST?",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "WHICH COUNTRY SHOULD BE NEXT? COMMENT IT",
+ "seed": 72300,
+ "tries": 300,
+ "song": "sfx_wood",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 76,
+ "speed": 9.5,
+ "bg": "plain",
+ "teams": [
+  {
+   "kind": "flag",
+   "code": "il",
+   "name": "ISRAEL",
+   "color": "#2F6FD6",
+   "win_text": "ISRAEL WINS!",
+   "winner": true
+  },
+  {
+   "kind": "flag",
+   "code": "us",
+   "name": "USA",
+   "color": "#C8102E",
+   "win_text": "USA WINS!"
+  },
+  {
+   "kind": "flag",
+   "code": "jp",
+   "name": "JAPAN",
+   "color": "#F5F5F5",
+   "win_text": "JAPAN WINS!"
+  },
+  {
+   "kind": "flag",
+   "code": "br",
+   "name": "BRAZIL",
+   "color": "#2EAD4B",
+   "win_text": "BRAZIL WINS!"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "title": "WHO'S THE BETTER QB?",
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "STROUD OR NIX? COMMENT IT",
+ "winner": "any",
+ "play_sec": 66,
+ "ball_r": 80,
+ "speed": 11,
+ "seed": 29900,
+ "tries": 3000,
+ "song": "sfx_kalimba",
+ "left": {
+  "kind": "player",
+  "name": "STROUD",
+  "img": "library/nfl/players/hou_cj-stroud.png",
+  "color": "#FFFFFF",
+  "logo_bg": "library/nfl/logos/hou.png",
+  "win_text": "STROUD WINS!"
+ },
+ "right": {
+  "kind": "player",
+  "name": "NIX",
+  "img": "library/nfl/players/den_bo-nix.png",
+  "color": "#FFFFFF",
+  "logo_bg": "library/nfl/logos/den.png",
+  "win_text": "NIX WINS!"
+ },
+ "min_td": 3
+}

@@ -10,7 +10,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import ppc, kit
 from kit import Vid, new, text, W, H, FPS
-from hot_potato import surf
+from hot_potato import surf, sbb_fonts
 CX, CY, RA = 540, 1130, 470
 STEP, EVERY, DMG = 34, 10, 3
 kit.S["sizzle"] = kit.sweep(900, 200, .18, .05) * .5
@@ -84,16 +84,23 @@ def main(cfg, out):
         if e[1] == "lava": snd.append((tt, "sizzle", .45)); pops.append((e[0], e[2]))
         if e[1] == "out": snd.append((tt, "clash", .8))
     snd += [(TOT / FPS, "good", 1), (TOT / FPS, "big", .9)]
+    # STYLE (Dec 27): "style": "sbb" gives the Sports Ball Breakout look (Lilita One, gold title, dark slate floor, red header line).
+    sbb = cfg.get("style") == "sbb"
+    FT, TITLE, ACC, BG0, BG1, GRID, FL0, FL1 = "Anton", (1, .31, .85), (.24, .91, 1), (.18, .09, .31), (.12, .06, .21), (.6, .3, 1, .07), (.26, .17, .40), (.20, .12, .32)
+    if sbb:
+        sbb_fonts(); FT, TITLE, ACC = "Lilita One", (1, .831, .231), (1, 1, 1)
+        BG0, BG1, GRID, FL0, FL1 = (.17, .19, .22), (.13, .14, .16), (1, 1, 1, .04), (.30, .32, .36), (.23, .25, .28)
     v = Vid(out)
     for f in range(TOT + OUT):
         P, hp, alive, safe = F[min(f, TOT - 1)]; done = f >= TOT
         sf, c = new()
-        g = cairo.LinearGradient(0, 0, 0, H); g.add_color_stop_rgb(0, .18, .09, .31); g.add_color_stop_rgb(1, .12, .06, .21); c.set_source(g); c.paint()
-        c.set_source_rgba(.6, .3, 1, .07); c.set_line_width(2)
+        g = cairo.LinearGradient(0, 0, 0, H); g.add_color_stop_rgb(0, *BG0); g.add_color_stop_rgb(1, *BG1); c.set_source(g); c.paint()
+        if sbb: c.rectangle(0, 0, W, 560); c.set_source_rgb(.03, .04, .05); c.fill(); c.rectangle(0, 552, W, 8); c.set_source_rgb(.78, .09, .14); c.fill()
+        c.set_source_rgba(*GRID); c.set_line_width(2)
         for x in range(0, W, 90): c.move_to(x, 600); c.line_to(x, H); c.stroke()
         for y in range(600, H, 90): c.move_to(0, y); c.line_to(W, y); c.stroke()
-        text(c, W / 2, 205, cfg["title"], 66, (1, .31, .85), maxw=900, font="Anton", stroke=5)
-        text(c, W / 2, 272, "TOUCH THE LAVA = -3 HP  |  THE LAVA GROWS EVERY 10 S  |  LAST ONE ALIVE WINS", 27, (.92, .92, 1), maxw=930, font="Anton")
+        text(c, W / 2, 205, cfg["title"], 66 if not sbb else 60, TITLE, maxw=900, font=FT, stroke=5)
+        text(c, W / 2, 272, "TOUCH THE LAVA = -3 HP  |  THE LAVA GROWS EVERY 10 S  |  LAST ONE ALIVE WINS", 27, (.92, .92, 1), maxw=930, font=FT)
         k = len(pl); gap = min(150, 960 / k)
         for i in range(k):
             x = W / 2 + (i - (k - 1) / 2) * gap
@@ -103,18 +110,18 @@ def main(cfg, out):
             if not alive[i]:
                 c.set_source_rgb(1, .2, .25); c.set_line_width(7); c.move_to(x - 26, 328); c.line_to(x + 26, 380); c.move_to(x + 26, 328); c.line_to(x - 26, 380); c.stroke()
         if not done:
-            tl = (TOT - f) / FPS; text(c, W / 2, 470, f"ALIVE: {int(alive.sum())}", 60, (1, 1, 1), font="Anton", stroke=6)
+            tl = (TOT - f) / FPS; text(c, W / 2, 470, f"ALIVE: {int(alive.sum())}", 60, (1, 1, 1), font=FT, stroke=6)
         # lava ring, then the safe floor
-        c.arc(CX, CY, RA + 10, 0, 7); c.set_source_rgb(.24, .91, 1); c.set_line_width(8); c.stroke()
+        c.arc(CX, CY, RA + 10, 0, 7); c.set_source_rgb(*ACC); c.set_line_width(8); c.stroke()
         lg = cairo.RadialGradient(CX, CY, safe, CX, CY, RA); lg.add_color_stop_rgb(0, 1, .55, .1); lg.add_color_stop_rgb(1, .85, .15, .05)
         c.arc(CX, CY, RA, 0, 7); c.set_source(lg); c.fill()
         for b in range(14):   # bubbles in the lava
             a = b * 2.1 + f * .01; rr = safe + (RA - safe) * (.3 + .4 * ((b * 37) % 10) / 10)
             if RA - safe > 8: c.arc(CX + math.cos(a) * rr, CY + math.sin(a) * rr, 4 + 3 * math.sin(f * .2 + b), 0, 7); c.set_source_rgba(1, .9, .3, .8); c.fill()
-        c.arc(CX, CY, safe, 0, 7); gr = cairo.RadialGradient(CX, CY, 40, CX, CY, safe); gr.add_color_stop_rgb(0, .26, .17, .40); gr.add_color_stop_rgb(1, .20, .12, .32); c.set_source(gr); c.fill()
+        c.arc(CX, CY, safe, 0, 7); gr = cairo.RadialGradient(CX, CY, 40, CX, CY, safe); gr.add_color_stop_rgb(0, *FL0); gr.add_color_stop_rgb(1, *FL1); c.set_source(gr); c.fill()
         c.arc(CX, CY, safe, 0, 7); c.set_source_rgb(1, .75, .2); c.set_line_width(5); c.stroke()
         t_ = f / FPS
-        if not done and t_ % EVERY > EVERY - 1.5 and t_ > 5: text(c, CX, CY - safe - 40 if safe < 400 else 560, "LAVA RISING!", 48, (1, .6, .2), font="Anton", stroke=5)
+        if not done and t_ % EVERY > EVERY - 1.5 and t_ > 5: text(c, CX, CY - safe - 40 if safe < 400 else 560, "LAVA RISING!", 48, (1, .6, .2), font=FT, stroke=5)
         if not done:
             for i in range(k):
                 if not alive[i]: continue
@@ -122,12 +129,12 @@ def main(cfg, out):
             for pf, i in pops:
                 if 0 <= f - pf < 24 and f < TOT:
                     x, y = F[pf][0][i]; a = 1 - (f - pf) / 24
-                    c.set_source_rgba(1, .3, .3, a); text(c, x, y - R - 20 - (f - pf) * 2, "-3", 40, (1, .35, .35), font="Anton", stroke=4)
+                    c.set_source_rgba(1, .3, .3, a); text(c, x, y - R - 20 - (f - pf) * 2, "-3", 40, (1, .35, .35), font=FT, stroke=4)
         else:
             u = min(1, (f - TOT + 1) / 10); u = u * (1.12 - .12 * u)
             c.save(); c.translate(CX, CY); c.scale(u, u); c.set_source_surface(big, -220, -220); c.paint(); c.restore()
-            text(c, W / 2, 470, pl[win]["win_text"], 84, (1, .31, .85), maxw=920, font="Anton", stroke=7)
-            text(c, W / 2, 1720, cfg.get("end_line", "WHO SHOULD BE IN NEXT? COMMENT IT"), 46, (.24, .91, 1), maxw=900, font="Anton", stroke=5)
+            text(c, W / 2, 470, pl[win]["win_text"], 84 if not sbb else 58, TITLE, maxw=920, font=FT, stroke=7)
+            text(c, W / 2, 1720, cfg.get("end_line", "WHO SHOULD BE IN NEXT? COMMENT IT"), 46, ACC, maxw=900, font=FT, stroke=5)
         v.add(sf)
     v.close(snd)
 if __name__ == "__main__": main(__import__('teamcolors').load(sys.argv[1]), sys.argv[2])

@@ -1,0 +1,26 @@
+{
+ "format": "paint_war",
+ "title": "SPOTIFY vs APPLE MUSIC",
+ "rules": "WHATEVER YOU ROLL OVER IS YOURS | MOST PAINT AT 0:00 WINS",
+ "subline": "WHATEVER YOU ROLL OVER IS YOURS | MOST PAINT AT 0:00 WINS",
+ "end_line": "SPOTIFY OR APPLE MUSIC? COMMENT IT",
+ "bg": "plain",
+ "seed": 72200,
+ "winner": "right",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "left": {
+  "kind": "brand",
+  "brand": "Spotify",
+  "name": "SPOTIFY",
+  "color": "#1ED760",
+  "win_text": "SPOTIFY WINS!"
+ },
+ "right": {
+  "kind": "brand",
+  "brand": "Apple Music",
+  "name": "APPLE MUSIC",
+  "color": "#FA243C",
+  "win_text": "APPLE MUSIC WINS!"
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "title": "BIKINI BOTTOM ROYALE: WHO SURVIVES?",
+ "rules": "SAME HP FOR ALL 5  |  SWORD HIT = -5  |  LAST ONE STANDING WINS",
+ "end_line": "WHO'S THE BEST CHARACTER? COMMENT IT",
+ "players": [
+  {
+   "kind": "face",
+   "img": "library/pop/spongebob.png",
+   "name": "SPONGEBOB",
+   "color": "#FFEB3B",
+   "win_text": "SPONGEBOB WINS!",
+   "real": false,
+   "hp": 100
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/patrick.png",
+   "name": "PATRICK",
+   "color": "#7CB342",
+   "win_text": "PATRICK WINS!",
+   "real": false,
+   "hp": 100
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/sandy.png",
+   "name": "SANDY",
+   "color": "#8D6E63",
+   "win_text": "SANDY WINS!",
+   "real": false,
+   "hp": 100
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/mr-krabs.png",
+   "name": "MR. KRABS",
+   "color": "#1E88E5",
+   "win_text": "MR. KRABS WINS!",
+   "real": false,
+   "hp": 100
+  },
+  {
+   "kind": "face",
+   "img": "library/pop/plankton.png",
+   "name": "PLANKTON",
+   "color": "#E53935",
+   "win_text": "PLANKTON WINS!",
+   "real": false,
+   "hp": 100
+  }
+ ],
+ "arena": [
+  60,
+  640,
+  1020,
+  1720
+ ],
+ "ball_r": 52,
+ "sword": 58,
+ "spin": 0.06,
+ "speed": 6.0,
+ "dmg": 5,
+ "seek": 0.005,
+ "max_sec": 110,
+ "finish_sec": [
+  64,
+  90
+ ],
+ "first_out": 8,
+ "max_gap": 14,
+ "song": "sfx_pop",
+ "seed": 72400,
+ "tries": 3000,
+ "bg": "plain"
+}

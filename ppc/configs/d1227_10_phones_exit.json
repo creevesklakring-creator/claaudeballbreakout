@@ -1,0 +1,56 @@
+{
+ "format": "exit_royale",
+ "duration": 80,
+ "title": "WHICH PHONE BRAND SURVIVES?",
+ "rules": "GO THROUGH THE EXIT AND YOU'RE OUT | LAST ONE INSIDE WINS",
+ "end_line": "WHAT PHONE DO YOU HAVE? COMMENT IT",
+ "bg": "plain",
+ "seed": 73000,
+ "tries": 800,
+ "ring_color": "#FF4FD8",
+ "teams": [
+  {
+   "kind": "brand",
+   "brand": "Apple",
+   "name": "APPLE",
+   "color": "#E0E0E0",
+   "win_text": "APPLE WINS!",
+   "winner": true
+  },
+  {
+   "kind": "brand",
+   "brand": "Samsung",
+   "name": "SAMSUNG",
+   "color": "#1428A0",
+   "win_text": "SAMSUNG WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Google",
+   "name": "GOOGLE",
+   "color": "#4285F4",
+   "win_text": "GOOGLE WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Xiaomi",
+   "name": "XIAOMI",
+   "color": "#FF6900",
+   "win_text": "XIAOMI WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "OnePlus",
+   "name": "ONEPLUS",
+   "color": "#F5010C",
+   "win_text": "ONEPLUS WINS!"
+  },
+  {
+   "kind": "brand",
+   "brand": "Motorola",
+   "name": "MOTOROLA",
+   "color": "#5C6BC0",
+   "win_text": "MOTOROLA WINS!"
+  }
+ ]
+}
