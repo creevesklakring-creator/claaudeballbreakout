@@ -2754,6 +2754,94 @@
     }
    ],
    "notes": "No new NFL games (Week 16 weekend games all made Dec 22-25, Week 17 starts Dec 31), so player debates + groups. No choke video today. 4:00 experiment: paint war with faces (Mahomes/Burrow). PPC 4:15 new format: SHRINKING ARENA (newpage/lava_ring.py). Goal Gap rested until Jan 2 (6 straight under 3K). Beastly Stats 4 of 5 (Hot 100 entries unverifiable). HF #221: cut the 'brown face paint' line."
+  },
+  "2026-12-27": {
+   "done_by": "scheduled run. Carter replied 8:43 AM with a TikTok Creator Rewards disqualification screenshot ('Account with low quality content', appeal under review until Jan 10, 2027), no POST. Held SBB (likely the flagged page) except 10:00 AM. Auto mode blocked 6 Buffer creates at 10:50; waiting on Carter.",
+   "sbb": [
+    {
+     "slot": "10:00",
+     "matchup": "purdy_mahomes",
+     "format": "turf",
+     "winner": "MAHOMES fair",
+     "buffer_id": "6b312464becfa982017d51dd",
+     "file": "queue/2026-12-27_slot1_purdy_mahomes_turf.mp4",
+     "caption": "Purdy or Mahomes, who's the better QB? #nfl #49ers #chiefs"
+    },
+    {
+     "slot": "11:30",
+     "matchup": "bijan_bucky",
+     "format": "push",
+     "winner": "BIJAN fair 28-7 front",
+     "status": "rendered, held",
+     "file": "queue/2026-12-27_slot2_bijan_bucky_push.mp4"
+    },
+    {
+     "slot": "1:00",
+     "matchup": "chase_amonra",
+     "format": "sword",
+     "winner": "CHASE fair",
+     "status": "rendered, held",
+     "file": "queue/2026-12-27_slot3_chase_amonra_sword.mp4"
+    },
+    {
+     "slot": "2:30",
+     "matchup": "young_qb_royale",
+     "format": "sword royale",
+     "winner": "WARD fair",
+     "status": "rendered, held",
+     "file": "queue/2026-12-27_slot4_young_qb_sword_royale.mp4"
+    },
+    {
+     "slot": "4:00",
+     "matchup": "nba_bigs_lava",
+     "format": "lava_ring sbb style (experiment)",
+     "experiment": "lava ring on SBB",
+     "winner": "CHET fair",
+     "status": "rendered, held",
+     "file": "queue/2026-12-27_slot5_nba_bigs_lava.mp4"
+    },
+    {
+     "slot": "5:30",
+     "matchup": "garrett_parsons",
+     "format": "paint",
+     "winner": "PARSONS fair",
+     "status": "rendered, held",
+     "file": "queue/2026-12-27_slot6_garrett_parsons_paint.mp4"
+    },
+    {
+     "slot": "7:00",
+     "matchup": "henry_taylor",
+     "format": "turf",
+     "winner": "TAYLOR fair comeback",
+     "status": "rendered, held",
+     "file": "queue/2026-12-27_slot7_henry_taylor_turf.mp4"
+    },
+    {
+     "slot": "8:15",
+     "matchup": "nba_guards_hotpotato",
+     "format": "hotpotato",
+     "winner": "BRUNSON fair",
+     "status": "rendered, held",
+     "file": "queue/2026-12-27_slot8_nba_guards_hotpotato.mp4"
+    },
+    {
+     "slot": "9:30",
+     "matchup": "stroud_nix",
+     "format": "push",
+     "winner": "NIX fair 14-7 front",
+     "status": "rendered, held",
+     "file": "queue/2026-12-27_slot9_stroud_nix_push.mp4"
+    },
+    {
+     "slot": "10:45",
+     "matchup": "afcn_turf4",
+     "format": "turf4",
+     "winner": "STEELERS required (division leader)",
+     "status": "rendered, held",
+     "file": "queue/2026-12-27_slot10_afcn_turf4.mp4"
+    }
+   ],
+   "note": "No choke video: every Sunday Week 16 game was already made Dec 22-23. HF #224-227 are Claude's hooks (bank empty); ElevenLabs downloads blocked by Chrome after the first file."
   }
  },
  "queued_posts": [],
@@ -2960,6 +3048,9 @@
   "2026-12-26": [
    "Carter (8:35 AM reply): 'Make sure Christian McCaffrey wins on number 2... Post.' Done: CMC 21-14 push, scheduled 11:30 AM.",
    "Carter (afternoon): face crops off-center (Netanyahu vs Ramsay) -> newpage/facecrop.py + tools/check_faces.py. Saquon/CMC push: 'not every bounce worked and some were worth 20 yards; when I switch the winner it needs to still work' -> every touch now pushes exactly 20 yards, queued slides, tools/check_push.py. Re-rendered and swapped the 9:30 PM Puka/Amon-Ra (SBB 6b2fc71120526577bbce6835) and 9:45 PM MrBeast/Kai (PPC 6b2fce553b7750b7ea056225) videos in Buffer. CMC/Saquon remade as queue/2026-12-26_slot2c_cmc_saquon_push_v3.mp4 (not posted; the original already went out at 11:30)."
+  ],
+  "2026-12-27": [
+   "Carter 8:43 AM: 'Are we serious right now' with a screenshot: TikTok Creator Rewards account disqualified for 'low quality content', appeal under review, result by Jan 10, 2027. Asked which account and whether to post as planned, cut back or pause."
   ]
  },
  "ppc_posts": [
@@ -3382,6 +3473,23 @@
    "format": "ringbreak",
    "buffer_id": "6b2fce7ab240e18b87f8f314",
    "winner": "MARVEL coin"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "11:45",
+   "matchup": "spotify_applemusic",
+   "format": "paint",
+   "winner": "APPLE MUSIC coin",
+   "buffer_id": "6b3133d0463a1e36786fb340"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "4:15",
+   "matchup": "fastfood_king",
+   "format": "king_circle (experiment post 2)",
+   "experiment": true,
+   "winner": "McDONALD'S fair",
+   "buffer_id": "6b3133d1cd21efd2629eb5e5"
   }
  ]
 }
