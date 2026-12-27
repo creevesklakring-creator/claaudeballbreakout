@@ -1,0 +1,116 @@
+{
+ "title": "MOST PEOPLE ADDED",
+ "subtitle": "BY COUNTRY SINCE 1960",
+ "note": "MILLIONS OF PEOPLE ADDED SINCE 1960",
+ "end_line": "WHO ADDS THE MOST NEXT?",
+ "suffix": "M",
+ "source": "World Bank population (datasets/population on GitHub), each year minus 1960, 1960 to 2025; checked against UN World Population Prospects (OWID co2-data population): same top 10 order in 1980, 2000, 2010, 2020 and 2024; China and USA a little higher in the UN numbers",
+ "csv": "stats/data/population_added.csv",
+ "looks": {
+  "Indonesia": [
+   [
+    1961.0,
+    "B01010",
+    "library/flags_png/id.png"
+   ]
+  ],
+  "Japan": [
+   [
+    1961.0,
+    "B0203F",
+    "library/flags_png/jp.png"
+   ]
+  ],
+  "Iran": [
+   [
+    1961.0,
+    "1E8A52",
+    "library/flags_png/ir.png"
+   ]
+  ],
+  "Philippines": [
+   [
+    1961.0,
+    "2F4FA8",
+    "library/flags_png/ph.png"
+   ]
+  ],
+  "India": [
+   [
+    1961.0,
+    "E0700F",
+    "library/flags_png/in.png"
+   ]
+  ],
+  "Ethiopia": [
+   [
+    1961.0,
+    "2F8F3A",
+    "library/flags_png/et.png"
+   ]
+  ],
+  "DR Congo": [
+   [
+    1961.0,
+    "2F7FC0",
+    "library/flags_png/cd.png"
+   ]
+  ],
+  "Brazil": [
+   [
+    1961.0,
+    "2F8F3A",
+    "library/flags_png/br.png"
+   ]
+  ],
+  "Bangladesh": [
+   [
+    1961.0,
+    "1E7A4A",
+    "library/flags_png/bd.png"
+   ]
+  ],
+  "China": [
+   [
+    1961.0,
+    "C8102E",
+    "library/flags_png/cn.png"
+   ]
+  ],
+  "United States": [
+   [
+    1961.0,
+    "2648B0",
+    "library/flags_png/us.png"
+   ]
+  ],
+  "Russia": [
+   [
+    1961.0,
+    "4B62B0",
+    "library/flags_png/ru.png"
+   ]
+  ],
+  "Pakistan": [
+   [
+    1961.0,
+    "1E6A42",
+    "library/flags_png/pk.png"
+   ]
+  ],
+  "Mexico": [
+   [
+    1961.0,
+    "007C58",
+    "library/flags_png/mx.png"
+   ]
+  ],
+  "Nigeria": [
+   [
+    1961.0,
+    "1E8A52",
+    "library/flags_png/ng.png"
+   ]
+  ]
+ }
+}

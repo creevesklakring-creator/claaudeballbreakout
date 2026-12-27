@@ -1,0 +1,10 @@
+{
+ "title": "RICHEST IN CHINA",
+ "subtitle": "SINCE 2020",
+ "note": "NET WORTH, CHINESE CITIZENS AND MAINLAND RESIDENTS",
+ "end_line": "WHO WILL BE CHINA'S RICHEST NEXT?",
+ "source": "Forbes real-time billionaires (citizenship China, or residence in mainland China) via komed3/rtb-api, Jan 2020 to Dec 27 2026; checked against Forbes China Rich List 2026 (Oct 16 2026: Zhang Yiming 84.0, Zhong Shanshan 60.2, Liang Wenfeng 46.0, Chen Jianhua 25.2 No. 10)",
+ "prefix": "$",
+ "suffix": "B",
+ "csv": "stats/data/richest_china.csv"
+}
