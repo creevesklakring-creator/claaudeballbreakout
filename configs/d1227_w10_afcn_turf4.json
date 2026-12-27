@@ -2,7 +2,7 @@
  "title": "AFC NORTH: WHO RUNS IT?",
  "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
  "end_line": "WHO WINS THE AFC NORTH? COMMENT IT",
- "seed": 30000,
+ "seed": 30029,
  "tries": 300,
  "song": "sfx_tap",
  "play_sec": 76,
@@ -29,15 +29,17 @@
    "kind": "logo",
    "name": "RAVENS",
    "img": "library/nfl/logos/bal.png",
-   "color": "#FFFFFF",
-   "win_text": "RAVENS WIN!"
+   "color": "#241773",
+   "win_text": "RAVENS WIN!",
+   "keep_color": true
   },
   {
    "kind": "logo",
    "name": "BENGALS",
    "img": "library/nfl/logos/cin.png",
    "color": "#FFFFFF",
-   "win_text": "BENGALS WIN!"
+   "win_text": "BENGALS WIN!",
+   "keep_color": true
   }
  ],
  "bg": "field"
