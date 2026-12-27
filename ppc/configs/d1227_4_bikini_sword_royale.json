@@ -67,9 +67,9 @@
   90
  ],
  "first_out": 8,
- "max_gap": 14,
+ "max_gap": 18,
  "song": "sfx_pop",
- "seed": 72400,
- "tries": 3000,
+ "seed": 72450,
+ "tries": 1500,
  "bg": "plain"
 }
