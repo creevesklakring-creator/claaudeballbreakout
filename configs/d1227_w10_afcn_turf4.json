@@ -2,7 +2,7 @@
  "title": "AFC NORTH: WHO RUNS IT?",
  "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
  "end_line": "WHO WINS THE AFC NORTH? COMMENT IT",
- "seed": 30029,
+ "seed": 43700,
  "tries": 300,
  "song": "sfx_tap",
  "play_sec": 76,
@@ -15,8 +15,7 @@
    "name": "STEELERS",
    "img": "library/nfl/logos/pit.png",
    "color": "#FFFFFF",
-   "win_text": "STEELERS WIN!",
-   "winner": true
+   "win_text": "STEELERS WIN!"
   },
   {
    "kind": "logo",
@@ -39,7 +38,8 @@
    "img": "library/nfl/logos/cin.png",
    "color": "#FFFFFF",
    "win_text": "BENGALS WIN!",
-   "keep_color": true
+   "keep_color": true,
+   "winner": true
   }
  ],
  "bg": "field"

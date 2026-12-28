@@ -1,7 +1,7 @@
 {
  "title": "SHRINKING ARENA: NBA BIG MEN",
  "end_line": "WHO'S THE BEST BIG MAN? COMMENT IT",
- "seed": 29500,
+ "seed": 43500,
  "tries": 600,
  "players": [
   {
@@ -18,7 +18,8 @@
    "img": "library/nba/players/sas_victor-wembanyama.png",
    "color": "#FFFFFF",
    "logo_bg": "library/nba/logos/sas.png",
-   "win_text": "WEMBY WINS!"
+   "win_text": "WEMBY WINS!",
+   "winner": true
   },
   {
    "kind": "player",
