@@ -40,8 +40,8 @@
   82
  ],
  "max_gap": 12.5,
- "seed": 31700,
- "tries": 600,
+ "seed": 31800,
+ "tries": 4000,
  "seek": 0,
  "song": "sfx_wood"
 }
