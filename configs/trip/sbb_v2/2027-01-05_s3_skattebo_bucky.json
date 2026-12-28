@@ -6,7 +6,7 @@
  "play_sec": 76,
  "ball_r": 80,
  "speed": 11,
- "seed": 35800,
+ "seed": 36200,
  "tries": 4000,
  "song": "sfx_pop",
  "left": {
@@ -29,7 +29,17 @@
  "yards": 10,
  "rule1": "TOUCH THE FOOTBALL = PUSH IT",
  "final_tds": [
-  4,
+  3,
   2
+ ],
+ "avoid_tds": [
+  [
+   3,
+   1
+  ],
+  [
+   2,
+   1
+  ]
  ]
 }

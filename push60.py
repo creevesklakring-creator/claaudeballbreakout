@@ -146,7 +146,7 @@ def main(cfg, out):
             trail = a[1 - win] > a[win] and b[1 - win] > b[win]
         if trail:
             if ch or (sc[win] // 7, sc[1 - win] // 7) == target: best = seed; break
-            if fallback is None and (sc[win] // 7, sc[1 - win] // 7) != (2, 1): fallback = seed
+            if fallback is None and (sc[win] // 7, sc[1 - win] // 7) != (2, 1) and [sc[win] // 7, sc[1 - win] // 7] not in cfg.get('avoid_tds', []): fallback = seed   # Dec 28: avoid_tds keeps a fallback off scores already used that week
     best = best if best is not None else fallback
     if best is None: print("found None"); return
     T, ev, tds, sc = sim(cfg, best)
