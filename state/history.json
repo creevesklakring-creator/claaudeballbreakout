@@ -2842,6 +2842,35 @@
     }
    ],
    "note": "No choke video: every Sunday Week 16 game was already made Dec 22-23. HF #224-227 are Claude's hooks (bank empty); ElevenLabs downloads blocked by Chrome after the first file."
+  },
+  "2026-12-28": {
+   "done_by": "Carter (live, 10:50 AM): cleared all of Dec 28 on Buffer (PPC and Beastly Stats too), then re-posted only the 4 SBB videos. Nothing on PPC, Stats or HF today.",
+   "sbb": [
+    {
+     "slot": "12:00",
+     "matchup": "chase_amonra",
+     "buffer_id": "6b3285909efd29bb471d8623",
+     "caption": "Chase or Amon-Ra, who's the better receiver? #nfl #bengals #lions"
+    },
+    {
+     "slot": "2:30",
+     "matchup": "henry_taylor",
+     "buffer_id": "6b328590b3ada33986695277",
+     "caption": "Henry or Taylor, who's the better running back? #nfl #ravens #colts"
+    },
+    {
+     "slot": "4:30",
+     "matchup": "nba_bigs_lava",
+     "buffer_id": "6b328591308dc3a0c628ecfc",
+     "caption": "Last big man standing wins. Who survives? #nba #jokic #wemby"
+    },
+    {
+     "slot": "8:30",
+     "matchup": "afcn_turf4",
+     "buffer_id": "6b328591bea3262700e752e7",
+     "caption": "Who runs the AFC North? #nfl #bengals #steelers"
+    }
+   ]
   }
  },
  "queued_posts": [],
