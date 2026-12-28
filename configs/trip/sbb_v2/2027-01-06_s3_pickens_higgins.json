@@ -6,7 +6,7 @@
  "play_sec": 76,
  "ball_r": 80,
  "speed": 11,
- "seed": 36500,
+ "seed": 52000,
  "tries": 4000,
  "song": "sfx_kalimba",
  "left": {
@@ -29,8 +29,8 @@
  "yards": 10,
  "rule1": "TOUCH THE FOOTBALL = PUSH IT",
  "final_tds": [
-  4,
-  2
+  2,
+  0
  ],
  "avoid_tds": [
   [
@@ -44,6 +44,11 @@
   [
    3,
    2
+  ],
+  [
+   4,
+   1
   ]
- ]
+ ],
+ "story": "front"
 }
