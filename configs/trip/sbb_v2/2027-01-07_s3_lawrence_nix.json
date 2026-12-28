@@ -1,0 +1,35 @@
+{
+ "title": "WHO'S THE BETTER QB?",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "LAWRENCE OR NIX? COMMENT IT",
+ "winner": "any",
+ "play_sec": 76,
+ "ball_r": 80,
+ "speed": 11,
+ "seed": 37200,
+ "tries": 4000,
+ "song": "sfx_drop",
+ "left": {
+  "kind": "player",
+  "name": "LAWRENCE",
+  "img": "library/nfl/players/jax_trevor-lawrence.png",
+  "color": "#FFFFFF",
+  "win_text": "LAWRENCE WINS!",
+  "logo_bg": "library/nfl/logos/jax.png"
+ },
+ "right": {
+  "kind": "player",
+  "name": "NIX",
+  "img": "library/nfl/players/den_bo-nix.png",
+  "color": "#FFFFFF",
+  "win_text": "NIX WINS!",
+  "logo_bg": "library/nfl/logos/den.png"
+ },
+ "min_td": 3,
+ "yards": 10,
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT",
+ "final_tds": [
+  3,
+  1
+ ]
+}
