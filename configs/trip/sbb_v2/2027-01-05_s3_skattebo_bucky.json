@@ -6,8 +6,8 @@
  "play_sec": 76,
  "ball_r": 80,
  "speed": 11,
- "seed": 36200,
- "tries": 4000,
+ "seed": 36372,
+ "tries": 5,
  "song": "sfx_pop",
  "left": {
   "kind": "player",
@@ -21,9 +21,10 @@
   "kind": "player",
   "name": "BUCKY",
   "img": "library/nfl/players/tb_bucky-irving.png",
-  "color": "#FFFFFF",
+  "color": "#FF7900",
   "win_text": "BUCKY WINS!",
-  "logo_bg": "library/nfl/logos/tb.png"
+  "logo_bg": "library/nfl/logos/tb.png",
+  "keep_color": true
  },
  "min_td": 3,
  "yards": 10,
