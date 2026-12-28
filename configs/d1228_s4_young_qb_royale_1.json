@@ -1,0 +1,76 @@
+{
+ "title": "YOUNG QB ROYALE: WHO SURVIVES?",
+ "rules": "SAME HP FOR ALL 5  |  SWORD HIT = -8  |  LAST QB STANDING WINS",
+ "end_line": "WHO'S THE BEST YOUNG QB? COMMENT IT",
+ "players": [
+  {
+   "kind": "player",
+   "name": "WARD",
+   "img": "library/nfl/players/ten_cam-ward.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nfl/logos/ten.png",
+   "win_text": "WARD WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "player",
+   "name": "DART",
+   "img": "library/nfl/players/nyg_jaxson-dart.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nfl/logos/nyg.png",
+   "win_text": "DART WINS!",
+   "hp": 100,
+   "winner": true
+  },
+  {
+   "kind": "player",
+   "name": "SHEDEUR",
+   "img": "library/nfl/players/cle_shedeur-sanders.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nfl/logos/cle.png",
+   "win_text": "SHEDEUR WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "player",
+   "name": "MENDOZA",
+   "img": "library/nfl/players/lv_fernando-mendoza.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nfl/logos/lv.png",
+   "win_text": "MENDOZA WINS!",
+   "hp": 100
+  },
+  {
+   "kind": "player",
+   "name": "MAYE",
+   "img": "library/nfl/players/ne_drake-maye.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nfl/logos/ne.png",
+   "win_text": "MAYE WINS!",
+   "hp": 100
+  }
+ ],
+ "arena": [
+  60,
+  640,
+  1020,
+  1720
+ ],
+ "ball_r": 56,
+ "sword": 58,
+ "spin": 0.06,
+ "speed": 6.0,
+ "dmg": 8,
+ "seek": 0.005,
+ "max_sec": 110,
+ "finish_sec": [
+  64,
+  90
+ ],
+ "first_out": 8,
+ "max_gap": 16,
+ "song": "sfx_tap",
+ "seed": 72000,
+ "tries": 400,
+ "bg": "field"
+}
