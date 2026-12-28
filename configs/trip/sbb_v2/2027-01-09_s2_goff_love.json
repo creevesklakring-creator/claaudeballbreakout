@@ -1,0 +1,46 @@
+{
+ "title": "WHO'S THE BETTER QB?",
+ "rules": "SWORD HITS = -9 HP | EVERY HIT MAKES YOUR SWORD LONGER",
+ "end_line": "GOFF OR LOVE? COMMENT IT",
+ "players": [
+  {
+   "kind": "player",
+   "name": "GOFF",
+   "img": "library/nfl/players/det_jared-goff.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nfl/logos/det.png",
+   "win_text": "GOFF WINS!"
+  },
+  {
+   "kind": "player",
+   "name": "LOVE",
+   "img": "library/nfl/players/gb_jordan-love.png",
+   "color": "#FFFFFF",
+   "logo_bg": "library/nfl/logos/gb.png",
+   "win_text": "LOVE WINS!"
+  }
+ ],
+ "bg": "field",
+ "arena": [
+  60,
+  620,
+  1020,
+  1700
+ ],
+ "ball_r": 85,
+ "sword": 55,
+ "grow": 7,
+ "spin": 0.055,
+ "speed": 6.0,
+ "dmg": 9,
+ "max_sec": 120,
+ "finish_sec": [
+  66,
+  82
+ ],
+ "max_gap": 12.5,
+ "seed": 41200,
+ "tries": 600,
+ "seek": 0,
+ "song": "sfx_wood"
+}
