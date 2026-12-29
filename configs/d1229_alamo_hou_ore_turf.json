@@ -1,0 +1,4 @@
+{"title": "HOUSTON vs OREGON | ALAMO BOWL 9 ET", "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS", "end_line": "HOUSTON OR OREGON? COMMENT IT", "winner": "right", "bg": "field", "play_sec": 76, "outro_sec": 6, "ball_r": 90, "speed": 9.5, "seed": 72900, "tries": 400, "win_share": [0.52, 0.6],
+ "left": {"kind": "logo", "name": "HOUSTON", "img": "library/cfb/logos/hou.png", "color": "#C8102E", "win_text": "HOUSTON WINS!"},
+ "right": {"kind": "logo", "name": "OREGON", "img": "library/cfb/logos/ore.png", "color": "#FEE123", "win_text": "OREGON WINS!"},
+ "song": "sfx_wood"}
