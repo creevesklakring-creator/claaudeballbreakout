@@ -2871,6 +2871,24 @@
      "caption": "Who runs the AFC North? #nfl #bengals #steelers"
     }
    ]
+  },
+  "2026-12-29": {
+   "note": "Trip day, pre-scheduled. Carter (live, 11:55 AM) asked for an Alamo Bowl video ASAP.",
+   "sbb_added": [
+    {
+     "slot": "12:15",
+     "format": "turf",
+     "matchup": "Houston vs Oregon, Alamo Bowl Dec 29 9 PM ET",
+     "winner": "OREGON (Vegas fav -3.5, ML -155)",
+     "story": "comeback",
+     "final": "54.2% to 44.2%",
+     "seed": 72900,
+     "config": "configs/d1229_alamo_hou_ore_turf.json",
+     "file": "queue/2026-12-29_alamo_hou_ore_turf.mp4",
+     "caption": "Houston or Oregon in the Alamo Bowl tonight? #cfb #oregon #houston",
+     "buffer_id": "6b33e72b83506ddaddd2af37"
+    }
+   ]
   }
  },
  "queued_posts": [],
@@ -3080,6 +3098,9 @@
   ],
   "2026-12-27": [
    "Carter 8:43 AM: 'Are we serious right now' with a screenshot: TikTok Creator Rewards account disqualified for 'low quality content', appeal under review, result by Jan 10, 2027. Asked which account and whether to post as planned, cut back or pause."
+  ],
+  "2026-12-29": [
+   "Carter 11:55 AM: 'Get one up ASAP for the Alamo bowl if it's not already scheduled.' DONE: Oregon turf at 12:15 PM, Buffer 6b33e72b83506ddaddd2af37."
   ]
  },
  "ppc_posts": [
