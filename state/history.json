@@ -2889,6 +2889,24 @@
      "buffer_id": "6b33e72b83506ddaddd2af37"
     }
    ]
+  },
+  "2026-12-30": {
+   "sbb_added": [
+    {
+     "slot": "now (Carter live, ~9:50 AM)",
+     "format": "turf",
+     "matchup": "Jordan Love vs Netanyahu",
+     "winner": "LOVE, fair run (52.4% to 45.9%)",
+     "story": "comeback",
+     "seed": 30101,
+     "config": "configs/d1230_love_netanyahu_turf.json",
+     "file": "queue/2026-12-30_love_netanyahu_turf.mp4",
+     "caption": "Jordan Love or Netanyahu? Who you got? #whowins #packers #jordanlove",
+     "buffer_asset": "6b351b0e35c3e84956546dad",
+     "buffer_id": null,
+     "status": "NOT POSTED: Buffer says the sportsballbreakout_ channel is disconnected (9:54 AM). File sent to Carter."
+    }
+   ]
   }
  },
  "queued_posts": [],
@@ -3101,6 +3119,9 @@
   ],
   "2026-12-29": [
    "Carter 11:55 AM: 'Get one up ASAP for the Alamo bowl if it's not already scheduled.' DONE: Oregon turf at 12:15 PM, Buffer 6b33e72b83506ddaddd2af37."
+  ],
+  "2026-12-30": [
+   "Carter (live, ~9:50 AM): 'Post a Jordan Love versus Benjamin Netanyahu one right now.' Made as a turf, fair run, Love wins. Buffer refused: sportsballbreakout_ channel disconnected, so the 5 pre-scheduled SBB posts today will not go out until he reconnects."
   ]
  },
  "ppc_posts": [
