@@ -1,0 +1,32 @@
+{
+ "title": "NUGGETS @ CAVALIERS | 5 ET TODAY",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "NUGGETS OR CAVALIERS? COMMENT IT",
+ "winner": "right",
+ "bg": "court",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "seed": 41600,
+ "tries": 3000,
+ "win_share": [
+  0.52,
+  0.6
+ ],
+ "left": {
+  "kind": "logo",
+  "name": "NUGGETS",
+  "img": "library/nba/logos/den.png",
+  "color": "#FFFFFF",
+  "win_text": "NUGGETS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "CAVALIERS",
+  "img": "library/nba/logos/cle.png",
+  "color": "#FFFFFF",
+  "win_text": "CAVALIERS WIN!"
+ },
+ "song": "sfx_wood"
+}

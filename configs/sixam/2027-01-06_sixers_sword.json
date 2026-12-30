@@ -1,0 +1,45 @@
+{
+ "title": "THUNDER @ 76ERS | 7:30 ET TONIGHT",
+ "rules": "SWORD HITS = -9 HP | EVERY HIT MAKES YOUR SWORD LONGER",
+ "end_line": "THUNDER OR 76ERS? COMMENT IT",
+ "players": [
+  {
+   "kind": "logo",
+   "name": "THUNDER",
+   "img": "library/nba/logos/okc.png",
+   "color": "#FFFFFF",
+   "win_text": "THUNDER WIN!"
+  },
+  {
+   "kind": "logo",
+   "name": "76ERS",
+   "img": "library/nba/logos/phi.png",
+   "color": "#FFFFFF",
+   "win_text": "76ERS WIN!",
+   "winner": true
+  }
+ ],
+ "bg": "court",
+ "arena": [
+  60,
+  620,
+  1020,
+  1700
+ ],
+ "ball_r": 85,
+ "sword": 55,
+ "grow": 7,
+ "spin": 0.055,
+ "speed": 6.0,
+ "dmg": 9,
+ "max_sec": 120,
+ "finish_sec": [
+  66,
+  82
+ ],
+ "max_gap": 12.5,
+ "seed": 40700,
+ "tries": 600,
+ "seek": 0,
+ "song": "sfx_wood"
+}

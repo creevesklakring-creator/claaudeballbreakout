@@ -1,0 +1,35 @@
+{
+ "title": "LIONS @ PACKERS | WEEK 18",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "LIONS OR PACKERS? COMMENT IT",
+ "winner": "left",
+ "play_sec": 76,
+ "ball_r": 80,
+ "speed": 11,
+ "seed": 41700,
+ "tries": 4000,
+ "song": "sfx_tap",
+ "left": {
+  "kind": "logo",
+  "name": "LIONS",
+  "img": "library/nfl/logos/det.png",
+  "color": "#FFFFFF",
+  "win_text": "LIONS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "PACKERS",
+  "img": "library/nfl/logos/gb.png",
+  "color": "#FFB612",
+  "win_text": "PACKERS WIN!",
+  "keep_color": true
+ },
+ "min_td": 3,
+ "yards": 10,
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT",
+ "final_tds": [
+  3,
+  2
+ ],
+ "story": "free"
+}

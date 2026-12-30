@@ -1,0 +1,32 @@
+{
+ "title": "GRIZZLIES @ HEAT | 7:30 ET TONIGHT",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "GRIZZLIES OR HEAT? COMMENT IT",
+ "winner": "right",
+ "bg": "court",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "seed": 40600,
+ "tries": 3000,
+ "win_share": [
+  0.52,
+  0.6
+ ],
+ "left": {
+  "kind": "logo",
+  "name": "GRIZZLIES",
+  "img": "library/nba/logos/mem.png",
+  "color": "#FFFFFF",
+  "win_text": "GRIZZLIES WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "HEAT",
+  "img": "library/nba/logos/mia.png",
+  "color": "#FFFFFF",
+  "win_text": "HEAT WIN!"
+ },
+ "song": "sfx_drop"
+}

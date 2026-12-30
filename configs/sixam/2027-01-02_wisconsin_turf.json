@@ -1,0 +1,34 @@
+{
+ "title": "OKLAHOMA vs WISCONSIN | CITRUS BOWL 12 ET",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "OKLAHOMA OR WISCONSIN? COMMENT IT",
+ "winner": "right",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "seed": 41202,
+ "tries": 50,
+ "win_share": [
+  0.52,
+  0.6
+ ],
+ "left": {
+  "kind": "logo",
+  "name": "OKLAHOMA",
+  "img": "library/cfb/logos/ou.png",
+  "color": "#841617",
+  "win_text": "OKLAHOMA WINS!",
+  "keep_color": true
+ },
+ "right": {
+  "kind": "logo",
+  "name": "WISCONSIN",
+  "img": "library/cfb/logos/wis.png",
+  "color": "#FFFFFF",
+  "win_text": "WISCONSIN WINS!",
+  "keep_color": true
+ },
+ "song": "sfx_wood"
+}

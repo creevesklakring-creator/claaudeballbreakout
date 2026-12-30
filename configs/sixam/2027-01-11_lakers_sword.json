@@ -1,0 +1,45 @@
+{
+ "title": "LAKERS @ CLIPPERS | 10:30 ET TONIGHT",
+ "rules": "SWORD HITS = -9 HP | EVERY HIT MAKES YOUR SWORD LONGER",
+ "end_line": "LAKERS OR CLIPPERS? COMMENT IT",
+ "players": [
+  {
+   "kind": "logo",
+   "name": "LAKERS",
+   "img": "library/nba/logos/lal.png",
+   "color": "#FFFFFF",
+   "win_text": "LAKERS WIN!",
+   "winner": true
+  },
+  {
+   "kind": "logo",
+   "name": "CLIPPERS",
+   "img": "library/nba/logos/lac.png",
+   "color": "#FFFFFF",
+   "win_text": "CLIPPERS WIN!"
+  }
+ ],
+ "bg": "court",
+ "arena": [
+  60,
+  620,
+  1020,
+  1700
+ ],
+ "ball_r": 85,
+ "sword": 55,
+ "grow": 7,
+ "spin": 0.055,
+ "speed": 6.0,
+ "dmg": 9,
+ "max_sec": 120,
+ "finish_sec": [
+  66,
+  82
+ ],
+ "max_gap": 12.5,
+ "seed": 42100,
+ "tries": 600,
+ "seek": 0,
+ "song": "sfx_wood"
+}

@@ -1,0 +1,32 @@
+{
+ "title": "RAVENS @ BENGALS | 8:15 ET TONIGHT",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "RAVENS OR BENGALS? COMMENT IT",
+ "winner": "right",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "seed": 40100,
+ "tries": 3000,
+ "win_share": [
+  0.52,
+  0.6
+ ],
+ "left": {
+  "kind": "logo",
+  "name": "RAVENS",
+  "img": "library/nfl/logos/bal.png",
+  "color": "#FFFFFF",
+  "win_text": "RAVENS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "BENGALS",
+  "img": "library/nfl/logos/cin.png",
+  "color": "#FFFFFF",
+  "win_text": "BENGALS WIN!"
+ },
+ "song": "sfx_wood"
+}

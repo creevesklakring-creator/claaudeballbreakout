@@ -1,0 +1,34 @@
+{
+ "title": "COMMANDERS @ JAGUARS | 4:30 ET TODAY",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "COMMANDERS OR JAGUARS? COMMENT IT",
+ "winner": "left",
+ "play_sec": 76,
+ "ball_r": 80,
+ "speed": 11,
+ "seed": 40300,
+ "tries": 4000,
+ "song": "sfx_tap",
+ "left": {
+  "kind": "logo",
+  "name": "COMMANDERS",
+  "img": "library/nfl/logos/was.png",
+  "color": "#FFFFFF",
+  "win_text": "COMMANDERS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "JAGUARS",
+  "img": "library/nfl/logos/jax.png",
+  "color": "#FFFFFF",
+  "win_text": "JAGUARS WIN!"
+ },
+ "min_td": 3,
+ "yards": 10,
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT",
+ "final_tds": [
+  3,
+  1
+ ],
+ "story": "front"
+}

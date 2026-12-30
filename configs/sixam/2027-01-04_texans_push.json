@@ -1,0 +1,35 @@
+{
+ "title": "TEXANS @ PACKERS | 8:15 ET TONIGHT",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "TEXANS OR PACKERS? COMMENT IT",
+ "winner": "left",
+ "play_sec": 76,
+ "ball_r": 80,
+ "speed": 11,
+ "seed": 40601,
+ "tries": 200,
+ "song": "sfx_kalimba",
+ "left": {
+  "kind": "logo",
+  "name": "TEXANS",
+  "img": "library/nfl/logos/hou.png",
+  "color": "#FFFFFF",
+  "win_text": "TEXANS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "PACKERS",
+  "img": "library/nfl/logos/gb.png",
+  "color": "#FFB612",
+  "win_text": "PACKERS WIN!",
+  "keep_color": true
+ },
+ "min_td": 3,
+ "yards": 10,
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT",
+ "final_tds": [
+  2,
+  1
+ ],
+ "story": "free"
+}

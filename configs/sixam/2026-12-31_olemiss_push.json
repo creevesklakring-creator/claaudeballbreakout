@@ -1,0 +1,34 @@
+{
+ "title": "USC vs OLE MISS | LAS VEGAS BOWL 3:45 ET",
+ "rule2": "REACH THEIR END ZONE = TOUCHDOWN",
+ "end_line": "USC OR OLE MISS? COMMENT IT",
+ "winner": "right",
+ "play_sec": 76,
+ "ball_r": 80,
+ "speed": 11,
+ "seed": 41100,
+ "tries": 4000,
+ "song": "sfx_tap",
+ "left": {
+  "kind": "logo",
+  "name": "USC",
+  "img": "library/cfb/logos/usc.png",
+  "color": "#FFFFFF",
+  "win_text": "USC WINS!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "OLE MISS",
+  "img": "library/cfb/logos/miss.png",
+  "color": "#FFFFFF",
+  "win_text": "OLE MISS WINS!"
+ },
+ "min_td": 3,
+ "yards": 10,
+ "rule1": "TOUCH THE FOOTBALL = PUSH IT",
+ "final_tds": [
+  4,
+  3
+ ],
+ "story": "comeback"
+}

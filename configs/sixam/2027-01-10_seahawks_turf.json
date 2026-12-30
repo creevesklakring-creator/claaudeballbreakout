@@ -1,0 +1,32 @@
+{
+ "title": "SEAHAWKS @ RAMS | WEEK 18",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "SEAHAWKS OR RAMS? COMMENT IT",
+ "winner": "left",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "seed": 42000,
+ "tries": 3000,
+ "win_share": [
+  0.52,
+  0.6
+ ],
+ "left": {
+  "kind": "logo",
+  "name": "SEAHAWKS",
+  "img": "library/nfl/logos/sea.png",
+  "color": "#FFFFFF",
+  "win_text": "SEAHAWKS WIN!"
+ },
+ "right": {
+  "kind": "logo",
+  "name": "RAMS",
+  "img": "library/nfl/logos/lar.png",
+  "color": "#FFFFFF",
+  "win_text": "RAMS WIN!"
+ },
+ "song": "sfx_drop"
+}

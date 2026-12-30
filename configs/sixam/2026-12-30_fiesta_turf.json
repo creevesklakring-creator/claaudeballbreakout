@@ -1,0 +1,34 @@
+{
+ "title": "MIAMI vs UTAH | FIESTA BOWL 7:30 ET",
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "end_line": "MIAMI OR UTAH? COMMENT IT",
+ "winner": "left",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "seed": 41002,
+ "tries": 50,
+ "win_share": [
+  0.52,
+  0.6
+ ],
+ "left": {
+  "kind": "logo",
+  "name": "MIAMI",
+  "img": "library/cfb/logos/mia.png",
+  "color": "#F47321",
+  "win_text": "MIAMI WINS!",
+  "keep_color": true
+ },
+ "right": {
+  "kind": "logo",
+  "name": "UTAH",
+  "img": "library/cfb/logos/utah.png",
+  "color": "#CC0000",
+  "win_text": "UTAH WINS!",
+  "keep_color": true
+ },
+ "song": "sfx_chime"
+}
