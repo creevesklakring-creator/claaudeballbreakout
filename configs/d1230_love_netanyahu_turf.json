@@ -1,0 +1,35 @@
+{
+ "title": "JORDAN LOVE vs NETANYAHU: WHO WINS?",
+ "end_line": "LOVE OR NETANYAHU? COMMENT IT",
+ "winner": "any",
+ "seed": 30101,
+ "song": "sfx_chime",
+ "left": {
+  "kind": "player",
+  "name": "LOVE",
+  "img": "library/nfl/players/gb_jordan-love.png",
+  "color": "#FFB612",
+  "win_text": "LOVE WINS!",
+  "logo_bg": "library/nfl/logos/gb.png",
+  "keep_color": true
+ },
+ "right": {
+  "kind": "player",
+  "name": "NETANYAHU",
+  "img": "library/people/netanyahu.png",
+  "color": "#2F6FD6",
+  "win_text": "NETANYAHU WINS!"
+ },
+ "rules": "WHATEVER YOU TOUCH IS YOURS | MOST FIELD AT 0:00 WINS",
+ "bg": "field",
+ "play_sec": 76,
+ "outro_sec": 6,
+ "ball_r": 90,
+ "speed": 9.5,
+ "tries": 3000,
+ "win_share": [
+  0.52,
+  0.6
+ ],
+ "story": "comeback"
+}
