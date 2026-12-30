@@ -2903,9 +2903,148 @@
      "file": "queue/2026-12-30_love_netanyahu_turf.mp4",
      "caption": "Jordan Love or Netanyahu? Who you got? #whowins #packers #jordanlove",
      "buffer_asset": "6b351b0e35c3e84956546dad",
-     "buffer_id": null,
-     "status": "NOT POSTED: Buffer says the sportsballbreakout_ channel is disconnected (9:54 AM). File sent to Carter."
+     "buffer_id": "6b3538d1bb0f54f22d666126",
+     "status": "sent 12:02 PM"
     }
+   ],
+   "carter_game_picks": [
+    {
+     "when": "NOW",
+     "asset": "6b351b0e35c3e84956546dad",
+     "file": "queue/2026-12-30_love_netanyahu_turf.mp4",
+     "caption": "Jordan Love or Netanyahu? Who you got? #whowins #packers #jordanlove",
+     "buffer_id": "6b3538d1bb0f54f22d666126"
+    },
+    {
+     "when": "ASAP (Cotton Bowl, original 10 AM post 6b2e9ca673b72b98a4befcf6 still in Buffer)",
+     "asset": "6b2e9c8d6744d51de7454b68",
+     "caption": "Iowa or Notre Dame in the Cotton Bowl? #cfb #notredame #iowa",
+     "buffer_id": "6b2e9ca673b72b98a4befcf6"
+    },
+    {
+     "when": "2026-12-30T13:00:00-05:00",
+     "asset": "6b35288a2a84d7a2711f67d3",
+     "file": "queue/2026-12-30_fiesta_miami_utah_turf.mp4",
+     "caption": "Miami or Utah in the Fiesta Bowl tonight? #cfb #miami #utah",
+     "buffer_id": "6b3539081ce30ac4b700c3ae"
+    },
+    {
+     "when": "2026-12-31T06:00:00-05:00",
+     "asset": "6b35288bd4a4df948b041bf4",
+     "file": "queue/2026-12-31_6am_ravens_bengals_turf.mp4",
+     "caption": "Ravens @ Bengals tonight. Who wins? #nfl #bengals #ravens",
+     "buffer_id": "6b35390f066df54c829a26b7"
+    },
+    {
+     "when": "2027-01-02T06:00:00-05:00",
+     "asset": "6b35288e35c3e84956548dd3",
+     "file": "queue/2027-01-02_6am_commanders_jaguars_push.mp4",
+     "caption": "Commanders @ Jaguars today. Who wins? #nfl #commanders #jaguars",
+     "buffer_id": "6b3539152d966fc1e3b80197"
+    },
+    {
+     "when": "2027-01-04T06:00:00-05:00",
+     "asset": "6b3528902a84d7a2711f67dc",
+     "file": "queue/2027-01-04_6am_texans_packers_push.mp4",
+     "caption": "Texans @ Packers tonight. Who wins? #nfl #texans #packers",
+     "buffer_id": "6b35392f1ce30ac4b700dd21"
+    },
+    {
+     "when": "2027-01-05T06:00:00-05:00",
+     "asset": "6b352892b7bc0dfc310539d4",
+     "file": "queue/2027-01-05_6am_grizzlies_heat_turf.mp4",
+     "caption": "Grizzlies @ Heat tonight. Who wins? #nba #heat #grizzlies",
+     "buffer_id": "6b35392f1ce30ac4b700dd23"
+    },
+    {
+     "when": "2027-01-06T06:00:00-05:00",
+     "asset": "6b352893b7bc0dfc310539d7",
+     "file": "queue/2027-01-06_6am_thunder_76ers_sword.mp4",
+     "caption": "Thunder @ 76ers tonight. Who wins? #nba #sixers #thunder",
+     "buffer_id": "6b353933066df54c829a4573"
+    },
+    {
+     "when": "2026-12-31T07:00:00-05:00",
+     "asset": "6b3530b72a84d7a2711f79f9",
+     "file": "queue/2026-12-31_7am_usc_olemiss_push.mp4",
+     "caption": "USC or Ole Miss in the Las Vegas Bowl? #cfb #olemiss #usc",
+     "buffer_id": "6b353914efeef029ca27848f"
+    },
+    {
+     "when": "2027-01-02T07:00:00-05:00",
+     "asset": "6b3530b9b7bc0dfc31054c45",
+     "file": "queue/2027-01-02_7am_oklahoma_wisconsin_turf.mp4",
+     "caption": "Oklahoma or Wisconsin in the Citrus Bowl? #cfb #wisconsin #oklahoma",
+     "buffer_id": "6b3539160ddb17bb3ef72ad4"
+    },
+    {
+     "when": "2027-01-06T07:00:00-05:00",
+     "asset": "6b3530ba8a0d3d9003debfe9",
+     "file": "queue/2027-01-06_7am_knicks_warriors_turf.mp4",
+     "caption": "Knicks @ Warriors tonight. Who wins? #nba #warriors #knicks",
+     "buffer_id": "6b35393b066df54c829a4add"
+    },
+    {
+     "when": "2027-01-07T06:00:00-05:00",
+     "asset": "6b3530bcd4a4df948b042e38",
+     "file": "queue/2027-01-07_6am_celtics_lakers_turf.mp4",
+     "caption": "Celtics @ Lakers tonight. Who wins? #nba #lakers #celtics",
+     "buffer_id": "6b35393d897ea290669bbf1c"
+    },
+    {
+     "when": "2027-01-08T06:00:00-05:00",
+     "asset": "6b3530bed4a4df948b042e3c",
+     "file": "queue/2027-01-08_6am_heat_76ers_sword.mp4",
+     "caption": "Heat @ 76ers tonight. Who wins? #nba #sixers #heat",
+     "buffer_id": "6b353940066df54c829a4ed5"
+    },
+    {
+     "when": "2027-01-09T06:00:00-05:00",
+     "asset": "6b3530c02a84d7a2711f7a06",
+     "file": "queue/2027-01-09_6am_nuggets_cavs_turf.mp4",
+     "caption": "Nuggets @ Cavaliers today. Who wins? #nba #cavs #nuggets",
+     "buffer_id": "6b3539412d966fc1e3b81f3b"
+    },
+    {
+     "when": "2027-01-10T06:00:00-05:00",
+     "asset": "6b3530c1e91b07b2f62fc90b",
+     "file": "queue/2027-01-10_6am_lions_packers_push.mp4",
+     "caption": "Lions @ Packers. Who wins? #nfl #lions #packers",
+     "buffer_id": "6b3539446fcef7f14c122162"
+    },
+    {
+     "when": "2027-01-10T07:00:00-05:00",
+     "asset": "6b3530c38a0d3d9003debffa",
+     "file": "queue/2027-01-10_7am_steelers_ravens_turf.mp4",
+     "caption": "Steelers @ Ravens. Who wins? #nfl #ravens #steelers",
+     "buffer_id": "6b353945066df54c829a54fd"
+    },
+    {
+     "when": "2027-01-10T08:00:00-05:00",
+     "asset": "6b3530c59f76bf9ccc539840",
+     "file": "queue/2027-01-10_8am_cowboys_commanders_push.mp4",
+     "caption": "Cowboys @ Commanders. Who wins? #nfl #commanders #cowboys",
+     "buffer_id": "6b353946066df54c829a54ff"
+    },
+    {
+     "when": "2027-01-10T09:00:00-05:00",
+     "asset": "6b3530c62a84d7a2711f7a19",
+     "file": "queue/2027-01-10_9am_seahawks_rams_turf.mp4",
+     "caption": "Seahawks @ Rams. Who wins? #nfl #seahawks #rams",
+     "buffer_id": "6b353947bb0f54f22d66c554"
+    },
+    {
+     "when": "2027-01-11T06:00:00-05:00",
+     "asset": "6b3530c8e91b07b2f62fc91d",
+     "file": "queue/2027-01-11_6am_lakers_clippers_sword.mp4",
+     "caption": "Lakers @ Clippers tonight. Who wins? #nba #lakers #clippers",
+     "buffer_id": "6b3539482d966fc1e3b820dc"
+    }
+   ],
+   "still_needed": [
+    "Jan 4 NHL Golden Knights @ Avalanche (Avs): needs VGK and COL logos",
+    "Jan 5 Kentucky vs Ole Miss MBB: Carter to name winner",
+    "Jan 1 Rose Bowl and Jan 3 Broncos/Patriots: Carter deciding whether to swap existing videos to Wake Forest / Patriots wins"
    ]
   }
  },
@@ -3121,7 +3260,8 @@
    "Carter 11:55 AM: 'Get one up ASAP for the Alamo bowl if it's not already scheduled.' DONE: Oregon turf at 12:15 PM, Buffer 6b33e72b83506ddaddd2af37."
   ],
   "2026-12-30": [
-   "Carter (live, ~9:50 AM): 'Post a Jordan Love versus Benjamin Netanyahu one right now.' Made as a turf, fair run, Love wins. Buffer refused: sportsballbreakout_ channel disconnected, so the 5 pre-scheduled SBB posts today will not go out until he reconnects."
+   "Carter (live, ~9:50 AM): 'Post a Jordan Love versus Benjamin Netanyahu one right now.' Made as a turf, fair run, Love wins. Buffer refused: sportsballbreakout_ channel disconnected, so the 5 pre-scheduled SBB posts today will not go out until he reconnects.",
+   "Carter (live, late morning): 6 AM game picks Dec 31 to Jan 11 with his winners plus extra games (Ole Miss over USC, Wisconsin over Oklahoma, Warriors over Knicks, four Week 18 games on Jan 10). Only skip a game if a post for it already exists that same day. All made and scheduled 12:03 PM after he reconnected the SBB channel. Cotton Bowl and Love vs Netanyahu went out at 12:02 PM, Fiesta Bowl at 1:00 PM."
   ]
  },
  "ppc_posts": [
