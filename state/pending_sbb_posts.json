@@ -1,0 +1,13 @@
+{
+ "note": "SBB channel disconnected in Buffer (Dec 30 ~9:50 AM). Assets uploaded, waiting to create posts. Remove entries once posted.",
+ "posts": [
+  {"when": "NOW", "asset": "6b351b0e35c3e84956546dad", "file": "queue/2026-12-30_love_netanyahu_turf.mp4", "caption": "Jordan Love or Netanyahu? Who you got? #whowins #packers #jordanlove"},
+  {"when": "ASAP (Cotton Bowl, original 10 AM post 6b2e9ca673b72b98a4befcf6 still in Buffer)", "asset": "6b2e9c8d6744d51de7454b68", "caption": "Iowa or Notre Dame in the Cotton Bowl? #cfb #notredame #iowa"},
+  {"when": "ASAP before 7:30 PM Dec 30", "asset": "6b35288a2a84d7a2711f67d3", "file": "queue/2026-12-30_fiesta_miami_utah_turf.mp4", "caption": "Miami or Utah in the Fiesta Bowl tonight? #cfb #miami #utah"},
+  {"when": "2026-12-31T06:00:00-05:00", "asset": "6b35288bd4a4df948b041bf4", "file": "queue/2026-12-31_6am_ravens_bengals_turf.mp4", "caption": "Ravens @ Bengals tonight. Who wins? #nfl #bengals #ravens"},
+  {"when": "2027-01-02T06:00:00-05:00", "asset": "6b35288e35c3e84956548dd3", "file": "queue/2027-01-02_6am_commanders_jaguars_push.mp4", "caption": "Commanders @ Jaguars today. Who wins? #nfl #commanders #jaguars"},
+  {"when": "2027-01-04T06:00:00-05:00", "asset": "6b3528902a84d7a2711f67dc", "file": "queue/2027-01-04_6am_texans_packers_push.mp4", "caption": "Texans @ Packers tonight. Who wins? #nfl #texans #packers"},
+  {"when": "2027-01-05T06:00:00-05:00", "asset": "6b352892b7bc0dfc310539d4", "file": "queue/2027-01-05_6am_grizzlies_heat_turf.mp4", "caption": "Grizzlies @ Heat tonight. Who wins? #nba #heat #grizzlies"},
+  {"when": "2027-01-06T06:00:00-05:00", "asset": "6b352893b7bc0dfc310539d7", "file": "queue/2027-01-06_6am_thunder_76ers_sword.mp4", "caption": "Thunder @ 76ers tonight. Who wins? #nba #sixers #thunder"}
+ ]
+}

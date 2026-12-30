@@ -13,22 +13,24 @@
   "kind": "logo",
   "name": "USC",
   "img": "library/cfb/logos/usc.png",
-  "color": "#FFFFFF",
-  "win_text": "USC WINS!"
+  "color": "#FFCC00",
+  "win_text": "USC WINS!",
+  "keep_color": true
  },
  "right": {
   "kind": "logo",
   "name": "OLE MISS",
   "img": "library/cfb/logos/miss.png",
-  "color": "#FFFFFF",
-  "win_text": "OLE MISS WINS!"
+  "color": "#CE1126",
+  "win_text": "OLE MISS WINS!",
+  "keep_color": true
  },
  "min_td": 3,
  "yards": 10,
  "rule1": "TOUCH THE FOOTBALL = PUSH IT",
  "final_tds": [
-  4,
-  3
+  3,
+  1
  ],
- "story": "comeback"
+ "story": "free"
 }

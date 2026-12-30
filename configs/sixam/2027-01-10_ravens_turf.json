@@ -8,8 +8,8 @@
  "outro_sec": 6,
  "ball_r": 90,
  "speed": 9.5,
- "seed": 41800,
- "tries": 3000,
+ "seed": 41801,
+ "tries": 50,
  "win_share": [
   0.52,
   0.6
@@ -25,8 +25,9 @@
   "kind": "logo",
   "name": "RAVENS",
   "img": "library/nfl/logos/bal.png",
-  "color": "#FFFFFF",
-  "win_text": "RAVENS WIN!"
+  "color": "#241773",
+  "win_text": "RAVENS WIN!",
+  "keep_color": true
  },
  "song": "sfx_chime"
 }

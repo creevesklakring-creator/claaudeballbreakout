@@ -6,15 +6,16 @@
  "play_sec": 76,
  "ball_r": 80,
  "speed": 11,
- "seed": 41900,
- "tries": 4000,
+ "seed": 42022,
+ "tries": 50,
  "song": "sfx_pop",
  "left": {
   "kind": "logo",
   "name": "COWBOYS",
   "img": "library/nfl/logos/dal.png",
-  "color": "#FFFFFF",
-  "win_text": "COWBOYS WIN!"
+  "color": "#869397",
+  "win_text": "COWBOYS WIN!",
+  "keep_color": true
  },
  "right": {
   "kind": "logo",
